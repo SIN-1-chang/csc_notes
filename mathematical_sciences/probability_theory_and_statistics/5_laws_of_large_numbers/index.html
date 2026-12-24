@@ -1,0 +1,2320 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://SIN-1-chang.github.io/csc_notes/mathematical_sciences/probability_theory_and_statistics/5_laws_of_large_numbers/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>Chapter 5: Laws of Large Numbers and Central Limit Theorems（大数定律与中心极限定理） - csc_notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+SC:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans SC";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#chapter-5-laws-of-large-numbers-and-central-limit-theorems" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../../.." title="csc_notes" class="md-header__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            csc_notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Chapter 5: Laws of Large Numbers and Central Limit Theorems（大数定律与中心极限定理）
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到科幻深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到科幻深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到清新浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到清新浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../computer_science/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  计算机科学
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  数理基础
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../artificial_intelligence/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  人工智能
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../misc/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  其他与杂项
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  关于
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="csc_notes" class="md-nav__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    csc_notes
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../computer_science/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算机科学
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    计算机科学
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../computer_science/advanced_data_structures/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    高级数据结构
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    高级数据结构
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/01_avl_splay_trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 AVL树和Splay树,摊还分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/03_inverted_file_index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 倒排索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/04_leftist_skew_heaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 左势堆与斜堆
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/05_binomial_queue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 二项队列
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/06_backtracking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 回溯法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/07_divide_and_conquer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 分治算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/08_dynamic_programing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 动态规划
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/09_greedy_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 贪心算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数理基础
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数理基础
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../general_physics/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    普通物理
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    普通物理
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/01_coulombs_law_and_electric_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 库仑定律与电场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/02_continuous_charge_and_gauss_law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 连续电荷与高斯定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/03_electric_potential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 电势
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/04_electrostatics_triangle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 静电学三角关系
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/05_electrical_properties_of_conductors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 导体的电学性质
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/06_resistance_and_capacitance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 电阻与电容
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/07_DC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 直流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/08_magnetic_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/09_magnetic_field_of_current/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 电流的磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/10_magnetism_of_materials/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 物质的磁性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/11_faraday_law_of_induction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 法拉第电磁感应定律
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/12_inductors_and_inductance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 电感器与电感
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/13_AC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 交流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/14_maxwell_equations_and_EW_waves/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 麦克斯韦方程组与电磁波
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概率论与数理统计
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    概率论与数理统计
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1_basic_concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 基本概念
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2_random_variables_and_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../3_multivariate_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 多维随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../numerical_analysis/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值分析
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数值分析
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../numerical_analysis/numerical_errors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值误差
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../artificial_intelligence/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    人工智能
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    人工智能
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../misc/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    其他与杂项
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    其他与杂项
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-convergence-in-probability-inequalities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1 依概率收敛与两大概率不等式 (Convergence in Probability &amp; Inequalities)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1 依概率收敛与两大概率不等式 (Convergence in Probability &amp; Inequalities)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-convergence-in-probability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 依概率收敛 (Convergence in Probability)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-markov-chebyshev" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Markov 不等式与 Chebyshev 不等式
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-laws-of-large-numbers-lln" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 大数定律 (Laws of Large Numbers, LLN)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2 大数定律 (Laws of Large Numbers, LLN)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 弱大数定律的一般定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 四大经典大数定律对比表
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-central-limit-theorems-clt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3 中心极限定理 (Central Limit Theorems, CLT)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3 中心极限定理 (Central Limit Theorems, CLT)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 两大中心极限定理
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-llnclt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 大数定律（LLN）与中心极限定理（CLT）的本质区别
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-selected-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4 第五章核心例题精解 (Selected Examples)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="chapter-5-laws-of-large-numbers-and-central-limit-theorems">Chapter 5: Laws of Large Numbers and Central Limit Theorems（大数定律与中心极限定理）<a class="headerlink" href="#chapter-5-laws-of-large-numbers-and-central-limit-theorems" title="Permanent link">&para;</a></h1>
+<div class="admonition abstract">
+<p class="admonition-title">Abstract</p>
+<p>Probability and Mathematical Statistics | 第五章课堂复习笔记</p>
+<p>参考：</p>
+<ul>
+<li>课堂课件 Chapter 5: <em>Laws of Large Numbers and Central Limit Theorems</em>（浙大·黄炜）</li>
+</ul>
+</div>
+<h2 id="1-convergence-in-probability-inequalities">1 依概率收敛与两大概率不等式 (Convergence in Probability &amp; Inequalities)<a class="headerlink" href="#1-convergence-in-probability-inequalities" title="Permanent link">&para;</a></h2>
+<h3 id="11-convergence-in-probability">1.1 依概率收敛 (Convergence in Probability)<a class="headerlink" href="#11-convergence-in-probability" title="Permanent link">&para;</a></h3>
+<p><strong>定义 1.1（依概率收敛）</strong>：设 <span class="arithmatex">\(Y_1, Y_2, \dots, Y_n, \dots\)</span> 为一列随机变量，<span class="arithmatex">\(Y\)</span> 为随机变量（或常数 <span class="arithmatex">\(c\)</span>）。若对于<strong>任意</strong> <span class="arithmatex">\(\epsilon &gt; 0\)</span>，均有</p>
+<div class="arithmatex">\[
+\lim_{n \to +\infty} P\big\{|Y_n - Y| \ge \epsilon\big\} = 0 \iff \lim_{n \to +\infty} P\big\{|Y_n - Y| &lt; \epsilon\big\} = 1
+\]</div>
+<p>则称随机变量序列 <span class="arithmatex">\(\{Y_n, n \ge 1\}\)</span> <strong>依概率收敛</strong>于 <span class="arithmatex">\(Y\)</span>（Converge to <span class="arithmatex">\(Y\)</span> in probability），记为：</p>
+<div class="arithmatex">\[
+Y_n \xrightarrow{P} Y \quad (n \to +\infty)
+\]</div>
+<ul>
+<li><strong>本质理解</strong>：依概率收敛衡量的是随机变量 <span class="arithmatex">\(Y_n\)</span> 与极限 <span class="arithmatex">\(Y\)</span> 发生较大偏差（<span class="arithmatex">\(\ge \epsilon\)</span>）的可能性随着 <span class="arithmatex">\(n\)</span> 的增大趋于零，它是在概率意义下的收敛，而非微积分中数列逐点收敛的确定性极限。</li>
+</ul>
+<p><strong>定理 1.1（依概率收敛的连续函数保持性 / 四则运算性质，课件 Slide 7）</strong>：
+若当 <span class="arithmatex">\(n \to +\infty\)</span> 时，<span class="arithmatex">\(X_n \xrightarrow{P} a\)</span>，<span class="arithmatex">\(Y_n \xrightarrow{P} b\)</span>（<span class="arithmatex">\(a, b\)</span> 为常数），且二元函数 <span class="arithmatex">\(g(x, y)\)</span> 在点 <span class="arithmatex">\((a, b)\)</span> 处连续（一元函数 <span class="arithmatex">\(f(x)\)</span> 在点 <span class="arithmatex">\(a\)</span> 处连续），则：</p>
+<div class="arithmatex">\[
+g(X_n, Y_n) \xrightarrow{P} g(a, b), \qquad f(X_n) \xrightarrow{P} f(a) \quad (n \to +\infty)
+\]</div>
+<p>特别地，依概率收敛对加、减、乘、除保持不变：
+* <span class="arithmatex">\(X_n \pm Y_n \xrightarrow{P} a \pm b\)</span>；
+* <span class="arithmatex">\(X_n \cdot Y_n \xrightarrow{P} a \cdot b\)</span>；
+* <span class="arithmatex">\(\dfrac{X_n}{Y_n} \xrightarrow{P} \dfrac{a}{b} \ (b \neq 0)\)</span>。</p>
+<h3 id="12-markov-chebyshev">1.2 Markov 不等式与 Chebyshev 不等式<a class="headerlink" href="#12-markov-chebyshev" title="Permanent link">&para;</a></h3>
+<p>当随机变量的具体概率分布未知，仅知道其低阶矩（如期望和方差）时，我们可以利用 Markov 不等式和 Chebyshev 不等式估计其偏离程度的上界：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">不等式名称</th>
+<th style="text-align: left;">前提条件</th>
+<th style="text-align: center;">尾部概率上界形式（偏离 <span class="arithmatex">\(\ge \epsilon\)</span>）</th>
+<th style="text-align: center;">集中概率下界形式（偏离 <span class="arithmatex">\(&lt; \epsilon\)</span>）</th>
+<th style="text-align: left;">证明核心与特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Markov 不等式</strong><br>（Theorem 1）</td>
+<td style="text-align: left;"><span class="arithmatex">\(Y\)</span> 的 <span class="arithmatex">\(k \ (k \ge 1)\)</span> 阶绝对矩 $E(</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: center;">^k)$ 存在，任给 <span class="arithmatex">\(\epsilon &gt; 0\)</span></td>
+<td style="text-align: left;">$$P{</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Chebyshev 不等式</strong><br>（Theorem 2）</td>
+<td style="text-align: left;"><span class="arithmatex">\(E(X) = \mu, \ Var(X) = \sigma^2\)</span> 存在，任给 <span class="arithmatex">\(\epsilon &gt; 0\)</span></td>
+<td style="text-align: center;">$$P{</td>
+<td style="text-align: center;">X - \mu</td>
+<td style="text-align: left;">\ge \epsilon} \le \frac{\sigma^2}{\epsilon^2}$$</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Chebyshev 不等式的 <span class="arithmatex">\(K\sigma\)</span> 准则（课件 Example 2）</strong>：
+  在 Chebyshev 不等式中取 <span class="arithmatex">\(\epsilon = K\sigma \ (K &gt; 0)\)</span>，得：
+  $$
+  P{|X - \mu| \ge K\sigma} \le \frac{1}{K^2}
+  $$
+  例如取 <span class="arithmatex">\(K = 3\)</span> 时，对<strong>任意</strong>方差存在的分布，落在 <span class="arithmatex">\((\mu - 3\sigma, \mu + 3\sigma)\)</span> 之外的概率至多为 <span class="arithmatex">\(\frac{1}{9} \approx 0.1111\)</span>（而若已知 <span class="arithmatex">\(X \sim N(\mu, \sigma^2)\)</span>，该概率精确为 <span class="arithmatex">\(2[1 - \Phi(3)] = 0.0027 \ll \frac{1}{9}\)</span>，可见 Chebyshev 估计非常保守）。</li>
+<li><strong>证明依概率收敛的通用套路（课件 Example 5）</strong>：
+  若随机变量序列 <span class="arithmatex">\(\{X_n\}\)</span> 满足 <span class="arithmatex">\(\lim_{n \to \infty} E(X_n) = c\)</span> 且 <span class="arithmatex">\(\lim_{n \to \infty} Var(X_n) = 0\)</span>，则由 Chebyshev 不等式 <span class="arithmatex">\(0 \le P(|X_n - E(X_n)| \ge \epsilon) \le \frac{Var(X_n)}{\epsilon^2} \to 0\)</span>，立得 <strong><span class="arithmatex">\(X_n \xrightarrow{P} c\)</span></strong>。</li>
+</ul>
+<hr />
+<h2 id="2-laws-of-large-numbers-lln">2 大数定律 (Laws of Large Numbers, LLN)<a class="headerlink" href="#2-laws-of-large-numbers-lln" title="Permanent link">&para;</a></h2>
+<h3 id="21">2.1 弱大数定律的一般定义<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
+<p><strong>定义 2.1（弱大数定律 Weak Law of Large Numbers, WLLN）</strong>：
+设 <span class="arithmatex">\(\{X_i, i \ge 1\}\)</span> 为一列随机变量，若存在常数序列 <span class="arithmatex">\(\{c_n, n \ge 1\}\)</span>，使得对任意 <span class="arithmatex">\(\epsilon &gt; 0\)</span>，均有</p>
+<div class="arithmatex">\[
+\lim_{n \to +\infty} P\left\{ \left| \frac{1}{n}\sum_{i=1}^n X_i - c_n \right| \ge \epsilon \right\} = 0 \iff \frac{1}{n}\sum_{i=1}^n X_i - c_n \xrightarrow{P} 0 \quad (n \to +\infty)
+\]</div>
+<p>则称随机变量序列 <span class="arithmatex">\(\{X_i, i \ge 1\}\)</span> 服从<strong>（弱）大数定律</strong>。本书中所有大数定律均取 <span class="arithmatex">\(c_n = E\left(\frac{1}{n}\sum_{i=1}^n X_i\right)\)</span>；当各 <span class="arithmatex">\(X_i\)</span> 期望均为 <span class="arithmatex">\(\mu\)</span> 时，即算术平均值 <span class="arithmatex">\(\bar{X}_n = \frac{1}{n}\sum_{i=1}^n X_i \xrightarrow{P} \mu\)</span>。</p>
+<h3 id="22">2.2 四大经典大数定律对比表<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">定律名称</th>
+<th style="text-align: left;">核心前提条件</th>
+<th style="text-align: center;">结论（依概率收敛形式）</th>
+<th style="text-align: left;">考点与理论意义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>1. 伯努利大数定律</strong><br>（Bernoulli LLN, Thm 3）</td>
+<td style="text-align: left;"><span class="arithmatex">\(n_A\)</span> 为 <span class="arithmatex">\(n\)</span> 重独立伯努利试验中事件 <span class="arithmatex">\(A\)</span> 发生的次数，每次发生概率为 <span class="arithmatex">\(p\)</span></td>
+<td style="text-align: center;">$<span class="arithmatex">\(\frac{n_A}{n} \xrightarrow{P} p\)</span>$</td>
+<td style="text-align: left;">证明了大量重复独立试验中<strong>频率的稳定性</strong>，是“用频率估计概率”的理论基石</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>2. 辛钦大数定律</strong><br>（Khinchin LLN, Thm 4）</td>
+<td style="text-align: left;"><span class="arithmatex">\(\{X_i\}\)</span> <strong>独立同分布（i.i.d.）</strong>，且数学期望 <span class="arithmatex">\(E(X_i) = \mu\)</span> 存在</td>
+<td style="text-align: center;">$<span class="arithmatex">\(\frac{1}{n}\sum_{i=1}^n X_i \xrightarrow{P} \mu\)</span>$</td>
+<td style="text-align: left;"><strong>最常用！不要求方差存在</strong>（只需 i.i.d. + 一阶矩存在即可）；用特征函数证明</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>辛钦大数定律推论</strong><br>（Corollary 1）</td>
+<td style="text-align: left;"><span class="arithmatex">\(\{X_i\}\)</span> <strong>i.i.d.</strong>，<span class="arithmatex">\(h(x)\)</span> 为连续函数，且 $E(</td>
+<td style="text-align: center;">h(X_1)</td>
+<td style="text-align: left;">) &lt; +\infty$</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>3. 马尔可夫大数定律</strong><br>（*Markov LLN, Thm 5）</td>
+<td style="text-align: left;">方差存在，且满足 <span class="arithmatex">\(\lim_{n \to \infty} \dfrac{1}{n^2} Var\left(\sum_{i=1}^n X_i\right) = 0\)</span></td>
+<td style="text-align: center;">$<span class="arithmatex">\(\frac{1}{n}\sum_{i=1}^n X_i - \frac{1}{n}\sum_{i=1}^n E(X_i) \xrightarrow{P} 0\)</span>$</td>
+<td style="text-align: left;"><strong>不要求独立，也不要求同分布</strong>（只需均值和的方差增长慢于 <span class="arithmatex">\(n^2\)</span>）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>4. 切比雪夫大数定律</strong><br>（*Chebyshev LLN, Thm 6）</td>
+<td style="text-align: left;"><span class="arithmatex">\(\{X_i\}\)</span> <strong>相互独立</strong>（<strong>不要求同分布</strong>），且方差有共同上界 <span class="arithmatex">\(Var(X_i) \le C\)</span></td>
+<td style="text-align: center;">$<span class="arithmatex">\(\frac{1}{n}\sum_{i=1}^n X_i - \frac{1}{n}\sum_{i=1}^n E(X_i) \xrightarrow{P} 0\)</span>$</td>
+<td style="text-align: left;"><strong>推论 2（常用）</strong>：若独立序列 <span class="arithmatex">\(\{X_i\}\)</span> 有相同期望 <span class="arithmatex">\(\mu\)</span> 和相同方差 <span class="arithmatex">\(\sigma^2\)</span>，则 <span class="arithmatex">\(\frac{1}{n}\sum_{i=1}^n X_i \xrightarrow{P} \mu\)</span></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="3-central-limit-theorems-clt">3 中心极限定理 (Central Limit Theorems, CLT)<a class="headerlink" href="#3-central-limit-theorems-clt" title="Permanent link">&para;</a></h2>
+<h3 id="31">3.1 两大中心极限定理<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
+<p><strong>中心极限定理</strong>（Central Limit Theorem, CLT）从数学上解释了自然界与工程中“万物归一（正态分布）”的现象：当大量相互独立的随机因素共同叠加影响，且每个个别因素的作用都很微小时，它们的总和（或平均值）在 <span class="arithmatex">\(n\)</span> 充分大时近似服从<strong>正态分布</strong>。</p>
+<p><strong>1. Lindeberg-Lévy 中心极限定理（独立同分布中心极限定理，Theorem 7）</strong>
+设随机变量序列 <span class="arithmatex">\(X_1, X_2, \dots, X_n, \dots\)</span> <strong>相互独立且同分布（i.i.d.）</strong>，且具有相同的数学期望与非零方差：<span class="arithmatex">\(E(X_i) = \mu, \ Var(X_i) = \sigma^2 &gt; 0 \ (i = 1, 2, \dots)\)</span>。则当 <span class="arithmatex">\(n\)</span> 充分大时，标准化和依分布收敛于标准正态分布 <span class="arithmatex">\(N(0, 1)\)</span>：</p>
+<div class="arithmatex">\[
+\lim_{n \to +\infty} P\left\{ \frac{\sum_{i=1}^n X_i - n\mu}{\sqrt{n}\sigma} \le x \right\} = \lim_{n \to +\infty} P\left\{ \frac{\bar{X} - \mu}{\sigma / \sqrt{n}} \le x \right\} = \int_{-\infty}^x \frac{1}{\sqrt{2\pi}}e^{-\frac{t^2}{2}}\,dt = \Phi(x), \quad \forall x \in \mathbb{R}
+\]</div>
+<p><strong>工程与解题近似公式（当 <span class="arithmatex">\(n\)</span> 充分大时，记住期望与方差不变！）</strong>：</p>
+<div class="arithmatex">\[
+\sum_{i=1}^n X_i \stackrel{\text{近似}}{\sim} N(n\mu, \ n\sigma^2), \qquad \bar{X} = \frac{1}{n}\sum_{i=1}^n X_i \stackrel{\text{近似}}{\sim} N\left(\mu, \ \frac{\sigma^2}{n}\right)
+\]</div>
+<div class="arithmatex">\[
+P\left(a &lt; \sum_{i=1}^n X_i \le b\right) \approx \Phi\left(\frac{b - n\mu}{\sqrt{n}\sigma}\right) - \Phi\left(\frac{a - n\mu}{\sqrt{n}\sigma}\right)
+\]</div>
+<p><strong>2. De Moivre-Laplace 中心极限定理（二项分布的正态近似，Corollary 3）</strong>
+设 <span class="arithmatex">\(n_A \sim B(n, p) \ (0 &lt; p &lt; 1)\)</span> 为 <span class="arithmatex">\(n\)</span> 重独立伯努利试验中事件 <span class="arithmatex">\(A\)</span> 发生的次数（可视为 <span class="arithmatex">\(n\)</span> 个独立同分布 <span class="arithmatex">\(B(1, p)\)</span> 变量之和，其期望为 <span class="arithmatex">\(np\)</span>、方差为 <span class="arithmatex">\(np(1-p)\)</span>）。则当 <span class="arithmatex">\(n\)</span> 充分大时，对任意实数 <span class="arithmatex">\(x\)</span> 有：</p>
+<div class="arithmatex">\[
+\lim_{n \to +\infty} P\left( \frac{n_A - np}{\sqrt{np(1-p)}} \le x \right) = \Phi(x) \implies n_A \stackrel{\text{近似}}{\sim} N\big(np, \ np(1 - p)\big)
+\]</div>
+<h3 id="32-llnclt">3.2 大数定律（LLN）与中心极限定理（CLT）的本质区别<a class="headerlink" href="#32-llnclt" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">对比维度</th>
+<th style="text-align: left;">大数定律（Law of Large Numbers, LLN）</th>
+<th style="text-align: left;">中心极限定理（Central Limit Theorem, CLT）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>研究对象</strong></td>
+<td style="text-align: left;">样本均值 <span class="arithmatex">\(\bar{X}_n = \dfrac{1}{n}\sum_{i=1}^n X_i\)</span></td>
+<td style="text-align: left;">标准化后的和 <span class="arithmatex">\(\dfrac{\sum_{i=1}^n X_i - n\mu}{\sqrt{n}\sigma} = \dfrac{\bar{X}_n - \mu}{\sigma / \sqrt{n}}\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>极限对象</strong></td>
+<td style="text-align: left;"><strong>退化为一个确定常数 <span class="arithmatex">\(\mu\)</span></strong>（方差 <span class="arithmatex">\(\frac{\sigma^2}{n} \to 0\)</span>，分布坍缩为单点）</td>
+<td style="text-align: left;"><strong>收敛为一个非退化的标准正态分布 <span class="arithmatex">\(N(0, 1)\)</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>解决的问题</strong></td>
+<td style="text-align: left;">回答“当 <span class="arithmatex">\(n \to \infty\)</span> 时，样本均值/频率<strong>稳定在什么值</strong>”</td>
+<td style="text-align: left;">回答“当 <span class="arithmatex">\(n\)</span> 很大但有限时，样本均值/总和的<strong>波动服从什么分布</strong>”</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>估计精度</strong></td>
+<td style="text-align: left;">配合 Chebyshev 不等式给出<strong>分布无关的保守上下界</strong>（偏松）</td>
+<td style="text-align: left;">利用正态分布表 <span class="arithmatex">\(\Phi(x)\)</span> 给出<strong>高精度近似概率值</strong>（精确度高）</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">二项分布 <span class="arithmatex">\(B(n, p)\)</span> 的两大近似法则对比（课件 Example 13）</p>
+<p>当 <span class="arithmatex">\(n\)</span> 很大时，计算二项分布 <span class="arithmatex">\(X \sim B(n, p)\)</span> 的概率有两种近似方法，需根据 <span class="arithmatex">\(p\)</span> 的大小选择：
+* <strong>泊松近似（Poisson Approximation）</strong>：适用于 <strong><span class="arithmatex">\(n\)</span> 很大且 <span class="arithmatex">\(p\)</span> 很小</strong>（如 <span class="arithmatex">\(n \ge 100, \ np \le 10\)</span>），取 <span class="arithmatex">\(\lambda = np\)</span>，用 <span class="arithmatex">\(P(X = k) \approx \frac{\lambda^k e^{-\lambda}}{k!}\)</span>；
+* <strong>正态近似（De Moivre-Laplace CLT）</strong>：适用于 <strong><span class="arithmatex">\(n\)</span> 很大且 <span class="arithmatex">\(p\)</span> 不太靠近 <span class="arithmatex">\(0\)</span> 或 <span class="arithmatex">\(1\)</span></strong>（如 <span class="arithmatex">\(np \ge 5\)</span> 且 <span class="arithmatex">\(n(1-p) \ge 5\)</span>），用 <span class="arithmatex">\(X \stackrel{\text{近似}}{\sim} N(np, np(1-p))\)</span>。
+* <em>课件 Ex 13 对比</em>：当 <span class="arithmatex">\(X \sim B(400, 0.02)\)</span> 求 <span class="arithmatex">\(P(X \ge 2)\)</span> 时，精确二项分布值为 <span class="arithmatex">\(0.9972\)</span>；泊松近似（<span class="arithmatex">\(\lambda = 8\)</span>）为 <span class="arithmatex">\(0.9970\)</span>（极接近）；不加连续性修正的正态近似为 <span class="arithmatex">\(1 - \Phi\left(\frac{1 - 8}{\sqrt{7.84}}\right) = \Phi(2.5) = 0.9938\)</span>。</p>
+</div>
+<hr />
+<h2 id="4-selected-examples">4 第五章核心例题精解 (Selected Examples)<a class="headerlink" href="#4-selected-examples" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Example 5.1 &amp; 5.2: Chebyshev Inequality vs. CLT Precision Comparison（切比雪夫不等式与中心极限定理双法对比）</summary>
+<p><strong>题目汇总：</strong>
+* <strong>Ex 5.1（课件 Ex 3 &amp; Ex 15 伯努利频率偏差估计）</strong>：在 <span class="arithmatex">\(n\)</span> 重独立伯努利试验中，每次事件 <span class="arithmatex">\(A\)</span> 发生的概率为 <span class="arithmatex">\(p = 0.75\)</span>。请<strong>分别使用 Chebyshev 不等式和中心极限定理</strong>求解：
+  (1) 当 <span class="arithmatex">\(n = 7500\)</span> 时，事件 <span class="arithmatex">\(A\)</span> 出现的频率 <span class="arithmatex">\(X_n / n\)</span> 落在 <span class="arithmatex">\((0.74, 0.76)\)</span> 内的概率；
+  (2) 要使频率落在 <span class="arithmatex">\((0.74, 0.76)\)</span> 内的概率不小于 <span class="arithmatex">\(0.90\)</span>，试验次数 <span class="arithmatex">\(n\)</span> 至少需要多少？
+* <strong>Ex 5.2（课件 Ex 4 观测误差控制）</strong>：独立观测两颗行星距离 <span class="arithmatex">\(n\)</span> 次，每次观测 <span class="arithmatex">\(X_i\)</span> 满足 <span class="arithmatex">\(E(X_i) = \mu, \ Var(X_i) = 5\)</span>。用均值 <span class="arithmatex">\(\bar{X}_n = \frac{1}{n}\sum_{i=1}^n X_i\)</span> 估计 <span class="arithmatex">\(\mu\)</span>，利用 Chebyshev 不等式求：(1) <span class="arithmatex">\(n = 100\)</span> 时误差在 <span class="arithmatex">\(\pm 0.5\)</span> 光年内的概率至少多大？(2) 要以不低于 <span class="arithmatex">\(95\%\)</span> 的把握使误差在 <span class="arithmatex">\(\pm 0.5\)</span> 内，至少观测多少次？</p>
+<hr />
+<p><strong>详细解答：</strong></p>
+<p><strong>1. 频率偏差估计：Chebyshev 不等式 vs. 中心极限定理对比（Ex 5.1，小测必考题型）</strong>：
+已知 <span class="arithmatex">\(X_n \sim B(n, 0.75)\)</span>，则 <span class="arithmatex">\(E(X_n) = 0.75n, \ Var(X_n) = 0.75 \times 0.25n = 0.1875n\)</span>，频率为 <span class="arithmatex">\(f_n(A) = \frac{X_n}{n}\)</span>。所求事件为：</p>
+<div class="arithmatex">\[
+\left\{ 0.74 &lt; \frac{X_n}{n} &lt; 0.76 \right\} = \big\{ |X_n - 0.75n| &lt; 0.01n \big\}
+\]</div>
+<ul>
+<li><strong>方法一：使用 Chebyshev 不等式（给出最保守的下界估计）</strong>：
+  $$
+  P\big{|X_n - 0.75n| &lt; 0.01n\big} \ge 1 - \frac{Var(X_n)}{(0.01n)^2} = 1 - \frac{0.1875n}{0.0001n^2} = 1 - \frac{1875}{n}
+  $$</li>
+<li>(1) 代入 <span class="arithmatex">\(n = 7500\)</span>：概率<strong>至少为</strong> <span class="arithmatex">\(1 - \frac{1875}{7500} = 1 - 0.25 = \mathbf{0.75}\)</span>；</li>
+<li>(2) 令 <span class="arithmatex">\(1 - \frac{1875}{n} \ge 0.90 \implies \frac{1875}{n} \le 0.10 \implies n \ge \mathbf{18750}\)</span> 次。</li>
+<li><strong>方法二：使用 De Moivre-Laplace 中心极限定理（给出高精度近似值）</strong>：
+  当 <span class="arithmatex">\(n\)</span> 充分大时，<span class="arithmatex">\(X_n \stackrel{\text{近似}}{\sim} N(0.75n, \ 0.1875n)\)</span>，标准差 <span class="arithmatex">\(\sqrt{0.1875n} = \frac{\sqrt{3n}}{4}\)</span>：
+  $$
+  P\big{|X_n - 0.75n| &lt; 0.01n\big} \approx \Phi\left(\frac{0.01n}{\sqrt{0.1875n}}\right) - \Phi\left(\frac{-0.01n}{\sqrt{0.1875n}}\right) = 2\Phi\left(\frac{0.04\sqrt{n}}{\sqrt{3}}\right) - 1
+  $$</li>
+<li>(1) 代入 <span class="arithmatex">\(n = 7500\)</span>：<span class="arithmatex">\(\frac{0.04\sqrt{7500}}{\sqrt{3}} = 0.04 \times 50 = 2\)</span>，概率<strong>约为</strong> <span class="arithmatex">\(2\Phi(2) - 1 = 2 \times 0.9772 - 1 = \mathbf{0.9544}\)</span>（远高于 Chebyshev 的保底下界 <span class="arithmatex">\(0.75\)</span>！）；</li>
+<li>(2) 令 <span class="arithmatex">\(2\Phi\left(\frac{0.04\sqrt{n}}{\sqrt{3}}\right) - 1 \ge 0.90 \implies \Phi\left(\frac{0.04\sqrt{n}}{\sqrt{3}}\right) \ge 0.95 = \Phi(1.645)\)</span>，故 <span class="arithmatex">\(\frac{0.04\sqrt{n}}{\sqrt{3}} \ge 1.645 \implies n \ge (25 \times 1.645)^2 \times 3 = 5073.77 \implies n \ge \mathbf{5074}\)</span> 次（所需样本量仅为 Chebyshev 估计的约 <span class="arithmatex">\(1/4\)</span>！）。</li>
+</ul>
+<hr />
+<p><strong>2. 观测误差与最小样本量估计（Ex 5.2）</strong>：
+由独立性，<span class="arithmatex">\(E(\bar{X}_n) = \mu\)</span>，<span class="arithmatex">\(Var(\bar{X}_n) = \frac{1}{n^2}\sum_{i=1}^n Var(X_i) = \frac{5}{n}\)</span>。
+由 Chebyshev 不等式：</p>
+<div class="arithmatex">\[
+P\big\{|\bar{X}_n - \mu| &lt; 0.5\big\} \ge 1 - \frac{Var(\bar{X}_n)}{0.5^2} = 1 - \frac{5 / n}{0.25} = 1 - \frac{20}{n}
+\]</div>
+<ul>
+<li>(1) 当 <span class="arithmatex">\(n = 100\)</span> 时，概率至少为 <span class="arithmatex">\(1 - \frac{20}{100} = \mathbf{0.80}\)</span>；</li>
+<li>(2) 令 <span class="arithmatex">\(1 - \frac{20}{n} \ge 0.95 \implies \frac{20}{n} \le 0.05 \implies n \ge \mathbf{400}\)</span> 次。</li>
+</ul>
+</details>
+<details>
+<summary>Example 5.3 &amp; 5.4: Khinchin LLN with Continuous Transformations &amp; Non-i.i.d. LLN（几何平均数依概率收敛与独立不同分布大数定律）</summary>
+<p><strong>题目汇总：</strong>
+* <strong>Ex 5.3（课件 Ex 6 &amp; Ex 7）</strong>：设 <span class="arithmatex">\(X_1, X_2, \dots, X_n, \dots\)</span> 独立同分布，且 <span class="arithmatex">\(X_1 \sim U(0, 1)\)</span>。判断当 <span class="arithmatex">\(n \to +\infty\)</span> 时，几何平均数 <span class="arithmatex">\(Y_n = \sqrt[n]{X_1 X_2 \cdots X_n}\)</span> 是否依概率收敛？若收敛，求其极限。
+* <strong>Ex 5.4（课件 Ex 8）</strong>：设随机变量序列 <span class="arithmatex">\(X_1, X_2, \dots, X_n, \dots\)</span> 相互独立，且 <span class="arithmatex">\(X_i\)</span> 的分布律为
+  $$
+  P(X_i = \sqrt{i}) = P(X_i = -\sqrt{i}) = \frac{1}{2i}, \qquad P(X_i = 0) = 1 - \frac{1}{i} \qquad (i = 1, 2, \dots)
+  $$
+  判断 <span class="arithmatex">\(\{X_i, i \ge 1\}\)</span> 是否服从大数定律？</p>
+<hr />
+<p><strong>详细解答：</strong></p>
+<p><strong>1. 几何平均数的依概率收敛（Ex 5.3，经典对数化技巧）</strong>：
+对正随机变量乘积的 <span class="arithmatex">\(n\)</span> 次方根 <span class="arithmatex">\(Y_n = \sqrt[n]{X_1 X_2 \cdots X_n}\)</span> 两边取自然对数，将其转化为算术平均数：</p>
+<div class="arithmatex">\[
+Z_n = \ln Y_n = \frac{1}{n}\big(\ln X_1 + \ln X_2 + \cdots + \ln X_n\big)
+\]</div>
+<p>由于 <span class="arithmatex">\(X_1, \dots, X_n, \dots\)</span> 独立同分布，故 <span class="arithmatex">\(\ln X_1, \dots, \ln X_n, \dots\)</span> 也独立同分布。计算单变量的期望（分部积分）：</p>
+<div class="arithmatex">\[
+E(\ln X_1) = \int_0^1 \ln x \cdot 1\,dx = \big[x\ln x - x\big]_0^1 = -1
+\]</div>
+<p>由<strong>辛钦大数定律的推论</strong>，当 <span class="arithmatex">\(n \to +\infty\)</span> 时，<span class="arithmatex">\(Z_n \xrightarrow{P} -1\)</span>。
+再由于指数函数 <span class="arithmatex">\(f(z) = e^z\)</span> 在 <span class="arithmatex">\(z = -1\)</span> 处连续，利用<strong>依概率收敛的连续函数保持性</strong>，立得：</p>
+<div class="arithmatex">\[
+Y_n = e^{Z_n} \xrightarrow{P} e^{-1} = \frac{1}{e} \quad (n \to +\infty)
+\]</div>
+<hr />
+<p><strong>2. 独立但不同分布序列的大数定律判定（Ex 5.4）</strong>：
+注意本序列中的 <span class="arithmatex">\(X_i\)</span> <strong>不同分布</strong>，因此不能用辛钦大数定律，必须检查方差条件以验证<strong>切比雪夫大数定律</strong>：
+对任意 <span class="arithmatex">\(i \ge 1\)</span>：</p>
+<div class="arithmatex">\[
+E(X_i) = \sqrt{i}\cdot\frac{1}{2i} + (-\sqrt{i})\cdot\frac{1}{2i} + 0\cdot\left(1 - \frac{1}{i}\right) = 0
+\]</div>
+<div class="arithmatex">\[
+Var(X_i) = E(X_i^2) - [E(X_i)]^2 = i\cdot\frac{1}{2i} + i\cdot\frac{1}{2i} + 0 - 0 = 1
+\]</div>
+<p>可见 <span class="arithmatex">\(\{X_i, i \ge 1\}\)</span> 相互独立，且所有 <span class="arithmatex">\(X_i\)</span> 具有相同的期望 <span class="arithmatex">\(0\)</span> 和相同的方差 <span class="arithmatex">\(1\)</span>（有共同上界 <span class="arithmatex">\(C = 1\)</span>）。由切比雪夫大数定律及其推论，<strong><span class="arithmatex">\(\{X_i\}\)</span> 服从大数定律</strong>，即 <span class="arithmatex">\(\frac{1}{n}\sum_{i=1}^n X_i \xrightarrow{P} 0\)</span>。</p>
+</details>
+<details>
+<summary>Example 5.5, 5.6 &amp; 5.7: Practical Applications of CLT &amp; Approximate Distributions of Function Sums（教室座位数、保险公司盈亏及均匀分布函数均值近似分布）</summary>
+<p><strong>题目汇总：</strong>
+* <strong>Ex 5.5（课件 Ex 10 教室座位数问题）</strong>：某校 1500 名学生选修概率统计（共 10 位教师主讲），每位学生独立地等可能任选一位教师（概率均为 <span class="arithmatex">\(1/10\)</span>）。问每位教师的教室至少应设多少个座位，才能保证因座位不够而使学生离开的概率小于 <span class="arithmatex">\(5\%\)</span>？
+* <strong>Ex 5.6（课件 Ex 11 保险公司盈亏问题）</strong>：某人寿保险有 <span class="arithmatex">\(10000\)</span> 人投保（健康状况相互独立），每人年交保费 <span class="arithmatex">\(200\)</span> 元；若老人在年内死亡，公司赔付 <span class="arithmatex">\(10000\)</span> 元。已知老年人年死亡率为 <span class="arithmatex">\(p = 0.017\)</span>，求：(1) 公司在一年内亏本的概率；(2) 公司盈利 <span class="arithmatex">\(10\)</span> 万元以上的概率。
+* <strong>Ex 5.7（课件 Ex 14 非线性变换均值的 CLT 近似分布）</strong>：设 <span class="arithmatex">\(X_1, X_2, \dots, X_{50}\)</span> 独立同分布且 <span class="arithmatex">\(X_1 \sim U(-1, 1)\)</span>，分别求：(1) <span class="arithmatex">\(\bar{X} = \frac{1}{50}\sum_{k=1}^{50} X_k\)</span>；(2) <span class="arithmatex">\(\frac{1}{50}\sum_{k=1}^{50} |X_k|\)</span>；(3) <span class="arithmatex">\(\frac{1}{50}\sum_{k=1}^{50} X_k^2\)</span> 的近似分布。</p>
+<hr />
+<p><strong>详细解答：</strong></p>
+<p><strong>1. 教室座位数设计（Ex 5.5）</strong>：
+考察某位教师的选课人数 <span class="arithmatex">\(Y\)</span>，每位学生选该教师的概率为 <span class="arithmatex">\(0.1\)</span>，故 <span class="arithmatex">\(Y \sim B(1500, 0.1)\)</span>，期望 <span class="arithmatex">\(E(Y) = 150\)</span>，方差 <span class="arithmatex">\(Var(Y) = 1500 \times 0.1 \times 0.9 = 135\)</span>。
+由 De Moivre-Laplace 中心极限定理，<span class="arithmatex">\(Y \stackrel{\text{近似}}{\sim} N(150, 135)\)</span>。设教室设 <span class="arithmatex">\(a\)</span> 个座位，要求 <span class="arithmatex">\(P(Y &gt; a) &lt; 0.05 \iff P(Y \le a) &gt; 0.95\)</span>：</p>
+<div class="arithmatex">\[
+P(Y \le a) \approx \Phi\left(\frac{a - 150}{\sqrt{135}}\right) \ge 0.95 = \Phi(1.645) \implies a \ge 150 + 1.645\sqrt{135} \approx 169.11
+\]</div>
+<p>向上取整，每位教师的教室至少应设 <strong><span class="arithmatex">\(170\)</span> 个座位</strong>。</p>
+<hr />
+<p><strong>2. 保险公司亏本与盈利概率（Ex 5.6）</strong>：
+设一年内死亡人数为 <span class="arithmatex">\(X\)</span>，则 <span class="arithmatex">\(X \sim B(10000, 0.017)\)</span>，期望 <span class="arithmatex">\(E(X) = 170\)</span>，方差 <span class="arithmatex">\(Var(X) = 10000 \times 0.017 \times 0.983 = 167.11\)</span>（标准差 <span class="arithmatex">\(\sqrt{167.11} \approx 12.927\)</span>）。由 CLT，<span class="arithmatex">\(X \stackrel{\text{近似}}{\sim} N(170, 167.11)\)</span>。
+总保费收入为 <span class="arithmatex">\(10000 \times 200 = 200\text{ 万元}\)</span>，赔付支出为 <span class="arithmatex">\(10000 X\text{ 元}\)</span>：
+* <strong>(1) 亏本概率</strong>：<span class="arithmatex">\(10000X &gt; 2000000 \iff X &gt; 200\)</span>：
+  $$
+  P(X &gt; 200) \approx 1 - \Phi\left(\frac{200 - 170}{\sqrt{167.11}}\right) = 1 - \Phi(2.321) \approx 0.01
+  $$
+* <strong>(2) 盈利 <span class="arithmatex">\(10\)</span> 万元以上概率</strong>：<span class="arithmatex">\(2000000 - 10000X &gt; 100000 \iff X &lt; 190 \iff X \le 189\)</span>：
+  $$
+  P(X \le 189) \approx \Phi\left(\frac{189 - 170}{\sqrt{167.11}}\right) - \Phi\left(\frac{0 - 170}{\sqrt{167.11}}\right) = \Phi(1.47) - \Phi(-13.15) \approx 0.9292
+  $$</p>
+<hr />
+<p><strong>3. 均匀分布及其函数均值的 CLT 近似分布（Ex 5.7）</strong>：
+由于 <span class="arithmatex">\(X_1, \dots, X_{50} \stackrel{\text{i.i.d.}}{\sim} U(-1, 1)\)</span>（<span class="arithmatex">\(f(x) = 1/2, \ -1 &lt; x &lt; 1\)</span>），且 <span class="arithmatex">\(n = 50\)</span> 充分大，分别计算单个变量的期望与方差后套用 <span class="arithmatex">\(\frac{1}{n}\sum_{k=1}^n g(X_k) \stackrel{\text{近似}}{\sim} N\left(E[g(X_1)], \ \frac{Var[g(X_1)]}{n}\right)\)</span>：
+* <strong>(1)</strong> <span class="arithmatex">\(E(X_1) = 0, \ Var(X_1) = \frac{2^2}{12} = \frac{1}{3} \implies \dfrac{1}{50}\sum_{k=1}^{50} X_k \stackrel{\text{近似}}{\sim} N\left(0, \ \dfrac{1}{150}\right)\)</span>；
+* <strong>(2)</strong> <span class="arithmatex">\(E(|X_1|) = \int_{-1}^1 \frac{|x|}{2}\,dx = \frac{1}{2}\)</span>，<span class="arithmatex">\(Var(|X_1|) = E(X_1^2) - [E(|X_1|)]^2 = \frac{1}{3} - \frac{1}{4} = \frac{1}{12} \implies \dfrac{1}{50}\sum_{k=1}^{50} |X_k| \stackrel{\text{近似}}{\sim} N\left(\dfrac{1}{2}, \ \dfrac{1}{600}\right)\)</span>；
+* <strong>(3)</strong> <span class="arithmatex">\(E(X_1^2) = \frac{1}{3}\)</span>，<span class="arithmatex">\(E(X_1^4) = \int_{-1}^1 \frac{x^4}{2}\,dx = \frac{1}{5}\)</span>，<span class="arithmatex">\(Var(X_1^2) = \frac{1}{5} - \frac{1}{9} = \frac{4}{45} \implies \dfrac{1}{50}\sum_{k=1}^{50} X_k^2 \stackrel{\text{近似}}{\sim} N\left(\dfrac{1}{3}, \ \dfrac{2}{1125}\right)\)</span>。</p>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+        <script src="../../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,2439 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://SIN-1-chang.github.io/csc_notes/mathematical_sciences/probability_theory_and_statistics/4_numerical_characteristics/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>Chapter 4: Numerical Characteristics of Random Variables（随机变量的数字特征） - csc_notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+SC:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans SC";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#chapter-4-numerical-characteristics-of-random-variables" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../../.." title="csc_notes" class="md-header__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            csc_notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Chapter 4: Numerical Characteristics of Random Variables（随机变量的数字特征）
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到科幻深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到科幻深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到清新浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到清新浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../computer_science/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  计算机科学
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  数理基础
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../artificial_intelligence/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  人工智能
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../misc/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  其他与杂项
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  关于
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="csc_notes" class="md-nav__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    csc_notes
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../computer_science/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算机科学
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    计算机科学
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../computer_science/advanced_data_structures/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    高级数据结构
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    高级数据结构
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/01_avl_splay_trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 AVL树和Splay树,摊还分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/03_inverted_file_index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 倒排索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/04_leftist_skew_heaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 左势堆与斜堆
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/05_binomial_queue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 二项队列
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/06_backtracking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 回溯法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/07_divide_and_conquer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 分治算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/08_dynamic_programing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 动态规划
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/09_greedy_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 贪心算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数理基础
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数理基础
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../general_physics/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    普通物理
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    普通物理
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/01_coulombs_law_and_electric_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 库仑定律与电场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/02_continuous_charge_and_gauss_law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 连续电荷与高斯定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/03_electric_potential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 电势
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/04_electrostatics_triangle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 静电学三角关系
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/05_electrical_properties_of_conductors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 导体的电学性质
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/06_resistance_and_capacitance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 电阻与电容
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/07_DC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 直流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/08_magnetic_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/09_magnetic_field_of_current/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 电流的磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/10_magnetism_of_materials/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 物质的磁性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/11_faraday_law_of_induction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 法拉第电磁感应定律
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/12_inductors_and_inductance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 电感器与电感
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/13_AC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 交流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/14_maxwell_equations_and_EW_waves/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 麦克斯韦方程组与电磁波
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概率论与数理统计
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    概率论与数理统计
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1_basic_concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 基本概念
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2_random_variables_and_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../3_multivariate_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 多维随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../numerical_analysis/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值分析
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数值分析
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../numerical_analysis/numerical_errors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值误差
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../artificial_intelligence/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    人工智能
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    人工智能
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../misc/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    其他与杂项
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    其他与杂项
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-mathematical-expectation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1 数学期望与条件期望 (Mathematical Expectation)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1 数学期望与条件期望 (Mathematical Expectation)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 数学期望的定义与存在性条件
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-lotus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 随机变量函数的数学期望（LOTUS 定理）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 数学期望的四大性质与“示性变量分解法”
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-total-expectation-formula" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 条件数学期望与全期望公式 (Total Expectation Formula)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-variance-and-coefficient-of-variation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 方差与变异系数 (Variance and Coefficient of Variation)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2 方差与变异系数 (Variance and Coefficient of Variation)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 方差的定义、计算公式与性质
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 常见概率分布的期望与方差速查表
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-covariance-and-correlation-coefficient" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3 协方差与相关系数 (Covariance and Correlation Coefficient)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3 协方差与相关系数 (Covariance and Correlation Coefficient)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-covariance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 协方差 (Covariance) 的定义与双线性运算性质
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-correlation-coefficient" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 相关系数 (Correlation Coefficient) 及其几何/回归意义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 独立性与不相关性的辩证关系（核心必考考点！）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-moments-quantiles-multivariate-normal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4 矩、分位数与多维正态分布特征 (Moments, Quantiles &amp; Multivariate Normal)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4 矩、分位数与多维正态分布特征 (Moments, Quantiles &amp; Multivariate Normal)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-moments-quantiles-mode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 矩 (Moments)、分位数 (Quantiles) 与众数 (Mode)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-n" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 多维随机变量的数字特征与 \(n\) 维正态分布四大性质
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5 第四章核心例题与复习思考题精解
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="chapter-4-numerical-characteristics-of-random-variables">Chapter 4: Numerical Characteristics of Random Variables（随机变量的数字特征）<a class="headerlink" href="#chapter-4-numerical-characteristics-of-random-variables" title="Permanent link">&para;</a></h1>
+<div class="admonition abstract">
+<p class="admonition-title">Abstract</p>
+<p>Probability and Mathematical Statistics | 第四章课堂复习笔记</p>
+<p>参考：</p>
+<ul>
+<li>课堂课件 Chapter 4: <em>Numerical Characteristics of Random Variables</em>（浙大·黄炜）</li>
+</ul>
+</div>
+<h2 id="1-mathematical-expectation">1 数学期望与条件期望 (Mathematical Expectation)<a class="headerlink" href="#1-mathematical-expectation" title="Permanent link">&para;</a></h2>
+<h3 id="11">1.1 数学期望的定义与存在性条件<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
+<p><strong>数学期望</strong>（Mathematical Expectation，简称<strong>期望</strong>或<strong>均值 Mean</strong>，记作 <span class="arithmatex">\(E(X)\)</span>）用于刻画随机变量取值的平均水平（历史起源于 17 世纪帕斯卡与费马讨论的“分赌本问题”）。</p>
+<ul>
+<li><strong>离散型随机变量</strong>：设 <span class="arithmatex">\(X\)</span> 的分布律为 <span class="arithmatex">\(P(X = x_k) = p_k \ (k = 1, 2, \dots)\)</span>。若无穷级数<strong>绝对收敛</strong>（<span class="arithmatex">\(\sum_{k=1}^{+\infty} |x_k| p_k &lt; +\infty\)</span>），则定义
+  $$
+  E(X) = \sum_{k=1}^{+\infty} x_k p_k
+  $$</li>
+<li><strong>连续型随机变量</strong>：设 <span class="arithmatex">\(X\)</span> 的概率密度函数为 <span class="arithmatex">\(f(x)\)</span>。若广义积分<strong>绝对收敛</strong>（<span class="arithmatex">\(\int_{-\infty}^{+\infty} |x| f(x)\,dx &lt; +\infty\)</span>），则定义
+  $$
+  E(X) = \int_{-\infty}^{+\infty} x f(x)\,dx
+  $$</li>
+<li><strong>一般分布的尾积分/求和公式（补充参考）</strong>：</li>
+<li>对任意分布函数 <span class="arithmatex">\(F(x)\)</span>：<span class="arithmatex">\(E(X) = \int_0^{+\infty} [1 - F(x)]\,dx - \int_{-\infty}^0 F(x)\,dx\)</span>；</li>
+<li>当 <span class="arithmatex">\(X\)</span> 为非负随机变量（<span class="arithmatex">\(P(X \ge 0) = 1\)</span>）时：<span class="arithmatex">\(E(X) = \int_0^{+\infty} [1 - F(x)]\,dx\)</span>；</li>
+<li>当 <span class="arithmatex">\(X\)</span> 取非负整数值时：<span class="arithmatex">\(E(X) = \sum_{k=1}^{+\infty} P(X \ge k)\)</span>。</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">易错辨析：并非所有随机变量都存在数学期望！</p>
+<p>数学期望存在的充要条件是级数或积分<strong>绝对收敛</strong>（即 <span class="arithmatex">\(E(|X|) &lt; +\infty\)</span>）：
+1. <strong>离散反例</strong>：若 <span class="arithmatex">\(P\left(X = (-1)^{k+1}\frac{3^k}{k}\right) = \frac{2}{3^k} \ (k = 1, 2, \dots)\)</span>，虽然交错级数 <span class="arithmatex">\(\sum \frac{2(-1)^{k+1}}{k}\)</span> 条件收敛，但 <span class="arithmatex">\(\sum |x_k|p_k = \sum_{k=1}^{+\infty} \frac{2}{k} = +\infty\)</span> 发散，故 <strong><span class="arithmatex">\(E(X)\)</span> 不存在</strong>；
+2. <strong>连续反例（柯西分布 Cauchy Distribution）</strong>：若 <span class="arithmatex">\(f(x) = \frac{1}{\pi(1 + x^2)} \ (x \in \mathbb{R})\)</span>，由于 <span class="arithmatex">\(\int_{-\infty}^{+\infty} \frac{|x|}{\pi(1+x^2)}\,dx = +\infty\)</span>，故<strong>柯西分布不存在数学期望</strong>。</p>
+</div>
+<h3 id="12-lotus">1.2 随机变量函数的数学期望（LOTUS 定理）<a class="headerlink" href="#12-lotus" title="Permanent link">&para;</a></h3>
+<p>在实际计算 <span class="arithmatex">\(E[g(X)]\)</span> 或 <span class="arithmatex">\(E[h(X, Y)]\)</span> 时，<strong>不需要先求出新随机变量 <span class="arithmatex">\(Y = g(X)\)</span> 或 <span class="arithmatex">\(Z = h(X, Y)\)</span> 的分布律或概率密度</strong>，只需直接利用原变量的分布加权求和/积分即可（要求右侧级数或积分绝对收敛）：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">维度</th>
+<th style="text-align: left;">离散型公式</th>
+<th style="text-align: left;">连续型公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>一元函数 <span class="arithmatex">\(Y = g(X)\)</span></strong></td>
+<td style="text-align: left;"><span class="arithmatex">\(E[g(X)] = \displaystyle\sum_{k=1}^{+\infty} g(x_k) p_k\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(E[g(X)] = \displaystyle\int_{-\infty}^{+\infty} g(x) f(x)\,dx\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>二元函数 <span class="arithmatex">\(Z = h(X, Y)\)</span></strong></td>
+<td style="text-align: left;"><span class="arithmatex">\(E[h(X, Y)] = \displaystyle\sum_{i=1}^{+\infty}\sum_{j=1}^{+\infty} h(x_i, y_j) p_{ij}\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(E[h(X, Y)] = \displaystyle\int_{-\infty}^{+\infty}\int_{-\infty}^{+\infty} h(x, y) f(x, y)\,dxdy\)</span></td>
+</tr>
+</tbody>
+</table>
+<h3 id="13">1.3 数学期望的四大性质与“示性变量分解法”<a class="headerlink" href="#13" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>常数期望</strong>：<span class="arithmatex">\(E(C) = C\)</span>（<span class="arithmatex">\(C\)</span> 为常数）；</li>
+<li><strong>齐次性</strong>：<span class="arithmatex">\(E(CX) = C \cdot E(X)\)</span>；</li>
+<li><strong>线性可加性（无需任何独立性假设！）</strong>：对任意随机变量 <span class="arithmatex">\(X_1, \dots, X_n\)</span> 及任意实常数 <span class="arithmatex">\(c_0, c_1, \dots, c_n\)</span>：
+   $$
+   E(X + Y) = E(X) + E(Y) \implies E\left(c_0 + \sum_{i=1}^n c_i X_i\right) = c_0 + \sum_{i=1}^n c_i E(X_i)
+   $$</li>
+<li><strong>独立乘积可拆性（要求相互独立）</strong>：若 <span class="arithmatex">\(X_1, \dots, X_n\)</span> <strong>相互独立</strong>，则
+   $$
+   E(XY) = E(X)E(Y) \implies E\left(\prod_{i=1}^n X_i\right) = \prod_{i=1}^n E(X_i)
+   $$</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">高频解题大招：0-1 示性随机变量分解法（不要求独立性！）</p>
+<p>当所求随机变量 <span class="arithmatex">\(X\)</span> 是“满足某种条件的事件总个数”时，可将 <span class="arithmatex">\(X\)</span> 拆解为若干个 <span class="arithmatex">\(0\text{-}1\)</span> 示性随机变量之和 <span class="arithmatex">\(X = \sum_{i=1}^n Y_i\)</span>（其中 <span class="arithmatex">\(Y_i = 1\)</span> 表示第 <span class="arithmatex">\(i\)</span> 个事件发生，否则为 <span class="arithmatex">\(0\)</span>），利用 <span class="arithmatex">\(E(Y_i) = P(Y_i = 1)\)</span> 和期望的线性可加性（<strong>即使各 <span class="arithmatex">\(Y_i\)</span> 之间不独立也完全成立！</strong>）瞬间秒杀：
+* <strong>班车停站次数（课件 Ex 26）</strong>：20 位旅客等可能地独立选择 10 个车站下车，有旅客下车才停车，求平均停车次数 <span class="arithmatex">\(E(X)\)</span>。
+  设 <span class="arithmatex">\(Y_i \in \{0, 1\}\)</span> 表示第 <span class="arithmatex">\(i\)</span> 站是否有人下车（<span class="arithmatex">\(i = 1, \dots, 10\)</span>），则 <span class="arithmatex">\(E(Y_i) = 1 - P(\text{第 } i \text{ 站无人下车}) = 1 - 0.9^{20}\)</span>。虽然各站是否停车<strong>不独立</strong>（<span class="arithmatex">\(X\)</span> 不服从二项分布），但仍有 <span class="arithmatex">\(E(X) = \sum_{i=1}^{10} E(Y_i) = 10(1 - 0.9^{20}) \approx 8.784\)</span> 次。
+* <strong>随机配对问题（课件 Ex 27）</strong>：<span class="arithmatex">\(n\)</span> 位同学每人准备一件礼物随机抽取，设 <span class="arithmatex">\(Y_i = 1\)</span> 表示第 <span class="arithmatex">\(i\)</span> 人拿到自己礼物（<span class="arithmatex">\(P(Y_i = 1) = 1/n\)</span>），则总配对数的期望恒为 <span class="arithmatex">\(E(X) = \sum_{i=1}^n \frac{1}{n} = 1\)</span>（与人数 <span class="arithmatex">\(n\)</span> 无关！）。</p>
+</div>
+<h3 id="14-total-expectation-formula">1.4 条件数学期望与全期望公式 (Total Expectation Formula)<a class="headerlink" href="#14-total-expectation-formula" title="Permanent link">&para;</a></h3>
+<p>给定 <span class="arithmatex">\(\{X = x\}\)</span> 时 <span class="arithmatex">\(Y\)</span> 的条件期望定义为：<span class="arithmatex">\(E(Y \mid X = x) = \sum_j y_j P(Y = y_j \mid X = x)\)</span>（离散型）或 <span class="arithmatex">\(\int_{-\infty}^{+\infty} y f_{Y|X}(y \mid x)\,dy\)</span>（连续型）。</p>
+<p><strong>定理 1.1（全期望公式 Total Expectation Formula）</strong>：若 <span class="arithmatex">\(E(Y)\)</span> 存在，则</p>
+<div class="arithmatex">\[
+E(Y) = E\big[E(Y \mid X)\big] = \begin{cases}
+\displaystyle\sum_{i} E(Y \mid X = x_i) P(X = x_i), &amp; X \text{ 为离散型}, \\[8pt]
+\displaystyle\int_{-\infty}^{+\infty} E(Y \mid X = x) f_X(x)\,dx, &amp; X \text{ 为连续型}.
+\end{cases}
+\]</div>
+<ul>
+<li><strong>经典递归应用（迷宫逃生问题，课件 Ex 29）</strong>：迷宫入口有 4 个门：门 1 走 5 分钟逃出；门 2、3、4 分别走 10、20、30 分钟后回到原点。每次等可能随机选门，求走出迷宫的平均时间 <span class="arithmatex">\(E(T)\)</span>。
+  由全期望公式按第一次选门分类：<span class="arithmatex">\(E(T) = \frac{1}{4}\big[5 + (10 + E(T)) + (20 + E(T)) + (30 + E(T))\big] \implies E(T) = 65\text{ 分钟}\)</span>。</li>
+</ul>
+<hr />
+<h2 id="2-variance-and-coefficient-of-variation">2 方差与变异系数 (Variance and Coefficient of Variation)<a class="headerlink" href="#2-variance-and-coefficient-of-variation" title="Permanent link">&para;</a></h2>
+<h3 id="21">2.1 方差的定义、计算公式与性质<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
+<p><strong>定义 2.1（方差 Variance 与标准差 Standard Deviation）</strong>：
+设 <span class="arithmatex">\(X\)</span> 的期望 <span class="arithmatex">\(E(X)\)</span> 存在，若 <span class="arithmatex">\(E\{[X - E(X)]^2\}\)</span> 存在，则称其为 <span class="arithmatex">\(X\)</span> 的<strong>方差</strong>，记为 <span class="arithmatex">\(Var(X)\)</span> 或 <span class="arithmatex">\(D(X)\)</span>：</p>
+<div class="arithmatex">\[
+Var(X) = D(X) = E\big\{[X - E(X)]^2\big\}
+\]</div>
+<p>称 <span class="arithmatex">\(\sigma(X) = SD(X) = \sqrt{Var(X)}\)</span> 为 <span class="arithmatex">\(X\)</span> 的<strong>标准差</strong>（或均方差，与 <span class="arithmatex">\(X\)</span> 具有相同物理量纲）。方差与标准差越小，说明随机变量取值越集中在均值附近，稳定性越好。</p>
+<p><strong>定理 2.1（方差的常用计算公式）</strong>：</p>
+<div class="arithmatex">\[
+Var(X) = E(X^2) - \big[E(X)\big]^2 \iff E(X^2) = Var(X) + \big[E(X)\big]^2
+\]</div>
+<p><strong>方差的四大基本性质</strong>：
+1. <strong>常数方差为零</strong>：<span class="arithmatex">\(Var(C) = 0\)</span>（反之，<strong><span class="arithmatex">\(Var(X) = 0 \iff P(X = C) = 1\)</span></strong>，其中 <span class="arithmatex">\(C = E(X)\)</span>）；
+2. <strong>平方倍增与平移不变性</strong>：<span class="arithmatex">\(Var(aX + b) = a^2 Var(X)\)</span>（注意常数项 <span class="arithmatex">\(b\)</span> 对方差无影响，系数 <span class="arithmatex">\(a\)</span> 出来要<strong>平方</strong>！）；
+3. <strong>和与差的方差公式</strong>：
+   $$
+   Var(X \pm Y) = Var(X) + Var(Y) \pm 2Cov(X, Y)
+   $$
+   <strong>特别地，当 <span class="arithmatex">\(X\)</span> 与 <span class="arithmatex">\(Y\)</span> 相互独立（或不相关）时</strong>，无论加号还是减号，方差都是<strong>相加</strong>：
+   $$
+   Var(X + Y) = Var(X) + Var(Y), \qquad Var(X - Y) = Var(X) + Var(Y)
+   $$
+   推广至 <span class="arithmatex">\(n\)</span> 个<strong>相互独立</strong>随机变量的线性组合：
+   $$
+   Var\left(c_0 + \sum_{i=1}^n c_i X_i\right) = \sum_{i=1}^n c_i^2 Var(X_i)
+   $$
+4. <strong>标准化变换（Standardization）</strong>：若 <span class="arithmatex">\(E(X) = \mu, \ Var(X) = \sigma^2 &gt; 0\)</span>，则标准化变量 <span class="arithmatex">\(X^* = \dfrac{X - \mu}{\sigma}\)</span> 恒满足 <span class="arithmatex">\(E(X^*) = 0, \ Var(X^*) = 1\)</span>。</p>
+<p><strong>定义 2.2（变异系数 Coefficient of Variation）</strong>：当 <span class="arithmatex">\(E(X) = \mu \neq 0\)</span> 时，定义无量纲指标 <span class="arithmatex">\(C_v(X) = \dfrac{\sqrt{Var(X)}}{E(X)} = \dfrac{\sigma}{\mu}\)</span>，用于消除量纲与均值量级差异后比较不同总体的相对波动程度。</p>
+<h3 id="22">2.2 常见概率分布的期望与方差速查表<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">分布名称与记号</th>
+<th style="text-align: left;">分布律或概率密度函数 <span class="arithmatex">\(f(x)\)</span></th>
+<th style="text-align: center;">数学期望 <span class="arithmatex">\(E(X)\)</span></th>
+<th style="text-align: center;">方差 <span class="arithmatex">\(Var(X)\)</span></th>
+<th style="text-align: left;">记忆要点 / 阶乘矩特征</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>0-1 分布</strong> <span class="arithmatex">\(B(1, p)\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(P(X=k) = p^k(1-p)^{1-k}, \ k=0,1\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(p\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(p(1 - p)\)</span></td>
+<td style="text-align: left;">基础示性变量</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>二项分布</strong> <span class="arithmatex">\(B(n, p)\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(P(X=k) = C_n^k p^k(1-p)^{n-k}, \ k=0,\dots,n\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(np\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(np(1 - p)\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(n\)</span> 个独立 <span class="arithmatex">\(B(1,p)\)</span> 之和</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>泊松分布</strong> <span class="arithmatex">\(P(\lambda)\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(P(X=k) = \dfrac{\lambda^k e^{-\lambda}}{k!}, \ k=0,1,\dots\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\lambda\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\lambda\)</span></td>
+<td style="text-align: left;"><strong>期望与方差相等</strong>；<br><span class="arithmatex">\(E[X(X-1)\cdots(X-m)] = \lambda^{m+1}\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>几何分布</strong> <span class="arithmatex">\(Geom(p)\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(P(X=k) = p(1-p)^{k-1}, \ k=1,2,\dots\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\dfrac{1}{p}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\dfrac{1 - p}{p^2}\)</span></td>
+<td style="text-align: left;">首次成功试验次数</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>均匀分布</strong> <span class="arithmatex">\(U(a, b)\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(f(x) = \dfrac{1}{b-a} \ (a &lt; x &lt; b)\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\dfrac{a + b}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\dfrac{(b - a)^2}{12}\)</span></td>
+<td style="text-align: left;">期望为区间中点</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>指数分布</strong> <span class="arithmatex">\(E(\lambda)\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(f(x) = \lambda e^{-\lambda x} \ (x &gt; 0)\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\dfrac{1}{\lambda}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\dfrac{1}{\lambda^2}\)</span></td>
+<td style="text-align: left;">方差等于期望的平方</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>正态分布</strong> <span class="arithmatex">\(N(\mu, \sigma^2)\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(f(x) = \dfrac{1}{\sqrt{2\pi}\sigma}e^{-\frac{(x-\mu)^2}{2\sigma^2}}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\mu\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\sigma^2\)</span></td>
+<td style="text-align: left;">位置参数 <span class="arithmatex">\(\mu\)</span>，尺度参数 <span class="arithmatex">\(\sigma^2\)</span></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="3-covariance-and-correlation-coefficient">3 协方差与相关系数 (Covariance and Correlation Coefficient)<a class="headerlink" href="#3-covariance-and-correlation-coefficient" title="Permanent link">&para;</a></h2>
+<h3 id="31-covariance">3.1 协方差 (Covariance) 的定义与双线性运算性质<a class="headerlink" href="#31-covariance" title="Permanent link">&para;</a></h3>
+<p><strong>定义 3.1（协方差 Covariance）</strong>：对于期望存在的二维随机变量 <span class="arithmatex">\((X, Y)\)</span>，定义其<strong>协方差</strong>为</p>
+<div class="arithmatex">\[
+Cov(X, Y) = E\big\{[X - E(X)][Y - E(Y)]\big\}
+\]</div>
+<p><strong>定理 3.1（协方差的常用计算公式）</strong>：</p>
+<div class="arithmatex">\[
+Cov(X, Y) = E(XY) - E(X)E(Y)
+\]</div>
+<p><strong>协方差的核心运算性质（双线性性 Bilinearity）</strong>：
+1. <strong>对称性</strong>：<span class="arithmatex">\(Cov(X, Y) = Cov(Y, X)\)</span>；
+2. <strong>自协方差即方差</strong>：<span class="arithmatex">\(Cov(X, X) = Var(X)\)</span>；
+3. <strong>常数因子提取与平移不变性</strong>：<span class="arithmatex">\(Cov(aX + c, \ bY + d) = ab \cdot Cov(X, Y)\)</span>（加减常数不改变协方差）；
+4. <strong>分配律</strong>：<span class="arithmatex">\(Cov(X_1 + X_2, \ Y) = Cov(X_1, Y) + Cov(X_2, Y)\)</span>；
+5. <strong>通用线性组合协方差公式（高频计算公式）</strong>：
+   $$
+   Cov(aX + bY, \ cX + dY) = ac\,Var(X) + bd\,Var(Y) + (ad + bc)Cov(X, Y)
+   $$
+6. <strong>多元和的方差</strong>：<span class="arithmatex">\(Var\left(\sum_{i=1}^n X_i\right) = \sum_{i=1}^n Var(X_i) + 2\sum_{1 \le i &lt; j \le n} Cov(X_i, X_j)\)</span>。</p>
+<h3 id="32-correlation-coefficient">3.2 相关系数 (Correlation Coefficient) 及其几何/回归意义<a class="headerlink" href="#32-correlation-coefficient" title="Permanent link">&para;</a></h3>
+<p><strong>定义 3.2（相关系数 Correlation Coefficient）</strong>：当 <span class="arithmatex">\(Var(X) &gt; 0, \ Var(Y) &gt; 0\)</span> 时，定义无量纲数字特征</p>
+<div class="arithmatex">\[
+\rho_{XY} = \frac{Cov(X, Y)}{\sqrt{Var(X)}\sqrt{Var(Y)}} = Cov(X^*, Y^*)
+\]</div>
+<p>为 <span class="arithmatex">\(X\)</span> 与 <span class="arithmatex">\(Y\)</span> 的<strong>相关系数</strong>（有时简记为 <span class="arithmatex">\(\rho\)</span>），其中 <span class="arithmatex">\(X^*, Y^*\)</span> 分别为 <span class="arithmatex">\(X, Y\)</span> 的标准化变量。当 <span class="arithmatex">\(\rho_{XY} &gt; 0\)</span> 时称正相关；当 <span class="arithmatex">\(\rho_{XY} &lt; 0\)</span> 时称负相关。</p>
+<p><strong>定理 3.2（相关系数的两大核心性质 — 柯西-施瓦茨不等式与最佳线性预测）</strong>：
+1. <strong>有界性</strong>：<span class="arithmatex">\(|\rho_{XY}| \le 1 \iff [Cov(X, Y)]^2 \le Var(X)Var(Y)\)</span>；
+2. <strong>线性相关性充要条件</strong>：
+   $$
+   |\rho_{XY}| = 1 \iff \exists \text{常数 } a, b \ (b \neq 0), \text{ 使得 } P(Y = a + bX) = 1
+   $$
+   其中 <span class="arithmatex">\(\rho_{XY} = +1 \iff b &gt; 0\)</span>（完全正线性相关）；<span class="arithmatex">\(\rho_{XY} = -1 \iff b &lt; 0\)</span>（完全负线性相关）。</p>
+<details>
+<summary>点击展开：用均方误差最小化（最佳线性预测）证明 $|\rho_{XY}| \le 1$ 及等号条件（课件 Slides 91–92）</summary>
+<p>考虑用 <span class="arithmatex">\(X\)</span> 的线性函数 <span class="arithmatex">\(a + bX\)</span> 去近似预测 <span class="arithmatex">\(Y\)</span>，以均方误差 <span class="arithmatex">\(e(a, b) = E\big\{[Y - (a + bX)]^2\big\}\)</span> 衡量预测误差。
+分别对 <span class="arithmatex">\(a\)</span> 和 <span class="arithmatex">\(b\)</span> 求偏导数令其为零：</p>
+<div class="arithmatex">\[
+\begin{cases}
+\dfrac{\partial e}{\partial a} = 2a + 2b E(X) - 2E(Y) = 0, \\[6pt]
+\dfrac{\partial e}{\partial b} = 2a E(X) + 2b E(X^2) - 2E(XY) = 0,
+\end{cases}
+\implies \begin{cases}
+b_0 = \dfrac{Cov(X, Y)}{Var(X)}, \\[6pt]
+a_0 = E(Y) - b_0 E(X).
+\end{cases}
+\]</div>
+<p>将 <span class="arithmatex">\((a_0, b_0)\)</span> 代回均方误差函数，得到最小均方误差为：</p>
+<div class="arithmatex">\[
+\min_{a, b} e(a, b) = e(a_0, b_0) = Var(Y - b_0 X) = Var(Y) - \frac{[Cov(X, Y)]^2}{Var(X)} = \big(1 - \rho_{XY}^2\big)Var(Y) \ge 0
+\]</div>
+<p>由于 <span class="arithmatex">\(Var(Y) &gt; 0\)</span>，立即得 <span class="arithmatex">\(1 - \rho_{XY}^2 \ge 0 \implies |\rho_{XY}| \le 1\)</span>。且 <span class="arithmatex">\(|\rho_{XY}| = 1 \iff e(a_0, b_0) = 0 \iff Var(Y - a_0 - b_0 X) = 0\)</span> 且 <span class="arithmatex">\(E(Y - a_0 - b_0 X) = 0 \iff P(Y = a_0 + b_0 X) = 1\)</span>。</p>
+</details>
+<h3 id="33">3.3 独立性与不相关性的辩证关系（核心必考考点！）<a class="headerlink" href="#33" title="Permanent link">&para;</a></h3>
+<p><strong>定义 3.3（不相关 Uncorrelated）</strong>：当 <span class="arithmatex">\(\rho_{XY} = 0\)</span> 时，称 <span class="arithmatex">\(X\)</span> 与 <span class="arithmatex">\(Y\)</span> <strong>不相关</strong>（或零相关），其四个等价充要条件为：</p>
+<div class="arithmatex">\[
+\rho_{XY} = 0 \iff Cov(X, Y) = 0 \iff E(XY) = E(X)E(Y) \iff Var(X \pm Y) = Var(X) + Var(Y)
+\]</div>
+<div class="admonition danger">
+<p class="admonition-title">核心概念辨析：独立（Independence）vs. 不相关（Uncorrelatedness）</p>
+<ul>
+<li><strong>关系口诀</strong>：<strong>独立 <span class="arithmatex">\(\implies\)</span> 不相关；不相关 <span class="arithmatex">\(\not\implies\)</span> 独立！</strong>（相关系数 <span class="arithmatex">\(\rho_{XY}\)</span> 只能刻画两个变量之间的<strong>线性</strong>关联程度，无法捕捉二次函数、圆周等非线性依赖关系）。</li>
+<li><strong>三大经典“不相关但不独立”反例（课件 Ex 41, 42, 44）</strong>：</li>
+<li><strong>对称分布的偶次幂（Ex 41）</strong>：设 <span class="arithmatex">\(X\)</span> 取 <span class="arithmatex">\(-1, 0, 1\)</span> 的概率分别为 <span class="arithmatex">\(1/4, 1/2, 1/4\)</span>，令 <span class="arithmatex">\(Y = X^2\)</span>。易算得 <span class="arithmatex">\(E(X) = 0, \ E(XY) = E(X^3) = 0 \implies Cov(X, Y) = 0\)</span>（不相关），但 <span class="arithmatex">\(Y = X^2\)</span> 显然不独立（<span class="arithmatex">\(P(X=-1, Y=0) = 0 \neq P(X=-1)P(Y=0) = 1/8\)</span>）。</li>
+<li><strong>菱形对称分布（Ex 42）</strong>：<span class="arithmatex">\(X, Y\)</span> 联合分布律仅在 <span class="arithmatex">\((0, 1), (0, -1), (1, 0), (-1, 0)\)</span> 四个点上各取概率 <span class="arithmatex">\(1/4\)</span>（满足 <span class="arithmatex">\(P(|X| = |Y|) = 0\)</span>）。此时 <span class="arithmatex">\(E(X) = E(Y) = 0\)</span> 且 <span class="arithmatex">\(XY \equiv 0 \implies Cov(X, Y) = 0\)</span>（不相关），但 <span class="arithmatex">\(P(X=1, Y=1) = 0 \neq \frac{1}{4}\times\frac{1}{4}\)</span>（不独立）。</li>
+<li><strong>同方差独立变量的和与差（Ex 44）</strong>：设 <span class="arithmatex">\(X, Y\)</span> 独立同分布（方差存在），令 <span class="arithmatex">\(U = X - Y, \ V = X + Y\)</span>。则 <span class="arithmatex">\(Cov(U, V) = Cov(X-Y, X+Y) = Var(X) - Var(Y) = 0\)</span>，故 <strong><span class="arithmatex">\(U\)</span> 与 <span class="arithmatex">\(V\)</span> 一定不相关</strong>；但若 <span class="arithmatex">\(X, Y \sim B(1, 0.5)\)</span>，则 <span class="arithmatex">\(P(U=1, V=0) = 0 \neq P(U=1)P(V=0) = 0.25 \times 0.25\)</span>，故 <strong><span class="arithmatex">\(U\)</span> 与 <span class="arithmatex">\(V\)</span> 不一定独立</strong>（当且仅当 <span class="arithmatex">\(X, Y\)</span> 为正态变量时，<span class="arithmatex">\(U\)</span> 与 <span class="arithmatex">\(V\)</span> 才独立！）。</li>
+<li><strong>二维正态分布的特殊等价性（Ex 43）</strong>：若 <span class="arithmatex">\((X, Y) \sim N(\mu_1, \mu_2; \sigma_1^2, \sigma_2^2; \rho)\)</span>，则相关系数 <span class="arithmatex">\(\rho_{XY} = \rho\)</span>，且<strong><span class="arithmatex">\(X\)</span> 与 <span class="arithmatex">\(Y\)</span> 相互独立 <span class="arithmatex">\(\iff X\)</span> 与 <span class="arithmatex">\(Y\)</span> 不相关（<span class="arithmatex">\(\rho = 0\)</span>）</strong>！</li>
+</ul>
+</div>
+<hr />
+<h2 id="4-moments-quantiles-multivariate-normal">4 矩、分位数与多维正态分布特征 (Moments, Quantiles &amp; Multivariate Normal)<a class="headerlink" href="#4-moments-quantiles-multivariate-normal" title="Permanent link">&para;</a></h2>
+<h3 id="41-moments-quantiles-mode">4.1 矩 (Moments)、分位数 (Quantiles) 与众数 (Mode)<a class="headerlink" href="#41-moments-quantiles-mode" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>各阶矩的定义</strong>：</li>
+<li><span class="arithmatex">\(X\)</span> 的 <strong><span class="arithmatex">\(k\)</span> 阶原点矩</strong>：<span class="arithmatex">\(\mu_k = E(X^k) \ (k = 1, 2, \dots)\)</span>（一阶原点矩 <span class="arithmatex">\(\mu_1 = E(X)\)</span>）；</li>
+<li><span class="arithmatex">\(X\)</span> 的 <strong><span class="arithmatex">\(k\)</span> 阶中心矩</strong>：<span class="arithmatex">\(\nu_k = E\big\{[X - E(X)]^k\big\} \ (k = 2, 3, \dots)\)</span>（二阶中心矩 <span class="arithmatex">\(\nu_2 = Var(X)\)</span>）；</li>
+<li><span class="arithmatex">\(X, Y\)</span> 的 <strong><span class="arithmatex">\(k + l\)</span> 阶混合原点矩</strong> <span class="arithmatex">\(E(X^k Y^l)\)</span> 与 <strong><span class="arithmatex">\(k + l\)</span> 阶混合中心矩</strong> <span class="arithmatex">\(E\big\{[X - E(X)]^k [Y - E(Y)]^l\big\}\)</span>（<span class="arithmatex">\(1 + 1\)</span> 阶混合中心矩即 <span class="arithmatex">\(Cov(X, Y)\)</span>）。</li>
+<li><strong>上（侧）<span class="arithmatex">\(\alpha\)</span> 分位数（Upper <span class="arithmatex">\(\alpha\)</span> Quantile）</strong>：
+   对于连续型随机变量 <span class="arithmatex">\(X\)</span> 及给定的 <span class="arithmatex">\(\alpha \in (0, 1)\)</span>，满足右侧尾部面积为 <span class="arithmatex">\(\alpha\)</span> 的实数 <span class="arithmatex">\(x_\alpha\)</span> 称为上 <span class="arithmatex">\(\alpha\)</span> 分位数：
+   $$
+   P(X &gt; x_\alpha) = 1 - F(x_\alpha) = \int_{x_\alpha}^{+\infty} f(x)\,dx = \alpha
+   $$</li>
+<li>当 <span class="arithmatex">\(\alpha = 1/2\)</span> 时，<span class="arithmatex">\(x_{1/2}\)</span> 称为<strong>中位数</strong>（Median）；</li>
+<li><strong>标准正态分布 <span class="arithmatex">\(N(0, 1)\)</span> 的对称分位数性质</strong>：<span class="arithmatex">\(z_{1/2} = 0\)</span>，且 <strong><span class="arithmatex">\(z_{1 - \alpha} = -z_\alpha\)</span></strong>（例如 <span class="arithmatex">\(z_{0.025} = 1.96, \ z_{0.975} = -1.96\)</span>）。</li>
+<li><strong>众数（Mode）</strong>：随机变量最可能取到的数值（离散型为概率最大的取值，连续型为密度函数的峰值点）。</li>
+</ol>
+<h3 id="42-n">4.2 多维随机变量的数字特征与 <span class="arithmatex">\(n\)</span> 维正态分布四大性质<a class="headerlink" href="#42-n" title="Permanent link">&para;</a></h3>
+<p>设 <span class="arithmatex">\(n\)</span> 维随机向量 <span class="arithmatex">\(\mathbf{X} = (X_1, X_2, \dots, X_n)^T\)</span>：
+* <strong>数学期望向量</strong>：<span class="arithmatex">\(E(\mathbf{X}) = \big(E(X_1), E(X_2), \dots, E(X_n)\big)^T = \boldsymbol{\mu}\)</span>；
+* <strong>协方差矩阵（Covariance Matrix）</strong>：<span class="arithmatex">\(\Sigma = \big(Cov(X_i, X_j)\big)_{n \times n} = E\big[(\mathbf{X} - \boldsymbol{\mu})(\mathbf{X} - \boldsymbol{\mu})^T\big]\)</span>（主对角线为各分量方差 <span class="arithmatex">\(Var(X_i)\)</span>，非对角线为协方差 <span class="arithmatex">\(Cov(X_i, X_j)\)</span>，是<strong>对称非负定矩阵</strong>）；
+* <strong>线性变换性质（Lemma 1）</strong>：若 <span class="arithmatex">\(\mathbf{Y} = A\mathbf{X} + \mathbf{b}\)</span>，则 <span class="arithmatex">\(E(\mathbf{Y}) = A E(\mathbf{X}) + \mathbf{b}\)</span>，且 <strong><span class="arithmatex">\(Var(\mathbf{Y}) = A \Sigma A^T\)</span></strong>。</p>
+<p><strong><span class="arithmatex">\(n\)</span> 维正态分布 <span class="arithmatex">\(\mathbf{X} \sim N(\boldsymbol{\mu}, \Sigma)\)</span> 的四大核心性质（Slide 113，高频考点）</strong>：
+1. <strong>边际正态性</strong>：<span class="arithmatex">\(n\)</span> 维正态向量的任意 <span class="arithmatex">\(k\)</span> 维子向量 <span class="arithmatex">\((X_{i_1}, \dots, X_{i_k})^T \ (1 \le k \le n)\)</span> 仍服从 <span class="arithmatex">\(k\)</span> 维正态分布（特别地，每个分量 <span class="arithmatex">\(X_i\)</span> 都是一维正态变量）。反之，若 <span class="arithmatex">\(X_1, \dots, X_n\)</span> 是一维正态变量且<strong>相互独立</strong>，则 <span class="arithmatex">\((X_1, \dots, X_n)^T\)</span> 必服从 <span class="arithmatex">\(n\)</span> 维正态分布；
+2. <strong>线性组合刻画</strong>：<span class="arithmatex">\((X_1, \dots, X_n)^T\)</span> 服从 <span class="arithmatex">\(n\)</span> 维正态分布 <span class="arithmatex">\(\iff\)</span> 对任意不全为零的常数 <span class="arithmatex">\(l_1, \dots, l_n\)</span>，线性组合 <span class="arithmatex">\(l_1 X_1 + \dots + l_n X_n\)</span> 均服从一维正态分布；
+3. <strong>线性变换不变性</strong>：若 <span class="arithmatex">\(\mathbf{X}\)</span> 服从 <span class="arithmatex">\(n\)</span> 维正态分布，且 <span class="arithmatex">\(Y_1, \dots, Y_k\)</span> 是 <span class="arithmatex">\(X_1, \dots, X_n\)</span> 的线性函数，则 <span class="arithmatex">\((Y_1, \dots, Y_k)^T\)</span> 服从 <span class="arithmatex">\(k\)</span> 维正态分布；
+4. <strong>独立与不相关等价性</strong>：对于 <span class="arithmatex">\(n\)</span> 维正态向量，<strong><span class="arithmatex">\(X_1, \dots, X_n\)</span> 相互独立 <span class="arithmatex">\(\iff X_1, \dots, X_n\)</span> 两两不相关 <span class="arithmatex">\(\iff\)</span> 协方差矩阵 <span class="arithmatex">\(\Sigma\)</span> 为对角矩阵</strong>。</p>
+<hr />
+<h2 id="5">5 第四章核心例题与复习思考题精解<a class="headerlink" href="#5" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Example 4.1 &amp; 4.2: Optimal Production Decision &amp; Bivariate Normal Linear Combinations（季节性商品最优产量决策与二维正态线性组合计算）</summary>
+<p><strong>题目汇总：</strong>
+* <strong>Ex 4.1（课件 Ex 22 极值决策问题）</strong>：某应时商品在销售季的销量 <span class="arithmatex">\(X \sim U(5, 10)\)</span>（单位：吨）。每售出 1 吨盈利 <span class="arithmatex">\(2\)</span> 万元；若季末未能售完造成积压，每吨净亏损 <span class="arithmatex">\(0.5\)</span> 万元。厂家需提前决定本季产量 <span class="arithmatex">\(a \ (5 \le a \le 10)\)</span> 吨，问生产多少吨可使期望利润最大？
+* <strong>Ex 4.2（课件 Ex 45 &amp; 46 二维正态综合计算）</strong>：
+  1. 设 <span class="arithmatex">\((X, Y) \sim N(0, 1; \ 1, 4; \ -1/2)\)</span>，求 <span class="arithmatex">\(Var(2X - Y)\)</span>、<span class="arithmatex">\(P(2X &gt; Y)\)</span> 以及 <span class="arithmatex">\((Z_1, Z_2) = (X + Y, X - Y)\)</span> 的联合分布；
+  2. 设 <span class="arithmatex">\((X, Y) \sim N(1, 2; \ 1, 4; \ 1/3)\)</span>，求 <span class="arithmatex">\(Var(2X - Y)\)</span>、<span class="arithmatex">\(E(XY)\)</span> 及 <span class="arithmatex">\(P(3Y &gt; 4 + 2X)\)</span>。</p>
+<hr />
+<p><strong>详细解答：</strong></p>
+<p><strong>1. 报童模型最优产量决策（Ex 4.1）</strong>：
+设利润为 <span class="arithmatex">\(Y = g(X, a)\)</span>：当销量 <span class="arithmatex">\(X \ge a\)</span> 时全部售完，利润 <span class="arithmatex">\(Y = 2a\)</span>；当 <span class="arithmatex">\(X &lt; a\)</span> 时售出 <span class="arithmatex">\(X\)</span> 吨、积压 <span class="arithmatex">\(a - X\)</span> 吨，利润 <span class="arithmatex">\(Y = 2X - 0.5(a - X) = 2.5X - 0.5a\)</span>。
+计算期望利润函数 <span class="arithmatex">\(E(Y)\)</span>：</p>
+<div class="arithmatex">\[
+E(Y) = \int_5^{10} g(x, a) \frac{1}{5}\,dx = \int_5^a \frac{2.5x - 0.5a}{5}\,dx + \int_a^{10} \frac{2a}{5}\,dx = -\frac{a^2}{4} + \frac{9a}{2} - \frac{25}{4}
+\]</div>
+<p>对 <span class="arithmatex">\(a\)</span> 求导：<span class="arithmatex">\(\dfrac{d E(Y)}{da} = -\dfrac{a}{2} + \dfrac{9}{2} = 0 \implies a = 9\)</span>，且二阶导数 <span class="arithmatex">\(-\frac{1}{2} &lt; 0\)</span>，故在本季生产 <strong><span class="arithmatex">\(9\)</span> 吨</strong>时期望利润最大。</p>
+<hr />
+<p><strong>2. 二维正态分布线性组合的计算通法（Ex 4.2，小测必考计算题）</strong>：
+* <strong>第 (1) 题</strong>：已知 <span class="arithmatex">\(\mu_1 = 0, \mu_2 = 1, \sigma_1 = 1, \sigma_2 = 2, \rho = -1/2\)</span>。
+  1. 先算协方差：<span class="arithmatex">\(Cov(X, Y) = \rho \sigma_1 \sigma_2 = \left(-\frac{1}{2}\right) \times 1 \times 2 = -1\)</span>；
+  2. 计算 <span class="arithmatex">\(Var(2X - Y)\)</span>：
+     $$
+     Var(2X - Y) = 4Var(X) + Var(Y) - 4Cov(X, Y) = 4(1) + 4 - 4(-1) = 12
+     $$
+  3. 计算 <span class="arithmatex">\(P(2X &gt; Y)\)</span>：由正态线性组合性质，<span class="arithmatex">\(2X - Y \sim N(2\mu_1 - \mu_2, 12) = N(-1, 12)\)</span>，标准化得：
+     $$
+     P(2X &gt; Y) = P(2X - Y &gt; 0) = 1 - \Phi\left(\frac{0 - (-1)}{\sqrt{12}}\right) = 1 - \Phi\left(\frac{1}{2\sqrt{3}}\right)
+     $$
+  4. 求 <span class="arithmatex">\((Z_1, Z_2) = (X + Y, X - Y)\)</span> 的分布：由线性变换不变性，<span class="arithmatex">\((Z_1, Z_2)\)</span> 仍服从二维正态分布：
+     * <span class="arithmatex">\(E(Z_1) = 0 + 1 = 1, \quad E(Z_2) = 0 - 1 = -1\)</span>；
+     * <span class="arithmatex">\(Var(Z_1) = 1 + 4 + 2(-1) = 3, \quad Var(Z_2) = 1 + 4 - 2(-1) = 7\)</span>；
+     * <span class="arithmatex">\(Cov(Z_1, Z_2) = Cov(X + Y, X - Y) = Var(X) - Var(Y) = 1 - 4 = -3 \implies \rho_{Z_1 Z_2} = \dfrac{-3}{\sqrt{3}\sqrt{7}} = -\sqrt{\dfrac{3}{7}}\)</span>；
+     * 故 <span class="arithmatex">\((Z_1, Z_2) \sim N\left(1, -1; \ 3, 7; \ -\sqrt{\dfrac{3}{7}}\right)\)</span>。
+* <strong>第 (2) 题</strong>：已知 <span class="arithmatex">\(\mu_1 = 1, \mu_2 = 2, \sigma_1 = 1, \sigma_2 = 2, \rho = 1/3\)</span>。
+  * <span class="arithmatex">\(Cov(X, Y) = \frac{1}{3} \times 1 \times 2 = \frac{2}{3}\)</span>；
+  * <span class="arithmatex">\(Var(2X - Y) = 4(1) + 4 - 4\left(\frac{2}{3}\right) = \frac{16}{3}\)</span>；
+  * <span class="arithmatex">\(E(XY) = Cov(X, Y) + E(X)E(Y) = \frac{2}{3} + 1 \times 2 = \frac{8}{3}\)</span>；
+  * 令 <span class="arithmatex">\(\xi = 3Y - 2X\)</span>，则 <span class="arithmatex">\(E(\xi) = 3(2) - 2(1) = 4\)</span>，故 <span class="arithmatex">\(P(3Y &gt; 4 + 2X) = P(\xi &gt; 4) = 1 - \Phi(0) = 0.5\)</span>。</p>
+</details>
+<details>
+<summary>Review Q&amp;A: 课件第四章末尾 10 道经典概念辨析与易错陷阱全解（Slides 120–122）</summary>
+<ol>
+<li><strong>Q2: 设有一批数据 <span class="arithmatex">\(x_1, \dots, x_n\)</span>，均值 <span class="arithmatex">\(\bar{x} = \frac{1}{n}\sum_{i=1}^n x_i\)</span>，则 <span class="arithmatex">\(\sum_{i=1}^n (x_i - \bar{x}) = 0\)</span> 对吗？</strong>
+   <strong>对</strong>。展开即得 <span class="arithmatex">\(\sum_{i=1}^n x_i - n\bar{x} = n\bar{x} - n\bar{x} = 0\)</span>。</li>
+<li><strong>Q3: 已知 <span class="arithmatex">\(f(x) = \frac{3(2x - x^2)}{4} \ (0 &lt; x &lt; 2)\)</span>，求 <span class="arithmatex">\(E(X)\)</span> 时写成 <span class="arithmatex">\(E(X) = \begin{cases} 1, &amp; 0 &lt; x &lt; 2 \\ 0, &amp; \text{其他} \end{cases}\)</span> 对吗？</strong>
+   <strong>错（经典概念错误）</strong>！随机变量的数学期望 <span class="arithmatex">\(E(X) = \int_{-\infty}^{+\infty} xf(x)\,dx = 1\)</span> 是一个<strong>确定的常数</strong>，而不是随 <span class="arithmatex">\(x\)</span> 变化的分段函数！</li>
+<li><strong>Q5: 设 <span class="arithmatex">\(X \sim N(\mu, \sigma^2)\)</span>，用 <span class="arithmatex">\(E(X^2) = E(X \cdot X) = E(X) \cdot E(X) = \mu^2\)</span> 对吗？</strong>
+   <strong>错</strong>！<span class="arithmatex">\(E(XY) = E(X)E(Y)\)</span> 要求 <span class="arithmatex">\(X\)</span> 与 <span class="arithmatex">\(Y\)</span> 相互独立，而 <span class="arithmatex">\(X\)</span> 与自身 <span class="arithmatex">\(X\)</span> 完全线性相关（不独立），正确公式为 <span class="arithmatex">\(E(X^2) = Var(X) + [E(X)]^2 = \sigma^2 + \mu^2\)</span>。</li>
+<li><strong>Q6: 已知 <span class="arithmatex">\(Var(X) = 6, \ Var(Y) = 7\)</span>，有人算出 <span class="arithmatex">\(Var(X - Y) = Var(X) - Var(Y) = 6 - 7 = -1 &lt; 0\)</span>，错在哪里？</strong>
+   <strong>错</strong>！即使 <span class="arithmatex">\(X, Y\)</span> 独立，也有 <span class="arithmatex">\(Var(X - Y) = Var(X) + (-1)^2 Var(Y) = Var(X) + Var(Y)\)</span>（是加号不是减号）；若不独立，正确公式为 <span class="arithmatex">\(Var(X - Y) = Var(X) + Var(Y) - 2Cov(X, Y)\)</span>。</li>
+<li><strong>Q9: 设 <span class="arithmatex">\(X \sim U(1, 3)\)</span>，则 <span class="arithmatex">\(E(1/X) = 1 / E(X) = 1/2\)</span> 对吗？</strong>
+   <strong>错</strong>！期望算子与非线性函数不可交换（仅线性函数满足 <span class="arithmatex">\(E(aX+b) = aE(X)+b\)</span>）。正确算法为 <span class="arithmatex">\(E(1/X) = \int_1^3 \frac{1}{x} \cdot \frac{1}{2}\,dx = \frac{1}{2}\ln 3 \neq \frac{1}{2}\)</span>。</li>
+<li><strong>Q10（极高频概念辨析题）: 每袋水泥重量独立服从 <span class="arithmatex">\(N(50, 2.5^2)\)</span>，随机抽取 100 袋的总重量 <span class="arithmatex">\(Y\)</span> 应记为 <span class="arithmatex">\(Y = \sum_{i=1}^{100} X_i\)</span> 还是 <span class="arithmatex">\(Y = 100X\)</span>？</strong>
+   <strong>第一种 <span class="arithmatex">\(Y = \sum_{i=1}^{100} X_i\)</span> 正确</strong>！</li>
+<li>100 袋水泥是 <strong>100 个独立同分布的随机变量之和</strong>，因此 <span class="arithmatex">\(Y = \sum_{i=1}^{100} X_i \sim N(100 \times 50, \ 100 \times 2.5^2) = N(5000, 625)\)</span>（标准差为 <span class="arithmatex">\(25\)</span> 斤）；</li>
+<li>而 <span class="arithmatex">\(100X\)</span> 的物理含义是“<strong>只随机抽取 1 袋水泥，然后直接把它的重量数值乘以 100</strong>”，其方差被放大了 <span class="arithmatex">\(100^2 = 10000\)</span> 倍（<span class="arithmatex">\(Var(100X) = 10000 \times 2.5^2\)</span>），严重违背题意。</li>
+<li><strong>延伸四问（Slide 122 底部）</strong>：设 <span class="arithmatex">\(Y = \sum_{i=1}^{100} X_i\)</span>，则：
+     (i) <span class="arithmatex">\(Var(X_1 - X_2) = Var(X_1) + Var(X_2) = 2 \times 2.5^2 = 12.5\)</span>；
+     (ii) <span class="arithmatex">\(Cov(Y, X_1) = Cov\left(\sum_{i=1}^{100} X_i, X_1\right) = Var(X_1) = 2.5^2\)</span>，故相关系数 <span class="arithmatex">\(\rho_{Y, X_1} = \dfrac{2.5^2}{\sqrt{100\times 2.5^2}\cdot 2.5} = \dfrac{1}{10} = 0.1\)</span>；
+     (iii) 因 <span class="arithmatex">\(Y\)</span> 服从对称正态分布，故 <span class="arithmatex">\(P(Y &gt; E(Y)) = 0.5\)</span>；
+     (iv) 因 <span class="arithmatex">\(Y\)</span> 为连续型随机变量，单点概率 <span class="arithmatex">\(P(Y = E(Y)) = 0\)</span>。</li>
+</ol>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+        <script src="../../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

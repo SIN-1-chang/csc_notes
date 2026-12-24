@@ -1,0 +1,2312 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://SIN-1-chang.github.io/csc_notes/mathematical_sciences/general_physics/17_interference/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>Chapter 17: Interference（光的干涉） - csc_notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+SC:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans SC";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#chapter-17-interference" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../../.." title="csc_notes" class="md-header__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            csc_notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Chapter 17: Interference（光的干涉）
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到科幻深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到科幻深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到清新浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到清新浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../computer_science/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  计算机科学
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  数理基础
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../artificial_intelligence/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  人工智能
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../misc/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  其他与杂项
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  关于
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="csc_notes" class="md-nav__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    csc_notes
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../computer_science/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算机科学
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    计算机科学
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../computer_science/advanced_data_structures/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    高级数据结构
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    高级数据结构
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/01_avl_splay_trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 AVL树和Splay树,摊还分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/03_inverted_file_index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 倒排索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/04_leftist_skew_heaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 左势堆与斜堆
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/05_binomial_queue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 二项队列
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/06_backtracking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 回溯法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/07_divide_and_conquer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 分治算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/08_dynamic_programing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 动态规划
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/09_greedy_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 贪心算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数理基础
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数理基础
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    普通物理
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    普通物理
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01_coulombs_law_and_electric_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 库仑定律与电场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_continuous_charge_and_gauss_law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 连续电荷与高斯定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03_electric_potential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 电势
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_electrostatics_triangle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 静电学三角关系
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05_electrical_properties_of_conductors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 导体的电学性质
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06_resistance_and_capacitance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 电阻与电容
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07_DC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 直流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08_magnetic_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09_magnetic_field_of_current/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 电流的磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_magnetism_of_materials/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 物质的磁性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_faraday_law_of_induction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 法拉第电磁感应定律
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_inductors_and_inductance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 电感器与电感
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../13_AC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 交流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_maxwell_equations_and_EW_waves/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 麦克斯韦方程组与电磁波
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../probability_theory_and_statistics/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概率论与数理统计
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    概率论与数理统计
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/1_basic_concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 基本概念
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/2_random_variables_and_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/3_multivariate_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 多维随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../numerical_analysis/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值分析
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数值分析
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../numerical_analysis/numerical_errors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值误差
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../artificial_intelligence/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    人工智能
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    人工智能
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../misc/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    其他与杂项
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    其他与杂项
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-ligo-superposition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1 引力波探测引入与波的叠加原理 (LIGO &amp; Superposition)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1 引力波探测引入与波的叠加原理 (LIGO &amp; Superposition)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-advanced-ligo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 干涉仪与引力波探测（Advanced LIGO）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 线性波动方程与两个经典叠加例子
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-adding-coherent-waves" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 同频简谐波叠加的三种等价方法 (Adding Coherent Waves)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2 同频简谐波叠加的三种等价方法 (Adding Coherent Waves)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 自然光与产生稳定干涉的条件
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-youngs-double-slit-experiment-1801" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3 杨氏双缝干涉实验 (Young's Double-Slit Experiment, 1801)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-thin-film-interference-newtons-rings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4 薄膜干涉与牛顿环 (Thin-Film Interference &amp; Newton's Rings)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4 薄膜干涉与牛顿环 (Thin-Film Interference &amp; Newton&#39;s Rings)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 反射相位突变（半波损失）与介质内波长
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-n_1-mid-n_2-mid-n_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 一般三层薄膜（\(n_1 \mid n_2 \mid n_3\)）反射与透射条件总表
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-newtons-rings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 牛顿环 (Newton's Rings) 半径公式推导（回应课件思考题）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-homework-09-p9-1-p9-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5 课后作业重点精解 (Homework 09: P9-1 ～ P9-3)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="chapter-17-interference">Chapter 17: Interference（光的干涉）<a class="headerlink" href="#chapter-17-interference" title="Permanent link">&para;</a></h1>
+<div class="admonition abstract">
+<p class="admonition-title">Abstract</p>
+<p>General Physics II | 第十七章课堂与讲义整合笔记</p>
+<p>参考：</p>
+<ul>
+<li>课堂课件 <code>lecture17.pdf</code>: <em>Interference</em>（Xin Lu / Gentaro Watanabe）</li>
+<li>配套讲义 <code>chap17.pdf</code> &amp; Halliday, Resnick &amp; Krane, Chapter 41: <em>Interference</em></li>
+<li>对应作业：<code>homework09_25.pdf</code>（P9-1 ～ P9-3）</li>
+</ul>
+</div>
+<h2 id="1-ligo-superposition">1 引力波探测引入与波的叠加原理 (LIGO &amp; Superposition)<a class="headerlink" href="#1-ligo-superposition" title="Permanent link">&para;</a></h2>
+<h3 id="11-advanced-ligo">1.1 干涉仪与引力波探测（Advanced LIGO）<a class="headerlink" href="#11-advanced-ligo" title="Permanent link">&para;</a></h3>
+<p>干涉的本质是利用两束几乎完全相同的光波叠加时对光程差的极度敏感性来测量微小变化：</p>
+<ul>
+<li><strong>物理背景</strong>：广义相对论指出“时空告诉物质如何运动，物质告诉时空如何弯曲”；大质量天体（如背景星系）可产生<strong>引力透镜效应</strong>（1919 年日全食首次验证光线偏折），双黑洞并合则会辐射时空涟漪——<strong>引力波</strong>。</li>
+<li><strong>Advanced LIGO（2016 年 2 月 11 日宣布直接探测）</strong>：两颗分别约为 29 和 36 倍太阳质量的黑洞并合为约 62 倍太阳质量的黑洞（约 3 倍太阳质量转化为引力波能量）。探测器本质是一台臂长 4 km 的巨型迈克耳孙干涉仪：正常情况下两臂返回光在分光镜处相消干涉；引力波经过使两臂一伸一缩，光程差改变，探测器即可捕捉到约 <span class="arithmatex">\(10^{-19}\text{ m}\)</span>（约质子直径万分之一）量级的臂长变化。</li>
+</ul>
+<h3 id="12">1.2 线性波动方程与两个经典叠加例子<a class="headerlink" href="#12" title="Permanent link">&para;</a></h3>
+<p>电磁波的每个场分量（<span class="arithmatex">\(E_x, E_y, E_z, B_x, B_y, B_z\)</span>）都满足三维线性标量波动方程：</p>
+<div class="arithmatex">\[
+\frac{1}{v^2}\frac{\partial^2 \psi}{\partial t^2} = \frac{\partial^2 \psi}{\partial x^2} + \frac{\partial^2 \psi}{\partial y^2} + \frac{\partial^2 \psi}{\partial z^2}
+\]</div>
+<p>由于方程对 <span class="arithmatex">\(\psi\)</span> 及其导数均为一次，满足<strong>叠加原理</strong>：若 <span class="arithmatex">\(\psi_i(\vec{r}, t)\)</span> 为解，则任意线性组合 <span class="arithmatex">\(\psi(\vec{r}, t) = \sum_{i=1}^n C_i \psi_i(\vec{r}, t)\)</span> 也是解。</p>
+<p>利用和差化积恒等式 <span class="arithmatex">\(\cos\alpha + \cos\beta = 2\cos\frac{\alpha+\beta}{2}\cos\frac{\alpha-\beta}{2}\)</span> 和 <span class="arithmatex">\(\cos\alpha - \cos\beta = -2\sin\frac{\alpha+\beta}{2}\sin\frac{\alpha-\beta}{2}\)</span>，可得两个经典叠加例子：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">叠加现象</th>
+<th style="text-align: left;">构成波条件</th>
+<th style="text-align: left;">合成波形</th>
+<th style="text-align: left;">物理特征</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>拍（Beats）</strong></td>
+<td style="text-align: left;">同方向传播，频率相近（<span class="arithmatex">\(\omega_1 \approx \omega_2\)</span>）</td>
+<td style="text-align: left;"><span class="arithmatex">\(\psi = A\cos\omega_1 t + A\cos\omega_2 t = 2A\cos\left(\dfrac{\omega_1 - \omega_2}{2}t\right)\cos\left(\dfrac{\omega_1 + \omega_2}{2}t\right)\)</span></td>
+<td style="text-align: left;"><strong>时间域</strong>包络调制；响度（能量）每周期出现两次极大，拍频为 <span class="arithmatex">\(\lvert f_1 - f_2 \rvert\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>驻波（Standing Wave）</strong></td>
+<td style="text-align: left;">同频率、同波长，<strong>反方向</strong>传播</td>
+<td style="text-align: left;"><span class="arithmatex">\(\psi = A\cos(kx - \omega t) - A\cos(-kx - \omega t) = 2A\sin(kx)\sin(\omega t)\)</span></td>
+<td style="text-align: left;"><strong>空间域</strong>振幅调制；波节（Node）与波腹（Antinode）位置固定，相邻波节间距为 <span class="arithmatex">\(\lambda / 2\)</span></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="2-adding-coherent-waves">2 同频简谐波叠加的三种等价方法 (Adding Coherent Waves)<a class="headerlink" href="#2-adding-coherent-waves" title="Permanent link">&para;</a></h2>
+<p>考虑两列同频率 <span class="arithmatex">\(\omega\)</span>、同波数 <span class="arithmatex">\(k = 2\pi/\lambda\)</span> 的波在观测点叠加：</p>
+<div class="arithmatex">\[
+E_1 = E_{01}\cos(\alpha_1 - \omega t), \qquad E_2 = E_{02}\cos(\alpha_2 - \omega t)
+\]</div>
+<p>其中总空间相位 <span class="arithmatex">\(\alpha_i = k x_i + \phi_i\)</span>（<span class="arithmatex">\(x_i\)</span> 为波源到观测点的路程，<span class="arithmatex">\(\phi_i\)</span> 为初相位）。合成波仍为同频简谐波 <span class="arithmatex">\(E = E_1 + E_2 = E_0\cos(\alpha - \omega t)\)</span>，其振幅平方满足：</p>
+<div class="arithmatex">\[
+E_0^2 = E_{01}^2 + E_{02}^2 + 2E_{01}E_{02}\cos\delta
+\]</div>
+<p>其中决定叠加结果的<strong>相位差</strong> <span class="arithmatex">\(\delta \equiv \alpha_2 - \alpha_1\)</span> 为：</p>
+<div class="arithmatex">\[
+\delta = \frac{2\pi}{\lambda}(x_2 - x_1) + (\phi_2 - \phi_1)
+\]</div>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">方法名称</th>
+<th style="text-align: left;">所在数学空间</th>
+<th style="text-align: left;">核心表达式</th>
+<th style="text-align: left;">优缺点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>1. 代数/三角函数法</strong></td>
+<td style="text-align: left;"><span class="arithmatex">\(\cos\omega t, \sin\omega t\)</span> 张成的二维希尔伯特空间</td>
+<td style="text-align: left;"><span class="arithmatex">\(E_0\cos\alpha = E_{01}\cos\alpha_1 + E_{02}\cos\alpha_2\)</span> <br> <span class="arithmatex">\(E_0\sin\alpha = E_{01}\sin\alpha_1 + E_{02}\sin\alpha_2\)</span></td>
+<td style="text-align: left;">直接利用基底线性无关性，但多波叠加时计算最繁琐</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>2. 复振幅法</strong></td>
+<td style="text-align: left;">一维复平面 <span class="arithmatex">\(\mathbb{C}^1\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(\tilde{E} = \big(E_{01}e^{i\alpha_1} + E_{02}e^{i\alpha_2}\big)e^{-i\omega t}\)</span> <br> <span class="arithmatex">\(E_0^2 = \big(E_0 e^{i\alpha}\big)^*\big(E_0 e^{i\alpha}\big)\)</span></td>
+<td style="text-align: left;"><strong>解析推导最简洁</strong>，在衍射与光栅多缝求和中极其强大</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>3. 相量法（Phasor）</strong></td>
+<td style="text-align: left;">二维实矢量空间 <span class="arithmatex">\(\mathbb{R}^2\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(\vec{E}_i = (E_{0i}\cos\alpha_i)\hat{x} + (E_{0i}\sin\alpha_i)\hat{y}\)</span> <br> <span class="arithmatex">\(\vec{E} = \vec{E}_1 + \vec{E}_2\)</span>（余弦定理求模）</td>
+<td style="text-align: left;">几何图像直观，适合多列波数值合成（见 <strong>P9-2</strong>）与单缝衍射</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>光强与干涉项</strong>：实验观测到的光强 <span class="arithmatex">\(I\)</span> 是电场平方的<strong>时间平均值</strong>，<span class="arithmatex">\(I = \langle E^2 \rangle \propto E_0^2\)</span>（代表单位时间单位面积传输的平均能量）。表达式中的交叉项 <span class="arithmatex">\(2E_{01}E_{02}\cos\delta\)</span> 即<strong>干涉项（Interference term）</strong>。</li>
+<li><strong>相长干涉（Constructive）</strong>：<span class="arithmatex">\(\delta = 2m\pi \ (m \in \mathbb{Z}) \implies E_0^2 = (E_{01} + E_{02})^2\)</span>；等振幅时 <span class="arithmatex">\(E_0^2 = 4E_{01}^2\)</span>（光强为单束的 <strong>4 倍</strong>）。</li>
+<li><strong>相消干涉（Destructive）</strong>：<span class="arithmatex">\(\delta = (2m + 1)\pi \ (m \in \mathbb{Z}) \implies E_0^2 = (E_{01} - E_{02})^2\)</span>；等振幅时 <span class="arithmatex">\(E_0^2 = 0\)</span>（完全变暗）。</li>
+</ul>
+<h3 id="21">2.1 自然光与产生稳定干涉的条件<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
+<p>普通热光源（如两根白炽灯丝）发出的光是<strong>非相干光（Incoherent light）</strong>：大量原子各自随机、独立地辐射极短波列（持续约纳秒量级），各点相位差迅速随机跳变，干涉项在人眼/探测器的观测时间尺度内被平均为零，屏幕呈现均匀照明。</p>
+<p>要观察到清晰稳定的干涉图样，两束光须满足：
+1. <strong>频率（几乎）相同</strong>：否则相位差 <span class="arithmatex">\(\delta\)</span> 随时间线性变化，干涉条纹会在检测时间内被平均抹平；
+2. <strong>相位差保持恒定（相干性 Coherence）</strong>：允许存在非零初相位差，但必须不随时间随机变化（激光器出现前，难以用两个独立光源产生稳定干涉）；
+3. <strong>振幅相近/相等（衬比度最高）</strong>：回答课件“Why?”——条纹可见度（对比度）定义为 <span class="arithmatex">\(V = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}} = \frac{2E_{01}E_{02}}{E_{01}^2 + E_{02}^2}\)</span>；由均值不等式知当且仅当 <span class="arithmatex">\(E_{01} = E_{02}\)</span> 时 <span class="arithmatex">\(V = 1\)</span>（暗纹光强降为零，明暗对比最鲜明）。</p>
+<hr />
+<h2 id="3-youngs-double-slit-experiment-1801">3 杨氏双缝干涉实验 (Young's Double-Slit Experiment, 1801)<a class="headerlink" href="#3-youngs-double-slit-experiment-1801" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>前置单缝 <span class="arithmatex">\(S_0\)</span> 的作用</strong>：现实普通光源在空间上是非相干的。在双缝屏 <span class="arithmatex">\(B\)</span> 之前加一道窄单缝 <span class="arithmatex">\(S_0\)</span>（基于惠更斯原理，孔径小于或接近波长时波向前散开），可制备出<strong>空间相干</strong>的波阵面，使 <span class="arithmatex">\(S_1\)</span> 和 <span class="arithmatex">\(S_2\)</span> 被同一波阵面同相位照明（现代实验可直接用激光平面波替代 <span class="arithmatex">\(S_0\)</span>）。</li>
+<li><strong>远场光程差与相位差</strong>：设双缝间距为 <span class="arithmatex">\(d\)</span>，双缝到屏幕距离为 <span class="arithmatex">\(D\)</span>（满足远场条件 <span class="arithmatex">\(d \ll D\)</span>），屏幕上某点 <span class="arithmatex">\(P\)</span> 的角位置为 <span class="arithmatex">\(\theta\)</span>（垂直偏移 <span class="arithmatex">\(y\)</span>）：
+  $$
+  \Delta L = r_1 - r_2 = d\sin\theta, \qquad \delta_2 = 2\beta = k\Delta L = \frac{2\pi d}{\lambda}\sin\theta
+  $$</li>
+<li><strong>光强分布</strong>：令 <span class="arithmatex">\(L = (r_1 + r_2)/2 = \sqrt{D^2 + y^2}\)</span>，则 <span class="arithmatex">\(E_1 = E_0\cos(kL + \beta - \omega t)\)</span>，<span class="arithmatex">\(E_2 = E_0\cos(kL - \beta - \omega t)\)</span>。因单缝光强 <span class="arithmatex">\(I_1 = \langle E_1^2 \rangle = \frac{1}{2}E_0^2\)</span>，叠加后时间平均光强为：
+  $$
+  I = E_0^2\big[1 + \cos(2\beta)\big] = 2E_0^2\cos^2\beta = I_{\max}\cos^2\beta, \qquad \beta = \frac{\pi d}{\lambda}\sin\theta
+  $$
+  其中 <span class="arithmatex">\(I_{\max} = 4I_1 = 2E_0^2\)</span>（若忽略时间平均系数 <span class="arithmatex">\(1/2\)</span>，则 <span class="arithmatex">\(I \propto 2E_0^2[1 + \cos(2\beta)]\)</span>）。</li>
+<li><strong>明暗条纹条件与条纹间距</strong>（<span class="arithmatex">\(m = 0, \pm 1, \pm 2, \dots\)</span>）：</li>
+<li><strong>明纹（Bright fringes）</strong>：<span class="arithmatex">\(\Delta L = d\sin\theta = m\lambda\)</span>；</li>
+<li><strong>暗纹（Dark fringes）</strong>：<span class="arithmatex">\(\Delta L = d\sin\theta = \left(m + \dfrac{1}{2}\right)\lambda\)</span>；</li>
+<li><strong>小角近似（<span class="arithmatex">\(y \ll D \implies \sin\theta \approx \tan\theta = y/D\)</span>）</strong>：相邻明纹（或暗纹）间距 <span class="arithmatex">\(\Delta y = \dfrac{\lambda D}{d}\)</span>。</li>
+</ul>
+<hr />
+<h2 id="4-thin-film-interference-newtons-rings">4 薄膜干涉与牛顿环 (Thin-Film Interference &amp; Newton's Rings)<a class="headerlink" href="#4-thin-film-interference-newtons-rings" title="Permanent link">&para;</a></h2>
+<h3 id="41">4.1 反射相位突变（半波损失）与介质内波长<a class="headerlink" href="#41" title="Permanent link">&para;</a></h3>
+<p>光在两种折射率不同的介质界面发生反射或折射时：
+* <strong>折射（透射）</strong>：<strong>无</strong>附加相位突变（<span class="arithmatex">\(0\)</span>）。
+* <strong>从光密射向光疏（Off lower index，<span class="arithmatex">\(n_{\text{inc}} &gt; n_{\text{ref}}\)</span>）反射</strong>：<strong>无</strong>附加相位突变（<span class="arithmatex">\(0\)</span>）。
+* <strong>从光疏射向光密（Off higher index，<span class="arithmatex">\(n_{\text{inc}} &lt; n_{\text{ref}}\)</span>）反射</strong>：产生 <strong><span class="arithmatex">\(\lambda/2\)</span>（即 <span class="arithmatex">\(\pi\)</span> rad，半个波长）的附加相位突变（半波损失）</strong>。
+* <strong>介质内波长缩短</strong>：设真空波长为 <span class="arithmatex">\(\lambda\)</span>，折射率为 <span class="arithmatex">\(n_2\)</span> 的薄膜内波长为 <span class="arithmatex">\(\lambda_2 = \dfrac{v_2}{f} = \dfrac{\lambda}{n_2}\)</span>，故垂直入射（<span class="arithmatex">\(\theta \approx 0\)</span>）时往返几何路程 <span class="arithmatex">\(2L\)</span> 对应的光程差为 <span class="arithmatex">\(2n_2 L\)</span>。</p>
+<h3 id="42-n_1-mid-n_2-mid-n_3">4.2 一般三层薄膜（<span class="arithmatex">\(n_1 \mid n_2 \mid n_3\)</span>）反射与透射条件总表<a class="headerlink" href="#42-n_1-mid-n_2-mid-n_3" title="Permanent link">&para;</a></h3>
+<p>下表总结了<strong>垂直入射</strong>时，薄膜厚度 <span class="arithmatex">\(L\)</span>、折射率 <span class="arithmatex">\(n_2\)</span> 与明暗条纹的判据（<span class="arithmatex">\(m = 0, 1, 2, \dots\)</span>）：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">折射率排列关系</th>
+<th style="text-align: left;">相对反射相移（半波损失次数）</th>
+<th style="text-align: center;"><strong>反射光</strong>相长（明）</th>
+<th style="text-align: center;"><strong>反射光</strong>相消（暗）</th>
+<th style="text-align: left;"><strong>透射光</strong>相长（明） / 相消（暗）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong><span class="arithmatex">\(n_1 &lt; n_2 &gt; n_3\)</span></strong>（如空气–肥皂膜–空气）<br><strong><span class="arithmatex">\(n_1 &gt; n_2 &lt; n_3\)</span></strong>（如玻璃–空气隙–玻璃）</td>
+<td style="text-align: left;"><strong>1 次</strong>（相对相移 <span class="arithmatex">\(\lambda/2\)</span>）</td>
+<td style="text-align: center;"><span class="arithmatex">\(2n_2 L = \left(m + \dfrac{1}{2}\right)\lambda\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(2n_2 L = m\lambda\)</span></td>
+<td style="text-align: left;">与反射互补（见 <strong>P9-3</strong>）：<br>明：<span class="arithmatex">\(2n_2 L = m\lambda\)</span>；暗：<span class="arithmatex">\(2n_2 L = \left(m + \dfrac{1}{2}\right)\lambda\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><span class="arithmatex">\(n_1 &lt; n_2 &lt; n_3\)</span></strong>（如空气–增透膜–玻璃）<br><strong><span class="arithmatex">\(n_1 &gt; n_2 &gt; n_3\)</span></strong></td>
+<td style="text-align: left;"><strong>2 次或 0 次</strong>（相对相移 <span class="arithmatex">\(0\)</span>）</td>
+<td style="text-align: center;"><span class="arithmatex">\(2n_2 L = m\lambda\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(2n_2 L = \left(m + \dfrac{1}{2}\right)\lambda\)</span></td>
+<td style="text-align: left;">与反射互补：<br>明：<span class="arithmatex">\(2n_2 L = \left(m + \dfrac{1}{2}\right)\lambda\)</span>；暗：<span class="arithmatex">\(2n_2 L = m\lambda\)</span></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>极薄薄膜发黑现象（<span class="arithmatex">\(L \ll \lambda\)</span>，如 <span class="arithmatex">\(L &lt; 0.1\lambda\)</span>）</strong>：对于空气中的肥皂膜（<span class="arithmatex">\(n_1 = n_3 = 1 &lt; n_2\)</span>），在重力作用下薄膜顶部越来越薄，当 <span class="arithmatex">\(2n_2 L \ll \lambda\)</span> 时几何光程差可忽略，两反射光之间仅剩一次半波损失（<span class="arithmatex">\(\pi\)</span> 相位差），故对<strong>所有波长</strong>均相消干涉，顶部呈现黑色（Regardless of <span class="arithmatex">\(\lambda\)</span> and intensity）。</li>
+<li><strong>增透膜（Anti-reflection coating）</strong>：在空气–<span class="arithmatex">\(\text{MgF}_2\)</span>–玻璃（<span class="arithmatex">\(1 &lt; 1.38 &lt; 1.52\)</span>）结构中，两次反射均有半波损失相互抵消，反射暗纹最小厚度为 <span class="arithmatex">\(L_{\min} = \dfrac{\lambda}{4n_2}\)</span>。</li>
+</ul>
+<h3 id="43-newtons-rings">4.3 牛顿环 (Newton's Rings) 半径公式推导（回应课件思考题）<a class="headerlink" href="#43-newtons-rings" title="Permanent link">&para;</a></h3>
+<details>
+<summary>展开推导：牛顿环的明环与暗环半径（对应课件 p. 35）</summary>
+<p>将曲率半径为 <span class="arithmatex">\(R\)</span> 的平凸透镜置于平板玻璃上，两者之间形成中心厚度为零、向外逐渐增厚的<strong>空气薄膜</strong>（<span class="arithmatex">\(n_{\text{air}} \approx 1 &lt; n_{\text{glass}}\)</span>）。</p>
+<ol>
+<li><strong>几何厚度 <span class="arithmatex">\(t(r)\)</span></strong>：在距接触中心水平距离为 <span class="arithmatex">\(r\)</span> 处，由直角三角形勾股定理（斜边为 <span class="arithmatex">\(R\)</span>，两直角边为 <span class="arithmatex">\(R - t\)</span> 和 <span class="arithmatex">\(r\)</span>）：
+   $$
+   R^2 = (R - t)^2 + r^2 = R^2 - 2Rt + t^2 + r^2 \implies 2Rt - t^2 = r^2
+   $$
+   由于空气隙极薄（<span class="arithmatex">\(t \ll R\)</span>），略去二阶小项 <span class="arithmatex">\(t^2\)</span>，得：
+   $$
+   t \approx \frac{r^2}{2R} \implies 2t \approx \frac{r^2}{R}
+   $$</li>
+<li><strong>判断反射光的半波损失</strong>：</li>
+<li>上表面（玻璃 → 空气）反射：由光密射向光疏，相移为 <strong><span class="arithmatex">\(0\)</span></strong>；</li>
+<li>下表面（空气 → 玻璃）反射：由光疏射向光密，相移为 <strong><span class="arithmatex">\(\lambda / 2\)</span></strong>（1 次半波损失）。</li>
+<li><strong>反射干涉明暗环半径</strong>（<span class="arithmatex">\(m = 0, 1, 2, \dots\)</span>）：</li>
+<li><strong>暗环（相消）</strong>：<span class="arithmatex">\(2t = m\lambda \implies \dfrac{r^2}{R} = m\lambda \implies\)</span>
+     $$
+     r_{\text{dark}} = \sqrt{m\lambda R} \qquad (m = 0 \text{ 给出中心为暗斑！})
+     $$</li>
+<li><strong>明环（相长）</strong>：<span class="arithmatex">\(2t = \left(m + \dfrac{1}{2}\right)\lambda \implies \dfrac{r^2}{R} = \left(m + \dfrac{1}{2}\right)\lambda \implies\)</span>
+     $$
+     r_{\text{bright}} = \sqrt{\left(m + \frac{1}{2}\right)\lambda R}
+     $$
+   <em>(注：越向外圆环间距越密；若在缝隙中充入折射率为 <span class="arithmatex">\(n\)</span> 的液体且 <span class="arithmatex">\(n &lt; n_{\text{glass}}\)</span>，则将 <span class="arithmatex">\(\lambda\)</span> 替换为 <span class="arithmatex">\(\lambda/n\)</span>；若从<strong>透射光</strong>观察，明环与暗环位置互换，中心为亮斑。)</em></li>
+</ol>
+</details>
+<hr />
+<h2 id="5-homework-09-p9-1-p9-3">5 课后作业重点精解 (Homework 09: P9-1 ～ P9-3)<a class="headerlink" href="#5-homework-09-p9-1-p9-3" title="Permanent link">&para;</a></h2>
+<div class="admonition tip">
+<p class="admonition-title">作业章节对应说明</p>
+<p><code>homework09_25.pdf</code> 中，<strong>P9-1</strong>（双缝加薄云母片）、<strong>P9-2</strong>（三相量叠加）和<strong>P9-3</strong>（劈尖薄膜透射干涉）对应本章；<strong>P9-4</strong>（单缝衍射次极大）对应第 18 章；<strong>P9-5</strong>（双缝衍射+干涉读图）和 <strong>P9-6</strong>（三缝光栅公式推导）对应第 19 章，将在后续两章展开。</p>
+</div>
+<details>
+<summary>P9-1: 双缝一缝覆盖云母片引起条纹移动</summary>
+<p><strong>题目</strong>：在杨氏双缝干涉装置的一条缝上覆盖一片薄云母片（折射率 <span class="arithmatex">\(n = 1.58\)</span>）。屏幕中央原本为中央明纹（<span class="arithmatex">\(m = 0\)</span>），现被原来的第 7 级侧明纹（<span class="arithmatex">\(m = 7\)</span>）占据。若光在空气中的波长 <span class="arithmatex">\(\lambda = 550\text{ nm}\)</span>，求云母片的厚度 <span class="arithmatex">\(t\)</span>。</p>
+<hr />
+<p><strong>解答</strong>：
+1. 放置厚度为 <span class="arithmatex">\(t\)</span> 的云母片后，光线穿过该厚度的光程由空气中的 <span class="arithmatex">\(t\)</span> 变为云母片中的 <span class="arithmatex">\(nt\)</span>，引入的<strong>额外光程差</strong>（等效相位延迟）为：
+   $$
+   \Delta_{\text{OPL}} = nt - t = (n - 1)t
+   $$
+   （等价地，云母片内包含的波数减去同厚度空气内包含的波数：<span class="arithmatex">\(\frac{t}{\lambda/n} - \frac{t}{\lambda} = \frac{(n - 1)t}{\lambda}\)</span>。）
+2. 屏幕中央点（几何路程差为零）现对应原来的第 <span class="arithmatex">\(m = 7\)</span> 级明纹，说明该额外光程差恰好等于 <span class="arithmatex">\(7\)</span> 个波长：
+   $$
+   (n - 1)t = m\lambda
+   $$
+3. 代入数值求解：
+   $$
+   t = \frac{m\lambda}{n - 1} = \frac{7 \times 550\text{ nm}}{1.58 - 1} = \frac{3850\text{ nm}}{0.58} \approx 6.64 \times 10^3\text{ nm} = \mathbf{6.64\text{ }\mu\text{m}}
+   $$
+   （按 <span class="arithmatex">\(n - 1 = 0.58\)</span> 两位有效数字保留为 <span class="arithmatex">\(6.6\text{ }\mu\text{m}\)</span>；干涉条纹整体向被云母片覆盖的那条缝一侧移动。）</p>
+</details>
+<details>
+<summary>P9-2: 使用相量法叠加三个同频正弦波</summary>
+<p><strong>题目</strong>：用相量法（phasor method）叠加 <span class="arithmatex">\(y_1 = 10\sin\omega t\)</span>，<span class="arithmatex">\(y_2 = 15\sin(\omega t + 30^\circ)\)</span> 和 <span class="arithmatex">\(y_3 = 5.0\sin(\omega t - 45^\circ)\)</span>。</p>
+<hr />
+<p><strong>解答</strong>：
+以初相为 <span class="arithmatex">\(0^\circ\)</span> 的 <span class="arithmatex">\(y_1\)</span> 为参考方向（设为 <span class="arithmatex">\(t = 0\)</span> 时的水平 <span class="arithmatex">\(+x\)</span> 轴，逆时针为相位超前；每个相量在竖直轴上的投影即为对应正弦函数值）。三支相量的直角坐标分量分别为：</p>
+<ul>
+<li><strong>相量 1</strong>（模 <span class="arithmatex">\(10\)</span>，角 <span class="arithmatex">\(0^\circ\)</span>）：
+  $$
+  y_{1x} = 10\cos 0^\circ = 10.000, \qquad y_{1y} = 10\sin 0^\circ = 0.000
+  $$</li>
+<li><strong>相量 2</strong>（模 <span class="arithmatex">\(15\)</span>，角 <span class="arithmatex">\(+30^\circ\)</span>）：
+  $$
+  y_{2x} = 15\cos 30^\circ = \frac{15\sqrt{3}}{2} \approx 12.990, \qquad y_{2y} = 15\sin 30^\circ = 7.500
+  $$</li>
+<li><strong>相量 3</strong>（模 <span class="arithmatex">\(5.0\)</span>，角 <span class="arithmatex">\(-45^\circ\)</span>）：
+  $$
+  y_{3x} = 5.0\cos(-45^\circ) = \frac{5\sqrt{2}}{2} \approx 3.536, \qquad y_{3y} = 5.0\sin(-45^\circ) = -\frac{5\sqrt{2}}{2} \approx -3.536
+  $$</li>
+</ul>
+<p>将分量相加得合相量 <span class="arithmatex">\(\vec{y}_m = (y_{mx}, y_{my})\)</span>：</p>
+<div class="arithmatex">\[
+y_{mx} = 10.000 + 12.990 + 3.536 = 26.526, \qquad y_{my} = 0.000 + 7.500 - 3.536 = 3.964
+\]</div>
+<p>求合相量的模（合振幅）与初相角：</p>
+<div class="arithmatex">\[
+y_m = \sqrt{y_{mx}^2 + y_{my}^2} = \sqrt{(26.526)^2 + (3.964)^2} = \sqrt{703.62 + 15.72} \approx \mathbf{26.8}
+\]</div>
+<div class="arithmatex">\[
+\phi = \arctan\left(\frac{y_{my}}{y_{mx}}\right) = \arctan\left(\frac{3.964}{26.526}\right) = \arctan(0.1495) \approx \mathbf{8.50^\circ} \quad (\approx 0.148\text{ rad})
+\]</div>
+<p>因 <span class="arithmatex">\(y_{mx} &gt; 0, \ y_{my} &gt; 0\)</span>，合相量位于第一象限。因此叠加结果为：</p>
+<div class="arithmatex">\[
+y = y_1 + y_2 + y_3 \approx \mathbf{26.8\sin(\omega t + 8.50^\circ)}
+\]</div>
+</details>
+<details>
+<summary>P9-3: 劈尖薄膜的透射干涉厚度变化量</summary>
+<p><strong>题目</strong>：波长 <span class="arithmatex">\(\lambda = 630\text{ nm}\)</span> 的宽光束垂直入射（与膜表面成 <span class="arithmatex">\(90^\circ\)</span>）到一块折射率 <span class="arithmatex">\(n = 1.50\)</span> 的薄劈尖膜上。<strong>透射光（Transmission）</strong>沿薄膜长度方向形成 10 条亮纹和 9 条暗纹。求薄膜从左到右的厚度变化量 <span class="arithmatex">\(\Delta L\)</span>。</p>
+<hr />
+<p><strong>解答</strong>：
+1. <strong>分析透射干涉的相位差（注意本题看的是透射，不是反射！）</strong>：
+   * 直接透射光 <span class="arithmatex">\(t_1\)</span>：空气 → 薄膜 → 空气，两次折射均无半波损失（相对相移 <span class="arithmatex">\(0\)</span>）；
+   * 经薄膜内部上下界面各反射一次后再透射出的光 <span class="arithmatex">\(t_2\)</span>：两次内部反射均为从光密介质（<span class="arithmatex">\(n = 1.50\)</span>）射向光疏介质（空气 <span class="arithmatex">\(n_{\text{air}} \approx 1\)</span>），<strong>两次反射相移均为 <span class="arithmatex">\(0\)</span></strong>；
+   * 几何光程差：<span class="arithmatex">\(\Delta_{\text{OPL}} = 2nL\)</span>。
+   * 因此，透射光相长（亮纹）与相消（暗纹）条件为（<span class="arithmatex">\(m = 0, 1, 2, \dots\)</span>）：
+     $$
+     \text{亮纹：} 2nL = m\lambda, \qquad \text{暗纹：} 2nL = \left(m + \frac{1}{2}\right)\lambda
+     $$
+2. <strong>求相邻亮纹对应的厚度差</strong>：
+   $$
+   \Delta L_{\text{adj}} = \frac{\lambda}{2n} = \frac{630\text{ nm}}{2 \times 1.50} = 210\text{ nm}
+   $$
+3. <strong>根据“10 亮 9 暗”计算总厚度变化</strong>：
+   10 条亮纹与夹在其间的 9 条暗纹按 <code>亮-暗-亮-…-暗-亮</code> 交替排列，从第 1 条亮纹（级次 <span class="arithmatex">\(m_1\)</span>）到第 10 条亮纹（级次 <span class="arithmatex">\(m_1 + 9\)</span>）共跨越 <span class="arithmatex">\(\Delta m = 10 - 1 = 9\)</span> 个级次间隔：
+   $$
+   \Delta L = L_{\text{right}} - L_{\text{left}} = \frac{9\lambda}{2n} = 9 \times 210\text{ nm} = 1890\text{ nm} = \mathbf{1.89\text{ }\mu\text{m}}
+   $$
+   <em>（严谨说明：若薄膜左、右边界不恰好落在亮纹中心，而是各自向外延伸不足半个条纹间距但又尚未出现第 10 条暗纹，则严格范围为 <span class="arithmatex">\(9\frac{\lambda}{2n} \le \Delta L &lt; 10\frac{\lambda}{2n}\)</span>，即 <span class="arithmatex">\(1.89\text{ }\mu\text{m} \le \Delta L &lt; 2.10\text{ }\mu\text{m}\)</span>；标准教材按两端取第 1 与第 10 条亮纹中心计算，结果为 <strong><span class="arithmatex">\(1.89\text{ }\mu\text{m}\)</span></strong>。）</em></p>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+        <script src="../../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

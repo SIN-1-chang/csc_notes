@@ -1,0 +1,2456 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://SIN-1-chang.github.io/csc_notes/mathematical_sciences/general_physics/21_quantum_light/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>Chapter 21: The Quantum Nature of Light（光的量子本性） - csc_notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+SC:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans SC";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#chapter-21-the-quantum-nature-of-light" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../../.." title="csc_notes" class="md-header__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            csc_notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Chapter 21: The Quantum Nature of Light（光的量子本性）
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到科幻深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到科幻深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到清新浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到清新浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../computer_science/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  计算机科学
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  数理基础
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../artificial_intelligence/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  人工智能
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../misc/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  其他与杂项
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  关于
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="csc_notes" class="md-nav__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    csc_notes
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../computer_science/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算机科学
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    计算机科学
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../computer_science/advanced_data_structures/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    高级数据结构
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    高级数据结构
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/01_avl_splay_trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 AVL树和Splay树,摊还分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/03_inverted_file_index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 倒排索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/04_leftist_skew_heaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 左势堆与斜堆
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/05_binomial_queue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 二项队列
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/06_backtracking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 回溯法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/07_divide_and_conquer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 分治算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/08_dynamic_programing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 动态规划
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/09_greedy_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 贪心算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数理基础
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数理基础
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    普通物理
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    普通物理
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01_coulombs_law_and_electric_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 库仑定律与电场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_continuous_charge_and_gauss_law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 连续电荷与高斯定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03_electric_potential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 电势
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_electrostatics_triangle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 静电学三角关系
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05_electrical_properties_of_conductors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 导体的电学性质
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06_resistance_and_capacitance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 电阻与电容
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07_DC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 直流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08_magnetic_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09_magnetic_field_of_current/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 电流的磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_magnetism_of_materials/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 物质的磁性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_faraday_law_of_induction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 法拉第电磁感应定律
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_inductors_and_inductance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 电感器与电感
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../13_AC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 交流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_maxwell_equations_and_EW_waves/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 麦克斯韦方程组与电磁波
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../probability_theory_and_statistics/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概率论与数理统计
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    概率论与数理统计
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/1_basic_concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 基本概念
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/2_random_variables_and_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/3_multivariate_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 多维随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../numerical_analysis/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值分析
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数值分析
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../numerical_analysis/numerical_errors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值误差
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../artificial_intelligence/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    人工智能
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    人工智能
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../misc/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    其他与杂项
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    其他与杂项
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-photoelectric-effect-photons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1 光电效应与爱因斯坦光子假说 (Photoelectric Effect &amp; Photons)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1 光电效应与爱因斯坦光子假说 (Photoelectric Effect &amp; Photons)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 历史背景与实验装置
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 经典波动理论遭遇的三大难题
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 光子能量、光电方程与光子数密度
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-photon-momentum-compton-scattering" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 光子动量与康普顿散射 (Photon Momentum &amp; Compton Scattering)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2 光子动量与康普顿散射 (Photon Momentum &amp; Compton Scattering)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 零质量相对论粒子的动量
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-1923" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 康普顿散射实验（1923）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-photon-spin-polarization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3 光子角动量与偏振的量子概率诠释 (Photon Spin &amp; Polarization)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3 光子角动量与偏振的量子概率诠释 (Photon Spin &amp; Polarization)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 自旋角动量与光学/量子手性对应
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 线偏振光与量子态叠加的概率诠释
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-appendix-21a-bb84-qkd-bb84" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4 Appendix 21A: 量子密钥分发与 BB84 协议 (QKD &amp; BB84)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4 Appendix 21A: 量子密钥分发与 BB84 协议 (QKD &amp; BB84)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 加密困境与量子原理突破
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-bb84-bennett-brassard-1984" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 BB84 协议流程（Bennett &amp; Brassard, 1984）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 窃听检测率（25% 误码率）与不可克隆定理
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-homework-10-p10-4-p10-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5 课后作业重点精解 (Homework 10: P10-4 ～ P10-6)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5 课后作业重点精解 (Homework 10: P10-4 ～ P10-6)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        方法一：由康普顿频移公式直接导出
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        方法二：一维正碰能量-动量守恒直接验证（独立交叉核验）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        两个物理极限检验
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="chapter-21-the-quantum-nature-of-light">Chapter 21: The Quantum Nature of Light（光的量子本性）<a class="headerlink" href="#chapter-21-the-quantum-nature-of-light" title="Permanent link">&para;</a></h1>
+<div class="admonition abstract">
+<p class="admonition-title">Abstract</p>
+<p>General Physics II | 第二十一章课堂与教材整合笔记</p>
+<p>参考：</p>
+<ul>
+<li>课堂课件 <code>lecture21(2).pdf</code>: <em>The Quantum Nature of Light</em>（Xin Lu / Gentaro Watanabe）</li>
+<li>配套教材 <code>quantum part textbook.pdf</code>, Chapter 1: <em>The Quantum Nature of Light</em>（Xin Wan） &amp; Halliday, Resnick &amp; Krane, Chapter 45: <em>The Nature of Light</em></li>
+<li>对应作业：<code>homework10_25.pdf</code>（P10-4 ～ P10-6）</li>
+</ul>
+</div>
+<h2 id="1-photoelectric-effect-photons">1 光电效应与爱因斯坦光子假说 (Photoelectric Effect &amp; Photons)<a class="headerlink" href="#1-photoelectric-effect-photons" title="Permanent link">&para;</a></h2>
+<h3 id="11">1.1 历史背景与实验装置<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
+<p>19 世纪末电磁波理论看似已经彻底解决光的本性问题，但赫兹（Heinrich Hertz）在验证电磁波时偶然发现紫外线照射能增强金属电极放电能力。1900 年普朗克在解释黑体辐射谱时引入“量子”（quantum）概念（详见第 28 章），1905 年爱因斯坦将其推广到光与物质的相互作用中，成功解释了<strong>光电效应（Photoelectric Effect）</strong>。</p>
+<ul>
+<li><strong>实验测量</strong>：将频率为 <span class="arithmatex">\(f\)</span>（教材中记作 <span class="arithmatex">\(\nu\)</span>）的单色光照射到真空管内的金属靶极 <span class="arithmatex">\(T\)</span>（Metal 1）上，打出<strong>光电子（Photoelectrons）</strong>，飞向收集杯 <span class="arithmatex">\(C\)</span>（Metal 2）形成光电流 <span class="arithmatex">\(i\)</span>。</li>
+<li><strong>遏止电压（Stopping Potential，<span class="arithmatex">\(V_{\text{stop}}\)</span>）</strong>：调节滑动变阻器使收集极 <span class="arithmatex">\(C\)</span> 相对于靶极 <span class="arithmatex">\(T\)</span> 带负电，当光电流恰好降为零时的反向电压称为 <span class="arithmatex">\(V_{\text{stop}}\)</span>。此时动能最大的光电子刚好在到达 <span class="arithmatex">\(C\)</span> 前被减速折返，其最大初动能为：
+  $$
+  K_{\max} = eV_{\text{stop}}
+  $$</li>
+</ul>
+<h3 id="12">1.2 经典波动理论遭遇的三大难题<a class="headerlink" href="#12" title="Permanent link">&para;</a></h3>
+<p>按经典波动理论，光电场驱动金属内电子作受迫简谐振动，振幅（光强）越大电子获得能量越大；然而实验结果与之尖锐冲突：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">编号</th>
+<th style="text-align: left;">实验观测事实</th>
+<th style="text-align: left;">经典波动理论预期</th>
+<th style="text-align: left;">光子模型解释（1905）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>难题 #1</strong></td>
+<td style="text-align: left;">固定入射光频率时，光电子最大初动能 <strong><span class="arithmatex">\(K_{\max}\)</span> 与光强无关</strong></td>
+<td style="text-align: left;">增大光强（增大 <span class="arithmatex">\(E_m\)</span>）应给电子更强的“踢击”，<span class="arithmatex">\(K_{\max}\)</span> 应增大</td>
+<td style="text-align: left;">光强只决定单位时间到达的<strong>光子数目</strong>，不改变单个光子能量 <span class="arithmatex">\(hf\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>难题 #2</strong></td>
+<td style="text-align: left;">频率低于某<strong>截止频率 <span class="arithmatex">\(f_0\)</span></strong>（<span class="arithmatex">\(\nu_{\text{th}}\)</span>）时，无论光多强都<strong>不会发生</strong>光电效应</td>
+<td style="text-align: left;">只要光足够亮，任何低频光都能累积出足够能量击出电子</td>
+<td style="text-align: left;">电子一次只能吸收一个光子；若 <span class="arithmatex">\(hf &lt; W\)</span>，单光子能量不足以克服逸出功</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>难题 #3</strong></td>
+<td style="text-align: left;">光照开启后光电流<strong>几乎瞬间产生</strong>（无明显延迟，教材补充）</td>
+<td style="text-align: left;">极弱光照下电子应需较长能量累积时间才能挣脱表面</td>
+<td style="text-align: left;">光强极弱仅降低光子抵达率（光电流变小），但单个光子能量仍一次交付</td>
+</tr>
+</tbody>
+</table>
+<h3 id="13">1.3 光子能量、光电方程与光子数密度<a class="headerlink" href="#13" title="Permanent link">&para;</a></h3>
+<p>爱因斯坦（1905）提出：电磁辐射以离散的能量量子——<strong>光子（Photon）</strong>——的形式存在，频率为 <span class="arithmatex">\(f\)</span>（角频率 <span class="arithmatex">\(\omega = 2\pi f\)</span>）的单个光子能量为：</p>
+<div class="arithmatex">\[
+E = hf = \hbar\omega, \qquad h = 2\pi\hbar \approx 6.63 \times 10^{-34}\text{ J}\cdot\text{s}
+\]</div>
+<ul>
+<li><strong>量纲与常用自然单位</strong>：普朗克常数 <span class="arithmatex">\(h\)</span> 的量纲为「能量 × 时间」，与角动量（动量 × 长度）相同。理论推导中常令 <span class="arithmatex">\(\hbar = 1\)</span>（写 <span class="arithmatex">\(E = \omega\)</span>）或 <span class="arithmatex">\(c = 1\)</span>，最后再按量纲分析补回。</li>
+<li><strong>逸出功（Work Function，<span class="arithmatex">\(W\)</span>）</strong>：电子从特定金属表面逃逸所需的最小束缚能，仅取决于金属材料本身，与光强和光频无关。典型值从约 <strong>2.46 eV</strong>（教材所列钠的取值）到 <strong>6.35 eV</strong>（铂），对应截止频率 <span class="arithmatex">\(f_0 = W/h \sim 10^{15}\text{ Hz}\)</span>（多处于紫外波段）。</li>
+<li><strong>爱因斯坦光电方程</strong>：根据能量守恒 <span class="arithmatex">\(hf = K + W\)</span>；表面电子若未因碰撞损耗额外动能，则获得最大初动能：
+  $$
+  K_{\max} = eV_{\text{stop}} = hf - W = h(f - f_0), \qquad W = hf_0
+  $$</li>
+<li><strong><span class="arithmatex">\(V_{\text{stop}}\)</span>–<span class="arithmatex">\(f\)</span> 直线特征</strong>（不同金属平行）：<strong>斜率</strong>恒为 <strong><span class="arithmatex">\(h/e\)</span></strong>（<span class="arithmatex">\(K_{\max}\)</span>–<span class="arithmatex">\(f\)</span> 图斜率恒为 <strong><span class="arithmatex">\(h\)</span></strong>），与金属种类无关；<strong>横截距</strong>为截止频率 <span class="arithmatex">\(f_0 = W/h\)</span>；外推至 <span class="arithmatex">\(f \to 0\)</span> 的<strong>纵截距</strong>为 <span class="arithmatex">\(-W/e\)</span>（或 <span class="arithmatex">\(-W\)</span>）。</li>
+<li><em>数据核对注记</em>：课件 p. 6 钠实验曲线所示 <span class="arithmatex">\(f_0 \approx 5.5\times 10^{14}\text{ Hz}\)</span>，对应 <span class="arithmatex">\(W = hf_0 \approx 2.28\text{ eV}\)</span>（略不同于教材 p. 10 列出的 2.46 eV）。</li>
+<li><strong>光强与光子数密度（教材 Eq. 1.4–1.5）</strong>：结合麦克斯韦电磁波理论，单色光强 <span class="arithmatex">\(I\)</span> 与光子数密度 <span class="arithmatex">\(n\)</span>（单位体积光子数）分别为：
+  $$
+  I = \frac{\epsilon_0 E_m^2}{2}c = \frac{B_m^2}{2\mu_0}c, \qquad n = \frac{I/c}{hf} = \frac{\epsilon_0 E_m^2}{2hf}
+  $$
+  单位面积单位时间抵达的光子通量则为 <span class="arithmatex">\(\Phi = nc = I/(hf)\)</span>。</li>
+<li><strong>现实与生物医学联系</strong>：皮肤癌常由紫外线诱发而不易由频率更低的可见光引起，关键在于分子/化学键响应依赖光子能量（频率）阈值而非总光强；人眼视觉极限方面，Hecht 等人（1942）测定可感知低至几个光子，Tinsley 等人（2016）还报告了显著高于随机水平的单光子探测证据。</li>
+</ul>
+<hr />
+<h2 id="2-photon-momentum-compton-scattering">2 光子动量与康普顿散射 (Photon Momentum &amp; Compton Scattering)<a class="headerlink" href="#2-photon-momentum-compton-scattering" title="Permanent link">&para;</a></h2>
+<h3 id="21">2.1 零质量相对论粒子的动量<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
+<p>1916 年爱因斯坦进一步提出光子具有线动量。光子以真空光速 <span class="arithmatex">\(c\)</span> 运动、静止质量为 <span class="arithmatex">\(m = 0\)</span>，代入狭义相对论能量-动量关系 <span class="arithmatex">\(E^2 - c^2 p^2 = m^2 c^4 = 0\)</span> 得：</p>
+<div class="arithmatex">\[
+p = \frac{E}{c} = \frac{hf}{c} = \frac{h}{\lambda} = \hbar k
+\]</div>
+<h3 id="22-1923">2.2 康普顿散射实验（1923）<a class="headerlink" href="#22-1923" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>经典预期 vs. 实验发现</strong>：经典波动理论中，碳靶内电子在入射 X 射线交变电场驱动下作受迫振荡，理应仅辐射出<strong>原频率/原波长</strong>的散射波。然而康普顿（Arthur Compton）将单色 X 射线（<span class="arithmatex">\(\lambda = 71.1\text{ pm}\)</span>）射向碳靶，在不同散射角 <span class="arithmatex">\(\phi\)</span> 下都观测到<strong>两个显著强度峰</strong>：</li>
+<li><strong>未频移峰</strong>：中心始终保持在入射波长 <span class="arithmatex">\(\lambda\)</span> 附近；</li>
+<li><strong>频移峰（康普顿峰）</strong>：中心位于更长波长 <span class="arithmatex">\(\lambda' = \lambda + \Delta\lambda\)</span> 处，且波长移动 <span class="arithmatex">\(\Delta\lambda\)</span> 随散射角 <span class="arithmatex">\(\phi\)</span> 增大而增大。</li>
+<li><strong>康普顿频移公式</strong>：
+  $$
+  \Delta\lambda \equiv \lambda' - \lambda = \frac{h}{mc}(1 - \cos\phi) = \lambda_C(1 - \cos\phi)
+  $$
+  其中 <span class="arithmatex">\(\lambda_C \equiv \dfrac{h}{mc}\)</span> 称为散射粒子的<strong>康普顿波长</strong>（物理意义：能量恰好等于该粒子静质能 <span class="arithmatex">\(mc^2\)</span> 的光子所对应的波长）。</li>
+<li><strong>双峰来源定量解释</strong>：</li>
+<li><strong>自由/松散束缚电子</strong>（频移峰）：代入 <span class="arithmatex">\(hc \approx 12400\text{ eV}\cdot\text{Å}\)</span>、<span class="arithmatex">\(m_e c^2 \approx 511{,}000\text{ eV}\)</span>：
+    $$
+    \lambda_C = \frac{h}{m_e c} = \frac{hc}{m_e c^2} = \frac{12400\text{ eV}\cdot\text{Å}}{511{,}000\text{ eV}} \approx 2.426\text{ pm}
+    $$
+    当 <span class="arithmatex">\(\phi = 90^\circ\)</span> 时 <span class="arithmatex">\(\Delta\lambda = 2.426\text{ pm}\)</span>；<span class="arithmatex">\(\phi = 180^\circ\)</span>（背散射）时达最大 <span class="arithmatex">\(\Delta\lambda_{\max} = 2\lambda_C \approx 4.852\text{ pm}\)</span>。</li>
+<li><strong>紧束缚电子 / 整个碳原子</strong>（未频移峰）：12 个核子的碳原子质量约为电子的 <span class="arithmatex">\(12 \times m_u/m_e \approx 12 \times 1836 \approx 22{,}000\)</span> 倍（教材粗估为 <span class="arithmatex">\(12 \times 2000 = 24{,}000\)</span> 倍），康普顿波长小了四个数量级以上，频移小到可忽略，因此各角度都存在与入射波长重合的峰。</li>
+</ul>
+<details>
+<summary>展开推导：相对论能量-动量守恒导出康普顿频移公式</summary>
+<p>设入射光子波长 <span class="arithmatex">\(\lambda\)</span>（沿 <span class="arithmatex">\(+x\)</span> 方向），撞击静止质量为 <span class="arithmatex">\(m\)</span> 的目标粒子后，散射光子波长 <span class="arithmatex">\(\lambda'\)</span>、散射角为 <span class="arithmatex">\(\phi\)</span>，目标粒子以速度 <span class="arithmatex">\(v\)</span>（洛伦兹因子 <span class="arithmatex">\(\gamma = 1/\sqrt{1 - v^2/c^2}\)</span>）沿角度 <span class="arithmatex">\(\theta\)</span>（位于 <span class="arithmatex">\(-y\)</span> 半平面）反冲。</p>
+<ol>
+<li><strong>写出三个守恒方程</strong>：
+   $$
+   \begin{aligned}
+   \text{能量：}\quad &amp; \frac{hc}{\lambda} + mc^2 = \frac{hc}{\lambda'} + \gamma mc^2 \
+   x\text{ 动量：}\quad &amp; \frac{h}{\lambda} = \frac{h}{\lambda'}\cos\phi + \gamma mv\cos\theta \
+   y\text{ 动量：}\quad &amp; 0 = \frac{h}{\lambda'}\sin\phi - \gamma mv\sin\theta
+   \end{aligned}
+   $$</li>
+<li><strong>消元整理（把含 <span class="arithmatex">\(\gamma, v, \theta\)</span> 的项孤立到右侧）</strong>：
+   $$
+   \frac{h}{\lambda} - \frac{h}{\lambda'} + mc = \gamma mc \tag{1}
+   $$
+   $$
+   \frac{h}{\lambda} - \frac{h}{\lambda'}\cos\phi = \gamma mv\cos\theta \tag{2}
+   $$
+   $$
+   \frac{h}{\lambda'}\sin\phi = \gamma mv\sin\theta \tag{3}
+   $$</li>
+<li><strong>计算 <span class="arithmatex">\((1)^2 - (2)^2 - (3)^2\)</span></strong>：</li>
+<li>右侧利用 <span class="arithmatex">\(\gamma^2 m^2(c^2 - v^2) = m^2 c^2\)</span>，直接消去 <span class="arithmatex">\(\gamma, v, \theta\)</span>！</li>
+<li>左侧展开：
+     $$
+     \left(\frac{h^2}{\lambda^2} + \frac{h^2}{\lambda'^2} - \frac{2h^2}{\lambda\lambda'}\right) + 2mch\left(\frac{1}{\lambda} - \frac{1}{\lambda'}\right) + m^2 c^2 - \left(\frac{h^2}{\lambda^2} + \frac{h^2}{\lambda'^2} - \frac{2h^2}{\lambda\lambda'}\cos\phi\right) = m^2 c^2
+     $$</li>
+<li><strong>化简</strong>：消去 <span class="arithmatex">\(m^2 c^2\)</span>、<span class="arithmatex">\(\frac{h^2}{\lambda^2}\)</span> 与 <span class="arithmatex">\(\frac{h^2}{\lambda'^2}\)</span>，得：
+   $$
+   2mch\frac{\lambda' - \lambda}{\lambda\lambda'} = \frac{2h^2}{\lambda\lambda'}(1 - \cos\phi) \implies \Delta\lambda = \lambda' - \lambda = \frac{h}{mc}(1 - \cos\phi)
+   $$</li>
+</ol>
+</details>
+<div class="admonition tip">
+<p class="admonition-title">微观计算常用物理常数组合（SI 换算防错）</p>
+<ul>
+<li><span class="arithmatex">\(hc \approx 12400\text{ eV}\cdot\text{Å} = 1240\text{ eV}\cdot\text{nm}\)</span></li>
+<li><span class="arithmatex">\(\hbar c = hc/(2\pi) \approx 1973\text{ eV}\cdot\text{Å}\)</span></li>
+<li><span class="arithmatex">\(m_e c^2 \approx 511{,}000\text{ eV} = 0.511\text{ MeV}\)</span></li>
+<li><span class="arithmatex">\(e^2/(4\pi\epsilon_0) \approx 14.4\text{ eV}\cdot\text{Å}\)</span>（<em>注：<code>quantum part textbook.pdf</code> p. 12 简写作 <span class="arithmatex">\(e^2 \approx 14.4\text{ eV}\cdot\text{Å}\)</span>，使用时勿漏 <span class="arithmatex">\(4\pi\epsilon_0\)</span></em>）</li>
+</ul>
+</div>
+<hr />
+<h2 id="3-photon-spin-polarization">3 光子角动量与偏振的量子概率诠释 (Photon Spin &amp; Polarization)<a class="headerlink" href="#3-photon-spin-polarization" title="Permanent link">&para;</a></h2>
+<h3 id="31">3.1 自旋角动量与光学/量子手性对应<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
+<p>量子力学中，单个光子除能量 <span class="arithmatex">\(hf\)</span> 与线动量 <span class="arithmatex">\(h/\lambda\)</span> 外，还携带内禀<strong>自旋角动量</strong>，其沿传播方向 <span class="arithmatex">\(\vec{k}\)</span> 的分量只能取 <strong><span class="arithmatex">\(+\hbar\)</span></strong> 或 <strong><span class="arithmatex">\(-\hbar\)</span></strong>（每当带电粒子发射或吸收一个光子，其角动量相应改变 <span class="arithmatex">\(\pm\hbar\)</span>）。</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">光学偏振态（迎光观察固定 <span class="arithmatex">\(z\)</span> 处 <span class="arithmatex">\(\vec{E}\)</span> 旋转）</th>
+<th style="text-align: left;">粒子物理手性</th>
+<th style="text-align: left;">自旋角动量 <span class="arithmatex">\(\vec{L}\)</span> 相对 <span class="arithmatex">\(\vec{k}\)</span></th>
+<th style="text-align: center;">投影值</th>
+<th style="text-align: center;">归一化琼斯矢量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>左旋圆偏振（<span class="arithmatex">\(\mathcal{L}\)</span>-state，逆时针）</strong></td>
+<td style="text-align: left;"><strong>右手光子（Right-handed）</strong></td>
+<td style="text-align: left;">与传播方向 <span class="arithmatex">\(\vec{k}, \vec{p}\)</span> <strong>同向</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(+\hbar\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\lvert L\rangle = \dfrac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ i \end{pmatrix}\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>右旋圆偏振（<span class="arithmatex">\(\mathcal{R}\)</span>-state，顺时针）</strong></td>
+<td style="text-align: left;"><strong>左手光子（Left-handed）</strong></td>
+<td style="text-align: left;">与传播方向 <span class="arithmatex">\(\vec{k}, \vec{p}\)</span> <strong>反向</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(-\hbar\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\lvert R\rangle = \dfrac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -i \end{pmatrix}\)</span></td>
+</tr>
+</tbody>
+</table>
+<h3 id="32">3.2 线偏振光与量子态叠加的概率诠释<a class="headerlink" href="#32" title="Permanent link">&para;</a></h3>
+<p>一束线偏振光与物质相互作用时，效果仿佛由等量左、右手光子组成；但<strong>更准确的说法是：所有光子都是全同的，每一个单独的光子都处于两种自旋态的等权量子叠加中</strong>，测量时以各 50% 的概率坍缩到其中之一：</p>
+<div class="arithmatex">\[
+\lvert H\rangle = \frac{\lvert R\rangle + \lvert L\rangle}{\sqrt{2}} = \frac{1}{\sqrt{2}}\left[\frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -i \end{pmatrix} + \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ i \end{pmatrix}\right] = \begin{pmatrix} 1 \\ 0 \end{pmatrix}, \qquad \lvert V\rangle = \frac{i(\lvert R\rangle - \lvert L\rangle)}{\sqrt{2}} = \begin{pmatrix} 0 \\ 1 \end{pmatrix}
+\]</div>
+<p>同理，线偏振的水平/竖直基（<span class="arithmatex">\(\{\lvert H\rangle, \lvert V\rangle\}\)</span>）与对角/反对角基（<span class="arithmatex">\(\{\lvert D\rangle, \lvert A\rangle\}\)</span>）也互为无偏共轭叠加基：</p>
+<div class="arithmatex">\[
+\lvert D\rangle = \frac{\lvert H\rangle + \lvert V\rangle}{\sqrt{2}}, \quad \lvert A\rangle = \frac{\lvert H\rangle - \lvert V\rangle}{\sqrt{2}} \qquad \Longleftrightarrow \qquad \lvert H\rangle = \frac{\lvert D\rangle + \lvert A\rangle}{\sqrt{2}}, \quad \lvert V\rangle = \frac{\lvert D\rangle - \lvert A\rangle}{\sqrt{2}}
+\]</div>
+<hr />
+<h2 id="4-appendix-21a-bb84-qkd-bb84">4 Appendix 21A: 量子密钥分发与 BB84 协议 (QKD &amp; BB84)<a class="headerlink" href="#4-appendix-21a-bb84-qkd-bb84" title="Permanent link">&para;</a></h2>
+<h3 id="41">4.1 加密困境与量子原理突破<a class="headerlink" href="#41" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>经典加密痛点</strong>：若发送方 Alice 与接收方 Bob 反复使用同一加密映射 <span class="arithmatex">\(f: m \to f(m)\)</span>，窃听者 Eve 可通过频率分析破解；改用动态密钥 <span class="arithmatex">\(f(m, k)\)</span>（如大数乘积 <span class="arithmatex">\(km\)</span>，分解时间随密钥<strong>位数</strong>超多项式增长），仍面临<strong>如何在不泄密前提下频繁交换新密钥</strong>的难题。</li>
+<li><strong>量子破局</strong>：量子测量必然干扰未知量子态——<strong>不可能在不把未知态矢量改变到该可观测量本征态的情况下完成测量</strong>，这使 Eve 窃听会留下可统计检测的痕迹。</li>
+</ul>
+<h3 id="42-bb84-bennett-brassard-1984">4.2 BB84 协议流程（Bennett &amp; Brassard, 1984）<a class="headerlink" href="#42-bb84-bennett-brassard-1984" title="Permanent link">&para;</a></h3>
+<p>Alice 每次随机选择两种测量基之一（<span class="arithmatex">\(+\)</span> 直角基或 <span class="arithmatex">\(\times\)</span> 对角基）编码 0/1，以线偏振矢量 <span class="arithmatex">\(\vec{e} = (\cos\zeta, \sin\zeta)\)</span> 发送单光子序列（按课件 p. 28 表格约定）：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">模式（基）</th>
+<th style="text-align: center;">二进制比特</th>
+<th style="text-align: center;">偏振角 <span class="arithmatex">\(\zeta\)</span></th>
+<th style="text-align: center;">琼斯矢量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong><span class="arithmatex">\(+\)</span></strong>（HV 基）</td>
+<td style="text-align: center;"><code>0</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\lvert H\rangle\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong><span class="arithmatex">\(+\)</span></strong>（HV 基）</td>
+<td style="text-align: center;"><code>1</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(\pi/2\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\lvert V\rangle\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong><span class="arithmatex">\(\times\)</span></strong>（DA 基）</td>
+<td style="text-align: center;"><code>0</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(\pi/4\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\lvert D\rangle\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong><span class="arithmatex">\(\times\)</span></strong>（DA 基）</td>
+<td style="text-align: center;"><code>1</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(3\pi/4\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(-\lvert A\rangle\)</span>（等价于 <span class="arithmatex">\(\lvert A\rangle\)</span>）</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li><strong>制备与发送</strong>：Alice 随机选定基和比特，发送单光子偏振态。</li>
+<li><strong>随机基测量</strong>：Bob 不知道 Alice 用了哪个基，独立随机选择 <span class="arithmatex">\(+\)</span> 或 <span class="arithmatex">\(\times\)</span> 分束器探测每个光子。</li>
+<li><strong>基比对与筛选密钥（Sifted Key）</strong>：通过公开的经典信道，Alice 与 Bob <strong>仅比对每个光子所用的基</strong>（不公开比特值），丢弃选基不同的位（保留约 50%），得到共享的筛选密钥。</li>
+</ol>
+<h3 id="43-25">4.3 窃听检测率（25% 误码率）与不可克隆定理<a class="headerlink" href="#43-25" title="Permanent link">&para;</a></h3>
+<details>
+<summary>展开计算：Eve 截获-重发攻击为何引发 25% 密钥不匹配？</summary>
+<p>考虑已被 Alice 和 Bob 筛选保留的比特（双方选用了相同基，不妨记为 <span class="arithmatex">\(+\)</span> 基，Alice 发送 <code>0</code> 即 <span class="arithmatex">\(\lvert H\rangle\)</span>）：</p>
+<ol>
+<li><strong>Eve 猜对基（概率 50%，用 <span class="arithmatex">\(+\)</span> 基测量）</strong>：无损测得 <span class="arithmatex">\(\lvert H\rangle\)</span> 并重发 <span class="arithmatex">\(\lvert H\rangle\)</span>；Bob 用 <span class="arithmatex">\(+\)</span> 基测得 <code>0</code>，<strong>错误概率为 0</strong>。</li>
+<li><strong>Eve 猜错基（概率 50%，用 <span class="arithmatex">\(\times\)</span> 基测量）</strong>：<span class="arithmatex">\(\lvert H\rangle = \frac{1}{\sqrt{2}}(\lvert D\rangle + \lvert A\rangle)\)</span> 随机坍缩到 <span class="arithmatex">\(\lvert D\rangle\)</span> 或 <span class="arithmatex">\(\lvert A\rangle\)</span>，Eve 重发该错误基态；Bob 再用 <span class="arithmatex">\(+\)</span> 基测量时，以 <strong>50%</strong> 概率错得 <code>1</code>（50% 概率巧合得到 <code>0</code>）。</li>
+<li><strong>总误码率（QBER）</strong>：
+   $$
+   P_{\text{mismatch}} = 50\% \times 0 + 50\% \times 50\% = \mathbf{25\%}
+   $$</li>
+</ol>
+<p>Alice 和 Bob 只需在公开信道抽样比对筛选密钥的一小段，一旦发现接近 25% 的不匹配率即可立即察觉 Eve 窃听并废弃本次密钥（<strong>Eve 可以破坏密钥建立，但无法在不被发现的情况下窃取密钥</strong>）。</p>
+<ul>
+<li><strong>为何必须依赖量子不可克隆定理（No-Cloning Theorem，回应课件 p. 32 提问）？</strong> 偏振本身也有经典对应；经典世界中 Eve 可以用分光镜切走一小份强光脉冲备份而不显著干扰原脉冲，而量子态遵循<strong>不可克隆定理——无法制造任意未知量子态的完全相同副本</strong>。因此 Eve 不能把每个飞行的单光子“复制存档、等双方公开基后再测量”，只能在无基信息的情况下强行测量并扰动状态。</li>
+</ul>
+</details>
+<ul>
+<li><strong>前沿实验里程碑</strong>：中国“墨子号”（Micius）量子科学实验卫星（2016 年 8 月发射，轨道高度约 500 km）利用纠缠光子对在 1200 km 跨度上验证了量子非定域性，并实现了星地量子密钥分发（S.-K. Liao et al., <em>Nature</em> <strong>549</strong>, 43, 2017）。</li>
+</ul>
+<hr />
+<h2 id="5-homework-10-p10-4-p10-6">5 课后作业重点精解 (Homework 10: P10-4 ～ P10-6)<a class="headerlink" href="#5-homework-10-p10-4-p10-6" title="Permanent link">&para;</a></h2>
+<div class="admonition tip">
+<p class="admonition-title">题面核对说明</p>
+<p>当前上下文未附带 <code>homework10_25.pdf</code> 原件，仅保留题型范围（P10-4：单色光源光子数估算；P10-5：钠金属光电效应图谱测 <span class="arithmatex">\(h\)</span>、逸出功与截止波长；P10-6：康普顿散射反冲电子最大动能推导）。以下为 <strong>P10-4</strong> 与 <strong>P10-5</strong> 提供通用计算模板（如需代入原题数据，贴出题面即可补算），为纯符号推导题 <strong>P10-6</strong> 提供完整解答。</p>
+</div>
+<details>
+<summary>P10-4: 单色光源光子发射率与光子数估算（通用公式模板）</summary>
+<p>设单色光源总功率为 <span class="arithmatex">\(P\)</span>、发光波长为 <span class="arithmatex">\(\lambda\)</span>（频率 <span class="arithmatex">\(f = c/\lambda\)</span>）：</p>
+<ol>
+<li><strong>单个光子能量</strong>：
+   $$
+   E_{\text{photon}} = hf = \frac{hc}{\lambda}
+   $$
+   （若用 eV 快速估算：<span class="arithmatex">\(E_{\text{photon}}\,[\text{eV}] \approx \dfrac{1240}{\lambda\,[\text{nm}]}\)</span>。）</li>
+<li><strong>单位时间发射的总光子数（发射率）</strong>：
+   $$
+   R = \frac{dN}{dt} = \frac{P}{E_{\text{photon}}} = \frac{P\lambda}{hc}
+   $$</li>
+<li><strong>在时间 <span class="arithmatex">\(t\)</span> 内发射的总光子数</strong>：<span class="arithmatex">\(N = Rt = \dfrac{Pt\lambda}{hc}\)</span>。</li>
+<li><strong>拓展（各向同性点光源在距离 <span class="arithmatex">\(r\)</span> 处）</strong>：光强 <span class="arithmatex">\(I = \dfrac{P}{4\pi r^2}\)</span>，单位面积单位时间到达光子通量为 <span class="arithmatex">\(\Phi = \dfrac{I}{hf} = \dfrac{P\lambda}{4\pi r^2 hc}\)</span>；半径为 <span class="arithmatex">\(r\)</span>、厚度为 <span class="arithmatex">\(dr\)</span> 的球壳或接收面积 <span class="arithmatex">\(A\)</span> 对应的光子数直接乘以 <span class="arithmatex">\(A\)</span> 或 <span class="arithmatex">\(4\pi r^2 dr/c\)</span> 即可。</li>
+</ol>
+</details>
+<details>
+<summary>P10-5: 钠金属光电效应 $V_{\text{stop}}$–$f$ 图谱测 $h$、$W$ 与 $\lambda_0$（通用模板）</summary>
+<p>由爱因斯坦光电方程改写为线性关系：</p>
+<div class="arithmatex">\[
+V_{\text{stop}} = \left(\frac{h}{e}\right) f - \frac{W}{e}
+\]</div>
+<ol>
+<li><strong>从直线斜率测普朗克常数 <span class="arithmatex">\(h\)</span></strong>：在拟合直线上读取尽量远离的两点 <span class="arithmatex">\((f_1, V_1)\)</span> 与 <span class="arithmatex">\((f_2, V_2)\)</span>：
+   $$
+   \text{slope} = \frac{V_2 - V_1}{f_2 - f_1} = \frac{h}{e} \implies h = e\cdot\frac{V_2 - V_1}{f_2 - f_1}
+   $$
+   （若纵轴直接为 <span class="arithmatex">\(K_{\max}\)</span>，单位 J 则斜率为 <span class="arithmatex">\(h\)</span>；单位 eV 则斜率为 <span class="arithmatex">\(h/e\)</span>。）</li>
+<li><strong>求截止频率 <span class="arithmatex">\(f_0\)</span> 与截止波长 <span class="arithmatex">\(\lambda_0\)</span></strong>：直接读取直线与横轴（<span class="arithmatex">\(V_{\text{stop}} = 0\)</span>）交点得 <span class="arithmatex">\(f_0\)</span>，则：
+   $$
+   \lambda_0 = \frac{c}{f_0}
+   $$</li>
+<li><strong>求逸出功 <span class="arithmatex">\(W\)</span></strong>：利用 <span class="arithmatex">\(W = hf_0\)</span>（用上面测得的 <span class="arithmatex">\(h\)</span> 或标准 <span class="arithmatex">\(h\)</span>，按题目要求），或在纵轴读取外推至 <span class="arithmatex">\(f = 0\)</span> 的截距 <span class="arithmatex">\(V_0 = -W/e\)</span> 得 <span class="arithmatex">\(W = e\lvert V_0\rvert\)</span>（以 eV 计数值上等于 <span class="arithmatex">\(\lvert V_0\rvert\)</span>）。</li>
+<li><strong>快速自检（对应课件 p. 6 钠图例）</strong>：若 <span class="arithmatex">\(f_0 \approx 5.5\times 10^{14}\text{ Hz}\)</span>，则 <span class="arithmatex">\(\lambda_0 \approx 545\text{ nm}\)</span>，<span class="arithmatex">\(W \approx 2.28\text{ eV}\)</span>；斜率标准值 <span class="arithmatex">\(h/e \approx 4.14 \times 10^{-15}\text{ V}\cdot\text{s}\)</span>。</li>
+</ol>
+</details>
+<details>
+<summary>P10-6: 康普顿散射反冲电子最大动能 $K_{e,\max}$ 完整推导</summary>
+<p><strong>题目</strong>：波长为 <span class="arithmatex">\(\lambda\)</span>（能量 <span class="arithmatex">\(E_0 = hc/\lambda\)</span>）的光子与静止电子（质量 <span class="arithmatex">\(m\)</span>）发生康普顿散射。证明反冲电子所能获得的最大动能为（给出波长与能量两种等价形式）。</p>
+<hr />
+<h4 id="_1">方法一：由康普顿频移公式直接导出<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h4>
+<ol>
+<li>由能量守恒，反冲电子获得的动能等于光子损失的能量：
+   $$
+   K_e = \frac{hc}{\lambda} - \frac{hc}{\lambda'} = \frac{hc(\lambda' - \lambda)}{\lambda\lambda'} = \frac{hc\Delta\lambda}{\lambda(\lambda + \Delta\lambda)} = \frac{hc}{\lambda}\left(1 - \frac{1}{1 + \Delta\lambda/\lambda}\right)
+   $$</li>
+<li>代入康普顿频移公式 <span class="arithmatex">\(\Delta\lambda = \lambda_C(1 - \cos\phi)\)</span>，其中 <span class="arithmatex">\(\lambda_C = \dfrac{h}{mc}\)</span>。显然 <span class="arithmatex">\(K_e\)</span> 是 <span class="arithmatex">\(\Delta\lambda\)</span> 的严格增函数；当散射角 <strong><span class="arithmatex">\(\phi = 180^\circ\)</span></strong>（光子正碰后<strong>反向弹回</strong>，电子沿原方向正向前冲，<span class="arithmatex">\(\theta = 0^\circ\)</span>）时，<span class="arithmatex">\(1 - \cos\phi\)</span> 取最大值 <span class="arithmatex">\(2\)</span>，故：
+   $$
+   \Delta\lambda_{\max} = 2\lambda_C = \frac{2h}{mc}
+   $$</li>
+<li>代入动能表达式得（<strong>波长形式</strong>）：
+   $$
+   K_{e,\max} = \frac{hc}{\lambda}\cdot\frac{2\lambda_C}{\lambda + 2\lambda_C} = \frac{2hc\lambda_C}{\lambda(\lambda + 2\lambda_C)} = \frac{2h^2 c}{\lambda(mc\lambda + 2h)}
+   $$</li>
+<li>用入射光子能量 <span class="arithmatex">\(E_0 = hc/\lambda\)</span>（以及无量纲参数 <span class="arithmatex">\(\alpha \equiv \dfrac{E_0}{mc^2} = \dfrac{\lambda_C}{\lambda}\)</span>）改写得（<strong>能量形式</strong>）：
+   $$
+   K_{e,\max} = \frac{2\alpha}{1 + 2\alpha}E_0 = \frac{2E_0^2}{mc^2 + 2E_0} = \frac{E_0}{1 + \dfrac{mc^2}{2E_0}}
+   $$</li>
+</ol>
+<h4 id="-">方法二：一维正碰能量-动量守恒直接验证（独立交叉核验）<a class="headerlink" href="#-" title="Permanent link">&para;</a></h4>
+<p>正碰背散射（<span class="arithmatex">\(\phi = 180^\circ, \ \theta = 0^\circ\)</span>）时，设散射光子能量为 <span class="arithmatex">\(E' = E_0 - K_e\)</span>，则：
+* <strong>动量守恒</strong>：<span class="arithmatex">\(\dfrac{E_0}{c} = -\dfrac{E'}{c} + p_e \implies p_e c = E_0 + E' = 2E_0 - K_e\)</span>；
+* <strong>电子相对论色散关系</strong>：<span class="arithmatex">\((K_e + mc^2)^2 - (p_e c)^2 = m^2 c^4\)</span>；
+* 代入展开并消去 <span class="arithmatex">\(K_e^2\)</span> 与 <span class="arithmatex">\(m^2 c^4\)</span>：
+  $$
+  2K_e mc^2 - 4E_0^2 + 4E_0 K_e = 0 \implies K_{e,\max} = \frac{2E_0^2}{mc^2 + 2E_0}
+  $$</p>
+<h4 id="_2">两个物理极限检验<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h4>
+<ul>
+<li><strong>低能极限（<span class="arithmatex">\(E_0 \ll mc^2 \iff \lambda \gg \lambda_C\)</span>）</strong>：<span class="arithmatex">\(K_{e,\max} \approx \dfrac{2E_0^2}{mc^2} = \dfrac{(2p_0)^2}{2m}\)</span>，与光子反向弹性撞击重静止靶的经典估算完全一致。</li>
+<li><strong>高能极限（<span class="arithmatex">\(E_0 \gg mc^2 \iff \lambda \ll \lambda_C\)</span>）</strong>：<span class="arithmatex">\(K_{e,\max} \approx E_0 - \dfrac{1}{2}mc^2\)</span>，绝大部分光子能量转移给电子，散射光子仅保留约 <span class="arithmatex">\(\frac{1}{2}mc^2 \approx 0.256\text{ MeV}\)</span> 的能量（波长约 <span class="arithmatex">\(2\lambda_C\)</span>）。</li>
+</ul>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+        <script src="../../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

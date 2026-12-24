@@ -1,0 +1,2487 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://SIN-1-chang.github.io/csc_notes/mathematical_sciences/general_physics/16_geometrical_optics/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>Chapter 16: Geometrical Optics（几何光学） - csc_notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+SC:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans SC";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#chapter-16-geometrical-optics" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../../.." title="csc_notes" class="md-header__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            csc_notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Chapter 16: Geometrical Optics（几何光学）
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到科幻深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到科幻深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到清新浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到清新浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../computer_science/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  计算机科学
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  数理基础
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../artificial_intelligence/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  人工智能
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../misc/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  其他与杂项
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  关于
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="csc_notes" class="md-nav__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    csc_notes
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../computer_science/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算机科学
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    计算机科学
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../computer_science/advanced_data_structures/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    高级数据结构
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    高级数据结构
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/01_avl_splay_trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 AVL树和Splay树,摊还分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/03_inverted_file_index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 倒排索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/04_leftist_skew_heaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 左势堆与斜堆
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/05_binomial_queue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 二项队列
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/06_backtracking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 回溯法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/07_divide_and_conquer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 分治算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/08_dynamic_programing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 动态规划
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/09_greedy_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 贪心算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数理基础
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数理基础
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    普通物理
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    普通物理
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01_coulombs_law_and_electric_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 库仑定律与电场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_continuous_charge_and_gauss_law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 连续电荷与高斯定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03_electric_potential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 电势
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_electrostatics_triangle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 静电学三角关系
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05_electrical_properties_of_conductors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 导体的电学性质
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06_resistance_and_capacitance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 电阻与电容
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07_DC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 直流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08_magnetic_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09_magnetic_field_of_current/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 电流的磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_magnetism_of_materials/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 物质的磁性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_faraday_law_of_induction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 法拉第电磁感应定律
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_inductors_and_inductance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 电感器与电感
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../13_AC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 交流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_maxwell_equations_and_EW_waves/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 麦克斯韦方程组与电磁波
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../probability_theory_and_statistics/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概率论与数理统计
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    概率论与数理统计
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/1_basic_concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 基本概念
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/2_random_variables_and_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/3_multivariate_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 多维随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../numerical_analysis/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值分析
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数值分析
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../numerical_analysis/numerical_errors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值误差
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../artificial_intelligence/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    人工智能
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    人工智能
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../misc/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    其他与杂项
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    其他与杂项
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-plane-mirrors-parabolic-reflector" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1 平面镜与理想抛物面反射镜 (Plane Mirrors &amp; Parabolic Reflector)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1 平面镜与理想抛物面反射镜 (Plane Mirrors &amp; Parabolic Reflector)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 平面镜成像与实/虚像判别
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 费马原理再探：理想望远镜抛物面镜（讲义 §2 补充）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-spherical-mirrors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 球面镜成像 (Spherical Mirrors)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2 球面镜成像 (Spherical Mirrors)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 凹面镜与凸面镜对比
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-f-r2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 旁轴近似 \(f = r/2\) 与球面像差
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 球面镜成像公式、放大率与四条作图光线
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-spherical-refraction-thin-lenses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3 球面折射与薄透镜 (Spherical Refraction &amp; Thin Lenses)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3 球面折射与薄透镜 (Spherical Refraction &amp; Thin Lenses)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 球面折射成像
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 薄透镜与磨镜者公式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 几何光学符号约定全景速查表（考试防错核心！）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-human-eyes-optical-instruments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4 人眼成像、透镜组合与光学仪器 (Human Eyes &amp; Optical Instruments)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4 人眼成像、透镜组合与光学仪器 (Human Eyes &amp; Optical Instruments)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 人眼成像与常见视力缺陷（讲义 §8 补充）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 薄透镜组合规则与虚物处理
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-compound-microscope" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 复式显微镜 (Compound Microscope)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 复杂透镜组与厚透镜（光线追迹）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-homework-08-p8-4-p8-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5 课后作业重点精解 (Homework 08: P8-4 &amp; P8-5)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="chapter-16-geometrical-optics">Chapter 16: Geometrical Optics（几何光学）<a class="headerlink" href="#chapter-16-geometrical-optics" title="Permanent link">&para;</a></h1>
+<div class="admonition abstract">
+<p class="admonition-title">Abstract</p>
+<p>General Physics II | 第十六章课堂与讲义整合笔记</p>
+<p>参考：</p>
+<ul>
+<li>课堂课件 <code>lecture16(1).pdf</code>: <em>Geometrical Optics</em>（Lih-King Lim）</li>
+<li>配套讲义 <code>chap16.pdf</code> &amp; Halliday, Resnick &amp; Krane, Chapter 40: <em>Mirrors and Lenses</em></li>
+<li>对应作业：<code>homework08_25.pdf</code>（P8-4 ～ P8-5）</li>
+</ul>
+</div>
+<h2 id="1-plane-mirrors-parabolic-reflector">1 平面镜与理想抛物面反射镜 (Plane Mirrors &amp; Parabolic Reflector)<a class="headerlink" href="#1-plane-mirrors-parabolic-reflector" title="Permanent link">&para;</a></h2>
+<h3 id="11">1.1 平面镜成像与实/虚像判别<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
+<p>当点光源 <span class="arithmatex">\(O\)</span> 置于平面镜前垂直距离 <span class="arithmatex">\(p\)</span> 处时，发出的光线经平面镜遵循反射定律（<span class="arithmatex">\(\theta_r = \theta_i\)</span>）反射。将反射光线向镜后反向延长，交于镜后垂直距离 <span class="arithmatex">\(\lvert i \rvert = p\)</span> 的像点 <span class="arithmatex">\(I\)</span>。</p>
+<ul>
+<li><strong>成像公式与符号</strong>：按约定物距 <span class="arithmatex">\(p &gt; 0\)</span>，虚像像距为负，故平面镜满足：
+  $$
+  i = -p, \qquad m = -\frac{i}{p} = +1
+  $$</li>
+<li><strong>扩展物体</strong>：可视为表面无数点光源的集合，每个点各自在镜后等距处成虚像，合成为正立、等大的虚像。</li>
+<li><strong>实像 vs. 虚像经验判据（讲义补充）</strong>：想象在像的交点位置放置一块纸板，看光线是否真实汇聚到该处——<strong>实像（Real image）</strong>会在纸板上留下亮斑，而<strong>虚像（Virtual image）</strong>不会。</li>
+</ul>
+<h3 id="12-2">1.2 费马原理再探：理想望远镜抛物面镜（讲义 §2 补充）<a class="headerlink" href="#12-2" title="Permanent link">&para;</a></h3>
+<p>为了把来自遥远恒星的平行光线全部无像差地反射汇聚到同一个焦点 <span class="arithmatex">\(O\)</span>，反射镜面应采用什么形状？答案不是圆弧，而是<strong>抛物面（Paraboloid）</strong>。</p>
+<details>
+<summary>展开推导：利用费马原理证明理想聚焦反射面为抛物面 $y = \dfrac{x^2}{4f}$</summary>
+<ol>
+<li>设远方平行光线沿垂直方向入射到镜面 <span class="arithmatex">\(M, M', M'', \dots\)</span>，反射后全部汇聚于焦点 <span class="arithmatex">\(O\)</span>（镜面顶点到焦点 <span class="arithmatex">\(O\)</span> 的最短距离记为焦距 <span class="arithmatex">\(f\)</span>）。</li>
+<li>根据费马原理，在均匀介质中各条光线从初始波阵面直线 <span class="arithmatex">\(L\)</span> 出发、经镜面反射到达焦点 <span class="arithmatex">\(O\)</span> 的用时应当相同，即总光程相等：
+   $$
+   \overline{LM} + \overline{MO} = \overline{L'M'} + \overline{M'O} = \overline{L''M''} + \overline{M''O}
+   $$</li>
+<li>在镜面后方取一条平行于 <span class="arithmatex">\(L\)</span>、距焦点 <span class="arithmatex">\(O\)</span> 为 <span class="arithmatex">\(2f\)</span> 的基准直线 <span class="arithmatex">\(\bar{L}\)</span>（准线），将每条反射段 <span class="arithmatex">\(\overline{MO}\)</span> 向镜后“展开”为平行直线段 <span class="arithmatex">\(M\bar{L}\)</span>。总光程相等即等价于镜面上每一点到焦点 <span class="arithmatex">\(O\)</span> 的距离等于它到准线 <span class="arithmatex">\(\bar{L}\)</span> 的垂直距离：
+   $$
+   \overline{MO} = \overline{M\bar{L}}, \qquad \overline{M'O} = \overline{M'\bar{L'}}, \qquad \overline{M''O} = \overline{M''\bar{L''}}
+   $$</li>
+<li>以镜面顶点为原点、对称轴为 <span class="arithmatex">\(y\)</span> 轴（焦点在 <span class="arithmatex">\((0, f)\)</span>，准线为 <span class="arithmatex">\(y = -f\)</span>），轨迹方程为：
+   $$
+   \sqrt{x^2 + (y - f)^2} = y + f \implies x^2 = 4fy \implies y = \frac{1}{4f}x^2
+   $$
+   此即以焦距 <span class="arithmatex">\(f\)</span> 为参数的<strong>抛物线</strong>（三维空间旋转成抛物面）。</li>
+</ol>
+</details>
+<hr />
+<h2 id="2-spherical-mirrors">2 球面镜成像 (Spherical Mirrors)<a class="headerlink" href="#2-spherical-mirrors" title="Permanent link">&para;</a></h2>
+<h3 id="21">2.1 凹面镜与凸面镜对比<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
+<p>将平面镜分别向内凹折或向外凸折，可得到<strong>凹面镜（Concave mirror）</strong>与<strong>凸面镜（Convex mirror）</strong>。两者相对平面镜的性质变化如下：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">特性维度</th>
+<th style="text-align: center;">平面镜 (Plane)</th>
+<th style="text-align: center;">凹面镜 (Concave)</th>
+<th style="text-align: center;">凸面镜 (Convex)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>曲率中心 <span class="arithmatex">\(C\)</span> 位置</strong></td>
+<td style="text-align: center;">无穷远</td>
+<td style="text-align: center;">镜前（与物体同侧）</td>
+<td style="text-align: center;">镜后（与物体异侧）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>视野 (Field of view)</strong></td>
+<td style="text-align: center;">基准</td>
+<td style="text-align: center;"><strong>变小</strong></td>
+<td style="text-align: center;"><strong>变大</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>焦点 <span class="arithmatex">\(F\)</span> 性质</strong></td>
+<td style="text-align: center;">无</td>
+<td style="text-align: center;"><strong>实焦点 (Real focus)</strong></td>
+<td style="text-align: center;"><strong>虚焦点 (Virtual focus)</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>曲率半径 <span class="arithmatex">\(r\)</span> 与焦距 <span class="arithmatex">\(f\)</span></strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(r = \infty, \ f = \infty\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(r &gt; 0, \ f &gt; 0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(r &lt; 0, \ f &lt; 0\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>近处虚像的变化</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(\lvert i \rvert = p\)</span>, 等大</td>
+<td style="text-align: center;">像移远（<span class="arithmatex">\(\lvert i \rvert\)</span> 变大），<strong>放大</strong></td>
+<td style="text-align: center;">像移近（<span class="arithmatex">\(\lvert i \rvert\)</span> 变小），<strong>缩小</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>典型日常应用</strong></td>
+<td style="text-align: center;">梳妆镜</td>
+<td style="text-align: center;">化妆镜、剃须镜</td>
+<td style="text-align: center;">超市/路口广角监控镜</td>
+</tr>
+</tbody>
+</table>
+<h3 id="22-f-r2">2.2 旁轴近似 <span class="arithmatex">\(f = r/2\)</span> 与球面像差<a class="headerlink" href="#22-f-r2" title="Permanent link">&para;</a></h3>
+<p>实际制造球面镜比抛物面镜容易得多，且球面法线总过球心 <span class="arithmatex">\(C\)</span> 便于分析。在<strong>旁轴近似</strong>（光线靠近主光轴、夹角很小）下，用半径为 <span class="arithmatex">\(r\)</span> 的球面去逼近焦点距离为 <span class="arithmatex">\(f\)</span> 的抛物面底部，得：</p>
+<div class="arithmatex">\[
+f = \frac{r}{2}
+\]</div>
+<ul>
+<li><strong>球面像差（Spherical Aberration，讲义补充）</strong>：球面毕竟不是严格的抛物面，远离光轴的边缘光线会偏离理想焦点，造成成像模糊，即球面像差。</li>
+</ul>
+<details>
+<summary>展开证明：用抛物面与球面的顶点曲率匹配证明 $f = r/2$（对应课件 p. 13 习题）</summary>
+<p>按 <code>lecture16(1).pdf</code> 第 13 页坐标系（顶点在原点 <span class="arithmatex">\(O\)</span>，对称轴为 <span class="arithmatex">\(x\)</span> 轴向右打开，焦点 <span class="arithmatex">\(F = (f, 0)\)</span>，球心 <span class="arithmatex">\(C = (r, 0)\)</span>）：</p>
+<ol>
+<li><strong>抛物面方程</strong>：
+   $$
+   x = \frac{1}{4f}y^2
+   $$</li>
+<li><strong>球面（圆弧）方程</strong>：
+   $$
+   (x - r)^2 + y^2 = r^2 \implies x = r - \sqrt{r^2 - y^2}
+   $$</li>
+<li><strong>小孔径 / 近轴展开（<span class="arithmatex">\(y \ll r\)</span>）</strong>：利用二项式展开 <span class="arithmatex">\(\sqrt{1 - u} \approx 1 - \frac{1}{2}u\)</span>：
+   $$
+   x = r\left[1 - \left(1 - \frac{y^2}{2r^2} + \cdots\right)\right] \approx \frac{1}{2r}y^2
+   $$</li>
+<li><strong>令顶点附近两曲线重合</strong>：比较 <span class="arithmatex">\(y^2\)</span> 项系数：
+   $$
+   \frac{1}{2r} = \frac{1}{4f} \implies f = \frac{r}{2}
+   $$
+   （亦可直接由平面曲线曲率半径公式 <span class="arithmatex">\(r = \left.\frac{(1 + x'^2)^{3/2}}{\lvert x'' \rvert}\right|_{y=0} = \frac{1}{1/(2f)} = 2f\)</span> 得到。）</li>
+</ol>
+</details>
+<h3 id="23">2.3 球面镜成像公式、放大率与四条作图光线<a class="headerlink" href="#23" title="Permanent link">&para;</a></h3>
+<p>在光线与主光轴夹角均很小（旁轴近似）的条件下，物距 <span class="arithmatex">\(p\)</span>、像距 <span class="arithmatex">\(i\)</span> 与焦距 <span class="arithmatex">\(f\)</span> 满足统一公式（适用于凹面镜 <span class="arithmatex">\(f &gt; 0\)</span>、凸面镜 <span class="arithmatex">\(f &lt; 0\)</span> 及平面镜 <span class="arithmatex">\(f = \infty\)</span>）：</p>
+<div class="arithmatex">\[
+\frac{1}{p} + \frac{1}{i} = \frac{1}{f}
+\]</div>
+<p><strong>横向放大率（Lateral Magnification）</strong>：定义像高 <span class="arithmatex">\(h'\)</span> 与物高 <span class="arithmatex">\(h\)</span> 之比（正立为正，倒立为负）：</p>
+<div class="arithmatex">\[
+m \equiv \frac{h'}{h} = -\frac{i}{p}
+\]</div>
+<ul>
+<li><strong>成像规律速览（实物 <span class="arithmatex">\(p &gt; 0\)</span>）</strong>：</li>
+<li><strong>凸面镜（<span class="arithmatex">\(f &lt; 0\)</span>）与平面镜（<span class="arithmatex">\(f = \infty\)</span>）</strong>：由 <span class="arithmatex">\(\frac{1}{i} = \frac{1}{f} - \frac{1}{p} &lt; 0\)</span>，<strong>始终只成正立虚像</strong>（<span class="arithmatex">\(i &lt; 0\)</span>；凸面镜还恒有 <span class="arithmatex">\(0 &lt; m &lt; 1\)</span> 缩小）。</li>
+<li><strong>凹面镜（<span class="arithmatex">\(f &gt; 0\)</span>）</strong>：<span class="arithmatex">\(p = f\)</span> 为虚实转折点（<span class="arithmatex">\(i \to \pm\infty\)</span>，出射平行光）；<ul>
+<li><span class="arithmatex">\(p &lt; f\)</span>（焦点以内）：<span class="arithmatex">\(i &lt; 0\)</span>，成<strong>正立放大虚像</strong>（位于镜后）；</li>
+<li><span class="arithmatex">\(p &gt; f\)</span>（焦点以外）：<span class="arithmatex">\(i &gt; 0\)</span>，成<strong>倒立实像</strong>（位于镜前；<span class="arithmatex">\(f &lt; p &lt; 2f\)</span> 放大，<span class="arithmatex">\(p = 2f\)</span> 等大，<span class="arithmatex">\(p &gt; 2f\)</span> 缩小）。</li>
+</ul>
+</li>
+</ul>
+<p><strong>四条特征作图光线（任取两条交点即可定位像点）</strong>：
+1. 平行于主光轴的入射光线，反射后通过焦点 <span class="arithmatex">\(F\)</span>（凸面镜为反向延长线过 <span class="arithmatex">\(F\)</span>）；
+2. 经过焦点 <span class="arithmatex">\(F\)</span>（或延长线指向 <span class="arithmatex">\(F\)</span>）的入射光线，反射后平行于主光轴；
+3. 经过球心 <span class="arithmatex">\(C\)</span>（或延长线指向 <span class="arithmatex">\(C\)</span>）的入射光线，沿原路垂直反射返回；
+4. 射到镜面顶点 <span class="arithmatex">\(c\)</span> 的入射光线，关于主光轴对称反射。</p>
+<details>
+<summary>展开证明：球面镜成像公式 $\dfrac{1}{p} + \dfrac{1}{i} = \dfrac{1}{f}$ 与放大率 $m = -\dfrac{i}{p}$（对应课件 p. 15–17）</summary>
+<p>参照 <code>lecture16(1).pdf</code> 第 16 页图 (b)（凹面镜，物体 <span class="arithmatex">\(ab\)</span> 位于 <span class="arithmatex">\(C\)</span> 之外，实像 <span class="arithmatex">\(de\)</span> 倒立位于 <span class="arithmatex">\(F\)</span> 与 <span class="arithmatex">\(C\)</span> 之间）：</p>
+<ol>
+<li><strong>证明放大率公式</strong>：光线 4 从物顶 <span class="arithmatex">\(b\)</span> 射向镜面顶点 <span class="arithmatex">\(c\)</span> 并关于主光轴对称反射到达像顶 <span class="arithmatex">\(e\)</span>。因此直角三角形 <span class="arithmatex">\(\triangle abc \sim \triangle dec\)</span>，有：
+   $$
+   \frac{\lvert de \rvert}{\lvert ab \rvert} = \frac{\overline{dc}}{\overline{ac}} = \frac{i}{p}
+   $$
+   因像倒立，约定 <span class="arithmatex">\(h' = -\lvert de \rvert\)</span>、<span class="arithmatex">\(h = \lvert ab \rvert\)</span>，故 <span class="arithmatex">\(m = \dfrac{h'}{h} = -\dfrac{i}{p}\)</span>。</li>
+<li><strong>证明成像公式</strong>：光线 3 从 <span class="arithmatex">\(b\)</span> 过球心 <span class="arithmatex">\(C\)</span> 原路返回，形成另一对相似三角形 <span class="arithmatex">\(\triangle abC \sim \triangle deC\)</span>，因此：
+   $$
+   \frac{\lvert de \rvert}{\lvert ab \rvert} = \frac{\overline{dC}}{\overline{aC}} = \frac{r - i}{p - r}
+   $$</li>
+<li><strong>联立两式</strong>：
+   $$
+   \frac{i}{p} = \frac{r - i}{p - r} \implies i(p - r) = p(r - i) \implies 2ip = r(p + i)
+   $$
+   两边同除以 <span class="arithmatex">\(ipr\)</span> 并代入 <span class="arithmatex">\(f = r/2\)</span>：
+   $$
+   \frac{2}{r} = \frac{1}{p} + \frac{1}{i} \implies \frac{1}{p} + \frac{1}{i} = \frac{1}{f}
+   $$
+   （严格来说，若考虑顶点与球面边缘的矢高差 <span class="arithmatex">\(\delta = \frac{h^2}{2r}\)</span>，该关系在旁轴小角近似下成立。）</li>
+</ol>
+</details>
+<hr />
+<h2 id="3-spherical-refraction-thin-lenses">3 球面折射与薄透镜 (Spherical Refraction &amp; Thin Lenses)<a class="headerlink" href="#3-spherical-refraction-thin-lenses" title="Permanent link">&para;</a></h2>
+<h3 id="31">3.1 球面折射成像<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
+<p>当点光源 <span class="arithmatex">\(O\)</span> 位于折射率为 <span class="arithmatex">\(n_1\)</span> 的介质中，光线经曲率半径为 <span class="arithmatex">\(r\)</span> 的球面折射进入折射率为 <span class="arithmatex">\(n_2\)</span> 的介质时（旁轴小角近似 <span class="arithmatex">\(\sin\theta \approx \theta\)</span>），满足<strong>球面折射公式</strong>（严格推导见 §5 <strong>P8-4</strong>）：</p>
+<div class="arithmatex">\[
+\frac{n_1}{p} + \frac{n_2}{i} = \frac{n_2 - n_1}{r}
+\]</div>
+<ul>
+<li><strong>实/虚像位置（与球面镜恰好相反！）</strong>：折射后光线穿过界面到另一侧，因此<strong>实像（<span class="arithmatex">\(i &gt; 0\)</span>）形成在折射面异侧（<span class="arithmatex">\(n_2\)</span> 侧），虚像（<span class="arithmatex">\(i &lt; 0\)</span>）形成在物所在同侧（<span class="arithmatex">\(n_1\)</span> 侧）</strong>。</li>
+<li><strong>曲率半径 <span class="arithmatex">\(r\)</span> 符号规则</strong>：当<strong>物体面对凸起的折射面</strong>（即球心 <span class="arithmatex">\(C\)</span> 在折射面后方/<span class="arithmatex">\(n_2\)</span> 侧）时 <strong><span class="arithmatex">\(r &gt; 0\)</span></strong>；当<strong>物体面对凹入的折射面</strong>（球心 <span class="arithmatex">\(C\)</span> 在物所在同侧/<span class="arithmatex">\(n_1\)</span> 侧）时 <strong><span class="arithmatex">\(r &lt; 0\)</span></strong>。</li>
+<li><strong>平面折射特例（<span class="arithmatex">\(r \to \infty\)</span>）</strong>：<span class="arithmatex">\(\frac{n_1}{p} + \frac{n_2}{i} = 0 \implies i = -\frac{n_2}{n_1}p\)</span>（即日常观察水底物体“变浅”的视深公式）。</li>
+<li><strong>光路可逆性（讲义补充）</strong>：将空气→玻璃的凸面/凹面折射情形直接反向追踪光线，即可自动得到玻璃→空气对应的全部折射情形。</li>
+</ul>
+<h3 id="32">3.2 薄透镜与磨镜者公式<a class="headerlink" href="#32" title="Permanent link">&para;</a></h3>
+<p><strong>透镜（Lens）</strong>是由两个共轴折射面组成的透明光学元件，只有当透镜折射率 <span class="arithmatex">\(n\)</span> 与周围介质折射率 <span class="arithmatex">\(n_{\text{medium}}\)</span> 不同时才能使光线偏折成像。<strong>薄透镜（Thin lens）</strong>指透镜最大厚度远小于物距 <span class="arithmatex">\(p\)</span>、像距 <span class="arithmatex">\(i\)</span> 以及两表面曲率半径 <span class="arithmatex">\(\lvert r_1 \rvert, \lvert r_2 \rvert\)</span>。</p>
+<p><strong>1. 磨镜者公式（Lens Maker's Equation，推导见 §5 P8-5）</strong>：
+* 置于<strong>空气中</strong>（<span class="arithmatex">\(n_{\text{medium}} \approx 1\)</span>）：
+  $$
+  \frac{1}{f} = (n - 1)\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
+  $$
+* 置于<strong>一般介质中</strong>（折射率 <span class="arithmatex">\(n_{\text{medium}}\)</span>，如玉米油、水）：将 <span class="arithmatex">\(n\)</span> 替换为相对折射率 <span class="arithmatex">\(n / n_{\text{medium}}\)</span>：
+  $$
+  \frac{1}{f} = \left(\frac{n}{n_{\text{medium}}} - 1\right)\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
+  $$
+  其中 <span class="arithmatex">\(r_1\)</span> 为<strong>靠近物体一侧</strong>表面的曲率半径，<span class="arithmatex">\(r_2\)</span> 为另一侧表面的曲率半径；正负号沿用球面折射规则（面对入射光凸起为正，凹陷为负）。</p>
+<p><strong>2. 薄透镜成像公式与放大率（形式与球面镜完全相同）</strong>：</p>
+<div class="arithmatex">\[
+\frac{1}{p} + \frac{1}{i} = \frac{1}{f}, \qquad m = -\frac{i}{p}
+\]</div>
+<ul>
+<li><strong>会聚透镜（Converging lens，<span class="arithmatex">\(f &gt; 0\)</span>）</strong>：当 <span class="arithmatex">\(p &gt; f\)</span> 时成倒立实像（异侧，<span class="arithmatex">\(i &gt; 0\)</span>）；当 <span class="arithmatex">\(p &lt; f\)</span> 时成正立放大虚像（同侧，<span class="arithmatex">\(i &lt; 0\)</span>）。</li>
+<li><strong>发散透镜（Diverging lens，<span class="arithmatex">\(f &lt; 0\)</span>）</strong>：对实物（<span class="arithmatex">\(p &gt; 0\)</span>）恒有 <span class="arithmatex">\(i &lt; 0\)</span>，<strong>只能成正立、缩小的虚像</strong>（同侧）。</li>
+<li><em>(注：若周围介质折射率高于透镜材料 <span class="arithmatex">\(n_{\text{medium}} &gt; n\)</span>，因子 <span class="arithmatex">\((n/n_{\text{medium}} - 1) &lt; 0\)</span>，原本双凸的会聚透镜会反转为发散透镜！)</em></li>
+</ul>
+<p><strong>3. 薄透镜三条特征作图光线</strong>（对会聚透镜直接适用；发散透镜将焦点换作反向/正向延长线过虚焦点）：
+1. 平行于主光轴的光线，折射后通过像方焦点 <span class="arithmatex">\(F_2\)</span>（发散透镜为反向延长线过物侧虚焦点 <span class="arithmatex">\(F_2\)</span>）；
+2. 经过物方焦点 <span class="arithmatex">\(F_1\)</span>（发散透镜为延长线指向异侧虚焦点 <span class="arithmatex">\(F_1\)</span>）的光线，折射后平行于主光轴；
+3. 指向透镜中心（光心）的光线，因两表面在该处近乎平行，折射方向<strong>基本不变</strong>（直线穿过）。</p>
+<h3 id="33">3.3 几何光学符号约定全景速查表（考试防错核心！）<a class="headerlink" href="#33" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">光学元件</th>
+<th style="text-align: left;">成像公式</th>
+<th style="text-align: center;">实物物距 <span class="arithmatex">\(p\)</span></th>
+<th style="text-align: left;">像距 <span class="arithmatex">\(i &gt; 0\)</span>（实像位置）</th>
+<th style="text-align: left;">像距 <span class="arithmatex">\(i &lt; 0\)</span>（虚像位置）</th>
+<th style="text-align: left;">曲率半径 <span class="arithmatex">\(r\)</span> 正负号</th>
+<th style="text-align: left;">焦距 <span class="arithmatex">\(f\)</span> 正负号</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>平面镜</strong></td>
+<td style="text-align: left;"><span class="arithmatex">\(i = -p\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(p &gt; 0\)</span></td>
+<td style="text-align: left;">无实物实像</td>
+<td style="text-align: left;">镜后（异侧）</td>
+<td style="text-align: left;"><span class="arithmatex">\(r = \infty\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(f = \infty\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>球面镜</strong></td>
+<td style="text-align: left;"><span class="arithmatex">\(\dfrac{1}{p} + \dfrac{1}{i} = \dfrac{1}{f}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(p &gt; 0\)</span></td>
+<td style="text-align: left;"><strong>镜前（同侧）</strong></td>
+<td style="text-align: left;"><strong>镜后（异侧）</strong></td>
+<td style="text-align: left;">凹面 <span class="arithmatex">\(r &gt; 0\)</span>；凸面 <span class="arithmatex">\(r &lt; 0\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(f = r/2\)</span><br>凹 <span class="arithmatex">\(f&gt;0\)</span>；凸 <span class="arithmatex">\(f&lt;0\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>球面折射</strong></td>
+<td style="text-align: left;"><span class="arithmatex">\(\dfrac{n_1}{p} + \dfrac{n_2}{i} = \dfrac{n_2 - n_1}{r}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(p &gt; 0\)</span></td>
+<td style="text-align: left;"><strong>折射面后（异侧）</strong></td>
+<td style="text-align: left;"><strong>折射面前（同侧）</strong></td>
+<td style="text-align: left;"><strong>面向物体凸起</strong> <span class="arithmatex">\(r &gt; 0\)</span>；<br>面向物体凹陷 <span class="arithmatex">\(r &lt; 0\)</span></td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>薄透镜</strong></td>
+<td style="text-align: left;"><span class="arithmatex">\(\dfrac{1}{p} + \dfrac{1}{i} = \dfrac{1}{f}\)</span></td>
+<td style="text-align: center;">实物 <span class="arithmatex">\(p &gt; 0\)</span><br>虚物 <span class="arithmatex">\(p &lt; 0\)</span></td>
+<td style="text-align: left;"><strong>透镜后（异侧）</strong></td>
+<td style="text-align: left;"><strong>透镜前（同侧）</strong></td>
+<td style="text-align: left;">同球面折射规则：<br>双凸：<span class="arithmatex">\(r_1&gt;0, r_2&lt;0\)</span><br>双凹：<span class="arithmatex">\(r_1&lt;0, r_2&gt;0\)</span></td>
+<td style="text-align: left;">会聚 <span class="arithmatex">\(f &gt; 0\)</span><br>发散 <span class="arithmatex">\(f &lt; 0\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><em>(横向放大率统一为 <span class="arithmatex">\(m = h'/h = -i/p\)</span>：实物成<strong>实像</strong>时 <span class="arithmatex">\(i&gt;0 \implies m&lt;0\)</span> 倒立；成<strong>虚像</strong>时 <span class="arithmatex">\(i&lt;0 \implies m&gt;0\)</span> 正立。)</em></p>
+<hr />
+<h2 id="4-human-eyes-optical-instruments">4 人眼成像、透镜组合与光学仪器 (Human Eyes &amp; Optical Instruments)<a class="headerlink" href="#4-human-eyes-optical-instruments" title="Permanent link">&para;</a></h2>
+<h3 id="41-8">4.1 人眼成像与常见视力缺陷（讲义 §8 补充）<a class="headerlink" href="#41-8" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>正常眼睛</strong>：角膜（cornea）主要负责会聚光线，虹膜（iris）控制进光孔径（涉及后续衍射极限），调节肌肉改变晶状体/角膜等效焦距，将像精确成在固定距离（约眼球直径）处的<strong>视网膜（retina）</strong>上。看无穷远平行光时肌肉处于放松状态。正常人眼明视<strong>近点（near point）</strong>约 <strong><span class="arithmatex">\(25\text{ cm}\)</span></strong>。</li>
+<li><strong>三种常见视力缺陷</strong>：</li>
+<li><strong>近视眼（Nearsighted eye）</strong>：远处物体的像成在视网膜<strong>前方</strong>（焦距过短）；能清晰成像的最大物距称为<strong>远点（far point）</strong>，需配戴发散（凹）透镜矫正。</li>
+<li><strong>远视眼（Farsighted eye）</strong>：近处物体的像成在视网膜<strong>后方</strong>（焦距过长）；能清晰成像的最小物距称为<strong>近点（near point）</strong>（大于正常 25 cm），需配戴会聚（凸）透镜矫正。</li>
+<li><strong>散光（Astigmatism）</strong>：最简单情形下角膜折射面呈椭球形而非正球形，竖直与水平方向曲率半径不同，导致竖直面与水平面焦距不等，点光源无法在视网膜上聚焦为单一点而模糊。</li>
+</ul>
+<h3 id="42">4.2 薄透镜组合规则与虚物处理<a class="headerlink" href="#42" title="Permanent link">&para;</a></h3>
+<p>对双透镜（或透镜+反射镜、多透镜）系统，<strong>按光线传播顺序逐个应用单透镜公式</strong>：
+1. 先用透镜 1 求出第一级像 <span class="arithmatex">\(I_1\)</span> 的位置 <span class="arithmatex">\(i_1\)</span> 及放大率 <span class="arithmatex">\(m_1 = -i_1/p_1\)</span>；
+2. 将 <span class="arithmatex">\(I_1\)</span> 当作透镜 2 的物体：
+   * 若 <span class="arithmatex">\(I_1\)</span> 位于透镜 2 <strong>左侧（入射侧）</strong>，为正常实物，物距 <span class="arithmatex">\(p_2 = d - i_1 &gt; 0\)</span>（<span class="arithmatex">\(d\)</span> 为两透镜间距）；
+   * <strong>唯一例外——虚物</strong>：若 <span class="arithmatex">\(I_1\)</span> 落在透镜 2 <strong>右侧（出射侧）</strong>，仍将其作为透镜 2 的物体，但<strong>物距取负值 <span class="arithmatex">\(p_2 = -(i_1 - d) = d - i_1 &lt; 0\)</span></strong>；
+3. <strong>系统总横向放大率</strong>等于各元件横向放大率之积：
+   $$
+   M = m_1 m_2 \cdots m_k
+   $$</p>
+<h3 id="43-compound-microscope">4.3 复式显微镜 (Compound Microscope)<a class="headerlink" href="#43-compound-microscope" title="Permanent link">&para;</a></h3>
+<p>复式显微镜由两片会聚透镜组成：<strong>物镜（Objective，焦距 <span class="arithmatex">\(f_{\text{ob}}\)</span>）</strong>与<strong>目镜（Eyepiece，焦距 <span class="arithmatex">\(f_{\text{ey}}\)</span>）</strong>，实现“<strong>先成放大倒立实像，再对实像成放大虚像</strong>”：</p>
+<ul>
+<li><strong>物镜</strong>：物体放在略大于焦距处（<span class="arithmatex">\(p_1 \gtrsim f_{\text{ob}}\)</span>），在镜筒内形成远大于物距的倒立放大实像 <span class="arithmatex">\(I\)</span>（像距 <span class="arithmatex">\(i_1 \approx f_{\text{ob}} + s\)</span>，其中 <span class="arithmatex">\(s\)</span> 为两透镜内焦点 <span class="arithmatex">\(F_2\)</span> 与 <span class="arithmatex">\(F_1'\)</span> 的间距，即镜筒光学长度）。</li>
+<li><strong>目镜</strong>：实像 <span class="arithmatex">\(I\)</span> 位于目镜焦距以内（<span class="arithmatex">\(p_2 \le f_{\text{ey}}\)</span>，理想情况置于 <span class="arithmatex">\(F_1'\)</span> 上以向无穷远发出平行光线，减轻眼疲劳），充当放大镜提供约 <span class="arithmatex">\(25\text{ cm} / f_{\text{ey}}\)</span> 的角放大率。</li>
+<li><strong>两镜间距与总放大率</strong>：两镜间距为 <span class="arithmatex">\(f_{\text{ob}} + s + f_{\text{ey}}\)</span>，总放大率为：
+  $$
+  M = m_1 m_2 \approx -\frac{f_{\text{ob}} + s}{f_{\text{ob}}} \cdot \frac{25\text{ cm}}{f_{\text{ey}}} \xrightarrow{s \gg f_{\text{ob}}} -\frac{s}{f_{\text{ob}}} \cdot \frac{25\text{ cm}}{f_{\text{ey}}}
+  $$
+  负号表示最终虚像 <span class="arithmatex">\(I'\)</span> 相对原物体 <span class="arithmatex">\(O\)</span> 是倒立的。</li>
+</ul>
+<h3 id="44">4.4 复杂透镜组与厚透镜（光线追迹）<a class="headerlink" href="#44" title="Permanent link">&para;</a></h3>
+<p>现代手机多片式镜头（如 4P、5P、7P）通过多枚透镜组合来同时校正<strong>色差（chromatic aberration）</strong>与<strong>球面像差（spherical aberration）</strong>。其精确设计依赖计算机追迹大量虚拟光线，在每一个折射界面上逐次应用第 15 章的矢量斯涅尔定律：</p>
+<div class="arithmatex">\[
+n_i(\hat{k}_i \times \hat{u}_n) = n_t(\hat{k}_t \times \hat{u}_n)
+\]</div>
+<hr />
+<h2 id="5-homework-08-p8-4-p8-5">5 课后作业重点精解 (Homework 08: P8-4 &amp; P8-5)<a class="headerlink" href="#5-homework-08-p8-4-p8-5" title="Permanent link">&para;</a></h2>
+<details>
+<summary>P8-4: 球面折射成像公式 $\dfrac{n_1}{p} + \dfrac{n_2}{i} = \dfrac{n_2 - n_1}{r}$ 推导</summary>
+<p><strong>题目</strong>：点光源 <span class="arithmatex">\(O\)</span> 位于折射率为 <span class="arithmatex">\(n_1\)</span> 的介质中，距球面顶点 <span class="arithmatex">\(c\)</span> 距离为 <span class="arithmatex">\(p\)</span>；光线经曲率半径为 <span class="arithmatex">\(r\)</span>、球心为 <span class="arithmatex">\(C\)</span>（位于 <span class="arithmatex">\(n_2 &gt; n_1\)</span> 介质中）的球面折射后，在 <span class="arithmatex">\(n_2\)</span> 介质中形成实像 <span class="arithmatex">\(I\)</span>，像距为 <span class="arithmatex">\(i\)</span>。证明在光线与主光轴夹角均很小的旁轴近似下，有：</p>
+<div class="arithmatex">\[
+\frac{n_1}{p} + \frac{n_2}{i} = \frac{n_2 - n_1}{r}
+\]</div>
+<hr />
+<p><strong>证明</strong>：
+1. <strong>外角定理建立角度关系</strong>：设从 <span class="arithmatex">\(O\)</span> 发出的光线与主光轴夹角为 <span class="arithmatex">\(\alpha\)</span>，在点 <span class="arithmatex">\(a\)</span> 处入射球面（入射角 <span class="arithmatex">\(\theta_1\)</span>，折射角 <span class="arithmatex">\(\theta_2\)</span>），法线 <span class="arithmatex">\(aC\)</span> 与主光轴夹角为 <span class="arithmatex">\(\beta\)</span>，折射光线 <span class="arithmatex">\(aI\)</span> 与主光轴夹角为 <span class="arithmatex">\(\gamma\)</span>。
+   * 在 <span class="arithmatex">\(\triangle OaC\)</span> 中，外角等于两不相邻内角之和：
+     $$
+     \theta_1 = \alpha + \beta
+     $$
+   * 在 <span class="arithmatex">\(\triangle aCI\)</span> 中，外角 <span class="arithmatex">\(\beta = \theta_2 + \gamma\)</span>，故：
+     $$
+     \theta_2 = \beta - \gamma
+     $$
+2. <strong>斯涅尔定律与小角近似</strong>：
+   由斯涅尔定律 <span class="arithmatex">\(n_1 \sin\theta_1 = n_2 \sin\theta_2\)</span>，在旁轴小角近似（<span class="arithmatex">\(\sin\theta \approx \theta\)</span>）下化为：
+   $$
+   n_1 \theta_1 \approx n_2 \theta_2 \implies n_1(\alpha + \beta) \approx n_2(\beta - \gamma)
+   $$
+   整理得：
+   $$
+   n_1 \alpha + n_2 \gamma \approx (n_2 - n_1)\beta
+   $$
+3. <strong>几何长度替换</strong>：从入射点 <span class="arithmatex">\(a\)</span> 向主光轴作垂线，设垂足距顶点 <span class="arithmatex">\(c\)</span> 的水平小偏移为 <span class="arithmatex">\(\delta\)</span>、垂线高为 <span class="arithmatex">\(h\)</span>。因角均很小，<span class="arithmatex">\(\delta \approx h^2/(2r)\)</span> 为高阶小量可忽略（<span class="arithmatex">\(\tan\theta \approx \theta\)</span>）：
+   $$
+   \alpha \approx \tan\alpha = \frac{h}{p + \delta} \approx \frac{h}{p}, \qquad \beta \approx \tan\beta = \frac{h}{r - \delta} \approx \frac{h}{r}, \qquad \gamma \approx \tan\gamma = \frac{h}{i - \delta} \approx \frac{h}{i}
+   $$
+4. <strong>代入消去 <span class="arithmatex">\(h\)</span></strong>：
+   $$
+   n_1\frac{h}{p} + n_2\frac{h}{i} = (n_2 - n_1)\frac{h}{r} \implies \frac{n_1}{p} + \frac{n_2}{i} = \frac{n_2 - n_1}{r}
+   $$
+   （按§3.3 的符号规则，该公式可推广到任意凹凸组合以及虚像 <span class="arithmatex">\(i &lt; 0\)</span> 的情况。）</p>
+</details>
+<details>
+<summary>P8-5: 一般介质中薄透镜的磨镜者公式推导</summary>
+<p><strong>题目</strong>：折射率为 <span class="arithmatex">\(n\)</span> 的薄透镜置于折射率为 <span class="arithmatex">\(n_{\text{medium}}\)</span> 的均匀介质中，靠近物体一侧表面的曲率半径为 <span class="arithmatex">\(r_1\)</span>，另一侧表面的曲率半径为 <span class="arithmatex">\(r_2\)</span>。证明其焦距 <span class="arithmatex">\(f\)</span> 满足：</p>
+<div class="arithmatex">\[
+\frac{1}{f} = \left(\frac{n}{n_{\text{medium}}} - 1\right)\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
+\]</div>
+<hr />
+<p><strong>证明</strong>：
+将光线穿过薄透镜的过程拆解为两次连续的球面折射，设透镜厚度为 <span class="arithmatex">\(t\)</span>（最终取薄透镜极限 <span class="arithmatex">\(t \to 0\)</span>）：</p>
+<ol>
+<li><strong>第一次折射（表面 1：由 <span class="arithmatex">\(n_{\text{medium}}\)</span> 进入 <span class="arithmatex">\(n\)</span>，曲率半径 <span class="arithmatex">\(r_1\)</span>）</strong>：
+   设实物距表面 1 为 <span class="arithmatex">\(p\)</span>，经表面 1 折射后形成中间像 <span class="arithmatex">\(I_1\)</span>，像距记为 <span class="arithmatex">\(i_1\)</span>。由 P8-4 的球面折射公式：
+   $$
+   \frac{n_{\text{medium}}}{p} + \frac{n}{i_1} = \frac{n - n_{\text{medium}}}{r_1} \tag{1}
+   $$</li>
+<li><strong>第二次折射（表面 2：由 <span class="arithmatex">\(n\)</span> 回到 <span class="arithmatex">\(n_{\text{medium}}\)</span>，曲率半径 <span class="arithmatex">\(r_2\)</span>）</strong>：
+   中间像 <span class="arithmatex">\(I_1\)</span> 作为表面 2 的物体，其相对表面 2 的物距 <span class="arithmatex">\(p_2\)</span> 统一满足：
+   $$
+   p_2 = t - i_1
+   $$</li>
+<li>验证：若 <span class="arithmatex">\(i_1 &gt; 0\)</span> 且 <span class="arithmatex">\(I_1\)</span> 位于表面 2 后方（<span class="arithmatex">\(i_1 &gt; t\)</span>），则 <span class="arithmatex">\(I_1\)</span> 是表面 2 的<strong>虚物</strong>，物距 <span class="arithmatex">\(p_2 = -(i_1 - t) = t - i_1 &lt; 0\)</span>；若 <span class="arithmatex">\(i_1 &lt; 0\)</span>（虚像在表面 1 前方），则是表面 2 的<strong>实物</strong>，物距 <span class="arithmatex">\(p_2 = t + \lvert i_1 \rvert = t - i_1 &gt; 0\)</span>。</li>
+<li>取薄透镜近似 <span class="arithmatex">\(t \to 0\)</span>，得 <strong><span class="arithmatex">\(p_2 = -i_1\)</span></strong>。</li>
+<li>对表面 2 再次应用球面折射公式（注意此时光线由 <span class="arithmatex">\(n\)</span> 射向 <span class="arithmatex">\(n_{\text{medium}}\)</span>，且 <span class="arithmatex">\(r_2\)</span> 仍沿用“面对入射光凸起为正、凹陷为负”的统一规则）：
+     $$
+     \frac{n}{p_2} + \frac{n_{\text{medium}}}{i} = \frac{n_{\text{medium}} - n}{r_2} \implies -\frac{n}{i_1} + \frac{n_{\text{medium}}}{i} = -\frac{n - n_{\text{medium}}}{r_2} \tag{2}
+     $$</li>
+<li><strong>两式相加消去中间像距 <span class="arithmatex">\(i_1\)</span></strong>：
+   (1) + (2) 得：
+   $$
+   \frac{n_{\text{medium}}}{p} + \frac{n_{\text{medium}}}{i} = (n - n_{\text{medium}})\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
+   $$
+   两边同除以 <span class="arithmatex">\(n_{\text{medium}}\)</span>：
+   $$
+   \frac{1}{p} + \frac{1}{i} = \left(\frac{n}{n_{\text{medium}}} - 1\right)\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
+   $$</li>
+<li><strong>取平行光入射定义焦距</strong>：令物距 <span class="arithmatex">\(p \to \infty\)</span>，此时像距即为焦距 <span class="arithmatex">\(i = f\)</span>，立即得到磨镜者公式（同时验证了薄透镜成像公式 <span class="arithmatex">\(\frac{1}{p} + \frac{1}{i} = \frac{1}{f}\)</span>）：
+   $$
+   \frac{1}{f} = \left(\frac{n}{n_{\text{medium}}} - 1\right)\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
+   $$</li>
+</ol>
+<p><em>(验算特例：双凸透镜在空气中 <span class="arithmatex">\(r_1 &gt; 0, \ r_2 &lt; 0, \ n &gt; 1\)</span>，则 <span class="arithmatex">\(\frac{1}{r_1} - \frac{1}{r_2} &gt; 0 \implies f &gt; 0\)</span>，确为会聚透镜。)</em></p>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+        <script src="../../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

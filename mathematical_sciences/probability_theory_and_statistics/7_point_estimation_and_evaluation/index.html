@@ -1,0 +1,2364 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://SIN-1-chang.github.io/csc_notes/mathematical_sciences/probability_theory_and_statistics/7_point_estimation_and_evaluation/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>Chapter 7 (§7.1–§7.2): Point Estimation & Evaluating Estimators（点估计与估计量评价标准） - csc_notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+SC:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans SC";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#chapter-7-7172-point-estimation-evaluating-estimators" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../../.." title="csc_notes" class="md-header__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            csc_notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Chapter 7 (§7.1–§7.2): Point Estimation &amp; Evaluating Estimators（点估计与估计量评价标准）
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到科幻深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到科幻深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到清新浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到清新浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../computer_science/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  计算机科学
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  数理基础
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../artificial_intelligence/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  人工智能
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../misc/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  其他与杂项
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  关于
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="csc_notes" class="md-nav__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    csc_notes
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../computer_science/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算机科学
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    计算机科学
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../computer_science/advanced_data_structures/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    高级数据结构
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    高级数据结构
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/01_avl_splay_trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 AVL树和Splay树,摊还分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/03_inverted_file_index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 倒排索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/04_leftist_skew_heaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 左势堆与斜堆
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/05_binomial_queue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 二项队列
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/06_backtracking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 回溯法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/07_divide_and_conquer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 分治算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/08_dynamic_programing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 动态规划
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/09_greedy_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 贪心算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数理基础
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数理基础
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../general_physics/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    普通物理
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    普通物理
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/01_coulombs_law_and_electric_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 库仑定律与电场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/02_continuous_charge_and_gauss_law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 连续电荷与高斯定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/03_electric_potential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 电势
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/04_electrostatics_triangle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 静电学三角关系
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/05_electrical_properties_of_conductors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 导体的电学性质
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/06_resistance_and_capacitance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 电阻与电容
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/07_DC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 直流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/08_magnetic_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/09_magnetic_field_of_current/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 电流的磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/10_magnetism_of_materials/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 物质的磁性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/11_faraday_law_of_induction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 法拉第电磁感应定律
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/12_inductors_and_inductance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 电感器与电感
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/13_AC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 交流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../general_physics/14_maxwell_equations_and_EW_waves/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 麦克斯韦方程组与电磁波
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概率论与数理统计
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    概率论与数理统计
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1_basic_concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 基本概念
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2_random_variables_and_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../3_multivariate_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 多维随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../numerical_analysis/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值分析
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数值分析
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../numerical_analysis/numerical_errors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值误差
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../artificial_intelligence/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    人工智能
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    人工智能
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../misc/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    其他与杂项
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    其他与杂项
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-methods-of-finding-point-estimators" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1 点估计的两大构造方法 (Methods of Finding Point Estimators)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1 点估计的两大构造方法 (Methods of Finding Point Estimators)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 点估计的基本概念
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-method-of-moments-mm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 矩估计法 (Method of Moments, MM)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-maximum-likelihood-estimation-mle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 极大似然估计法 (Maximum Likelihood Estimation, MLE)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-table-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 常见分布的矩估计量与极大似然估计量对照表（课件 Table 1 汇总）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-methods-of-evaluating-estimators" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 点估计的四个评价标准 (Methods of Evaluating Estimators)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2 点估计的四个评价标准 (Methods of Evaluating Estimators)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-unbiasedness" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 无偏性准则 (Unbiasedness)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-efficiency" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 有效性准则 (Efficiency)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-mean-squared-error-mse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 均方误差准则 (Mean Squared Error, MSE)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-consistency" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 相合性 / 一致性准则 (Consistency)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-7172-selected-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3 第七章（§7.1–§7.2）核心例题精解 (Selected Examples)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="chapter-7-7172-point-estimation-evaluating-estimators">Chapter 7 (§7.1–§7.2): Point Estimation &amp; Evaluating Estimators（点估计与估计量评价标准）<a class="headerlink" href="#chapter-7-7172-point-estimation-evaluating-estimators" title="Permanent link">&para;</a></h1>
+<div class="admonition abstract">
+<p class="admonition-title">Abstract</p>
+<p>Probability and Mathematical Statistics | 第七章（7.1–7.2 小测核心范围）课堂复习笔记</p>
+<p>参考：</p>
+<ul>
+<li>课堂课件 Chapter 7: <em>Estimation</em> (§7.1 <em>Point Estimation</em>, §7.2 <em>Methods of Evaluating Estimators</em>)（浙大·黄炜）</li>
+</ul>
+</div>
+<h2 id="1-methods-of-finding-point-estimators">1 点估计的两大构造方法 (Methods of Finding Point Estimators)<a class="headerlink" href="#1-methods-of-finding-point-estimators" title="Permanent link">&para;</a></h2>
+<h3 id="11">1.1 点估计的基本概念<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
+<p>设总体 <span class="arithmatex">\(X \sim F(x; \theta)\)</span>，分布形式已知但参数向量 <span class="arithmatex">\(\theta = (\theta_1, \theta_2, \dots, \theta_k) \in \Theta\)</span> 未知。根据简单随机样本 <span class="arithmatex">\(X = (X_1, X_2, \dots, X_n)\)</span> 构造不含任何未知参数的统计量</p>
+<div class="arithmatex">\[
+\hat{\theta}_i = \hat{\theta}_i(X_1, X_2, \dots, X_n), \qquad i = 1, 2, \dots, k
+\]</div>
+<p>作为 <span class="arithmatex">\(\theta_i\)</span> 的<strong>点估计量</strong>（Point Estimator，是一个随机变量）；当代入具体样本观察值 <span class="arithmatex">\(x = (x_1, \dots, x_n)\)</span> 后得到的具体数值 <span class="arithmatex">\(\hat{\theta}_i(x_1, \dots, x_n)\)</span> 称为<strong>点估计值</strong>（Point Estimate）。</p>
+<h3 id="12-method-of-moments-mm">1.2 矩估计法 (Method of Moments, MM)<a class="headerlink" href="#12-method-of-moments-mm" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>核心思想</strong>：用样本矩去替换相应的总体矩（理论依据为<strong>辛钦大数定律</strong> <span class="arithmatex">\(A_k = \frac{1}{n}\sum_{i=1}^n X_i^k \xrightarrow{P} \mu_k = E(X^k)\)</span> 及依概率收敛的连续函数保持性）。</li>
+<li><strong>标准求解三步法</strong>：</li>
+<li><strong>列总体矩方程</strong>：设待估未知参数有 <span class="arithmatex">\(k\)</span> 个（<span class="arithmatex">\(\theta_1, \dots, \theta_k\)</span>），计算总体的前 <span class="arithmatex">\(k\)</span> 阶原点矩 <span class="arithmatex">\(\mu_\nu = E(X^\nu) = h_\nu(\theta_1, \dots, \theta_k) \ (\nu = 1, 2, \dots, k)\)</span>（有时也可用二阶中心矩 <span class="arithmatex">\(\nu_2 = Var(X)\)</span> 替代 <span class="arithmatex">\(\mu_2\)</span>）；</li>
+<li><strong>反解未知参数</strong>：从上述 <span class="arithmatex">\(k\)</span> 个方程组成的联立方程组中，将待估参数反解为总体矩的函数：
+     $$
+     \theta_i = g_i(\mu_1, \mu_2, \dots, \mu_k), \qquad i = 1, 2, \dots, k
+     $$</li>
+<li><strong>样本矩代换</strong>：用对应的样本 <span class="arithmatex">\(k\)</span> 阶原点矩 <span class="arithmatex">\(A_\nu = \frac{1}{n}\sum_{i=1}^n X_i^\nu\)</span>（其中 <span class="arithmatex">\(A_1 = \bar{X}\)</span>）替换总体矩 <span class="arithmatex">\(\mu_\nu\)</span>（或用 <span class="arithmatex">\(B_2 = \frac{1}{n}\sum_{i=1}^n (X_i - \bar{X})^2\)</span> 替换 <span class="arithmatex">\(\nu_2\)</span>），即得矩估计量：
+     $$
+     \hat{\theta}_i = g_i(A_1, A_2, \dots, A_k), \qquad i = 1, 2, \dots, k
+     $$</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">矩估计法的三大重要特征（课件 Slides 21–23）</p>
+<ol>
+<li><strong>不唯一性</strong>：同一未知参数使用不同阶数的矩（如同时使用一阶矩、二阶原点矩或二阶中心矩）可能得到不同的矩估计量。例如对于 <span class="arithmatex">\(X \sim N(1, \sigma^2)\)</span>（<span class="arithmatex">\(\mu = 1\)</span> 已知，<span class="arithmatex">\(\sigma^2\)</span> 未知），利用 <span class="arithmatex">\(\mu_2 = \sigma^2 + 1\)</span> 可得 <span class="arithmatex">\(\hat{\sigma}_1^2 = A_2 - 1 = \frac{1}{n}\sum_{i=1}^n X_i^2 - 1\)</span>；利用 <span class="arithmatex">\(\nu_2 = Var(X) = \sigma^2\)</span> 则可得 <span class="arithmatex">\(\hat{\sigma}_2^2 = B_2 = \frac{1}{n}\sum_{i=1}^n (X_i - \bar{X})^2\)</span>。</li>
+<li><strong>不依赖具体分布形式</strong>：只要总体各阶矩存在，矩估计仅通过总体矩与参数的函数关系求解，无需完整密度表达式。</li>
+<li><strong>一阶矩无法显式反解时的处理（课件 Ex 6）</strong>：当单个参数 <span class="arithmatex">\(p\)</span> 无法从一阶矩 <span class="arithmatex">\(\mu_1(p)\)</span> 显式解出时（如对数级分布 <span class="arithmatex">\(\mu_1 = -\frac{p}{(1-p)\ln(1-p)}\)</span>），可继续写出二阶矩 <span class="arithmatex">\(\mu_2(p)\)</span>，通过两式相除消去超越函数（如 <span class="arithmatex">\(\frac{\mu_1}{\mu_2} = 1 - p\)</span>）从而显式解出 <span class="arithmatex">\(\hat{p} = 1 - \frac{A_1}{A_2}\)</span>。</li>
+</ol>
+</div>
+<h3 id="13-maximum-likelihood-estimation-mle">1.3 极大似然估计法 (Maximum Likelihood Estimation, MLE)<a class="headerlink" href="#13-maximum-likelihood-estimation-mle" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>核心思想</strong>：在参数空间 <span class="arithmatex">\(\Theta\)</span> 中寻找一个参数值 <span class="arithmatex">\(\hat{\theta}\)</span>，使得<strong>当前已经观测到的这组样本 <span class="arithmatex">\(x = (x_1, \dots, x_n)\)</span> 出现的联合概率（或联合概率密度）达到最大</strong>（用“最像真值”的参数值去估计 <span class="arithmatex">\(\theta\)</span>）。</li>
+<li><strong>似然函数（Likelihood Function）构造</strong>：</li>
+<li>若总体为离散型，分布律为 <span class="arithmatex">\(P(X = x) = f(x; \theta)\)</span>，则似然函数为：<span class="arithmatex">\(L(\theta) = L(\theta; x_1, \dots, x_n) = \prod_{i=1}^n f(x_i; \theta), \ \theta \in \Theta\)</span>；</li>
+<li>若总体为连续型，概率密度为 <span class="arithmatex">\(f(x; \theta)\)</span>，则似然函数为：<span class="arithmatex">\(L(\theta) = L(\theta; x_1, \dots, x_n) = \prod_{i=1}^n f(x_i; \theta), \ \theta \in \Theta\)</span>。</li>
+</ul>
+<p><strong>求极大似然估计的两大核心方法（必考题型分类！）</strong>：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">求解路径</th>
+<th style="text-align: left;">适用条件</th>
+<th style="text-align: left;">标准操作步骤</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>1. 微分求导法</strong><br>（Calculus Method）</td>
+<td style="text-align: left;">似然函数 <span class="arithmatex">\(L(\theta)\)</span> 的非零支撑集<strong>不依赖于未知参数 <span class="arithmatex">\(\theta\)</span></strong>，且 <span class="arithmatex">\(L(\theta)\)</span> 关于 <span class="arithmatex">\(\theta_i\)</span> 可微</td>
+<td style="text-align: left;">1. 写出似然函数 <span class="arithmatex">\(L(\theta) = \prod_{i=1}^n f(x_i; \theta)\)</span> 并取自然对数得<strong>对数似然函数</strong>：<br>$<span class="arithmatex">\(\ln L(\theta) = \sum_{i=1}^n \ln f(x_i; \theta)\)</span><span class="arithmatex">\(&lt;br&gt;2. 令偏导数为零，列出**对数似然方程（组）**：&lt;br&gt;\)</span><span class="arithmatex">\(\frac{\partial \ln L(\theta)}{\partial \theta_i} = 0, \qquad i = 1, 2, \dots, k\)</span>$<br>3. 解出驻点并检验为极大值点，将小写 <span class="arithmatex">\(x_i\)</span> 换为大写 <span class="arithmatex">\(X_i\)</span> 得 <span class="arithmatex">\(\hat{\theta}_{\text{MLE}}\)</span>。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>2. 定义法 / 边界单调法</strong><br>（Boundary Monotonicity）</td>
+<td style="text-align: left;">分布的非零取值范围（支撑集）<strong>含有未知参数 <span class="arithmatex">\(\theta\)</span></strong>（如 <span class="arithmatex">\(U(0, \theta)\)</span>、<span class="arithmatex">\(U(a, b)\)</span>、平移指数分布 <span class="arithmatex">\(x \ge \mu\)</span>），导数恒不为零</td>
+<td style="text-align: left;">1. 严格写出使 <span class="arithmatex">\(L(\theta) &gt; 0\)</span> 的约束条件（如 <span class="arithmatex">\(0 \le x_i \le \theta, \forall i \iff \theta \ge \max_{1 \le i \le n} x_i = x_{(n)}\)</span>）；<br>2. 分析 <span class="arithmatex">\(L(\theta)\)</span> 在该约束区间上的<strong>单调性</strong>（例如 <span class="arithmatex">\(L(\theta) = \theta^{-n}\)</span> 关于 <span class="arithmatex">\(\theta\)</span> 单调递减，故在左端点边界 <span class="arithmatex">\(x_{(n)}\)</span> 处取得最大值），直接从定义得出 <span class="arithmatex">\(\hat{\theta}_{\text{MLE}} = X_{(n)}\)</span>。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>定理 1.1（极大似然估计的不变原则 Invariance Principle of MLE，课件 Slide 36 &amp; Slide 54）</strong>：
+设 <span class="arithmatex">\(\hat{\theta}\)</span> 是未知参数 <span class="arithmatex">\(\theta\)</span> 的极大似然估计量，<span class="arithmatex">\(g(\theta)\)</span> 是 <span class="arithmatex">\(\theta\)</span> 的连续函数（不要求单调或一对一！），则 <strong><span class="arithmatex">\(g(\theta)\)</span> 的极大似然估计量就是 <span class="arithmatex">\(g(\hat{\theta})\)</span></strong>。
+* <em>典型应用</em>：对于正态总体 <span class="arithmatex">\(N(\mu, \sigma^2)\)</span>，已知 <span class="arithmatex">\(\hat{\mu}_{\text{MLE}} = \bar{X}, \ \hat{\sigma}^2_{\text{MLE}} = \frac{1}{n}\sum_{i=1}^n (X_i - \bar{X})^2 = B_2\)</span>，则参数 <span class="arithmatex">\(p = P(X &gt; 1) = 1 - \Phi\left(\frac{1 - \mu}{\sigma}\right)\)</span> 的极大似然估计量直接为 <span class="arithmatex">\(1 - \Phi\left(\frac{1 - \bar{X}}{\sqrt{B_2}}\right)\)</span>。</p>
+<h3 id="14-table-1">1.4 常见分布的矩估计量与极大似然估计量对照表（课件 Table 1 汇总）<a class="headerlink" href="#14-table-1" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">总体分布与未知参数</th>
+<th style="text-align: center;">矩估计量（MM Estimator）</th>
+<th style="text-align: center;">极大似然估计量（MLE）</th>
+<th style="text-align: center;">是否一致</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>两点分布</strong> <span class="arithmatex">\(B(1, p)\)</span>（<span class="arithmatex">\(p\)</span> 未知）</td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{p} = \bar{X}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{p}_{\text{MLE}} = \bar{X}\)</span></td>
+<td style="text-align: center;">一致</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>泊松分布</strong> <span class="arithmatex">\(P(\lambda)\)</span>（<span class="arithmatex">\(\lambda\)</span> 未知）</td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{\lambda} = \bar{X}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{\lambda}_{\text{MLE}} = \bar{X}\)</span></td>
+<td style="text-align: center;">一致</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>指数分布</strong> <span class="arithmatex">\(E(\lambda)\)</span>（<span class="arithmatex">\(\lambda\)</span> 未知）</td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{\lambda} = \dfrac{1}{\bar{X}}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{\lambda}_{\text{MLE}} = \dfrac{1}{\bar{X}}\)</span></td>
+<td style="text-align: center;">一致</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>正态分布</strong> <span class="arithmatex">\(N(\mu, \sigma^2)\)</span>（<span class="arithmatex">\(\mu, \sigma^2\)</span> 均未知）</td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{\mu} = \bar{X}, \quad \hat{\sigma}^2 = B_2 = \dfrac{1}{n}\displaystyle\sum_{i=1}^n (X_i - \bar{X})^2\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{\mu}_{\text{MLE}} = \bar{X}, \quad \hat{\sigma}^2_{\text{MLE}} = B_2 = \dfrac{1}{n}\displaystyle\sum_{i=1}^n (X_i - \bar{X})^2\)</span></td>
+<td style="text-align: center;">一致<br><em>（注意 <span class="arithmatex">\(\hat{\sigma}^2\)</span> 分母为 <span class="arithmatex">\(n\)</span>）</em></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>幂函数密度</strong> <span class="arithmatex">\(f(x) = \sqrt{\theta}x^{\sqrt{\theta}-1} \ (0&lt;x&lt;1)\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{\theta} = \left(\dfrac{\bar{X}}{1 - \bar{X}}\right)^2\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{\theta}_{\text{MLE}} = \dfrac{n^2}{\left(\displaystyle\sum_{i=1}^n \ln X_i\right)^2}\)</span></td>
+<td style="text-align: center;">不同</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>均匀分布</strong> <span class="arithmatex">\(U[0, \theta]\)</span>（<span class="arithmatex">\(\theta &gt; 0\)</span> 未知）</td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{\theta} = 2\bar{X}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{\theta}_{\text{MLE}} = X_{(n)} = \max\{X_1, \dots, X_n\}\)</span></td>
+<td style="text-align: center;">不同</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>均匀分布</strong> <span class="arithmatex">\(U[a, b]\)</span>（<span class="arithmatex">\(a, b\)</span> 均未知）</td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{a} = \bar{X} - \sqrt{3 B_2}, \quad \hat{b} = \bar{X} + \sqrt{3 B_2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{a}_{\text{MLE}} = X_{(1)}, \quad \hat{b}_{\text{MLE}} = X_{(n)}\)</span></td>
+<td style="text-align: center;">不同</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>平移指数分布</strong> <span class="arithmatex">\(f(x) = \frac{1}{\theta}e^{-\frac{x-\mu}{\theta}} \ (x \ge \mu)\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{\theta} = \sqrt{B_2}, \quad \hat{\mu} = \bar{X} - \sqrt{B_2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\hat{\mu}_{\text{MLE}} = X_{(1)}, \quad \hat{\theta}_{\text{MLE}} = \bar{X} - X_{(1)}\)</span></td>
+<td style="text-align: center;">不同</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="2-methods-of-evaluating-estimators">2 点估计的四个评价标准 (Methods of Evaluating Estimators)<a class="headerlink" href="#2-methods-of-evaluating-estimators" title="Permanent link">&para;</a></h2>
+<p>当不同估计方法给出不同的估计量时，数理统计使用以下<strong>四个核心评价准则</strong>来衡量估计量的优劣：</p>
+<h3 id="21-unbiasedness">2.1 无偏性准则 (Unbiasedness)<a class="headerlink" href="#21-unbiasedness" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>定义 2.1（无偏估计量 Unbiased Estimator）</strong>：若参数 <span class="arithmatex">\(\theta\)</span> 的估计量 <span class="arithmatex">\(\hat{\theta} = \hat{\theta}(X)\)</span> 的数学期望存在，且对参数空间中的<strong>所有</strong> <span class="arithmatex">\(\theta \in \Theta\)</span> 恒有
+  $$
+  E(\hat{\theta}) = \theta, \qquad \forall \theta \in \Theta
+  $$
+  则称 <span class="arithmatex">\(\hat{\theta}\)</span> 是 <span class="arithmatex">\(\theta\)</span> 的一个<strong>无偏估计量</strong>（统计意义：在大量重复抽样下，估计值的平均恰好等于参数真值，没有系统误差）。</li>
+<li><strong>有偏估计与渐近无偏</strong>：若 <span class="arithmatex">\(E(\hat{\theta}) \neq \theta\)</span>，称 <span class="arithmatex">\(|E(\hat{\theta}) - \theta|\)</span> 为<strong>偏差</strong>（Bias）；若 <span class="arithmatex">\(\lim_{n \to +\infty} E(\hat{\theta}_n) = \theta\)</span>，则称 <span class="arithmatex">\(\hat{\theta}_n\)</span> 为<strong>渐近无偏估计量</strong>（Asymptotic unbiased estimator）。</li>
+<li><em>典型结论</em>：对任意二阶矩存在的总体，<strong>样本均值 <span class="arithmatex">\(\bar{X}\)</span> 是 <span class="arithmatex">\(\mu\)</span> 的无偏估计，样本方差 <span class="arithmatex">\(S^2 = \frac{1}{n-1}\sum(X_i - \bar{X})^2\)</span> 是 <span class="arithmatex">\(\sigma^2\)</span> 的无偏估计</strong>；而样本二阶中心矩 <span class="arithmatex">\(B_2 = \frac{n-1}{n}S^2\)</span> 因 <span class="arithmatex">\(E(B_2) = \frac{n-1}{n}\sigma^2 \neq \sigma^2\)</span> 是<strong>有偏估计</strong>（但它是<strong>渐近无偏</strong>的）。</li>
+<li><strong>命题 2.1（线性纠偏方法，课件 Slide 64）</strong>：若某有偏估计量 <span class="arithmatex">\(\hat{\theta}\)</span> 满足 <span class="arithmatex">\(E(\hat{\theta}) = a\theta + b\)</span>（其中 <span class="arithmatex">\(a \neq 0, b\)</span> 为已知常数），则构造 <span class="arithmatex">\(\hat{\theta}^* = \dfrac{1}{a}(\hat{\theta} - b)\)</span> 即为 <span class="arithmatex">\(\theta\)</span> 的无偏估计量。</li>
+</ul>
+<h3 id="22-efficiency">2.2 有效性准则 (Efficiency)<a class="headerlink" href="#22-efficiency" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>定义 2.2（有效性 Efficiency）</strong>：设 <span class="arithmatex">\(\hat{\theta}_1\)</span> 和 <span class="arithmatex">\(\hat{\theta}_2\)</span> 都是未知参数 <span class="arithmatex">\(\theta\)</span> 的<strong>无偏估计量</strong>（前提必须先满足无偏！）。若对所有 <span class="arithmatex">\(\theta \in \Theta\)</span> 均有
+  $$
+  Var(\hat{\theta}_1) \le Var(\hat{\theta}_2), \qquad \forall \theta \in \Theta
+  $$
+  且至少存在一个 <span class="arithmatex">\(\theta \in \Theta\)</span> 使严格不等号成立，则称 <strong><span class="arithmatex">\(\hat{\theta}_1\)</span> 比 <span class="arithmatex">\(\hat{\theta}_2\)</span> 更有效</strong>（方差越小的无偏估计量，取值越集中在真值附近）。</li>
+</ul>
+<h3 id="23-mean-squared-error-mse">2.3 均方误差准则 (Mean Squared Error, MSE)<a class="headerlink" href="#23-mean-squared-error-mse" title="Permanent link">&para;</a></h3>
+<p>当需要在<strong>有偏估计量</strong>与<strong>无偏估计量</strong>之间（或两个有偏估计量之间）做比较时，有效性准则不再适用，需同时兼顾方差与偏差，引入<strong>均方误差（MSE）</strong>：</p>
+<ul>
+<li><strong>定义 2.3（均方误差 MSE）</strong>：设 <span class="arithmatex">\(\hat{\theta}\)</span> 是 <span class="arithmatex">\(\theta\)</span> 的估计量（二阶矩存在），定义其均方误差为
+  $$
+  Mse(\hat{\theta}) = E\big[(\hat{\theta} - \theta)^2\big]
+  $$</li>
+<li><strong>定理 2.1（均方误差的方差-偏差分解式，Bias-Variance Decomposition，课件 Slide 71）</strong>：
+  $$
+  Mse(\hat{\theta}) = Var(\hat{\theta}) + \big[E(\hat{\theta}) - \theta\big]^2 = \text{方差} + \text{偏差}^2
+  $$
+  <em>（注：当 <span class="arithmatex">\(\hat{\theta}\)</span> 是无偏估计时，偏差为 <span class="arithmatex">\(0\)</span>，此时 <span class="arithmatex">\(Mse(\hat{\theta}) = Var(\hat{\theta})\)</span>）。</em></li>
+<li><strong>均方误差准则</strong>：若 <span class="arithmatex">\(Mse(\hat{\theta}_1) \le Mse(\hat{\theta}_2)\)</span> 对所有 <span class="arithmatex">\(\theta \in \Theta\)</span> 成立（且至少一点严格小于），则称在均方误差准则下 <span class="arithmatex">\(\hat{\theta}_1\)</span> 优于 <span class="arithmatex">\(\hat{\theta}_2\)</span>（在实际工程中，有时人们允许引入微小偏差以换取方差的大幅下降，从而获得更小的整体 MSE）。</li>
+</ul>
+<h3 id="24-consistency">2.4 相合性 / 一致性准则 (Consistency)<a class="headerlink" href="#24-consistency" title="Permanent link">&para;</a></h3>
+<p>无偏性、有效性和 MSE 都是在固定样本容量 <span class="arithmatex">\(n\)</span> 下的小样本性质；而<strong>相合性</strong>刻画的是当样本容量 <span class="arithmatex">\(n \to +\infty\)</span> 时的<strong>大样本渐近性质</strong>：</p>
+<ul>
+<li><strong>定义 2.4（弱相合估计量 Consistent Estimator）</strong>：设 <span class="arithmatex">\(\hat{\theta}_n = \hat{\theta}(X_1, \dots, X_n)\)</span> 是参数 <span class="arithmatex">\(\theta\)</span> 的估计量。若对任意 <span class="arithmatex">\(\theta \in \Theta\)</span>，当 <span class="arithmatex">\(n \to +\infty\)</span> 时，估计量序列<strong>依概率收敛</strong>于参数真值 <span class="arithmatex">\(\theta\)</span>：
+  $$
+  \hat{\theta}<em _infty="+\infty" _to="\to" n="n">n \xrightarrow{P} \theta \iff \lim</em>_n - \theta| &lt; \epsilon\big) = 1, \qquad \forall \epsilon &gt; 0
+  $$
+  则称 } P\big(|\hat{\theta<span class="arithmatex">\(\hat{\theta}_n\)</span> 是 <span class="arithmatex">\(\theta\)</span> 的<strong>（弱）相合估计量</strong>（或一致估计量）。</li>
+<li><strong>验证相合性的两大常用充分条件</strong>：</li>
+<li><strong>Chebyshev 不等式法（最通用）</strong>：若 <span class="arithmatex">\(\lim_{n \to +\infty} E(\hat{\theta}_n) = \theta\)</span>（渐近无偏）且 <span class="arithmatex">\(\lim_{n \to +\infty} Var(\hat{\theta}_n) = 0\)</span>，则由 Chebyshev 不等式立得 <span class="arithmatex">\(\hat{\theta}_n \xrightarrow{P} \theta\)</span>；</li>
+<li><strong>辛钦大数定律 + 连续映射法</strong>：对于矩估计量，由辛钦大数定律知样本原点矩 <span class="arithmatex">\(A_l \xrightarrow{P} \mu_l\)</span>，再由连续函数保持性直接推出连续函数形式的参数估计量也是相合估计（例如 <span class="arithmatex">\(\bar{X}, A_l, B_2, S^2, S\)</span> 均分别是 <span class="arithmatex">\(\mu, \mu_l, \sigma^2, \sigma^2, \sigma\)</span> 的相合估计）。</li>
+</ul>
+<hr />
+<h2 id="3-7172-selected-examples">3 第七章（§7.1–§7.2）核心例题精解 (Selected Examples)<a class="headerlink" href="#3-7172-selected-examples" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Example 7.1 &amp; 7.2: Uniform Distribution U[0, θ] Full Analysis (MM, MLE, Unbiasedness, Efficiency, MSE &amp; Consistency)（均匀分布 U[0, θ] 大满贯综合题）</summary>
+<p><strong>题目汇总（整合课件 Ex 10, 17, 18, 21, 23，期中/小测最高频综合大题模板）：</strong>
+设总体 <span class="arithmatex">\(X \sim U[0, \theta]\)</span>（<span class="arithmatex">\(\theta &gt; 0\)</span> 未知），<span class="arithmatex">\(X = (X_1, X_2, \dots, X_n) \ (n \ge 3)\)</span> 是来自总体 <span class="arithmatex">\(X\)</span> 的简单随机样本。
+1. 求参数 <span class="arithmatex">\(\theta\)</span> 的矩估计量 <span class="arithmatex">\(\hat{\theta}_1\)</span> 和极大似然估计量 <span class="arithmatex">\(\hat{\theta}_{\text{MLE}}\)</span>；
+2. 检验 <span class="arithmatex">\(\hat{\theta}_1\)</span> 与 <span class="arithmatex">\(\hat{\theta}_{\text{MLE}}\)</span> 的<strong>无偏性</strong>；若无偏性不成立，对其进行线性纠偏得到无偏估计量 <span class="arithmatex">\(\hat{\theta}_2\)</span>；
+3. 比较两个无偏估计量 <span class="arithmatex">\(\hat{\theta}_1\)</span> 与 <span class="arithmatex">\(\hat{\theta}_2\)</span> 的<strong>有效性</strong>；
+4. 比较 <span class="arithmatex">\(\hat{\theta}_1\)</span> 与原极大似然估计量 <span class="arithmatex">\(\hat{\theta}_{\text{MLE}}\)</span> 的<strong>均方误差（MSE）</strong>；
+5. 证明 <span class="arithmatex">\(\hat{\theta}_1\)</span> 与 <span class="arithmatex">\(\hat{\theta}_2\)</span> 都是 <span class="arithmatex">\(\theta\)</span> 的<strong>相合估计量</strong>。</p>
+<hr />
+<p><strong>详细解答：</strong></p>
+<p><strong>1. 求矩估计量 <span class="arithmatex">\(\hat{\theta}_1\)</span> 与极大似然估计量 <span class="arithmatex">\(\hat{\theta}_{\text{MLE}}\)</span></strong>：
+* <strong>矩估计</strong>：<span class="arithmatex">\(E(X) = \frac{0 + \theta}{2} = \frac{\theta}{2} \implies \theta = 2E(X)\)</span>，用 <span class="arithmatex">\(\bar{X}\)</span> 替换 <span class="arithmatex">\(E(X)\)</span> 得 <strong><span class="arithmatex">\(\hat{\theta}_1 = 2\bar{X}\)</span></strong>。
+* <strong>极大似然估计</strong>：似然函数为
+  $$
+  L(\theta) = \prod_{i=1}^n f(x_i; \theta) = \begin{cases}
+  \dfrac{1}{\theta^n}, &amp; 0 \le x_1, x_2, \dots, x_n \le \theta, \[6pt]
+  0, &amp; \text{其他}.
+  \end{cases}
+  $$
+  使 <span class="arithmatex">\(L(\theta) &gt; 0\)</span> 的条件等价于 <span class="arithmatex">\(\theta \ge \max\{x_1, \dots, x_n\} = x_{(n)}\)</span>。在该区间 <span class="arithmatex">\([x_{(n)}, +\infty)\)</span> 上，<span class="arithmatex">\(L(\theta) = \theta^{-n}\)</span> 关于 <span class="arithmatex">\(\theta\)</span> <strong>严格单调递减</strong>，故在左端点边界 <span class="arithmatex">\(\theta = x_{(n)}\)</span> 处取得最大值，即 <strong><span class="arithmatex">\(\hat{\theta}_{\text{MLE}} = X_{(n)} = \max\{X_1, \dots, X_n\}\)</span></strong>。</p>
+<hr />
+<p><strong>2. 检验无偏性并纠偏</strong>：
+* 对 <span class="arithmatex">\(\hat{\theta}_1 = 2\bar{X}\)</span>：<span class="arithmatex">\(E(\hat{\theta}_1) = 2E(\bar{X}) = 2 \cdot \frac{\theta}{2} = \theta\)</span>，故 <strong><span class="arithmatex">\(\hat{\theta}_1 = 2\bar{X}\)</span> 是无偏估计</strong>。
+* 对 <span class="arithmatex">\(\hat{\theta}_{\text{MLE}} = X_{(n)}\)</span>：先求最大值次序统计量 <span class="arithmatex">\(X_{(n)}\)</span> 的分布函数与密度函数：
+  $$
+  F_{X_{(n)}}(x) = [F(x)]^n = \left(\frac{x}{\theta}\right)^n \ (0 \le x \le \theta) \implies f_{X_{(n)}}(x) = \frac{n x^{n-1}}{\theta^n} \ (0 \le x \le \theta)
+  $$
+  计算期望：
+  $$
+  E(X_{(n)}) = \int_0^\theta x \cdot \frac{n x^{n-1}}{\theta^n}\,dx = \frac{n}{\theta^n} \cdot \frac{\theta^{n+1}}{n + 1} = \frac{n}{n + 1}\theta \neq \theta
+  $$
+  故 <strong><span class="arithmatex">\(\hat{\theta}_{\text{MLE}} = X_{(n)}\)</span> 是有偏估计</strong>（低估了 <span class="arithmatex">\(\theta\)</span>，但当 <span class="arithmatex">\(n \to \infty\)</span> 时 <span class="arithmatex">\(\frac{n}{n+1}\theta \to \theta\)</span>，是渐近无偏的）。
+  乘以常数因子 <span class="arithmatex">\(\frac{n+1}{n}\)</span> 进行纠偏，得到无偏估计量 <strong><span class="arithmatex">\(\hat{\theta}_2 = \dfrac{n + 1}{n} X_{(n)}\)</span></strong>（满足 <span class="arithmatex">\(E(\hat{\theta}_2) = \theta\)</span>）。</p>
+<hr />
+<p><strong>3. 比较两个无偏估计量 <span class="arithmatex">\(\hat{\theta}_1\)</span> 与 <span class="arithmatex">\(\hat{\theta}_2\)</span> 的有效性</strong>：
+* 计算 <span class="arithmatex">\(Var(\hat{\theta}_1)\)</span>：因 <span class="arithmatex">\(X \sim U[0, \theta]\)</span> 有 <span class="arithmatex">\(Var(X) = \frac{\theta^2}{12}\)</span>，故
+  $$
+  Var(\hat{\theta}<em _n_="(n)">1) = Var(2\bar{X}) = 4 \cdot \frac{Var(X)}{n} = \frac{\theta^2}{3n}
+  $$
+* 计算 <span class="arithmatex">\(Var(\hat{\theta}_2)\)</span>：先求 <span class="arithmatex">\(E(X_{(n)}^2) = \int_0^\theta x^2 \cdot \frac{n x^{n-1}}{\theta^n}\,dx = \frac{n}{n + 2}\theta^2\)</span>，则
+  $$
+  Var(X</em>\theta^2
+  $$
+  从而
+  $$
+  Var(\hat{\theta}}) = E(X_{(n)}^2) - \big[E(X_{(n)})\big]^2 = \left[\frac{n}{n + 2} - \left(\frac{n}{n + 1}\right)^2\right]\theta^2 = \frac{n}{(n + 1)^2(n + 2)<em _n_="(n)">2) = \left(\frac{n + 1}{n}\right)^2 Var(X</em>
+  $$
+  当 }) = \frac{\theta^2}{n(n + 2)<span class="arithmatex">\(n \ge 2\)</span> 时，<span class="arithmatex">\(n(n + 2) = n^2 + 2n &gt; 3n \iff n &gt; 1\)</span>，故 <strong><span class="arithmatex">\(Var(\hat{\theta}_2) = \dfrac{\theta^2}{n(n + 2)} &lt; \dfrac{\theta^2}{3n} = Var(\hat{\theta}_1)\)</span></strong>，即 <strong><span class="arithmatex">\(\hat{\theta}_2\)</span> 比 <span class="arithmatex">\(\hat{\theta}_1\)</span> 更有效</strong>！</p>
+<hr />
+<p><strong>4. 比较 <span class="arithmatex">\(\hat{\theta}_1\)</span> 与原 MLE <span class="arithmatex">\(\hat{\theta}_{\text{MLE}} = X_{(n)}\)</span> 的均方误差（MSE）</strong>：
+* 因 <span class="arithmatex">\(\hat{\theta}_1\)</span> 无偏，<span class="arithmatex">\(Mse(\hat{\theta}_1) = Var(\hat{\theta}_1) = \dfrac{\theta^2}{3n}\)</span>；
+* 对有偏估计 <span class="arithmatex">\(\hat{\theta}_{\text{MLE}} = X_{(n)}\)</span>，由方差-偏差分解式：
+  $$
+  \begin{aligned}
+  Mse(X_{(n)}) &amp;= Var(X_{(n)}) + \big[E(X_{(n)}) - \theta\big]^2 \
+  &amp;= \frac{n}{(n + 1)^2(n + 2)}\theta^2 + \left(\frac{n}{n + 1}\theta - \theta\right)^2 \
+  &amp;= \frac{n + (n + 2)}{(n + 1)^2(n + 2)}\theta^2 = \frac{2(n + 1)}{(n + 1)^2(n + 2)}\theta^2 = \frac{2\theta^2}{(n + 1)(n + 2)}
+  \end{aligned}
+  $$
+  当 <span class="arithmatex">\(n \ge 3\)</span> 时，<span class="arithmatex">\((n + 1)(n + 2) = n^2 + 3n + 2 &gt; 6n \iff (n-1)(n-2) &gt; 0\)</span>，故 <strong><span class="arithmatex">\(Mse(X_{(n)}) = \dfrac{2\theta^2}{(n + 1)(n + 2)} &lt; \dfrac{\theta^2}{3n} = Mse(\hat{\theta}_1)\)</span></strong>，即在 MSE 准则下 <span class="arithmatex">\(X_{(n)}\)</span> 优于 <span class="arithmatex">\(2\bar{X}\)</span>。</p>
+<hr />
+<p><strong>5. 证明相合性</strong>：
+由于 <span class="arithmatex">\(E(\hat{\theta}_1) = E(\hat{\theta}_2) = \theta\)</span>，且当 <span class="arithmatex">\(n \to +\infty\)</span> 时，<span class="arithmatex">\(Var(\hat{\theta}_1) = \frac{\theta^2}{3n} \to 0\)</span>、<span class="arithmatex">\(Var(\hat{\theta}_2) = \frac{\theta^2}{n(n+2)} \to 0\)</span>，由 Chebyshev 不等式立得 <span class="arithmatex">\(\hat{\theta}_1 \xrightarrow{P} \theta\)</span> 且 <span class="arithmatex">\(\hat{\theta}_2 \xrightarrow{P} \theta\)</span>，两者均为相合估计量。</p>
+</details>
+<details>
+<summary>Example 7.3 &amp; 7.4: Shifted Exponential Distribution &amp; Discrete Parametric Distribution Estimation（双参数平移指数分布与离散分布律的 MM / MLE 求解）</summary>
+<p><strong>题目汇总：</strong>
+* <strong>Ex 7.3（课件 Ex 11）</strong>：设总体 <span class="arithmatex">\(X\)</span> 的概率密度为 <span class="arithmatex">\(f(x; \theta, \mu) = \dfrac{1}{\theta}e^{-\frac{x - \mu}{\theta}} \ (x \ge \mu)\)</span>，其他处为 <span class="arithmatex">\(0\)</span>（其中 <span class="arithmatex">\(\theta &gt; 0, \mu \in \mathbb{R}\)</span> 均未知）。求 <span class="arithmatex">\(\theta\)</span> 和 <span class="arithmatex">\(\mu\)</span> 的矩估计量与极大似然估计量。
+* <strong>Ex 7.4（课件 Ex 14）</strong>：设总体 <span class="arithmatex">\(X\)</span> 的概率分布律为 <span class="arithmatex">\(P(X = 0) = \theta, \ P(X = 1) = \lambda, \ P(X = 2) = 1 - \theta - \lambda\)</span>（<span class="arithmatex">\(\theta, \lambda &gt; 0, \theta + \lambda &lt; 1\)</span>）。现观测到样本值 <span class="arithmatex">\(x = (0, 2, 1, 0, 0, 2, 1, 2)\)</span>，求 <span class="arithmatex">\(\theta, \lambda\)</span> 的矩估计值与极大似然估计值。</p>
+<hr />
+<p><strong>详细解答：</strong></p>
+<p><strong>1. 双参数平移指数分布的边界单调 + 微分混合求解（Ex 7.3，极易错题！）</strong>：
+* <strong>矩估计</strong>：作换元 <span class="arithmatex">\(t = \frac{x - \mu}{\theta}\)</span>，算得 <span class="arithmatex">\(E(X) = \mu + \theta\)</span>，<span class="arithmatex">\(Var(X) = \theta^2\)</span>。反解参数并代换得：
+  $$
+  \begin{cases}
+  \theta = \sqrt{\nu_2}, \
+  \mu = \mu_1 - \sqrt{\nu_2},
+  \end{cases}
+  \implies \begin{cases}
+  \hat{\theta}<em i="1">{\text{MM}} = \sqrt{B_2} = \sqrt{\dfrac{1}{n}\displaystyle\sum</em>, \[8pt]
+  \hat{\mu}}^n (X_i - \bar{X})^2<em i="1">{\text{MM}} = \bar{X} - \sqrt{B_2}.
+  \end{cases}
+  $$
+* <strong>极大似然估计（先用定义法固定边界 <span class="arithmatex">\(\mu\)</span>，再用微分法求 <span class="arithmatex">\(\theta\)</span>！）</strong>：
+  写出似然函数：
+  $$
+  L(\theta, \mu) = \prod</em>^n (x_i - \mu) \right}, \qquad x_i \ge \mu \ (i = 1, \dots, n)
+  $$
+  1. }^n \frac{1}{\theta}e^{-\frac{x_i - \mu}{\theta}} = \frac{1}{\theta^n}\exp\left{ -\frac{1}{\theta}\sum_{i=1<strong>先求 <span class="arithmatex">\(\mu\)</span></strong>：要使 <span class="arithmatex">\(L(\theta, \mu) &gt; 0\)</span>，必须满足所有 <span class="arithmatex">\(x_i \ge \mu \iff \mu \le \min\{x_1, \dots, x_n\} = x_{(1)}\)</span>。固定任意 <span class="arithmatex">\(\theta &gt; 0\)</span> 时，<span class="arithmatex">\(L(\theta, \mu)\)</span> 中的因子 <span class="arithmatex">\(e^{n\mu / \theta}\)</span> 关于 <span class="arithmatex">\(\mu\)</span> <strong>严格单调递增</strong>，因此 <span class="arithmatex">\(\mu\)</span> 越大似然函数越大，在右边界处取得最大值：<strong><span class="arithmatex">\(\hat{\mu}_{\text{MLE}} = X_{(1)} = \min\{X_1, \dots, X_n\}\)</span></strong>；
+  2. <strong>再求 <span class="arithmatex">\(\theta\)</span></strong>：将 <span class="arithmatex">\(\mu = x_{(1)}\)</span> 代入对数似然函数 <span class="arithmatex">\(\ln L(\theta, x_{(1)}) = -n\ln\theta - \frac{1}{\theta}\sum_{i=1}^n (x_i - x_{(1)})\)</span>，对 <span class="arithmatex">\(\theta\)</span> 求导令其为 <span class="arithmatex">\(0\)</span>：
+     $$
+     \frac{\partial \ln L}{\partial \theta} = -\frac{n}{\theta} + \frac{1}{\theta^2}\sum_{i=1}^n (x_i - x_{(1)}) = 0 \implies \hat{\theta}<em _1_="(1)">{\text{MLE}} = \bar{X} - X</em>
+     $$</p>
+<hr />
+<p><strong>2. 离散分布律的多参数估计（Ex 7.4）</strong>：
+* <strong>矩估计</strong>：
+  $$
+  \begin{cases}
+  \mu_1 = E(X) = 0\cdot\theta + 1\cdot\lambda + 2(1 - \theta - \lambda) = 2 - 2\theta - \lambda, \
+  \mu_2 = E(X^2) = 0^2\cdot\theta + 1^2\cdot\lambda + 2^2(1 - \theta - \lambda) = 4 - 4\theta - 3\lambda,
+  \end{cases}
+  \implies \begin{cases}
+  \lambda = 2\mu_1 - \mu_2, \
+  \theta = 1 - \dfrac{3}{2}\mu_1 + \dfrac{1}{2}\mu_2.
+  \end{cases}
+  $$
+  由样本 <span class="arithmatex">\(x = (0, 2, 1, 0, 0, 2, 1, 2)\)</span>（共 8 个数：3 个 <code>0</code>，2 个 <code>1</code>，3 个 <code>2</code>），算得样本均值 <span class="arithmatex">\(\bar{x} = \frac{8}{8} = 1\)</span>，样本二阶矩 <span class="arithmatex">\(a_2 = \frac{2\times 1^2 + 3\times 2^2}{8} = \frac{14}{8} = 1.75\)</span>。代入得矩估计值为：
+  $$
+  \hat{\lambda}<em _text_MM="\text{MM">{\text{MM}} = 2(1) - 1.75 = \mathbf{0.25}, \qquad \hat{\theta}</em>
+  $$
+* }} = 1 - 1.5 + 0.875 = \mathbf{0.375<strong>极大似然估计</strong>：似然函数为 <span class="arithmatex">\(L(\theta, \lambda) = \theta^3 \lambda^2 (1 - \theta - \lambda)^3\)</span>，取对数求偏导：
+  $$
+  \begin{cases}
+  \dfrac{\partial \ln L}{\partial \theta} = \dfrac{3}{\theta} - \dfrac{3}{1 - \theta - \lambda} = 0, \[6pt]
+  \dfrac{\partial \ln L}{\partial \lambda} = \dfrac{2}{\lambda} - \dfrac{3}{1 - \theta - \lambda} = 0,
+  \end{cases}
+  \implies \hat{\theta}<em _text_MLE="\text{MLE">{\text{MLE}} = \frac{3}{8} = \mathbf{0.375}, \quad \hat{\lambda}</em>
+  $$}} = \frac{2}{8} = \mathbf{0.25</p>
+</details>
+<details>
+<summary>Example 7.5 &amp; 7.6: Optimal Pooled Variance Weights &amp; MSE Comparison between S² and B₂（双正态样本方差加权最有效性证明与 S²、B₂ 的均方误差对比）</summary>
+<p><strong>题目汇总：</strong>
+* <strong>Ex 7.5（课件 Ex 19）</strong>：设独立样本 <span class="arithmatex">\(X = (X_1, \dots, X_{n_1})\)</span> 与 <span class="arithmatex">\(Y = (Y_1, \dots, Y_{n_2})\)</span> 分别来自等方差正态总体 <span class="arithmatex">\(N(\mu_1, \sigma^2)\)</span> 和 <span class="arithmatex">\(N(\mu_2, \sigma^2)\)</span>，样本方差为 <span class="arithmatex">\(S_1^2, S_2^2\)</span>。令 <span class="arithmatex">\(T = a S_1^2 + b S_2^2\)</span>。(1) 求 <span class="arithmatex">\(T\)</span> 为 <span class="arithmatex">\(\sigma^2\)</span> 无偏估计的条件；(2) 在所有无偏组合中，证明当 <span class="arithmatex">\(T = S_w^2\)</span>（合样本方差）时最有效。
+* <strong>Ex 7.6（课件 Ex 20）</strong>：在正态总体 <span class="arithmatex">\(N(\mu, \sigma^2)\)</span> 下（样本容量 <span class="arithmatex">\(n \ge 2\)</span>），用均方误差准则比较样本方差 <span class="arithmatex">\(S^2\)</span> 与样本二阶中心矩 <span class="arithmatex">\(B_2 = \frac{1}{n}\sum_{i=1}^n (X_i - \bar{X})^2\)</span> 对 <span class="arithmatex">\(\sigma^2\)</span> 的估计优劣。</p>
+<hr />
+<p><strong>详细解答：</strong></p>
+<p><strong>1. 合样本方差 <span class="arithmatex">\(S_w^2\)</span> 最有效性的严格证明（Ex 7.5）</strong>：
+* <strong>(1) 无偏条件</strong>：<span class="arithmatex">\(E(T) = a E(S_1^2) + b E(S_2^2) = (a + b)\sigma^2 = \sigma^2 \iff \mathbf{a + b = 1}\)</span>。
+* <strong>(2) 最小方差权重的导出</strong>：由 <span class="arithmatex">\(b = 1 - a\)</span> 及两样本独立性，且正态总体下 <span class="arithmatex">\(Var(S_i^2) = \frac{2\sigma^4}{n_i - 1}\)</span>：
+  $$
+  Var(T) = a^2 Var(S_1^2) + (1 - a)^2 Var(S_2^2) = 2\sigma^4 \left[ \frac{a^2}{n_1 - 1} + \frac{(1 - a)^2}{n_2 - 1} \right]
+  $$
+  对 <span class="arithmatex">\(a\)</span> 求导令其为零：
+  $$
+  \frac{d Var(T)}{da} = 4\sigma^4 \left[ \frac{a}{n_1 - 1} - \frac{1 - a}{n_2 - 1} \right] = 0 \implies a(n_2 - 1) = (1 - a)(n_1 - 1) \implies a = \frac{n_1 - 1}{n_1 + n_2 - 2}
+  $$
+  从而 <span class="arithmatex">\(b = 1 - a = \dfrac{n_2 - 1}{n_1 + n_2 - 2}\)</span>，此时 <span class="arithmatex">\(T = \dfrac{(n_1 - 1)S_1^2 + (n_2 - 1)S_2^2}{n_1 + n_2 - 2} = S_w^2\)</span> 方差最小，最为有效！</p>
+<hr />
+<p><strong>2. 均方误差准则下 <span class="arithmatex">\(B_2\)</span> 优于 <span class="arithmatex">\(S^2\)</span>（Ex 7.6，经典反直觉结论！）</strong>：
+* 因为 <span class="arithmatex">\(S^2\)</span> 是 <span class="arithmatex">\(\sigma^2\)</span> 的无偏估计，故 <span class="arithmatex">\(Mse(S^2) = Var(S^2) = \dfrac{2\sigma^4}{n - 1}\)</span>；
+* 而对于有偏估计 <span class="arithmatex">\(B_2 = \dfrac{n - 1}{n}S^2\)</span>，其期望为 <span class="arithmatex">\(E(B_2) = \dfrac{n - 1}{n}\sigma^2\)</span>（偏差为 <span class="arithmatex">\(-\frac{1}{n}\sigma^2\)</span>），方差为 <span class="arithmatex">\(Var(B_2) = \left(\dfrac{n - 1}{n}\right)^2 Var(S^2) = \dfrac{2(n - 1)}{n^2}\sigma^4\)</span>。代入 MSE 分解式：
+  $$
+  \begin{aligned}
+  Mse(B_2) &amp;= Var(B_2) + \big[E(B_2) - \sigma^2\big]^2 \
+  &amp;= \frac{2(n - 1)}{n^2}\sigma^4 + \left(-\frac{1}{n}\sigma^2\right)^2 = \frac{2n - 1}{n^2}\sigma^4
+  \end{aligned}
+  $$
+* 比较两者大小（当 <span class="arithmatex">\(n \ge 2\)</span> 时）：
+  $$
+  \frac{2n - 1}{n^2} &lt; \frac{2}{n - 1} \iff (2n - 1)(n - 1) = 2n^2 - 3n + 1 &lt; 2n^2 \iff 3n &gt; 1 \quad (\text{恒成立！})
+  $$
+  因此，虽然 <span class="arithmatex">\(B_2\)</span> 略微有偏，但在<strong>均方误差（MSE）准则下 <span class="arithmatex">\(B_2\)</span> 严格优于无偏的 <span class="arithmatex">\(S^2\)</span></strong>！</p>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+        <script src="../../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
