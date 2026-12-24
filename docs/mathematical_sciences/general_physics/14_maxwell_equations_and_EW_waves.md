@@ -66,7 +66,7 @@ $$
 | **2. 磁场高斯定理**<br>（Gauss' Law for $\vec{B}$） | $$\nabla \cdot \vec{B} = 0$$ | $$\oint_S \vec{B} \cdot d\vec{S} = 0$$ | **瞬时空间约束**：自然界无磁单极子，磁感线恒闭合 |
 | **3. 法拉第感应定律**<br>（Faraday's Law） | $$\nabla \times \vec{E} = -\frac{\partial\vec{B}}{\partial t}$$ | $$\oint_C \vec{E} \cdot d\vec{l} = -\frac{d}{dt}\int_S \vec{B} \cdot d\vec{S}$$ | **场的时间演化**：变化的磁场激发涡旋电场 |
 | **4. 安培-麦克斯韦定律**<br>（Ampère-Maxwell Law） | $$\nabla \times \vec{B} = \mu_0\left(\vec{j} + \epsilon_0\frac{\partial\vec{E}}{\partial t}\right)$$ | $$\oint_C \vec{B} \cdot d\vec{l} = \mu_0\int_S \vec{j}\cdot d\vec{S} + \mu_0\epsilon_0\frac{d}{dt}\int_S \vec{E}\cdot d\vec{S}$$ | **场的时间演化**：传导电流与变化的电场共同激发磁场 |
-| **洛伦兹力公式**<br>（Lorentz Force Law） | \multicolumn{2}{c|}{$$\vec{F} = q\left(\vec{E} + \vec{v} \times \vec{B}\right)$$（结合牛顿第二定律决定电荷运动）} | **场对物质的作用**：电磁场对带电粒子施加作用力 |
+| **洛伦兹力公式**<br>（Lorentz Force Law） | $$\vec{F} = q\left(\vec{E} + \vec{v} \times \vec{B}\right)$$<br>（结合牛顿第二定律决定电荷运动） | 同一矢量式（力定律无微分/积分形式之分） | **场对物质的作用**：电磁场对带电粒子施加作用力 |
 
 *注：关于磁荷（Magnetic Charge, Section 14.2）：麦克斯韦方程组中唯一的不对称性在于存在电的静止源（电荷 $\rho$ 与电流 $\vec{j}$），却不存在磁荷 $\rho_m$ 与磁流 $\vec{j}_m$。保罗·狄拉克（Paul Dirac）曾证明，宇宙中只要存在一个磁单极子，就能从量子力学上完美解释为什么电荷是量子化的；但迄今为止所有实验搜寻均未发现磁单极子，$\nabla\cdot\vec{B} = 0$ 在实验精度内严格成立。*
 

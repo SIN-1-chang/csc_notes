@@ -74,11 +74,26 @@ nav:
           - 12 电感器与电感: mathematical_sciences/general_physics/12_inductors_and_inductance.md
           - 13 交流电路: mathematical_sciences/general_physics/13_AC_circuits.md
           - 14 麦克斯韦方程组与电磁波: mathematical_sciences/general_physics/14_maxwell_equations_and_EW_waves.md
+          - 15 作为电磁波的光: mathematical_sciences/general_physics/15_em_waves_and_light.md
+          - 16 几何光学: mathematical_sciences/general_physics/16_geometrical_optics.md
+          - 17 光的干涉: mathematical_sciences/general_physics/17_interference.md
+          - 18 光的衍射: mathematical_sciences/general_physics/18_diffraction.md
+          - 19 光栅与光谱: mathematical_sciences/general_physics/19_grating_spectra.md
+          - 20 光的偏振与双折射: mathematical_sciences/general_physics/20_polarization_birefringence.md
+          - 21 光的量子本性: mathematical_sciences/general_physics/21_quantum_light.md
+          - 22 物质波与波粒二象性: mathematical_sciences/general_physics/22_matter_waves.md
+          - 23 薛定谔方程与量子隧穿: mathematical_sciences/general_physics/23_schrodinger_eq.md
+          - 24 量子阱与束缚态: mathematical_sciences/general_physics/24_quantum_wells.md
+          - 25 氢原子: mathematical_sciences/general_physics/25_hydrogen_atom.md
       - 概率论与数理统计:
           - mathematical_sciences/probability_theory_and_statistics/index.md
           - 1 基本概念: mathematical_sciences/probability_theory_and_statistics/1_basic_concepts.md
           - 2 随机变量及其分布: mathematical_sciences/probability_theory_and_statistics/2_random_variables_and_distributions.md
           - 3 多维随机变量及其分布: mathematical_sciences/probability_theory_and_statistics/3_multivariate_distributions.md
+          - 4 随机变量的数字特征: mathematical_sciences/probability_theory_and_statistics/4_numerical_characteristics.md
+          - 5 大数定律与中心极限定理: mathematical_sciences/probability_theory_and_statistics/5_laws_of_large_numbers.md
+          - 6 样本及抽样分布: mathematical_sciences/probability_theory_and_statistics/6_sampling_distributions.md
+          - 7 点估计与估计量评价标准: mathematical_sciences/probability_theory_and_statistics/7_point_estimation_and_evaluation.md
       - 数值分析:
           - mathematical_sciences/numerical_analysis/index.md
           - 数值误差: mathematical_sciences/numerical_analysis/numerical_errors.md
