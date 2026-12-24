@@ -1,0 +1,292 @@
+# Chapter 21: The Quantum Nature of Light（光的量子本性）
+
+!!! abstract
+    General Physics II | 第二十一章课堂与教材整合笔记
+    
+    参考：
+    
+    - 课堂课件 `lecture21(2).pdf`: *The Quantum Nature of Light*（Xin Lu / Gentaro Watanabe）
+    - 配套教材 `quantum part textbook.pdf`, Chapter 1: *The Quantum Nature of Light*（Xin Wan） & Halliday, Resnick & Krane, Chapter 45: *The Nature of Light*
+    - 对应作业：`homework10_25.pdf`（P10-4 ～ P10-6）
+
+## 1 光电效应与爱因斯坦光子假说 (Photoelectric Effect & Photons)
+
+### 1.1 历史背景与实验装置
+
+19 世纪末电磁波理论看似已经彻底解决光的本性问题，但赫兹（Heinrich Hertz）在验证电磁波时偶然发现紫外线照射能增强金属电极放电能力。1900 年普朗克在解释黑体辐射谱时引入“量子”（quantum）概念（详见第 28 章），1905 年爱因斯坦将其推广到光与物质的相互作用中，成功解释了**光电效应（Photoelectric Effect）**。
+
+* **实验测量**：将频率为 $f$（教材中记作 $\nu$）的单色光照射到真空管内的金属靶极 $T$（Metal 1）上，打出**光电子（Photoelectrons）**，飞向收集杯 $C$（Metal 2）形成光电流 $i$。
+* **遏止电压（Stopping Potential，$V_{\text{stop}}$）**：调节滑动变阻器使收集极 $C$ 相对于靶极 $T$ 带负电，当光电流恰好降为零时的反向电压称为 $V_{\text{stop}}$。此时动能最大的光电子刚好在到达 $C$ 前被减速折返，其最大初动能为：
+  $$
+  K_{\max} = eV_{\text{stop}}
+  $$
+
+### 1.2 经典波动理论遭遇的三大难题
+
+按经典波动理论，光电场驱动金属内电子作受迫简谐振动，振幅（光强）越大电子获得能量越大；然而实验结果与之尖锐冲突：
+
+| 编号 | 实验观测事实 | 经典波动理论预期 | 光子模型解释（1905） |
+| :--- | :--- | :--- | :--- |
+| **难题 #1** | 固定入射光频率时，光电子最大初动能 **$K_{\max}$ 与光强无关** | 增大光强（增大 $E_m$）应给电子更强的“踢击”，$K_{\max}$ 应增大 | 光强只决定单位时间到达的**光子数目**，不改变单个光子能量 $hf$ |
+| **难题 #2** | 频率低于某**截止频率 $f_0$**（$\nu_{\text{th}}$）时，无论光多强都**不会发生**光电效应 | 只要光足够亮，任何低频光都能累积出足够能量击出电子 | 电子一次只能吸收一个光子；若 $hf < W$，单光子能量不足以克服逸出功 |
+| **难题 #3** | 光照开启后光电流**几乎瞬间产生**（无明显延迟，教材补充） | 极弱光照下电子应需较长能量累积时间才能挣脱表面 | 光强极弱仅降低光子抵达率（光电流变小），但单个光子能量仍一次交付 |
+
+### 1.3 光子能量、光电方程与光子数密度
+
+爱因斯坦（1905）提出：电磁辐射以离散的能量量子——**光子（Photon）**——的形式存在，频率为 $f$（角频率 $\omega = 2\pi f$）的单个光子能量为：
+
+$$
+E = hf = \hbar\omega, \qquad h = 2\pi\hbar \approx 6.63 \times 10^{-34}\text{ J}\cdot\text{s}
+$$
+
+* **量纲与常用自然单位**：普朗克常数 $h$ 的量纲为「能量 × 时间」，与角动量（动量 × 长度）相同。理论推导中常令 $\hbar = 1$（写 $E = \omega$）或 $c = 1$，最后再按量纲分析补回。
+* **逸出功（Work Function，$W$）**：电子从特定金属表面逃逸所需的最小束缚能，仅取决于金属材料本身，与光强和光频无关。典型值从约 **2.46 eV**（教材所列钠的取值）到 **6.35 eV**（铂），对应截止频率 $f_0 = W/h \sim 10^{15}\text{ Hz}$（多处于紫外波段）。
+* **爱因斯坦光电方程**：根据能量守恒 $hf = K + W$；表面电子若未因碰撞损耗额外动能，则获得最大初动能：
+  $$
+  K_{\max} = eV_{\text{stop}} = hf - W = h(f - f_0), \qquad W = hf_0
+  $$
+  * **$V_{\text{stop}}$–$f$ 直线特征**（不同金属平行）：**斜率**恒为 **$h/e$**（$K_{\max}$–$f$ 图斜率恒为 **$h$**），与金属种类无关；**横截距**为截止频率 $f_0 = W/h$；外推至 $f \to 0$ 的**纵截距**为 $-W/e$（或 $-W$）。
+  * *数据核对注记*：课件 p. 6 钠实验曲线所示 $f_0 \approx 5.5\times 10^{14}\text{ Hz}$，对应 $W = hf_0 \approx 2.28\text{ eV}$（略不同于教材 p. 10 列出的 2.46 eV）。
+* **光强与光子数密度（教材 Eq. 1.4–1.5）**：结合麦克斯韦电磁波理论，单色光强 $I$ 与光子数密度 $n$（单位体积光子数）分别为：
+  $$
+  I = \frac{\epsilon_0 E_m^2}{2}c = \frac{B_m^2}{2\mu_0}c, \qquad n = \frac{I/c}{hf} = \frac{\epsilon_0 E_m^2}{2hf}
+  $$
+  单位面积单位时间抵达的光子通量则为 $\Phi = nc = I/(hf)$。
+* **现实与生物医学联系**：皮肤癌常由紫外线诱发而不易由频率更低的可见光引起，关键在于分子/化学键响应依赖光子能量（频率）阈值而非总光强；人眼视觉极限方面，Hecht 等人（1942）测定可感知低至几个光子，Tinsley 等人（2016）还报告了显著高于随机水平的单光子探测证据。
+
+---
+
+## 2 光子动量与康普顿散射 (Photon Momentum & Compton Scattering)
+
+### 2.1 零质量相对论粒子的动量
+
+1916 年爱因斯坦进一步提出光子具有线动量。光子以真空光速 $c$ 运动、静止质量为 $m = 0$，代入狭义相对论能量-动量关系 $E^2 - c^2 p^2 = m^2 c^4 = 0$ 得：
+
+$$
+p = \frac{E}{c} = \frac{hf}{c} = \frac{h}{\lambda} = \hbar k
+$$
+
+### 2.2 康普顿散射实验（1923）
+
+* **经典预期 vs. 实验发现**：经典波动理论中，碳靶内电子在入射 X 射线交变电场驱动下作受迫振荡，理应仅辐射出**原频率/原波长**的散射波。然而康普顿（Arthur Compton）将单色 X 射线（$\lambda = 71.1\text{ pm}$）射向碳靶，在不同散射角 $\phi$ 下都观测到**两个显著强度峰**：
+  1. **未频移峰**：中心始终保持在入射波长 $\lambda$ 附近；
+  2. **频移峰（康普顿峰）**：中心位于更长波长 $\lambda' = \lambda + \Delta\lambda$ 处，且波长移动 $\Delta\lambda$ 随散射角 $\phi$ 增大而增大。
+* **康普顿频移公式**：
+  $$
+  \Delta\lambda \equiv \lambda' - \lambda = \frac{h}{mc}(1 - \cos\phi) = \lambda_C(1 - \cos\phi)
+  $$
+  其中 $\lambda_C \equiv \dfrac{h}{mc}$ 称为散射粒子的**康普顿波长**（物理意义：能量恰好等于该粒子静质能 $mc^2$ 的光子所对应的波长）。
+* **双峰来源定量解释**：
+  * **自由/松散束缚电子**（频移峰）：代入 $hc \approx 12400\text{ eV}\cdot\text{Å}$、$m_e c^2 \approx 511{,}000\text{ eV}$：
+    $$
+    \lambda_C = \frac{h}{m_e c} = \frac{hc}{m_e c^2} = \frac{12400\text{ eV}\cdot\text{Å}}{511{,}000\text{ eV}} \approx 2.426\text{ pm}
+    $$
+    当 $\phi = 90^\circ$ 时 $\Delta\lambda = 2.426\text{ pm}$；$\phi = 180^\circ$（背散射）时达最大 $\Delta\lambda_{\max} = 2\lambda_C \approx 4.852\text{ pm}$。
+  * **紧束缚电子 / 整个碳原子**（未频移峰）：12 个核子的碳原子质量约为电子的 $12 \times m_u/m_e \approx 12 \times 1836 \approx 22{,}000$ 倍（教材粗估为 $12 \times 2000 = 24{,}000$ 倍），康普顿波长小了四个数量级以上，频移小到可忽略，因此各角度都存在与入射波长重合的峰。
+
+<details markdown="1">
+<summary>展开推导：相对论能量-动量守恒导出康普顿频移公式</summary>
+
+设入射光子波长 $\lambda$（沿 $+x$ 方向），撞击静止质量为 $m$ 的目标粒子后，散射光子波长 $\lambda'$、散射角为 $\phi$，目标粒子以速度 $v$（洛伦兹因子 $\gamma = 1/\sqrt{1 - v^2/c^2}$）沿角度 $\theta$（位于 $-y$ 半平面）反冲。
+
+1. **写出三个守恒方程**：
+   $$
+   \begin{aligned}
+   \text{能量：}\quad & \frac{hc}{\lambda} + mc^2 = \frac{hc}{\lambda'} + \gamma mc^2 \\
+   x\text{ 动量：}\quad & \frac{h}{\lambda} = \frac{h}{\lambda'}\cos\phi + \gamma mv\cos\theta \\
+   y\text{ 动量：}\quad & 0 = \frac{h}{\lambda'}\sin\phi - \gamma mv\sin\theta
+   \end{aligned}
+   $$
+2. **消元整理（把含 $\gamma, v, \theta$ 的项孤立到右侧）**：
+   $$
+   \frac{h}{\lambda} - \frac{h}{\lambda'} + mc = \gamma mc \tag{1}
+   $$
+   $$
+   \frac{h}{\lambda} - \frac{h}{\lambda'}\cos\phi = \gamma mv\cos\theta \tag{2}
+   $$
+   $$
+   \frac{h}{\lambda'}\sin\phi = \gamma mv\sin\theta \tag{3}
+   $$
+3. **计算 $(1)^2 - (2)^2 - (3)^2$**：
+   * 右侧利用 $\gamma^2 m^2(c^2 - v^2) = m^2 c^2$，直接消去 $\gamma, v, \theta$！
+   * 左侧展开：
+     $$
+     \left(\frac{h^2}{\lambda^2} + \frac{h^2}{\lambda'^2} - \frac{2h^2}{\lambda\lambda'}\right) + 2mch\left(\frac{1}{\lambda} - \frac{1}{\lambda'}\right) + m^2 c^2 - \left(\frac{h^2}{\lambda^2} + \frac{h^2}{\lambda'^2} - \frac{2h^2}{\lambda\lambda'}\cos\phi\right) = m^2 c^2
+     $$
+4. **化简**：消去 $m^2 c^2$、$\frac{h^2}{\lambda^2}$ 与 $\frac{h^2}{\lambda'^2}$，得：
+   $$
+   2mch\frac{\lambda' - \lambda}{\lambda\lambda'} = \frac{2h^2}{\lambda\lambda'}(1 - \cos\phi) \implies \Delta\lambda = \lambda' - \lambda = \frac{h}{mc}(1 - \cos\phi)
+   $$
+
+</details>
+
+!!! tip "微观计算常用物理常数组合（SI 换算防错）"
+    * $hc \approx 12400\text{ eV}\cdot\text{Å} = 1240\text{ eV}\cdot\text{nm}$
+    * $\hbar c = hc/(2\pi) \approx 1973\text{ eV}\cdot\text{Å}$
+    * $m_e c^2 \approx 511{,}000\text{ eV} = 0.511\text{ MeV}$
+    * $e^2/(4\pi\epsilon_0) \approx 14.4\text{ eV}\cdot\text{Å}$（*注：`quantum part textbook.pdf` p. 12 简写作 $e^2 \approx 14.4\text{ eV}\cdot\text{Å}$，使用时勿漏 $4\pi\epsilon_0$*）
+
+---
+
+## 3 光子角动量与偏振的量子概率诠释 (Photon Spin & Polarization)
+
+### 3.1 自旋角动量与光学/量子手性对应
+
+量子力学中，单个光子除能量 $hf$ 与线动量 $h/\lambda$ 外，还携带内禀**自旋角动量**，其沿传播方向 $\vec{k}$ 的分量只能取 **$+\hbar$** 或 **$-\hbar$**（每当带电粒子发射或吸收一个光子，其角动量相应改变 $\pm\hbar$）。
+
+| 光学偏振态（迎光观察固定 $z$ 处 $\vec{E}$ 旋转） | 粒子物理手性 | 自旋角动量 $\vec{L}$ 相对 $\vec{k}$ | 投影值 | 归一化琼斯矢量 |
+| :--- | :--- | :--- | :---: | :---: |
+| **左旋圆偏振（$\mathcal{L}$-state，逆时针）** | **右手光子（Right-handed）** | 与传播方向 $\vec{k}, \vec{p}$ **同向** | $+\hbar$ | $\lvert L\rangle = \dfrac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ i \end{pmatrix}$ |
+| **右旋圆偏振（$\mathcal{R}$-state，顺时针）** | **左手光子（Left-handed）** | 与传播方向 $\vec{k}, \vec{p}$ **反向** | $-\hbar$ | $\lvert R\rangle = \dfrac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -i \end{pmatrix}$ |
+
+### 3.2 线偏振光与量子态叠加的概率诠释
+
+一束线偏振光与物质相互作用时，效果仿佛由等量左、右手光子组成；但**更准确的说法是：所有光子都是全同的，每一个单独的光子都处于两种自旋态的等权量子叠加中**，测量时以各 50% 的概率坍缩到其中之一：
+
+$$
+\lvert H\rangle = \frac{\lvert R\rangle + \lvert L\rangle}{\sqrt{2}} = \frac{1}{\sqrt{2}}\left[\frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -i \end{pmatrix} + \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ i \end{pmatrix}\right] = \begin{pmatrix} 1 \\ 0 \end{pmatrix}, \qquad \lvert V\rangle = \frac{i(\lvert R\rangle - \lvert L\rangle)}{\sqrt{2}} = \begin{pmatrix} 0 \\ 1 \end{pmatrix}
+$$
+
+同理，线偏振的水平/竖直基（$\{\lvert H\rangle, \lvert V\rangle\}$）与对角/反对角基（$\{\lvert D\rangle, \lvert A\rangle\}$）也互为无偏共轭叠加基：
+
+$$
+\lvert D\rangle = \frac{\lvert H\rangle + \lvert V\rangle}{\sqrt{2}}, \quad \lvert A\rangle = \frac{\lvert H\rangle - \lvert V\rangle}{\sqrt{2}} \qquad \Longleftrightarrow \qquad \lvert H\rangle = \frac{\lvert D\rangle + \lvert A\rangle}{\sqrt{2}}, \quad \lvert V\rangle = \frac{\lvert D\rangle - \lvert A\rangle}{\sqrt{2}}
+$$
+
+---
+
+## 4 Appendix 21A: 量子密钥分发与 BB84 协议 (QKD & BB84)
+
+### 4.1 加密困境与量子原理突破
+
+* **经典加密痛点**：若发送方 Alice 与接收方 Bob 反复使用同一加密映射 $f: m \to f(m)$，窃听者 Eve 可通过频率分析破解；改用动态密钥 $f(m, k)$（如大数乘积 $km$，分解时间随密钥**位数**超多项式增长），仍面临**如何在不泄密前提下频繁交换新密钥**的难题。
+* **量子破局**：量子测量必然干扰未知量子态——**不可能在不把未知态矢量改变到该可观测量本征态的情况下完成测量**，这使 Eve 窃听会留下可统计检测的痕迹。
+
+### 4.2 BB84 协议流程（Bennett & Brassard, 1984）
+
+Alice 每次随机选择两种测量基之一（$+$ 直角基或 $\times$ 对角基）编码 0/1，以线偏振矢量 $\vec{e} = (\cos\zeta, \sin\zeta)$ 发送单光子序列（按课件 p. 28 表格约定）：
+
+| 模式（基） | 二进制比特 | 偏振角 $\zeta$ | 琼斯矢量 |
+| :---: | :---: | :---: | :---: |
+| **$+$**（HV 基） | `0` | $0$ | $\lvert H\rangle$ |
+| **$+$**（HV 基） | `1` | $\pi/2$ | $\lvert V\rangle$ |
+| **$\times$**（DA 基） | `0` | $\pi/4$ | $\lvert D\rangle$ |
+| **$\times$**（DA 基） | `1` | $3\pi/4$ | $-\lvert A\rangle$（等价于 $\lvert A\rangle$） |
+
+1. **制备与发送**：Alice 随机选定基和比特，发送单光子偏振态。
+2. **随机基测量**：Bob 不知道 Alice 用了哪个基，独立随机选择 $+$ 或 $\times$ 分束器探测每个光子。
+3. **基比对与筛选密钥（Sifted Key）**：通过公开的经典信道，Alice 与 Bob **仅比对每个光子所用的基**（不公开比特值），丢弃选基不同的位（保留约 50%），得到共享的筛选密钥。
+
+### 4.3 窃听检测率（25% 误码率）与不可克隆定理
+
+<details markdown="1">
+<summary>展开计算：Eve 截获-重发攻击为何引发 25% 密钥不匹配？</summary>
+
+考虑已被 Alice 和 Bob 筛选保留的比特（双方选用了相同基，不妨记为 $+$ 基，Alice 发送 `0` 即 $\lvert H\rangle$）：
+
+1. **Eve 猜对基（概率 50%，用 $+$ 基测量）**：无损测得 $\lvert H\rangle$ 并重发 $\lvert H\rangle$；Bob 用 $+$ 基测得 `0`，**错误概率为 0**。
+2. **Eve 猜错基（概率 50%，用 $\times$ 基测量）**：$\lvert H\rangle = \frac{1}{\sqrt{2}}(\lvert D\rangle + \lvert A\rangle)$ 随机坍缩到 $\lvert D\rangle$ 或 $\lvert A\rangle$，Eve 重发该错误基态；Bob 再用 $+$ 基测量时，以 **50%** 概率错得 `1`（50% 概率巧合得到 `0`）。
+3. **总误码率（QBER）**：
+   $$
+   P_{\text{mismatch}} = 50\% \times 0 + 50\% \times 50\% = \mathbf{25\%}
+   $$
+
+Alice 和 Bob 只需在公开信道抽样比对筛选密钥的一小段，一旦发现接近 25% 的不匹配率即可立即察觉 Eve 窃听并废弃本次密钥（**Eve 可以破坏密钥建立，但无法在不被发现的情况下窃取密钥**）。
+
+* **为何必须依赖量子不可克隆定理（No-Cloning Theorem，回应课件 p. 32 提问）？** 偏振本身也有经典对应；经典世界中 Eve 可以用分光镜切走一小份强光脉冲备份而不显著干扰原脉冲，而量子态遵循**不可克隆定理——无法制造任意未知量子态的完全相同副本**。因此 Eve 不能把每个飞行的单光子“复制存档、等双方公开基后再测量”，只能在无基信息的情况下强行测量并扰动状态。
+
+</details>
+
+* **前沿实验里程碑**：中国“墨子号”（Micius）量子科学实验卫星（2016 年 8 月发射，轨道高度约 500 km）利用纠缠光子对在 1200 km 跨度上验证了量子非定域性，并实现了星地量子密钥分发（S.-K. Liao et al., *Nature* **549**, 43, 2017）。
+
+---
+
+## 5 课后作业重点精解 (Homework 10: P10-4 ～ P10-6)
+
+!!! tip "题面核对说明"
+    当前上下文未附带 `homework10_25.pdf` 原件，仅保留题型范围（P10-4：单色光源光子数估算；P10-5：钠金属光电效应图谱测 $h$、逸出功与截止波长；P10-6：康普顿散射反冲电子最大动能推导）。以下为 **P10-4** 与 **P10-5** 提供通用计算模板（如需代入原题数据，贴出题面即可补算），为纯符号推导题 **P10-6** 提供完整解答。
+
+<details markdown="1">
+<summary>P10-4: 单色光源光子发射率与光子数估算（通用公式模板）</summary>
+
+设单色光源总功率为 $P$、发光波长为 $\lambda$（频率 $f = c/\lambda$）：
+
+1. **单个光子能量**：
+   $$
+   E_{\text{photon}} = hf = \frac{hc}{\lambda}
+   $$
+   （若用 eV 快速估算：$E_{\text{photon}}\,[\text{eV}] \approx \dfrac{1240}{\lambda\,[\text{nm}]}$。）
+2. **单位时间发射的总光子数（发射率）**：
+   $$
+   R = \frac{dN}{dt} = \frac{P}{E_{\text{photon}}} = \frac{P\lambda}{hc}
+   $$
+3. **在时间 $t$ 内发射的总光子数**：$N = Rt = \dfrac{Pt\lambda}{hc}$。
+4. **拓展（各向同性点光源在距离 $r$ 处）**：光强 $I = \dfrac{P}{4\pi r^2}$，单位面积单位时间到达光子通量为 $\Phi = \dfrac{I}{hf} = \dfrac{P\lambda}{4\pi r^2 hc}$；半径为 $r$、厚度为 $dr$ 的球壳或接收面积 $A$ 对应的光子数直接乘以 $A$ 或 $4\pi r^2 dr/c$ 即可。
+
+</details>
+
+<details markdown="1">
+<summary>P10-5: 钠金属光电效应 $V_{\text{stop}}$–$f$ 图谱测 $h$、$W$ 与 $\lambda_0$（通用模板）</summary>
+
+由爱因斯坦光电方程改写为线性关系：
+
+$$
+V_{\text{stop}} = \left(\frac{h}{e}\right) f - \frac{W}{e}
+$$
+
+1. **从直线斜率测普朗克常数 $h$**：在拟合直线上读取尽量远离的两点 $(f_1, V_1)$ 与 $(f_2, V_2)$：
+   $$
+   \text{slope} = \frac{V_2 - V_1}{f_2 - f_1} = \frac{h}{e} \implies h = e\cdot\frac{V_2 - V_1}{f_2 - f_1}
+   $$
+   （若纵轴直接为 $K_{\max}$，单位 J 则斜率为 $h$；单位 eV 则斜率为 $h/e$。）
+2. **求截止频率 $f_0$ 与截止波长 $\lambda_0$**：直接读取直线与横轴（$V_{\text{stop}} = 0$）交点得 $f_0$，则：
+   $$
+   \lambda_0 = \frac{c}{f_0}
+   $$
+3. **求逸出功 $W$**：利用 $W = hf_0$（用上面测得的 $h$ 或标准 $h$，按题目要求），或在纵轴读取外推至 $f = 0$ 的截距 $V_0 = -W/e$ 得 $W = e\lvert V_0\rvert$（以 eV 计数值上等于 $\lvert V_0\rvert$）。
+4. **快速自检（对应课件 p. 6 钠图例）**：若 $f_0 \approx 5.5\times 10^{14}\text{ Hz}$，则 $\lambda_0 \approx 545\text{ nm}$，$W \approx 2.28\text{ eV}$；斜率标准值 $h/e \approx 4.14 \times 10^{-15}\text{ V}\cdot\text{s}$。
+
+</details>
+
+<details markdown="1">
+<summary>P10-6: 康普顿散射反冲电子最大动能 $K_{e,\max}$ 完整推导</summary>
+
+**题目**：波长为 $\lambda$（能量 $E_0 = hc/\lambda$）的光子与静止电子（质量 $m$）发生康普顿散射。证明反冲电子所能获得的最大动能为（给出波长与能量两种等价形式）。
+
+---
+
+#### 方法一：由康普顿频移公式直接导出
+
+1. 由能量守恒，反冲电子获得的动能等于光子损失的能量：
+   $$
+   K_e = \frac{hc}{\lambda} - \frac{hc}{\lambda'} = \frac{hc(\lambda' - \lambda)}{\lambda\lambda'} = \frac{hc\Delta\lambda}{\lambda(\lambda + \Delta\lambda)} = \frac{hc}{\lambda}\left(1 - \frac{1}{1 + \Delta\lambda/\lambda}\right)
+   $$
+2. 代入康普顿频移公式 $\Delta\lambda = \lambda_C(1 - \cos\phi)$，其中 $\lambda_C = \dfrac{h}{mc}$。显然 $K_e$ 是 $\Delta\lambda$ 的严格增函数；当散射角 **$\phi = 180^\circ$**（光子正碰后**反向弹回**，电子沿原方向正向前冲，$\theta = 0^\circ$）时，$1 - \cos\phi$ 取最大值 $2$，故：
+   $$
+   \Delta\lambda_{\max} = 2\lambda_C = \frac{2h}{mc}
+   $$
+3. 代入动能表达式得（**波长形式**）：
+   $$
+   K_{e,\max} = \frac{hc}{\lambda}\cdot\frac{2\lambda_C}{\lambda + 2\lambda_C} = \frac{2hc\lambda_C}{\lambda(\lambda + 2\lambda_C)} = \frac{2h^2 c}{\lambda(mc\lambda + 2h)}
+   $$
+4. 用入射光子能量 $E_0 = hc/\lambda$（以及无量纲参数 $\alpha \equiv \dfrac{E_0}{mc^2} = \dfrac{\lambda_C}{\lambda}$）改写得（**能量形式**）：
+   $$
+   K_{e,\max} = \frac{2\alpha}{1 + 2\alpha}E_0 = \frac{2E_0^2}{mc^2 + 2E_0} = \frac{E_0}{1 + \dfrac{mc^2}{2E_0}}
+   $$
+
+#### 方法二：一维正碰能量-动量守恒直接验证（独立交叉核验）
+
+正碰背散射（$\phi = 180^\circ, \ \theta = 0^\circ$）时，设散射光子能量为 $E' = E_0 - K_e$，则：
+* **动量守恒**：$\dfrac{E_0}{c} = -\dfrac{E'}{c} + p_e \implies p_e c = E_0 + E' = 2E_0 - K_e$；
+* **电子相对论色散关系**：$(K_e + mc^2)^2 - (p_e c)^2 = m^2 c^4$；
+* 代入展开并消去 $K_e^2$ 与 $m^2 c^4$：
+  $$
+  2K_e mc^2 - 4E_0^2 + 4E_0 K_e = 0 \implies K_{e,\max} = \frac{2E_0^2}{mc^2 + 2E_0}
+  $$
+
+#### 两个物理极限检验
+
+* **低能极限（$E_0 \ll mc^2 \iff \lambda \gg \lambda_C$）**：$K_{e,\max} \approx \dfrac{2E_0^2}{mc^2} = \dfrac{(2p_0)^2}{2m}$，与光子反向弹性撞击重静止靶的经典估算完全一致。
+* **高能极限（$E_0 \gg mc^2 \iff \lambda \ll \lambda_C$）**：$K_{e,\max} \approx E_0 - \dfrac{1}{2}mc^2$，绝大部分光子能量转移给电子，散射光子仅保留约 $\frac{1}{2}mc^2 \approx 0.256\text{ MeV}$ 的能量（波长约 $2\lambda_C$）。
+
+</details>

@@ -1,6 +1,6 @@
-# 普通物理（General Physics）
+# 普通物理 (General Physics)
 
-> 课程笔记索引 · 共 14 篇
+> 课程笔记索引 · 共 25 篇
 
 ## 电磁学
 
@@ -26,3 +26,27 @@
 12. [电感与互感](12_inductors_and_inductance.md)
 13. [交流电路](13_AC_circuits.md)
 14. [麦克斯韦方程组与电磁波](14_maxwell_equations_and_EW_waves.md)
+
+## 光学
+
+### 四、几何光学
+
+15. [光与电磁波](15_em_waves_and_light.md)
+16. [几何光学](16_geometrical_optics.md)
+
+### 五、波动光学
+
+17. [干涉](17_interference.md)
+18. [衍射](18_diffraction.md)
+19. [光栅光谱](19_grating_spectra.md)
+20. [偏振与双折射](20_polarization_birefringence.md)
+
+## 量子物理
+
+### 六、量子基础
+
+21. [光的量子性](21_quantum_light.md)
+22. [物质波](22_matter_waves.md)
+23. [薛定谔方程](23_schrodinger_eq.md)
+24. [量子阱](24_quantum_wells.md)
+25. [氢原子](25_hydrogen_atom.md)
