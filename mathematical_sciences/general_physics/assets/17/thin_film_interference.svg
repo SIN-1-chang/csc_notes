@@ -1,52 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 242" width="700" height="242" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 158" width="380" height="158" shape-rendering="geometricPrecision" style="background:#ffffff">
   <defs>
-    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
     </marker>
-    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb"/>
-    </marker>
-    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626"/>
-    </marker>
-    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0d9488"/>
-    </marker>
-    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#d97706"/>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
     </marker>
   </defs>
-  <rect x="1" y="1" width="698" height="240" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
-  <text x="350.0" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">三层薄膜反射干涉与半波损失判别</text>
-
-  <rect x="50" y="58" width="380" height="52" fill="#f8fafc"/>
-  <rect x="50" y="110" width="380" height="62" fill="#dbeafe" opacity="0.65"/>
-  <rect x="50" y="172" width="380" height="54" fill="#e2e8f0" opacity="0.8"/>
-  <line x1="50" y1="110" x2="430" y2="110" stroke="#1e293b" stroke-width="1.8"/>
-  <line x1="50" y1="172" x2="430" y2="172" stroke="#1e293b" stroke-width="1.8"/>
-  <text x="62" y="90" font-size="12" fill="#334155">介质 1（n₁，如空气）</text>
-  <text x="62" y="145" font-size="12" fill="#1e40af">薄膜 2（n₂，厚度 d）</text>
-  <text x="62" y="204" font-size="12" fill="#334155">基底 3（n₃）</text>
-  <line x1="210" y1="74" x2="210" y2="188" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
-  <line x1="158" y1="62" x2="210" y2="110" stroke="#2563eb" stroke-width="2" marker-end="url(#arrB)"/>
-  <line x1="210" y1="110" x2="262" y2="62" stroke="#dc2626" stroke-width="2" marker-end="url(#arrR)"/>
-  <text x="268" y="69" font-size="11.5" font-weight="600" fill="#dc2626">r₁</text>
-  <polyline points="210,110 248,172 286,110" fill="none" stroke="#0d9488" stroke-width="2"/>
-  <line x1="286" y1="110" x2="338" y2="62" stroke="#0d9488" stroke-width="2" marker-end="url(#arrT)"/>
-  <text x="344" y="69" font-size="11.5" font-weight="600" fill="#0d9488">r₂</text>
-  <circle cx="210" cy="110" r="4" fill="#dc2626"/>
-  <circle cx="248" cy="172" r="4" fill="#0d9488"/>
-  <line x1="406" y1="110" x2="406" y2="172" stroke="#334155" stroke-width="1.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
-  <text x="415" y="145" font-size="11.5" fill="#0f172a">d</text>
-  <text x="192" y="96" font-size="11" fill="#334155">θ₁</text>
-  <text x="216" y="138" font-size="11" fill="#0d9488">θ₂</text>
-  <rect x="456" y="62" width="224" height="156" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
-  <text x="568" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">反射相位突变（半波损失）</text>
-  <text x="470" y="112" font-size="11.2" fill="#dc2626">• 光疏 → 光密：突变 π（+λ/2）</text>
-  <text x="470" y="134" font-size="11.2" fill="#334155">• 光密 → 光疏：无突变（0）</text>
-  <line x1="470" y1="148" x2="666" y2="148" stroke="#cbd5e1" stroke-width="1"/>
-  <text x="470" y="169" font-size="11.2" fill="#1e40af">单次突变（如 n₁&lt;n₂&gt;n₃）：</text>
-  <text x="470" y="189" font-size="11.2" fill="#0f172a">Δ = 2n₂d cosθ₂ + λ/2</text>
-  <text x="470" y="208" font-size="10.5" fill="#64748b">（0次或2次突变：Δ = 2n₂d cosθ₂）</text>
-
+  <rect x="0" y="0" width="380" height="158" fill="#ffffff"/>
+  <rect x="30" y="64" width="320" height="52" fill="#f3f3f3"/>
+  <line x1="30.0" y1="64.0" x2="350.0" y2="64.0" stroke="#111111" stroke-width="1.35"/>
+  <line x1="30.0" y1="116.0" x2="350.0" y2="116.0" stroke="#111111" stroke-width="1.35"/>
+  <line x1="146.0" y1="24.0" x2="146.0" y2="144.0" stroke="#111111" stroke-width="0.85" stroke-dasharray="3.5,2.5"/>
+  <line x1="94.0" y1="22.0" x2="146.0" y2="64.0" stroke="#111111" stroke-width="1.3"/>
+  <line x1="94.0" y1="22.0" x2="120.0" y2="43.0" stroke="#111111" stroke-width="1.3" marker-end="url(#rayArr)"/>
+  <line x1="146.0" y1="64.0" x2="198.0" y2="22.0" stroke="#111111" stroke-width="1.3"/>
+  <line x1="146.0" y1="64.0" x2="172.0" y2="43.0" stroke="#111111" stroke-width="1.3" marker-end="url(#rayArr)"/>
+  <polyline points="146.00,64.00 178.00,116.00 210.00,64.00" fill="none" stroke="#111111" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="210.0" y1="64.0" x2="262.0" y2="22.0" stroke="#111111" stroke-width="1.3"/>
+  <line x1="210.0" y1="64.0" x2="236.0" y2="43.0" stroke="#111111" stroke-width="1.3" marker-end="url(#rayArr)"/>
+  <circle cx="146.0" cy="64.0" r="2.3" fill="#111111"/>
+  <circle cx="178.0" cy="116.0" r="2.3" fill="#111111"/>
+  <text x="206.0" y="26.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">r<tspan font-style="normal" font-size="9" dy="3">1</tspan><tspan dy="-3"></tspan></text>
+  <text x="272.0" y="26.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">r<tspan font-style="normal" font-size="9" dy="3">2</tspan><tspan dy="-3"></tspan></text>
+  <text x="58.0" y="48.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" fill="#111111">n<tspan font-style="normal" font-size="9" dy="3">1</tspan><tspan dy="-3"></tspan></text>
+  <text x="58.0" y="94.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" fill="#111111">n<tspan font-style="normal" font-size="9" dy="3">2</tspan><tspan dy="-3"></tspan></text>
+  <text x="58.0" y="138.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" fill="#111111">n<tspan font-style="normal" font-size="9" dy="3">3</tspan><tspan dy="-3"></tspan></text>
+  <line x1="316.0" y1="64.0" x2="316.0" y2="116.0" stroke="#111111" stroke-width="0.9" marker-start="url(#tkArr)" marker-end="url(#tkArr)"/>
+  <text x="326.0" y="94.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" fill="#111111">d</text>
+  <text x="132.0" y="54.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">θ<tspan font-style="normal" font-size="9" dy="3">1</tspan><tspan dy="-3"></tspan></text>
+  <text x="154.0" y="86.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">θ<tspan font-style="normal" font-size="9" dy="3">2</tspan><tspan dy="-3"></tspan></text>
 </svg>

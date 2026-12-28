@@ -3067,6 +3067,8 @@ f = \frac{r}{2}
    （亦可直接由平面曲线曲率半径公式 <span class="arithmatex">\(r = \left.\frac{(1 + x'^2)^{3/2}}{\lvert x'' \rvert}\right|_{y=0} = \frac{1}{1/(2f)} = 2f\)</span> 得到。）</li>
 </ol>
 </details>
+<p><img alt="凹球面镜旁轴反射聚焦" src="../assets/16/spherical_mirror_focus.svg" /></p>
+<p><em>图 16.1　凹球面镜旁轴光线反射与焦距 f = r/2</em></p>
 <h3 id="23">2.3 球面镜成像公式、放大率与四条作图光线<a class="headerlink" href="#23" title="Permanent link">&para;</a></h3>
 <p>在光线与主光轴夹角均很小（旁轴近似）的条件下，物距 <span class="arithmatex">\(p\)</span>、像距 <span class="arithmatex">\(i\)</span> 与焦距 <span class="arithmatex">\(f\)</span> 满足统一公式（适用于凹面镜 <span class="arithmatex">\(f &gt; 0\)</span>、凸面镜 <span class="arithmatex">\(f &lt; 0\)</span> 及平面镜 <span class="arithmatex">\(f = \infty\)</span>）：</p>
 <div class="arithmatex">\[
@@ -3127,6 +3129,8 @@ m \equiv \frac{h'}{h} = -\frac{i}{p}
 <li><strong>平面折射特例（<span class="arithmatex">\(r \to \infty\)</span>）</strong>：<span class="arithmatex">\(\frac{n_1}{p} + \frac{n_2}{i} = 0 \implies i = -\frac{n_2}{n_1}p\)</span>（即日常观察水底物体“变浅”的视深公式）。</li>
 <li><strong>光路可逆性（讲义补充）</strong>：将空气→玻璃的凸面/凹面折射情形直接反向追踪光线，即可自动得到玻璃→空气对应的全部折射情形。</li>
 </ul>
+<p><img alt="凸球面折射成像公式光路" src="../assets/16/spherical_refraction.svg" /></p>
+<p><em>图 16.2　凸球面折射成像光路与旁轴角度关系（n1/p + n2/i = (n2 − n1)/r）</em></p>
 <h3 id="32">3.2 薄透镜与磨镜者公式<a class="headerlink" href="#32" title="Permanent link">&para;</a></h3>
 <p><strong>透镜（Lens）</strong>是由两个共轴折射面组成的透明光学元件，只有当透镜折射率 <span class="arithmatex">\(n\)</span> 与周围介质折射率 <span class="arithmatex">\(n_{\text{medium}}\)</span> 不同时才能使光线偏折成像。<strong>薄透镜（Thin lens）</strong>指透镜最大厚度远小于物距 <span class="arithmatex">\(p\)</span>、像距 <span class="arithmatex">\(i\)</span> 以及两表面曲率半径 <span class="arithmatex">\(\lvert r_1 \rvert, \lvert r_2 \rvert\)</span>。</p>
 <p><strong>1. 磨镜者公式（Lens Maker's Equation，推导见 §5 P8-5）</strong>：
@@ -3321,10 +3325,11 @@ n_i(\hat{k}_i \times \hat{u}_n) = n_t(\hat{k}_t \times \hat{u}_n)
 </ol>
 <p><em>(验算特例：双凸透镜在空气中 <span class="arithmatex">\(r_1 &gt; 0, \ r_2 &lt; 0, \ n &gt; 1\)</span>，则 <span class="arithmatex">\(\frac{1}{r_1} - \frac{1}{r_2} &gt; 0 \implies f &gt; 0\)</span>，确为会聚透镜。)</em></p>
 </details>
-<p><img alt="三棱镜对称光路与最小偏向角" src="../assets/16/prism_min_deviation.svg" /></p>
 <h3 id="51-hw8-p8-3">5.1 补充：三棱镜最小偏向角（HW8 P8-3）与薄透镜作图速查<a class="headerlink" href="#51-hw8-p8-3" title="Permanent link">&para;</a></h3>
 <details>
 <summary>P8-3: 三棱镜对称光路与最小偏向角公式证明</summary>
+<p><img alt="三棱镜对称光路与最小偏向角" src="../assets/16/prism_min_deviation.svg" /></p>
+<p><em>图 16.4（习题 P8-3）　三棱镜对称入射与最小偏向角几何关系</em></p>
 <p><strong>题目</strong>：光线以入射角 <span class="arithmatex">\(\theta\)</span> 射入空气中顶角为 <span class="arithmatex">\(\phi\)</span>、折射率为 <span class="arithmatex">\(n\)</span> 的玻璃三棱镜，并恰好以<strong>相同角度 <span class="arithmatex">\(\theta\)</span></strong> 从另一侧出射。证明：</p>
 <div class="arithmatex">\[
 n = \frac{\sin\frac{1}{2}(\psi + \phi)}{\sin\frac{1}{2}\phi}
@@ -3340,6 +3345,7 @@ n = \frac{\sin\frac{1}{2}(\psi + \phi)}{\sin\frac{1}{2}\phi}
    $$</p>
 </details>
 <p><img alt="薄透镜三条主光线成像作图对比" src="../assets/16/thin_lens_ray_tracing.svg" /></p>
+<p><em>图 16.3　凸透镜（实像）与凹透镜（虚像）三条主光线作图对比</em></p>
 <div class="admonition tip">
 <p class="admonition-title">薄透镜作图三条主光线速查（24–25 / 25–26 期末高频！）</p>
 <p>画图时务必标清<strong>虚线（反向延长线）</strong>与<strong>焦点 <span class="arithmatex">\(F\)</span>、<span class="arithmatex">\(F'\)</span></strong>，切忌把凹透镜画成会聚：</p>

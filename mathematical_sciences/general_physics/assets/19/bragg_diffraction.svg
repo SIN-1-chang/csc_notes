@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 160" width="384" height="160" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="384" height="160" fill="#ffffff"/>
+  <line x1="56.0" y1="78.0" x2="326.0" y2="78.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="4,2.5"/>
+  <circle cx="86.0" cy="78.0" r="3.0" fill="#111111"/>
+  <circle cx="130.0" cy="78.0" r="3.0" fill="#111111"/>
+  <circle cx="174.0" cy="78.0" r="3.0" fill="#111111"/>
+  <circle cx="218.0" cy="78.0" r="3.0" fill="#111111"/>
+  <circle cx="262.0" cy="78.0" r="3.0" fill="#111111"/>
+  <line x1="56.0" y1="120.0" x2="326.0" y2="120.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="4,2.5"/>
+  <circle cx="86.0" cy="120.0" r="3.0" fill="#111111"/>
+  <circle cx="130.0" cy="120.0" r="3.0" fill="#111111"/>
+  <circle cx="174.0" cy="120.0" r="3.0" fill="#111111"/>
+  <circle cx="218.0" cy="120.0" r="3.0" fill="#111111"/>
+  <circle cx="262.0" cy="120.0" r="3.0" fill="#111111"/>
+  <line x1="72.0" y1="22.0" x2="174.0" y2="78.0" stroke="#111111" stroke-width="1.25"/>
+  <line x1="174.0" y1="78.0" x2="276.0" y2="22.0" stroke="#111111" stroke-width="1.25" marker-end="url(#rayArr)"/>
+  <line x1="32.0" y1="42.0" x2="174.0" y2="120.0" stroke="#111111" stroke-width="1.25"/>
+  <line x1="174.0" y1="120.0" x2="316.0" y2="42.0" stroke="#111111" stroke-width="1.25" marker-end="url(#rayArr)"/>
+  <line x1="174.0" y1="78.0" x2="152.0" y2="108.0" stroke="#111111" stroke-width="0.95" stroke-dasharray="3,2"/>
+  <line x1="174.0" y1="78.0" x2="196.0" y2="108.0" stroke="#111111" stroke-width="0.95" stroke-dasharray="3,2"/>
+  <line x1="338.0" y1="78.0" x2="338.0" y2="120.0" stroke="#111111" stroke-width="0.9" marker-start="url(#tkArr)" marker-end="url(#tkArr)"/>
+  <text x="348.0" y="103.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" fill="#111111">d</text>
+  <text x="126.0" y="72.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">θ</text>
+  <text x="190.0" y="146.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">布拉格条件：2d sinθ = mλ</text>
+</svg>

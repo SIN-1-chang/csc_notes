@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 182" width="344" height="182" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="344" height="182" fill="#ffffff"/>
+  <line x1="36.0" y1="96.0" x2="314.0" y2="96.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="4,3"/>
+  <line x1="42.0" y1="96.0" x2="152.0" y2="96.0" stroke="#111111" stroke-width="1.4" marker-end="url(#tkArr)"/>
+  <text x="92.0" y="86.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">p₀ = h/λ</text>
+  <circle cx="158.0" cy="96.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <text x="158.0" y="118.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">e⁻（静止）</text>
+  <line x1="164.0" y1="92.0" x2="266.0" y2="40.0" stroke="#111111" stroke-width="1.35" marker-end="url(#tkArr)"/>
+  <text x="232.0" y="48.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">p′ = h/λ′</text>
+  <line x1="164.0" y1="100.0" x2="266.0" y2="148.0" stroke="#111111" stroke-width="1.35" marker-end="url(#tkArr)"/>
+  <text x="236.0" y="152.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">p<tspan font-style="normal" font-size="9" dy="3">e</tspan><tspan dy="-3"></tspan></text>
+  <path d="M 192.00,96.00 A 34,34 0 0 0 188.29,80.56" fill="none" stroke="#111111" stroke-width="0.9"/>
+  <text x="198.0" y="86.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" fill="#111111">φ</text>
+  <path d="M 185.19,108.68 A 30,30 0 0 0 188.00,96.00" fill="none" stroke="#111111" stroke-width="0.9"/>
+  <text x="195.0" y="112.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" fill="#111111">θ</text>
+  <text x="180.0" y="170.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">λ′ − λ = (h/mc)(1 − cosφ)</text>
+</svg>

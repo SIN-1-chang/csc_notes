@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 476 190" width="476" height="190" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="476" height="190" fill="#ffffff"/>
+  <line x1="90.0" y1="24.0" x2="90.0" y2="156.0" stroke="#111111" stroke-width="1.8"/>
+  <ellipse cx="90" cy="54" rx="34" ry="10" fill="none" stroke="#111111" stroke-width="1.0" stroke-dasharray="4,2.5"/>
+  <ellipse cx="90" cy="126" rx="34" ry="10" fill="none" stroke="#111111" stroke-width="1.0" stroke-dasharray="4,2.5"/>
+  <line x1="56.0" y1="54.0" x2="56.0" y2="126.0" stroke="#111111" stroke-width="1.0" stroke-dasharray="4,2.5"/>
+  <line x1="124.0" y1="54.0" x2="124.0" y2="126.0" stroke="#111111" stroke-width="1.0" stroke-dasharray="4,2.5"/>
+  <line x1="124.0" y1="90.0" x2="148.0" y2="90.0" stroke="#111111" stroke-width="1.1" marker-end="url(#tkArr)"/>
+  <text x="138.0" y="82.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" font-weight="bold" fill="#111111">E</text>
+  <text x="90.0" y="174.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" fill="#111111">长直导线（圆柱面）</text>
+  <circle cx="240.0" cy="90.0" r="26" fill="#f7f7f7" stroke="#111111" stroke-width="1.6"/>
+  <circle cx="240.0" cy="90.0" r="46" fill="none" stroke="#111111" stroke-width="1.0" stroke-dasharray="4,2.5"/>
+  <line x1="240.0" y1="90.0" x2="286.0" y2="90.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="286.0" y1="90.0" x2="310.0" y2="90.0" stroke="#111111" stroke-width="1.1" marker-end="url(#tkArr)"/>
+  <text x="300.0" y="82.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" font-weight="bold" fill="#111111">E</text>
+  <text x="266.0" y="102.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">r</text>
+  <text x="240.0" y="174.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" fill="#111111">球对称（同心球面）</text>
+  <polygon points="355,140 375,38 425,38 405,140" fill="#f7f7f7" stroke="#111111" stroke-width="1.2"/>
+  <ellipse cx="362" cy="90" rx="8" ry="18" fill="none" stroke="#111111" stroke-width="1.0" stroke-dasharray="3,2"/>
+  <ellipse cx="422" cy="90" rx="8" ry="18" fill="none" stroke="#111111" stroke-width="1.0" stroke-dasharray="3,2"/>
+  <line x1="362.0" y1="72.0" x2="422.0" y2="72.0" stroke="#111111" stroke-width="1.0" stroke-dasharray="3,2"/>
+  <line x1="362.0" y1="108.0" x2="422.0" y2="108.0" stroke="#111111" stroke-width="1.0" stroke-dasharray="3,2"/>
+  <line x1="354.0" y1="90.0" x2="330.0" y2="90.0" stroke="#111111" stroke-width="1.1" marker-end="url(#tkArr)"/>
+  <line x1="430.0" y1="90.0" x2="454.0" y2="90.0" stroke="#111111" stroke-width="1.1" marker-end="url(#tkArr)"/>
+  <text x="338.0" y="82.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" font-weight="bold" fill="#111111">E</text>
+  <text x="446.0" y="82.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" font-weight="bold" fill="#111111">E</text>
+  <text x="395.0" y="174.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" fill="#111111">平面（高斯药丸盒）</text>
+</svg>

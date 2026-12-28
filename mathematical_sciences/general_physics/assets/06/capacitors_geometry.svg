@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 186" width="450" height="186" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="450" height="186" fill="#ffffff"/>
+  <line x1="44.0" y1="52.0" x2="118.0" y2="52.0" stroke="#111111" stroke-width="2.2"/>
+  <line x1="44.0" y1="112.0" x2="118.0" y2="112.0" stroke="#111111" stroke-width="2.2"/>
+  <line x1="58.0" y1="54.0" x2="58.0" y2="110.0" stroke="#111111" stroke-width="0.9" marker-end="url(#tkArr)"/>
+  <line x1="72.0" y1="54.0" x2="72.0" y2="110.0" stroke="#111111" stroke-width="0.9" marker-end="url(#tkArr)"/>
+  <line x1="86.0" y1="54.0" x2="86.0" y2="110.0" stroke="#111111" stroke-width="0.9" marker-end="url(#tkArr)"/>
+  <line x1="100.0" y1="54.0" x2="100.0" y2="110.0" stroke="#111111" stroke-width="0.9" marker-end="url(#tkArr)"/>
+  <line x1="128.0" y1="52.0" x2="128.0" y2="112.0" stroke="#111111" stroke-width="0.9" marker-start="url(#tkArr)" marker-end="url(#tkArr)"/>
+  <text x="136.0" y="86.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">d</text>
+  <text x="81.0" y="43.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">+σ, A</text>
+  <text x="81.0" y="152.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" fill="#111111">平行板电容器</text>
+  <text x="81.0" y="170.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">C = ε₀A/d</text>
+  <circle cx="228.0" cy="86.0" r="20" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+  <circle cx="228.0" cy="86.0" r="44" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+  <line x1="228.0" y1="86.0" x2="246.0" y2="77.0" stroke="#111111" stroke-width="0.9"/>
+  <text x="238.0" y="76.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">a</text>
+  <line x1="228.0" y1="86.0" x2="268.0" y2="104.0" stroke="#111111" stroke-width="0.9"/>
+  <text x="256.0" y="107.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">b</text>
+  <text x="228.0" y="152.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" fill="#111111">同轴圆柱电容器</text>
+  <text x="228.0" y="170.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">C = 2πε₀L / ln(b/a)</text>
+  <circle cx="366.0" cy="86.0" r="18" fill="#ffffff" stroke="#111111" stroke-width="1.4"/>
+  <circle cx="366.0" cy="86.0" r="44" fill="#ffffff" stroke="#111111" stroke-width="1.4"/>
+  <circle cx="366.0" cy="86.0" r="31" fill="none" stroke="#111111" stroke-width="0.7" stroke-dasharray="3,2.5"/>
+  <text x="366.0" y="62.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">a</text>
+  <text x="397.0" y="62.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">b</text>
+  <text x="366.0" y="152.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" fill="#111111">同心球形电容器</text>
+  <text x="366.0" y="170.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">C = 4πε₀ab/(b−a)</text>
+</svg>

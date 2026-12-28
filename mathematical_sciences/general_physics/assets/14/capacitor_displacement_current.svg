@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 356 184" width="356" height="184" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="356" height="184" fill="#ffffff"/>
+  <line x1="46.0" y1="98.0" x2="156.0" y2="98.0" stroke="#111111" stroke-width="1.4" marker-end="url(#tkArr)"/>
+  <line x1="156.0" y1="52.0" x2="156.0" y2="144.0" stroke="#111111" stroke-width="2.5"/>
+  <line x1="208.0" y1="52.0" x2="208.0" y2="144.0" stroke="#111111" stroke-width="2.5"/>
+  <line x1="208.0" y1="98.0" x2="326.0" y2="98.0" stroke="#111111" stroke-width="1.4" marker-end="url(#tkArr)"/>
+  <text x="72.0" y="88.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12.5" font-style="italic" fill="#111111">I</text>
+  <text x="296.0" y="88.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12.5" font-style="italic" fill="#111111">I</text>
+  <ellipse cx="106" cy="98" rx="14" ry="50" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="4,2.5"/>
+  <text x="106.0" y="40.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">环路 C</text>
+  <text x="124.0" y="146.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">S<tspan font-style="normal" font-size="9" dy="3">1</tspan><tspan dy="-3"></tspan></text>
+  <path d="M 106,48 C 180,22 184,70 184,98 C 184,126 180,174 106,148" fill="none" stroke="#111111" stroke-width="1.15" stroke-dasharray="5,2.5"/>
+  <text x="182.0" y="42.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">S<tspan font-style="normal" font-size="9" dy="3">2</tspan><tspan dy="-3"></tspan></text>
+  <line x1="162.0" y1="76.0" x2="202.0" y2="76.0" stroke="#111111" stroke-width="0.9" marker-end="url(#tkArr)"/>
+  <line x1="162.0" y1="98.0" x2="202.0" y2="98.0" stroke="#111111" stroke-width="0.9" marker-end="url(#tkArr)"/>
+  <line x1="162.0" y1="120.0" x2="202.0" y2="120.0" stroke="#111111" stroke-width="0.9" marker-end="url(#tkArr)"/>
+  <text x="182.0" y="168.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">I<tspan font-style="normal" font-size="8.5" dy="2.5">d</tspan><tspan dy="-2.5"></tspan> = ε₀ dΦ<tspan font-style="normal" font-size="8.5" dy="2.5">E</tspan><tspan dy="-2.5"></tspan>/dt = I</text>
+</svg>

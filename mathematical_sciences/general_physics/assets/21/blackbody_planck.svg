@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 178" width="386" height="178" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="386" height="178" fill="#ffffff"/>
+  <line x1="48.0" y1="150.0" x2="356.0" y2="150.0" stroke="#111111" stroke-width="1.05" marker-end="url(#tkArr)"/>
+  <line x1="48.0" y1="150.0" x2="48.0" y2="22.0" stroke="#111111" stroke-width="1.05" marker-end="url(#tkArr)"/>
+  <text x="362.0" y="154.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12.5" font-style="italic" fill="#111111">λ</text>
+  <text x="40.0" y="28.0" text-anchor="end" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">S(λ)</text>
+  <polyline points="62.60,150.00 65.64,149.96 68.68,149.70 71.72,148.69 74.77,146.16 77.81,141.48 80.85,134.44 83.89,125.34 86.93,114.82 89.97,103.66 93.02,92.60 96.06,82.26 99.10,73.08 102.14,65.30 105.18,59.04 108.22,54.29 111.27,50.97 114.31,48.95 117.35,48.07 120.39,48.17 123.43,49.09 126.48,50.67 129.52,52.79 132.56,55.32 135.60,58.16 138.64,61.21 141.68,64.42 144.73,67.71 147.77,71.03 150.81,74.35 153.85,77.64 156.89,80.86 159.93,84.01 162.98,87.06 166.02,90.01 169.06,92.85 172.10,95.57 175.14,98.18 178.18,100.68 181.23,103.06 184.27,105.32 187.31,107.48 190.35,109.53 193.39,111.48 196.43,113.33 199.48,115.08 202.52,116.74 205.56,118.32 208.60,119.81 211.64,121.23 214.68,122.57 217.73,123.84 220.77,125.04 223.81,126.18 226.85,127.26 229.89,128.29 232.93,129.26 235.98,130.18 239.02,131.05 242.06,131.88 245.10,132.67 248.14,133.41 251.18,134.12 254.23,134.79 257.27,135.43 260.31,136.04 263.35,136.62 266.39,137.16 269.43,137.69 272.48,138.18 275.52,138.65 278.56,139.11 281.60,139.53 284.64,139.94 287.68,140.33 290.73,140.70 293.77,141.06 296.81,141.39 299.85,141.72 302.89,142.02 305.93,142.32 308.98,142.60 312.02,142.87 315.06,143.12 318.10,143.37 321.14,143.61 324.18,143.83 327.23,144.05 330.27,144.25 333.31,144.45" fill="none" stroke="#111111" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="203.13,25.17 206.17,34.50 209.21,42.97 212.25,50.68 215.29,57.71 218.33,64.13 221.38,70.00 224.42,75.37 227.46,80.31 230.50,84.84 233.54,89.01 236.58,92.85 239.63,96.39 242.67,99.66 245.71,102.69 248.75,105.49 251.79,108.09 254.83,110.50 257.88,112.74 260.92,114.83 263.96,116.77 267.00,118.58 270.04,120.26 273.08,121.84 276.12,123.31 279.17,124.69 282.21,125.98 285.25,127.19 288.29,128.32 291.33,129.38 294.38,130.38 297.42,131.32 300.46,132.21 303.50,133.04 306.54,133.82 309.58,134.56 312.62,135.26 315.67,135.92 318.71,136.54 321.75,137.13 324.79,137.69 327.83,138.21 330.88,138.71 333.92,139.18 336.96,139.63 340.00,140.06 343.04,140.46 346.08,140.84 349.12,141.21" fill="none" stroke="#111111" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,2.5"/>
+  <text x="126.0" y="42.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">普朗克曲线</text>
+  <text x="92.0" y="92.0" text-anchor="start" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10" fill="#111111">瑞利-金斯（紫外灾难）</text>
+  <line x1="118.5" y1="150.0" x2="118.5" y2="48.0" stroke="#111111" stroke-width="0.85" stroke-dasharray="3,2.5"/>
+  <text x="118.5" y="166.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">λ<tspan font-style="normal" font-size="9" dy="3">max</tspan><tspan dy="-3"></tspan></text>
+</svg>

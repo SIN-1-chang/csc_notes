@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 142" width="422" height="142" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="422" height="142" fill="#ffffff"/>
+  <line x1="48.0" y1="86.0" x2="128.0" y2="86.0" stroke="#111111" stroke-width="1.4"/>
+  <text x="88.0" y="102.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10" fill="#111111">1s nl（无交换）</text>
+  <line x1="128.0" y1="86.0" x2="194.0" y2="52.0" stroke="#111111" stroke-width="0.85" stroke-dasharray="3.5,2.5"/>
+  <line x1="128.0" y1="86.0" x2="194.0" y2="120.0" stroke="#111111" stroke-width="0.85" stroke-dasharray="3.5,2.5"/>
+  <line x1="194.0" y1="52.0" x2="290.0" y2="52.0" stroke="#111111" stroke-width="1.5"/>
+  <text x="298.0" y="56.0" text-anchor="start" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">单重态 S=0（仲氦）</text>
+  <line x1="194.0" y1="120.0" x2="290.0" y2="120.0" stroke="#111111" stroke-width="1.5"/>
+  <text x="298.0" y="124.0" text-anchor="start" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">三重态 S=1（正氦）</text>
+  <line x1="268.0" y1="52.0" x2="268.0" y2="120.0" stroke="#111111" stroke-width="0.9" marker-start="url(#tkArr)" marker-end="url(#tkArr)"/>
+  <text x="258.0" y="90.0" text-anchor="end" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">2J</text>
+</svg>

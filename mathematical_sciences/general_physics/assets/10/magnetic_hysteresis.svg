@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 200" width="352" height="200" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="352" height="200" fill="#ffffff"/>
+  <line x1="42.0" y1="108.0" x2="314.0" y2="108.0" stroke="#111111" stroke-width="1.05" marker-end="url(#tkArr)"/>
+  <line x1="175.0" y1="188.0" x2="175.0" y2="26.0" stroke="#111111" stroke-width="1.05" marker-end="url(#tkArr)"/>
+  <text x="322.0" y="112.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="13" font-style="italic" fill="#111111">H</text>
+  <text x="183.0" y="32.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="13" font-style="italic" fill="#111111">B</text>
+  <path d="M 78,154 C 120,162 215,152 272,62 C 230,52 135,62 78,154 Z" fill="none" stroke="#111111" stroke-width="1.45"/>
+  <path d="M 175,108 Q 218,104 272,62" fill="none" stroke="#111111" stroke-width="1.0" stroke-dasharray="4,2.5"/>
+  <circle cx="175.0" cy="69.0" r="2.5" fill="#111111"/>
+  <text x="161.0" y="65.0" text-anchor="end" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">B<tspan font-style="normal" font-size="9" dy="3">r</tspan><tspan dy="-3"></tspan></text>
+  <circle cx="114.0" cy="108.0" r="2.5" fill="#111111"/>
+  <text x="110.0" y="124.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">−Hc</text>
+  <text x="272.0" y="54.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">饱和</text>
+</svg>

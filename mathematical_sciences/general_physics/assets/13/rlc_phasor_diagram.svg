@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 184" width="390" height="184" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="390" height="184" fill="#ffffff"/>
+  <line x1="86.0" y1="134.0" x2="232.0" y2="134.0" stroke="#111111" stroke-width="1.25" marker-end="url(#tkArr)"/>
+  <text x="238.0" y="138.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12.5" font-style="italic" font-weight="bold" fill="#111111">I</text>
+  <line x1="86.0" y1="134.0" x2="178.0" y2="134.0" stroke="#111111" stroke-width="1.4" marker-end="url(#tkArr)"/>
+  <text x="136.0" y="150.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">V<tspan font-style="normal" font-size="9" dy="3">R</tspan><tspan dy="-3"></tspan></text>
+  <line x1="86.0" y1="134.0" x2="86.0" y2="44.0" stroke="#111111" stroke-width="1.35" marker-end="url(#tkArr)"/>
+  <text x="72.0" y="52.0" text-anchor="end" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">V<tspan font-style="normal" font-size="9" dy="3">L</tspan><tspan dy="-3"></tspan></text>
+  <line x1="86.0" y1="134.0" x2="86.0" y2="168.0" stroke="#111111" stroke-width="1.35" marker-end="url(#tkArr)"/>
+  <text x="72.0" y="166.0" text-anchor="end" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">V<tspan font-style="normal" font-size="9" dy="3">C</tspan><tspan dy="-3"></tspan></text>
+  <line x1="178.0" y1="134.0" x2="178.0" y2="76.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="3,2.5"/>
+  <line x1="86.0" y1="76.0" x2="178.0" y2="76.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="3,2.5"/>
+  <line x1="86.0" y1="134.0" x2="178.0" y2="76.0" stroke="#111111" stroke-width="1.6" marker-end="url(#tkArr)"/>
+  <text x="130.0" y="96.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="13" font-style="italic" font-weight="bold" fill="#111111">V</text>
+  <text x="186.0" y="108.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">V<tspan font-style="normal" font-size="8.5" dy="2.5">L</tspan><tspan dy="-2.5"></tspan>−V<tspan font-style="normal" font-size="8.5" dy="2.5">C</tspan><tspan dy="-2.5"></tspan></text>
+  <path d="M 114.00,134.00 A 28,28 0 0 0 109.69,119.07" fill="none" stroke="#111111" stroke-width="0.9"/>
+  <text x="121.0" y="127.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">φ</text>
+  <text x="306.0" y="92.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">tanφ = (X<tspan font-style="normal" font-size="8.5" dy="2.5">L</tspan><tspan dy="-2.5"></tspan>−X<tspan font-style="normal" font-size="8.5" dy="2.5">C</tspan><tspan dy="-2.5"></tspan>)/R</text>
+  <text x="306.0" y="118.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">Z = √[R²+(X<tspan font-style="normal" font-size="8.5" dy="2.5">L</tspan><tspan dy="-2.5"></tspan>−X<tspan font-style="normal" font-size="8.5" dy="2.5">C</tspan><tspan dy="-2.5"></tspan>)²]</text>
+</svg>

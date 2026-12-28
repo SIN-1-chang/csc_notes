@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 192" width="360" height="192" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="192" fill="#ffffff"/>
+  <line x1="180.0" y1="18.0" x2="180.0" y2="166.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="10,3,2,3"/>
+  <text x="180.0" y="12.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">光轴</text>
+  <circle cx="180.0" cy="92.0" r="46" fill="none" stroke="#111111" stroke-width="1.25"/>
+  <ellipse cx="180" cy="92" rx="68" ry="46" fill="none" stroke="#111111" stroke-width="1.25" stroke-dasharray="4,2.5"/>
+  <circle cx="180.0" cy="92.0" r="2.2" fill="#111111"/>
+  <text x="222.0" y="60.0" text-anchor="start" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">o 光（球面）</text>
+  <text x="254.0" y="112.0" text-anchor="start" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">e 光（椭球）</text>
+  <text x="180.0" y="180.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">负晶体示例（如方解石）：n<tspan font-style="normal" font-size="8.5" dy="2.5">e</tspan><tspan dy="-2.5"></tspan> &lt; n<tspan font-style="normal" font-size="8.5" dy="2.5">o</tspan><tspan dy="-2.5"></tspan>（v<tspan font-style="normal" font-size="8.5" dy="2.5">e</tspan><tspan dy="-2.5"></tspan> &gt; v<tspan font-style="normal" font-size="8.5" dy="2.5">o</tspan><tspan dy="-2.5"></tspan>）</text>
+</svg>

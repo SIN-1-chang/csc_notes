@@ -3079,6 +3079,8 @@ L\frac{di}{dt} + Ri = 0 \implies i(t) = i_0 e^{-t/\tau_L} = \frac{\mathcal{E}}{R
 </tbody>
 </table>
 <hr />
+<p><img alt="RL 电路暂态曲线" src="../assets/12/rl_transient.svg" /></p>
+<p><em>图 12.1　RL 电路电流建立（实线）与衰减（虚线）过程（τ = L/R）</em></p>
 <h2 id="4-energy-stored-in-a-magnetic-field">4 磁场储能与磁能密度 (Energy Stored in a Magnetic Field)<a class="headerlink" href="#4-energy-stored-in-a-magnetic-field" title="Permanent link">&para;</a></h2>
 <h3 id="41">4.1 电感器的磁能推导<a class="headerlink" href="#41" title="Permanent link">&para;</a></h3>
 <p>将 RL 电路的回路方程 <span class="arithmatex">\(\mathcal{E} = iR + L\frac{di}{dt}\)</span> 两边同乘以瞬时电流 <span class="arithmatex">\(i\)</span>，得到电路的瞬时功率平衡方程：</p>
@@ -3109,6 +3111,8 @@ u_B = \frac{U_B}{Sl} = \frac{B^2}{2\mu_0} \quad (\text{真空或非磁性介质�
 \]</div>
 <p>虽然上式由理想螺线管导出，但它<strong>对空间任意磁场分布均普适成立</strong>！对于非均匀磁场（如同轴电缆或螺绕环），既可以先求自感 <span class="arithmatex">\(L\)</span> 再算 <span class="arithmatex">\(\frac{1}{2}Li^2\)</span>，也可以先对全空间积分磁能密度 <span class="arithmatex">\(U_B = \int \frac{B^2}{2\mu_0}\,dV\)</span>，进而利用 <span class="arithmatex">\(L = \frac{2U_B}{i^2}\)</span> 反推复杂导体系统的自感（见 Exercise 12.7）。</p>
 <hr />
+<p><img alt="LC 电磁振荡与波形" src="../assets/12/lc_oscillation.svg" /></p>
+<p><em>图 12.2　无阻尼 LC 振荡电路及电荷 q(t)、电流 i(t) 相位差 π/2</em></p>
 <h2 id="5-mutual-induction-and-inductance-matrix">5 互感现象与电感矩阵 (Mutual Induction and Inductance Matrix)<a class="headerlink" href="#5-mutual-induction-and-inductance-matrix" title="Permanent link">&para;</a></h2>
 <h3 id="51">5.1 互感系数与互感电动势<a class="headerlink" href="#51" title="Permanent link">&para;</a></h3>
 <p>当两个线圈（Coil 1，匝数 <span class="arithmatex">\(N_1\)</span>；Coil 2，匝数 <span class="arithmatex">\(N_2\)</span>）彼此靠近放置时，线圈 1 中的电流 <span class="arithmatex">\(i_1\)</span> 激发的磁场 <span class="arithmatex">\(\vec{B}_1\)</span> 会有一部分穿过线圈 2，在线圈 2 的每一匝中产生磁通量 <span class="arithmatex">\(\Phi_{21}\)</span>。这种通过磁通耦合在两个电路之间产生感应的物理过程称为<strong>互感</strong>（Mutual Induction）。</p>
