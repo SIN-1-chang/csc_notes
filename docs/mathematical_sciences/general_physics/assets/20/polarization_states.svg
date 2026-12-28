@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 232" width="712" height="232" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0d9488"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#d97706"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="710" height="230" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="356.0" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">常用偏振基态与圆偏振光转向（迎光向 −z 观察）</text>
+
+  <g transform="translate(92,108)">
+    <circle cx="0" cy="0" r="46" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+    <line x1="-42" y1="0" x2="42" y2="0" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="0" y1="-42" x2="0" y2="42" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="-32" y1="0" x2="32" y2="0" stroke="#2563eb" stroke-width="2.8" marker-start="url(#arrB)" marker-end="url(#arrB)"/>
+    <text x="0" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">|H⟩ = (1, 0)ᵀ</text>
+    <text x="0" y="83" text-anchor="middle" font-size="10.5" fill="#475569">水平线偏振</text>
+  </g>
+  <g transform="translate(224,108)">
+    <circle cx="0" cy="0" r="46" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+    <line x1="-42" y1="0" x2="42" y2="0" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="0" y1="-42" x2="0" y2="42" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="0" y1="-32" x2="0" y2="32" stroke="#2563eb" stroke-width="2.8" marker-start="url(#arrB)" marker-end="url(#arrB)"/>
+    <text x="0" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">|V⟩ = (0, 1)ᵀ</text>
+    <text x="0" y="83" text-anchor="middle" font-size="10.5" fill="#475569">竖直线偏振</text>
+  </g>
+  <g transform="translate(356,108)">
+    <circle cx="0" cy="0" r="46" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+    <line x1="-42" y1="0" x2="42" y2="0" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="0" y1="-42" x2="0" y2="42" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="-24" y1="24" x2="24" y2="-24" stroke="#0d9488" stroke-width="2.8" marker-start="url(#arrT)" marker-end="url(#arrT)"/>
+    <text x="0" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">|D⟩ = (1, 1)ᵀ/√2</text>
+    <text x="0" y="83" text-anchor="middle" font-size="10.5" fill="#475569">+45° 线偏振</text>
+  </g>
+  <g transform="translate(488,108)">
+    <circle cx="0" cy="0" r="46" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+    <line x1="-42" y1="0" x2="42" y2="0" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="0" y1="-42" x2="0" y2="42" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+    <circle cx="0" cy="0" r="30" fill="none" stroke="#dc2626" stroke-width="2.4"/><path d="M 21,-21 A 30,30 0 0 1 30,2" fill="none" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arrR)"/><circle cx="30" cy="0" r="2.5" fill="#dc2626"/>
+    <text x="0" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">|R⟩ = (1, −i)ᵀ/√2</text>
+    <text x="0" y="83" text-anchor="middle" font-size="10.5" fill="#475569">右旋（迎光顺时针）</text>
+  </g>
+  <g transform="translate(620,108)">
+    <circle cx="0" cy="0" r="46" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+    <line x1="-42" y1="0" x2="42" y2="0" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="0" y1="-42" x2="0" y2="42" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+    <circle cx="0" cy="0" r="30" fill="none" stroke="#d97706" stroke-width="2.4"/><path d="M 30,0 A 30,30 0 0 0 21,-21" fill="none" stroke="#d97706" stroke-width="2.6" marker-end="url(#arrA)"/><circle cx="30" cy="0" r="2.5" fill="#d97706"/>
+    <text x="0" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">|L⟩ = (1, +i)ᵀ/√2</text>
+    <text x="0" y="83" text-anchor="middle" font-size="10.5" fill="#475569">左旋（迎光逆时针）</text>
+  </g><text x="356" y="218" text-anchor="middle" font-size="11" fill="#475569">注：以上约定采用行波因子 e<tspan font-size="8.5" dy="-3.5">i(kz−ωt)</tspan><tspan dy="3.5"> </tspan>（沿 +z 传播、迎光向 −z 看）；若改用 e<tspan font-size="8.5" dy="-3.5">i(ωt−kz)</tspan><tspan dy="3.5"> </tspan> 则 ±i 符号互换！</text>
+</svg>

@@ -136,6 +136,8 @@ $$
     核心敏感性：指数因子 $e^{-2\kappa L}$ 对**势垒宽度 $L$、粒子质量 $m$ 和势垒高度差 $U_b - E$** 极其敏感；在 $E < U_b$ 区间内，$\ln T$ 随 $E/U_b$ 近似线性增长。
   * **势垒上方（$E > U_b$）**：令 $\kappa = -ik_b$（$k_b = \sqrt{2m(E - U_b)}/\hbar$），得 $T(E) = \dfrac{1}{1 + \frac{U_b^2}{4E(E - U_b)}\sin^2(k_b L)}$；随 $E/U_b$ 增大，$T(E)$ 围绕 1 振荡并渐近趋于 1，且在 **$k_b L = n\pi$**（$n = 1, 2, \dots$）处达到 **100% 透射**。
 
+![一维方势垒量子隧穿波函数三区衔接](assets/23/potential_barrier_tunneling.svg)
+
 ### 3.2 扫描隧道显微镜 (Scanning Tunneling Microscope, STM)
 
 由宾尼（Binnig）和罗雷尔（Rohrer）于 **1982 年**发明，突破光学显微镜衍射极限（紫外光约 ~300 nm），实现**原子尺度成像与操控**。
@@ -243,6 +245,8 @@ $$
   E = -\frac{\hbar^2\kappa^2}{2m} = -\frac{m\alpha^2}{2\hbar^2}, \qquad \psi(x) = \frac{\sqrt{m\alpha}}{\hbar} e^{-\frac{m\alpha}{\hbar^2}\lvert x\rvert}
   $$
   *(排斥 $\delta$ 势 $\gamma > 0$ 无束缚态。)*
+
+![一维吸引 Dirac δ 势阱束缚态与导数跳跃](assets/23/dirac_delta_potential.svg)
 
 ### 3. 散射态（$E > 0$）：反射率 $R$、透射率 $T$ 与概率守恒
 

@@ -97,6 +97,8 @@ $$
 
 ---
 
+![杨氏双缝干涉与远场光程差](assets/17/double_slit_geometry.svg)
+
 ## 4 薄膜干涉与牛顿环 (Thin-Film Interference & Newton's Rings)
 
 ### 4.1 反射相位突变（半波损失）与介质内波长
@@ -106,6 +108,8 @@ $$
 * **从光密射向光疏（Off lower index，$n_{\text{inc}} > n_{\text{ref}}$）反射**：**无**附加相位突变（$0$）。
 * **从光疏射向光密（Off higher index，$n_{\text{inc}} < n_{\text{ref}}$）反射**：产生 **$\lambda/2$（即 $\pi$ rad，半个波长）的附加相位突变（半波损失）**。
 * **介质内波长缩短**：设真空波长为 $\lambda$，折射率为 $n_2$ 的薄膜内波长为 $\lambda_2 = \dfrac{v_2}{f} = \dfrac{\lambda}{n_2}$，故垂直入射（$\theta \approx 0$）时往返几何路程 $2L$ 对应的光程差为 $2n_2 L$。
+
+![三层薄膜反射干涉与半波损失](assets/17/thin_film_interference.svg)
 
 ### 4.2 一般三层薄膜（$n_1 \mid n_2 \mid n_3$）反射与透射条件总表
 

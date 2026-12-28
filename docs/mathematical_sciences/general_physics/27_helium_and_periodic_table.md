@@ -52,24 +52,35 @@ $$
 
 由于电子间库仑排斥项 $V_{12}$ 耦合了两个电子坐标，方程**无法精确解析求解**。课程采用两步近似估算基态能量：
 
-1. **忽略相互作用 $V_{12}$**（独立类氢离子近似）：
-   每个电子在 $Z=2$ 核场中的基态能量为 $-Z^2 E_R = -4 E_R$，波函数为 $\psi_{100}(\vec{r}) = \frac{1}{\sqrt{\pi}}\left(\frac{2}{a_B}\right)^{3/2}e^{-2r/a_B}$。双电子总能量为：
-   $$
-   E_0 = -4E_R - 4E_R = -8E_R \approx -109\ \mathrm{eV}
-   $$
-2. **一阶微扰 / 哈特里近似（Hartree approximation）计入排斥能**：
-   $$
-   \langle V_{12}\rangle = \iint d\vec{r}_1\,d\vec{r}_2\,\lvert\psi_{100}(\vec{r}_1)\rvert^2 \lvert\psi_{100}(\vec{r}_2)\rvert^2 \frac{e^2}{4\pi\epsilon_0\lvert\vec{r}_1 - \vec{r}_2\rvert} \approx +34\ \mathrm{eV}
-   $$
-   因此氦原子基态总能量近似为：
-   $$
-   E_{\mathrm{He}} \approx -109 + 34 = -75\ \mathrm{eV}
-   $$
-   （因排斥会改变真实波函数使其略向外舒展，严格变分与实验值为 $-79.0\ \mathrm{eV}$。）
-3. **第一电离能**：移走一个电子后剩下类氢 $\mathrm{He}^+$ 离子，其基态能量为 $-4E_R \approx -54.4\ \mathrm{eV}$，故估算第一电离能为：
-   $$
-   I_1 = E(\mathrm{He}^+) - E(\mathrm{He}) \approx -54.4 - (-75) \approx 21\ \mathrm{eV} \qquad (\text{实验值 } 24.6\ \mathrm{eV})
-   $$
+**第一步：忽略相互作用 $V_{12}$（独立类氢离子近似）**
+
+每个电子在 $Z=2$ 核场中的基态能量为 $-Z^2 E_R = -4 E_R$，波函数为 $\psi_{100}(\vec{r}) = \frac{1}{\sqrt{\pi}}\left(\frac{2}{a_B}\right)^{3/2}e^{-2r/a_B}$。双电子总能量为：
+
+$$
+E_0 = -4E_R - 4E_R = -8E_R \approx -109\ \mathrm{eV}
+$$
+
+**第二步：一阶微扰 / 哈特里近似（Hartree approximation）计入排斥能**
+
+$$
+\langle V_{12}\rangle = \iint d\vec{r}_1\,d\vec{r}_2\,\lvert\psi_{100}(\vec{r}_1)\rvert^2 \lvert\psi_{100}(\vec{r}_2)\rvert^2 \frac{e^2}{4\pi\epsilon_0\lvert\vec{r}_1 - \vec{r}_2\rvert} \approx +34\ \mathrm{eV}
+$$
+
+因此氦原子基态总能量近似为：
+
+$$
+E_{\mathrm{He}} \approx -109 + 34 = -75\ \mathrm{eV}
+$$
+
+*（因排斥会改变真实波函数使其略向外舒展，严格变分与实验值为 $-79.0\ \mathrm{eV}$。）*
+
+**第三步：第一电离能**
+
+移走一个电子后剩下类氢 $\mathrm{He}^+$ 离子，其基态能量为 $-4E_R \approx -54.4\ \mathrm{eV}$，故估算第一电离能为：
+
+$$
+I_1 = E(\mathrm{He}^+) - E(\mathrm{He}) \approx -54.4 - (-75) \approx 21\ \mathrm{eV} \qquad (\text{实验值 } 24.6\ \mathrm{eV})
+$$
 
 ---
 
@@ -79,11 +90,14 @@ $$
 
 * **子壳层 $(n, \ell)$**：给定 $\ell$ 有 $2\ell + 1$ 个 $m_\ell$ 取值，每个轨道容纳 2 个自旋态，共 **$2(2\ell+1)$** 个态（$s, p, d, f$ 分别容纳 **$2, 6, 10, 14$** 个电子）。
 * **主壳层 $n$**：
-  $$
-  \sum_{\ell=0}^{n-1} 2(2\ell + 1) = 2n^2
-  $$
+
+    $$
+    \sum_{\ell=0}^{n-1} 2(2\ell + 1) = 2n^2
+    $$
 
 ### 3.2 X 射线的连续谱与特征谱
+
+![X 射线发射谱连续谱与特征峰](assets/27/xray_spectrum.svg)
 
 动能为 $K_0$（如 $35\ \mathrm{keV}$）的高能电子轰击金属靶时发出两种叠加的 X 射线谱：
 
@@ -146,6 +160,8 @@ $$
 
 ### 5.3 氦氖激光器 (He–Ne Laser, 1961)
 
+![He-Ne 激光器能级与共振泵浦](assets/27/hene_laser_levels.svg)
+
 * 放电管内充入约 **20:80 的 He:Ne 混合气体**（**Ne 是发光工作物质**）。
 * **泵浦机制**：电流电子先碰撞激发较轻的 **He 原子**到 $20.61\ \mathrm{eV}$ 亚稳态；该能级与 **Ne 原子**的 $20.66\ \mathrm{eV}$ 亚稳态 $E_2$ 极其接近，He–Ne 碰撞将能量共振转移至 Ne。
 * **激光产生**：Ne 在 $E_2 \to E_1$ 之间形成粒子数反转，发射 **$632.8\ \mathrm{nm}$ 红光**，经两端反射镜 $M_1, M_2$（半透）谐振放大后输出。
@@ -161,18 +177,24 @@ $$
 $$
 
 * **自旋单重态（Singlet，$S = 0$，仲氦 parahelium）**：
-  $$
-  \chi_{\mathrm{as}} = \frac{1}{\sqrt{2}}(\lvert\uparrow\downarrow\rangle - \lvert\downarrow\uparrow\rangle)
-  $$
+
+    $$
+    \chi_{\mathrm{as}} = \frac{1}{\sqrt{2}}(\lvert\uparrow\downarrow\rangle - \lvert\downarrow\uparrow\rangle)
+    $$
+
 * **自旋三重态（Triplet，$S = 1$，$S_z = +1, 0, -1$，正氦 orthohelium）**：
-  $$
-  \chi_{\mathrm{sym}} \in \left\{\lvert\uparrow\uparrow\rangle,\; \frac{1}{\sqrt{2}}(\lvert\uparrow\downarrow\rangle + \lvert\downarrow\uparrow\rangle),\; \lvert\downarrow\downarrow\rangle\right\}
-  $$
+
+    $$
+    \chi_{\mathrm{sym}} \in \left\{\lvert\uparrow\uparrow\rangle,\; \frac{1}{\sqrt{2}}(\lvert\uparrow\downarrow\rangle + \lvert\downarrow\uparrow\rangle),\; \lvert\downarrow\downarrow\rangle\right\}
+    $$
+
 * **为何氦基态 $1s^2$ 没有三重态？** 基态两电子同处 $\psi_{100}$，无法构造非零反对称空间波函数 $\Phi_{\mathrm{as}} = 0$，故只允许单重态（泡利原理的直接推论！）。
 * **交换能（Exchange Energy）**：对激发态 $1sn\ell$，单重态（空间对称、两电子靠得更近、排斥更大）与三重态（空间反对称、$\Phi_{\mathrm{as}}(\vec{r},\vec{r})=0$ 自动避开）存在能量差：
-  $$
-  E^T - E^S = -2J
-  $$
+
+    $$
+    E^T - E^S = -2J
+    $$
+
   其中 $J$ 为交换积分（源自**库仑相互作用 + 波函数对称化**，而非微弱的磁偶极作用！$J>0$ 时自旋倾向平行，即铁磁性与洪特第一定则的微观根源）。光学偶极选择定则 $\Delta S = 0$ 禁止单重态与三重态之间的直接跃迁。
 
 ---
@@ -187,8 +209,8 @@ $$
 2. **洪特规则（Hund's Rules，未满壳层）**：
    * **第一规则**：尽可能使电子**自旋平行排列**（最大化总自旋 $S$），本质是库仑能与交换能降低。
    * **第二规则**：在满足第一规则与泡利原理前提下，尽可能**最大化总轨道角动量 $L$**。
-   * **第三规则**（源自自旋-轨道耦合）：总角动量为：
-     $$
-     J = \begin{cases} \lvert L - S \rvert, & \text{子壳层}\textbf{半满以下} \\ L + S, & \text{子壳层}\textbf{半满以上} \end{cases}
-     $$
+    * **第三规则**（源自自旋-轨道耦合）：总角动量为（半满以下取负号、半满以上取正号）：
+
+        $J = \lvert L - S \rvert$（子壳层半满以下），$\quad J = L + S$（子壳层半满以上）。
+
    * **课件例题（镨 Pr，$4f^3$，$\ell = 3$）**：3 个电子自旋全朝上占据 $m_\ell = +3, +2, +1$，故 $S = 3/2$，$L = 3+2+1 = 6$；$4f$ 最多 14 个电子，当前 3 个属半满以下，故 **$J = \lvert 6 - 3/2\rvert = 9/2$**。

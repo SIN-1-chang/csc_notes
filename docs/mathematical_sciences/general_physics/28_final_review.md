@@ -38,8 +38,8 @@
 
 | 物理定律 | 积分形式 | 微分形式 | 物理含义 |
 | :--- | :--- | :--- | :--- |
-| 电场高斯定律 | $\displaystyle\oiint \vec{E}\cdot d\vec{S} = \frac{q_{\mathrm{enc}}}{\epsilon_0}$ | $\nabla\cdot\vec{E} = \dfrac{\rho}{\epsilon_0}$ | 电荷激发有源电场 |
-| 磁场高斯定律 | $\displaystyle\oiint \vec{B}\cdot d\vec{S} = 0$ | $\nabla\cdot\vec{B} = 0$ | 无磁单极子，磁感线闭合 |
+| 电场高斯定律 | $\displaystyle\oint_S \vec{E}\cdot d\vec{S} = \frac{q_{\mathrm{enc}}}{\epsilon_0}$ | $\nabla\cdot\vec{E} = \dfrac{\rho}{\epsilon_0}$ | 电荷激发有源电场 |
+| 磁场高斯定律 | $\displaystyle\oint_S \vec{B}\cdot d\vec{S} = 0$ | $\nabla\cdot\vec{B} = 0$ | 无磁单极子，磁感线闭合 |
 | 法拉第定律 | $\displaystyle\oint \vec{E}\cdot d\vec{\ell} = -\frac{d}{dt}\iint \vec{B}\cdot d\vec{S}$ | $\nabla\times\vec{E} = -\dfrac{\partial\vec{B}}{\partial t}$ | 变化磁场感生涡旋电场 |
 | 安培-麦克斯韦定律 | $\displaystyle\oint \vec{B}\cdot d\vec{\ell} = \mu_0 I_{\mathrm{enc}} + \mu_0\epsilon_0\frac{d\Phi_E}{dt}$ | $\nabla\times\vec{B} = \mu_0\vec{J} + \mu_0\epsilon_0\dfrac{\partial\vec{E}}{\partial t}$ | 电流与位移电流激发磁场 |
 
@@ -84,7 +84,7 @@
 * **旧量子论常用数**：
   * 光子：$E = hf = \hbar\omega$，$p = h/\lambda = \hbar k$；康普顿散射 $\Delta\lambda = \dfrac{h}{mc}(1-\cos\phi)$。
   * 德布罗意波：$\lambda = h/p$；海森堡不确定度：$\Delta x\,\Delta p_x \ge \hbar/2$（估算基态能量常用 $\Delta p \sim \hbar/\Delta x$）。
-  * 玻尔氢原子：$L = n\hbar$，$E_n = -\dfrac{E_R}{n^2}$（$E_R = 13.6\ \mathrm{eV}$），$r_n = n^2 a_B$（$a_B = 0.529\text{ \AA}$），$\dfrac{hc}{E_R} = 912\text{ \AA}$。
+  * 玻尔氢原子：$L = n\hbar$，$E_n = -\dfrac{E_R}{n^2}$（$E_R = 13.6\ \mathrm{eV}$），$r_n = n^2 a_B$（$a_B = 0.529\text{ Å}$），$\dfrac{hc}{E_R} = 912\text{ Å}$。
 * **一维分段势定态薛定谔方程四步求解法（`review.pdf` p. 24）**：
   1. 分区写通解：允许区（$E > U$）写 $Ae^{ikx} + Be^{-ikx}$，$k = \sqrt{2m(E-U)}/\hbar$；禁区（$E < U$）写 $Ce^{\kappa x} + De^{-\kappa x}$，$\kappa = \sqrt{2m(U-E)}/\hbar$。
   2. 边值衔接：有限跳变处匹配 $\psi$ 与 $\psi'$ 连续；无限高壁处 $\psi = 0$；**$\delta$ 势 $U = \gamma\delta(x)$ 处 $\psi$ 连续、$\psi'(0^+) - \psi'(0^-) = \frac{2m\gamma}{\hbar^2}\psi(0)$**。

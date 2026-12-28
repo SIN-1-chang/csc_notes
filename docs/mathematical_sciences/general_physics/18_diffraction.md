@@ -164,6 +164,8 @@ $$
 
 </details>
 
+![单缝夫琅禾费衍射光强分布](assets/18/single_slit_diffraction.svg)
+
 ### 2.3 缝宽 $a/\lambda$ 变化对图样的影响（回应课件 p. 19 提问）
 
 对比 $a = \lambda, \ 5\lambda, \ 10\lambda$ 的相对光强曲线，随着相对缝宽 $a/\lambda$ 增大：

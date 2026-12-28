@@ -70,6 +70,8 @@ $$
   * $k_B T_{\text{room}} = 1/40\text{ eV}$
   * *验算示例*：$a_B = \dfrac{(\hbar c)^2}{(m_e c^2)[e^2/(4\pi\epsilon_0)]} = \dfrac{1973^2}{511{,}000 \times 14.4} \approx 0.529\text{ Å}$。
 
+![氢原子能级图与三大谱线系](assets/25/hydrogen_bohr_levels.svg)
+
 ### 2.3 氢原子光谱与三大线系
 
 电子在能级 $m$ 与 $n$（$m > n$）之间跃迁时，吸收或发射单个光子，频率与波长满足：

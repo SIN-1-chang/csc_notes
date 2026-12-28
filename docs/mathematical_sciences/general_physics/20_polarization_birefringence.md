@@ -33,6 +33,8 @@ $$
 * **合成视角**：一束线偏振光可以由两束等振幅、旋向相反的圆偏振光叠加而成（例如 $E_0[\hat{i}\cos\phi + \hat{j}\sin\phi] + E_0[\hat{i}\cos\phi - \hat{j}\sin\phi] = 2E_0\hat{i}\cos\phi$）。
 * **衔接第 21 章（光学 vs. 量子手性）**：在光学（Hecht）约定中，**左旋圆偏振（L-state）**对应自旋沿传播方向（$+\hbar$）的**右手光子**，**右旋圆偏振（R-state）**对应自旋反向（$-\hbar$）的**左手光子**。
 
+![常用偏振基态与圆偏振光转向](assets/20/polarization_states.svg)
+
 ### 1.2 琼斯矢量 (Jones Vector) 与狄拉克符号
 
 1941 年 R. Clark Jones 提出用二元复列矢量描述相干偏振光。将 $\hat{i} \doteq \begin{pmatrix} 1 \\ 0 \end{pmatrix}, \ \hat{j} \doteq \begin{pmatrix} 0 \\ 1 \end{pmatrix}$ 并采用复指数形式（最终物理场取实部）：

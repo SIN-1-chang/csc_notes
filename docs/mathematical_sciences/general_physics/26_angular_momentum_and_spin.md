@@ -23,13 +23,17 @@
 1. **轨道角动量**：$L_{\mathrm{orb}} = mrv$。
 2. **等效电流**：$i = \dfrac{e}{T} = \dfrac{e}{2\pi r / v} = \dfrac{ev}{2\pi r}$。
 3. **轨道磁偶极矩大小**：
-   $$
-   \mu_{\mathrm{orb}} = i(\pi r^2) = \frac{evr}{2} = \frac{e}{2m} L_{\mathrm{orb}}
-   $$
+
+    $$
+    \mu_{\mathrm{orb}} = i(\pi r^2) = \frac{evr}{2} = \frac{e}{2m} L_{\mathrm{orb}}
+    $$
+
 4. **矢量关系（负号源于电子带负电）**：
-   $$
-   \vec{\mu}_{\mathrm{orb}} = -\frac{e}{2m}\,\vec{L}_{\mathrm{orb}} \equiv \gamma\,\vec{L}_{\mathrm{orb}}, \qquad \gamma = -\frac{e}{2m}
-   $$
+
+    $$
+    \vec{\mu}_{\mathrm{orb}} = -\frac{e}{2m}\,\vec{L}_{\mathrm{orb}} \equiv \gamma\,\vec{L}_{\mathrm{orb}}, \qquad \gamma = -\frac{e}{2m}
+    $$
+
    其中 $\gamma$ 称为**磁旋比（gyromagnetic ratio）**。因电子带负电，$\vec{\mu}_{\mathrm{orb}}$ 与 $\vec{L}_{\mathrm{orb}}$ **方向相反**；而质子带正电，其磁矩与自旋方向**相同**。
 
 ---
@@ -60,9 +64,11 @@ $$
 ### 2.2 典型轨道验证：$s$ 轨道与 $p$ 轨道
 
 * **$s$ 轨道（$\ell = 0, m_\ell = 0$）**：仅依赖径向坐标 $\psi_{n00}(r,\theta,\varphi) = f(r)$，因不含 $\varphi, \theta$：
-  $$
-  \hat{L}^2 \psi_{n00} = 0, \qquad \hat{L}_z \psi_{n00} = 0
-  $$
+
+    $$
+    \hat{L}^2 \psi_{n00} = 0, \qquad \hat{L}_z \psi_{n00} = 0
+    $$
+
 * **$p$ 轨道（$\ell = 1, m_\ell = +1, 0, -1$）**：
   * $p_x + ip_y$（$m_\ell = +1$）：$g(r)(x+iy) = \tilde{g}(r)\sin\theta\,e^{i\varphi} \implies \hat{L}_z = +\hbar$
   * $p_z$（$m_\ell = 0$）：$g(r)z = \tilde{g}(r)\cos\theta \implies \hat{L}_z = 0$
@@ -141,6 +147,8 @@ $$
 
 ---
 
+![角动量空间量子化与施特恩-格拉赫实验](assets/26/stern_gerlach_and_cone.svg)
+
 ## 4 电子自旋与五大量子数汇总 (Electron Spin)
 
 电子的自旋是与其质量、电荷同样基本的内禀属性（并非经典意义上的“小球自转”；其严格理论基础由狄拉克相对论量子力学给出）。对于电子（以及质子、中子）：
@@ -180,9 +188,11 @@ $$
 * **自旋向上（$\mu_z > 0$，与 $\vec{B}$ 同向）**：**低能态** $U_{\uparrow} = -\mu_z B$（*注意与电子相反！*）
 * **自旋向下（$\mu_z < 0$，与 $\vec{B}$ 反向）**：**高能态** $U_{\downarrow} = +\mu_z B$
 * **共振跃迁能差**（射频 RF 波段光子）：
-  $$
-  \Delta E = \hbar\omega = hf = 2\mu_z B
-  $$
+
+    $$
+    \Delta E = \hbar\omega = hf = 2\mu_z B
+    $$
+
   其中 $B = \lvert\vec{B}_{\mathrm{ext}} + \vec{B}_{\mathrm{int}}\rvert$。由于分子内不同化学基团（如乙醇 $\mathrm{CH_3CH_2OH}$ 中的 $\mathrm{CH_3}$、$\mathrm{CH_2}$、$\mathrm{OH}$）周围的**局部内磁场 $\vec{B}_{\mathrm{int}}$** 不同，固定 RF 频率扫描外场 $B_{\mathrm{ext}}$ 即可测得特征吸收峰（**NMR 谱**）。
 * **MRI 成像原理**：强磁场使人体质子部分极化，施加射频脉冲激发自旋翻转，关闭脉冲后质子弛豫发射拉莫尔频率 $\omega_L = \gamma_p B$ 的 RF 信号；**在空间施加磁场梯度**即可让不同位置对应不同拉莫尔频率，从而实现空间定位成像。
 
