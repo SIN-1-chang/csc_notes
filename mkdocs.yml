@@ -85,6 +85,9 @@ nav:
           - 23 薛定谔方程与量子隧穿: mathematical_sciences/general_physics/23_schrodinger_eq.md
           - 24 量子阱与束缚态: mathematical_sciences/general_physics/24_quantum_wells.md
           - 25 氢原子: mathematical_sciences/general_physics/25_hydrogen_atom.md
+          - 26 角动量与电子自旋: mathematical_sciences/general_physics/26_angular_momentum_and_spin.md
+          - 27 从氦原子到元素周期表: mathematical_sciences/general_physics/27_helium_and_periodic_table.md
+          - 期末总复习与速查: mathematical_sciences/general_physics/28_final_review.md
       - 概率论与数理统计:
           - mathematical_sciences/probability_theory_and_statistics/index.md
           - 1 基本概念: mathematical_sciences/probability_theory_and_statistics/1_basic_concepts.md

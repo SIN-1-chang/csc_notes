@@ -290,3 +290,60 @@ $$
 * **高能极限（$E_0 \gg mc^2 \iff \lambda \ll \lambda_C$）**：$K_{e,\max} \approx E_0 - \dfrac{1}{2}mc^2$，绝大部分光子能量转移给电子，散射光子仅保留约 $\frac{1}{2}mc^2 \approx 0.256\text{ MeV}$ 的能量（波长约 $2\lambda_C$）。
 
 </details>
+
+<details markdown="1">
+<summary>Homework 11 · P11-6: 黑体辐射腔模密度、瑞利-金斯定律、普朗克极限与维恩位移定律</summary>
+
+**题目**：考虑体积为 $V$ 的立方体空腔内的电磁驻波，模式数 $N \propto V$。
+
+1. **(a)** 用量纲分析证明单位波长内的模式数满足 $\dfrac{dN}{d\lambda} \propto \dfrac{V}{\lambda^4}$。
+2. **(b)** 经典能量均分给每个模式平均能量 $k_B T$，求光谱辐射出射度 $S(\lambda)$。
+3. **(c)** 普朗克假定每模式平均能量 $\langle E(\lambda)\rangle = \dfrac{hc/\lambda}{e^{hc/(\lambda k_B T)} - 1}$，证明长波极限退化到经典结果。
+4. **(d)** 推导维恩位移定律 $\lambda_{\max} T = 2898\ \mu\mathrm{m\cdot K}$。
+5. **(e)** 太阳表面温度 $T = 6000\ \mathrm{K}$，解释为何我们常看到金色阳光。
+
+---
+
+**详细解答**：
+
+**(a) 量纲分析**
+- $N$ 无量纲，故 $\dfrac{dN}{d\lambda}$ 的量纲为 $[\mathrm{L}]^{-1}$；
+- $V$ 的量纲为 $[\mathrm{L}]^3$，又因 $N \propto V$，需乘以 $\lambda^{-4}$（量纲 $[\mathrm{L}]^{-4}$）方得 $[\mathrm{L}]^3[\mathrm{L}]^{-4} = [\mathrm{L}]^{-1}$：
+  $$
+  \frac{dN}{d\lambda} = C\,\frac{V}{\lambda^4} \qquad \left(\text{三维严格计入两个偏振态后 } C = 8\pi\text{，即 }\frac{dN}{d\lambda} = \frac{8\pi V}{\lambda^4}\right)
+  $$
+
+**(b) 瑞利-金斯（Rayleigh–Jeans）经典光谱辐射出射度**
+空腔内单位体积、单位波长的能量密度为 $u(\lambda) = \frac{1}{V}\frac{dN}{d\lambda}\langle E\rangle = \frac{8\pi k_B T}{\lambda^4}$。小孔辐射出射度与腔内能量密度满足 $S(\lambda) = \dfrac{c}{4}u(\lambda)$，故：
+$$
+S_{\mathrm{RJ}}(\lambda) = \frac{2\pi c k_B T}{\lambda^4}
+$$
+*短波 $\lambda \to 0$ 时 $S_{\mathrm{RJ}} \to \infty$，即著名的“**紫外灾难（Ultraviolet Catastrophe）**”。*
+
+**(c) 普朗克公式的长波极限**
+$$
+S(\lambda) = \frac{c}{4}\cdot\frac{8\pi}{\lambda^4}\cdot\frac{hc/\lambda}{e^{hc/(\lambda k_B T)} - 1} = \frac{2\pi h c^2}{\lambda^5}\frac{1}{e^{hc/(\lambda k_B T)} - 1}
+$$
+当长波极限满足 $\lambda \gg \dfrac{hc}{k_B T}$（即 $x \equiv \dfrac{hc}{\lambda k_B T} \ll 1$）时，泰勒展开 $e^x - 1 \approx x$：
+$$
+\langle E(\lambda)\rangle \approx \frac{hc/\lambda}{hc/(\lambda k_B T)} = k_B T \implies S(\lambda) \approx \frac{2\pi c k_B T}{\lambda^4} = S_{\mathrm{RJ}}(\lambda)
+$$
+
+**(d) 维恩位移定律**
+令无量纲变量 $x = \dfrac{hc}{\lambda k_B T}$，则 $S(\lambda) \propto \dfrac{x^5}{e^x - 1}$。对 $x$ 求极值：
+$$
+\frac{d}{dx}\left(\frac{x^5}{e^x - 1}\right) = 0 \implies 5(e^x - 1) - x e^x = 0 \implies (5 - x)e^x = 5
+$$
+数值解得非零根 **$x_0 \approx 4.9651$**，因此：
+$$
+\lambda_{\max} T = \frac{hc}{x_0 k_B} = \frac{6.626\times 10^{-34}\times 3.00\times 10^8}{4.9651\times 1.381\times 10^{-23}} \approx 2.898\times 10^{-3}\ \mathrm{m\cdot K} = \mathbf{2898\ \mu\mathrm{m\cdot K}}
+$$
+
+**(e) 太阳呈金黄色的原因**
+代入 $T = 6000\ \mathrm{K}$ 得太阳辐射峰值波长：
+$$
+\lambda_{\max} = \frac{2898\ \mu\mathrm{m\cdot K}}{6000\ \mathrm{K}} \approx 0.483\ \mu\mathrm{m} = 483\ \mathrm{nm} \quad (\text{青绿光区})
+$$
+太阳在可见光波段近似白光（略偏青绿）；穿过地球大气层时，**瑞利散射**（散射强度 $\propto \lambda^{-4}$）强烈散射掉较短波长的蓝紫光（使天空呈蓝色），剩余直射光以黄、橙、红等较长波长为主，因此我们看到**金色阳光**。
+
+</details>

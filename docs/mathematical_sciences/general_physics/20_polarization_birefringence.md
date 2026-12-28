@@ -52,6 +52,13 @@ $$
 | 右旋圆偏振 (Right-circular) | $\lvert R\rangle$ | $\dfrac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -i \end{pmatrix}$ | $\dfrac{1}{\sqrt{2}}(\lvert H\rangle - i\lvert V\rangle)$ | $\lvert L\rangle$ |
 | 左旋圆偏振 (Left-circular) | $\lvert L\rangle$ | $\dfrac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ i \end{pmatrix}$ | $\dfrac{1}{\sqrt{2}}(\lvert H\rangle + i\lvert V\rangle)$ | $\lvert R\rangle$ |
 
+!!! warning "考场防错：圆偏振光琼斯矢量中的 $1 - i$ 与 $1 + i$（25–26 选择第 8 题考点！）"
+    在**本课程约定**（行波相位因子取 **$e^{i(kz - \omega t)}$**，沿 $+z$ 传播，迎光向 $-z$ 看）下：
+
+    - **右旋圆偏振（顺时针）** $\lvert R\rangle = \dfrac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -i \end{pmatrix}$：取实部得 $E_x = E_0\cos(kz-\omega t), \; E_y = E_0\sin(kz-\omega t)$（$t$ 增大时 $\theta = kz-\omega t$ 减小，**顺时针**）。
+    - **左旋圆偏振（逆时针）** $\lvert L\rangle = \dfrac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ +i \end{pmatrix}$：取实部得 $E_x = E_0\cos(kz-\omega t), \; E_y = -E_0\sin(kz-\omega t)$（$t$ 增大时**逆时针**）。
+    - **速检方法（别死背！）**：若某题改用 $e^{i(\omega t - kz)}$ 约定，符号恰好**全部反号**！做题时务必**把列矢量乘回时间因子并取实部**，代入 $t=0$ 和 $\omega t = \pi/2$ 看 $(E_x, E_y)$ 指针转向，3 秒稳拿分。
+
 * **数学空间推广**：第 17 章的干涉叠加位于二维实空间 $\mathbb{R}^2$（等价于 $\mathbb{C}^1$）；引入偏振自由度后，态空间推广为由 $\lvert H\rangle, \lvert V\rangle$ 张成的**二维复矢量空间 $\mathbb{C}^2$**（即直和 $\mathbb{C}^1 \oplus \mathbb{C}^1$；*注：原课件/讲义中误印为张量积 $\mathbb{C}^1 \otimes \mathbb{C}^1$*）。
 * **复内积与正交性**：定义 $\langle A \vert B \rangle \equiv \tilde{A}^* \cdot \tilde{B}$。三组典型基底均满足正交归一关系：
   $$

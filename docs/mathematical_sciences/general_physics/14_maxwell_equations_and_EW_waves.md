@@ -198,6 +198,10 @@ $$
 I(r) = \frac{P_s}{4\pi r^2}
 $$
 
+!!! warning "考场易错点：真空 vs. 介质中的坡印廷矢量（CC98 勘误提示）"
+    - 普物课件与真空电磁波公式写为 $\vec{S} = \dfrac{1}{\mu_0}\vec{E}\times\vec{B}$，这仅适用于**真空或无磁化介质（$\vec{B} = \mu_0\vec{H}$）**。
+    - 在一般介质（尤其是磁介质）中，严谨的坡印廷矢量定义为 **$\vec{S} = \vec{E}\times\vec{H}$**。考试若遇介质电磁波，先看题设是否给定 $\mu_r = 1$；若给定相对磁导率 $\mu_r$，则 $\vec{H} = \vec{B}/(\mu_0\mu_r)$。
+
 ### 3.2 电磁波的动量与辐射压强 / 光压 (Momentum and Radiation Pressure)
 
 电磁波不仅携带能量，还携带**线动量**（Linear Momentum）。由麦克斯韦方程组消去电荷与电流后可以证明，全空间机械动量 $\vec{p}_{\text{mech}}$ 与电磁场动量的总和守恒：

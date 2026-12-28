@@ -152,6 +152,15 @@ $$
 
 </details>
 
+!!! warning "考场防错：光栅方程中的 $N$ 与双缝缺级 $m, a, d$ 关系（25–26 / 23–24 期末真题考点！）"
+    1. **主极大位置不含狭缝数 $N$**：主极大条件永远是 **$d\sin\theta = m\lambda$**（$m = 0, \pm 1, \pm 2, \dots$），只由光栅常数 $d$ 决定！
+    2. **$N$ 出现在哪里？** 仅出现在**全部零点（极小值）条件** **$Nd\sin\theta = m'\lambda$**（$m' \in \mathbb{Z}$，但 **$m' \neq 0, \pm N, \pm 2N, \dots$**；当 $m' = mN$ 时刚好退化回主极大 $d\sin\theta = m\lambda$）。每相邻两主极大间有 **$N-1$ 个极小值**与 **$N-2$ 个微弱次极大**，主极大峰高 $\propto N^2$，角半宽 $\propto 1/N$。
+    3. **双缝衍射缺级（Missing Orders，$m, a, d$ 关系）**：干涉极大 $d\sin\theta = m\lambda$ 与单缝衍射极小 $a\sin\theta = m'\lambda$ 重合时该级干涉亮纹消失，条件为：
+       $$
+       \frac{d}{a} = \frac{m}{m'} \qquad (m' = \pm 1, \pm 2, \dots)
+       $$
+       *注意：23–24 期末有大题只要求快速写出 $m, a, d$ 的关系，直接联立两条件消去 $\sin\theta/\lambda$ 即可，不必做冗长积分推导。*
+
 ### 2.2 谱线半宽与光谱仪分辨特征
 
 中央谱线（$m = 0$）的**角半宽 $\Delta\theta_{\text{hw}}$**定义为从峰值（$\theta = 0$）到两侧第一个极小值（此时 $N$ 支相量首尾恰围成封闭正 $N$ 边形，总相位差 $N\delta_N = 2\pi$）的角距离：

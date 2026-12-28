@@ -207,10 +207,83 @@ $$
 
 ---
 
+## 4.5 专题补强：一维狄拉克 $\delta$ 函数势（25–26 `cc/llk` & `lx` 期末压轴考点！）
+
+!!! warning "期末高频真题提示"
+    2025–2026 秋冬 `cc/llk` 与 `lx` 同卷期末**第 4 题压轴大题**考察了一维狄拉克 $\delta$ 函数势（且与路欣班考前两天小测高度一致！），重点包括**导数跳跃条件**、**束缚态**与**散射态的 $R, T$ 及概率守恒检验 $\lvert B/A\rvert^2 + \lvert C/A\rvert^2 = 1$**。
+
+设一维 $\delta$ 势为：
+
+$$
+U(x) = \gamma\,\delta(x)
+$$
+
+（$\gamma > 0$ 为**排斥** $\delta$ 势垒；$\gamma = -\alpha < 0$ 为**吸引** $\delta$ 势阱。）
+
+### 1. $x = 0$ 处的两条边界衔接条件
+
+1. **波函数连续**：$\psi(0^+) = \psi(0^-)$。
+2. **一阶导数发生跳跃**（将定态薛定谔方程 $-\frac{\hbar^2}{2m}\psi'' + \gamma\delta(x)\psi = E\psi$ 在 $[-\varepsilon, +\varepsilon]$ 上积分并令 $\varepsilon \to 0^+$）：
+   $$
+   -\frac{\hbar^2}{2m}\big[\psi'(0^+) - \psi'(0^-)\big] + \gamma\psi(0) = 0 \implies \boxed{\psi'(0^+) - \psi'(0^-) = \frac{2m\gamma}{\hbar^2}\psi(0)}
+   $$
+   *(注：因为 $E\psi$ 有限，其积分在 $\varepsilon \to 0$ 时趋于零；只有 $\delta(x)$ 项保留下来。)*
+
+### 2. 吸引 $\delta$ 势阱（$\gamma = -\alpha < 0$）的唯一束缚态（$E < 0$）
+
+令 $\kappa = \dfrac{\sqrt{-2mE}}{\hbar} > 0$。要求无穷远处衰减，则：
+
+$$
+\psi(x) = \begin{cases} A e^{\kappa x}, & x < 0 \\ A e^{-\kappa x}, & x > 0 \end{cases} = A e^{-\kappa\lvert x\rvert}
+$$
+
+* 导数跳跃：$\psi'(0^+) - \psi'(0^-) = (-\kappa A) - (+\kappa A) = -2\kappa A = -\dfrac{2m\alpha}{\hbar^2}A \implies \kappa = \dfrac{m\alpha}{\hbar^2}$。
+* **唯一束缚态能量与归一化波函数**：
+  $$
+  E = -\frac{\hbar^2\kappa^2}{2m} = -\frac{m\alpha^2}{2\hbar^2}, \qquad \psi(x) = \frac{\sqrt{m\alpha}}{\hbar} e^{-\frac{m\alpha}{\hbar^2}\lvert x\rvert}
+  $$
+  *(排斥 $\delta$ 势 $\gamma > 0$ 无束缚态。)*
+
+### 3. 散射态（$E > 0$）：反射率 $R$、透射率 $T$ 与概率守恒
+
+粒子从左侧入射，令 $k = \dfrac{\sqrt{2mE}}{\hbar} > 0$：
+
+$$
+\psi(x) = \begin{cases} A e^{ikx} + B e^{-ikx}, & x < 0 \\ C e^{ikx}, & x > 0 \end{cases}
+$$
+
+代入两条边界条件（令无量纲参数 $\beta \equiv \dfrac{m\gamma}{\hbar^2 k}$）：
+
+1. **连续性**：$A + B = C$；
+2. **导数跳跃**：$ik C - ik(A - B) = \dfrac{2m\gamma}{\hbar^2} C = 2k\beta C \implies C - A + B = -2i\beta C$。
+
+联立解出振幅比：
+
+$$
+\frac{C}{A} = \frac{1}{1 + i\beta}, \qquad \frac{B}{A} = \frac{-i\beta}{1 + i\beta}
+$$
+
+因两侧波数均为 $k$，直接得到**透射率 $T$ 与反射率 $R$**：
+
+$$
+T = \left\lvert\frac{C}{A}\right\rvert^2 = \frac{1}{1 + \beta^2} = \frac{1}{1 + \dfrac{m^2\gamma^2}{2mE\hbar^2}}, \qquad
+R = \left\lvert\frac{B}{A}\right\rvert^2 = \frac{\beta^2}{1 + \beta^2}
+$$
+
+**概率守恒校验**（25–26 期末小问原题考点！）：
+
+$$
+R + T = \left\lvert\frac{B}{A}\right\rvert^2 + \left\lvert\frac{C}{A}\right\rvert^2 = \frac{\beta^2 + 1}{1 + \beta^2} = 1
+$$
+
+*(注：无论吸引 $\gamma < 0$ 还是排斥 $\gamma > 0$，$R$ 和 $T$ 只依赖 $\gamma^2$，完全相同！且当 $E \to \infty$ 时 $\beta \to 0, T \to 1$；当 $E \to 0^+$ 时 $\beta \to \infty, R \to 1$。)*
+
+---
+
 ## 5 课后作业重点精解 (Homework 11: P11-1)
 
-!!! tip "题面核对说明"
-    当前上下文未重新附带 `homework11_25.pdf` 原件，仅保留此前记录的题型范围（P11-1：一维方势垒量子隧穿波函数衔接与透射率近似证明）。以下给出完整、自洽的解析证明（覆盖精确解、厚势垒带指前因子近似式以及主导指数近似式）；若原题含额外数值代入小问，贴出题面即可补算。
+!!! success "已与 `homework11_25.pdf` 原件核对"
+    已对照 `homework11_25.pdf` 第 2–3 页（P11-1a/b/c）：衰减长度记号 $\xi = \hbar/\sqrt{2m(U_b-E)} = 1/\kappa$，厚势垒近似目标式为 $T = 16\frac{E}{U_b}\left(1 - \frac{E}{U_b}\right)e^{-2L/\xi}$。
 
 <details markdown="1">
 <summary>P11-1: 一维方势垒波函数衔接与透射率 $T$ 近似证明</summary>

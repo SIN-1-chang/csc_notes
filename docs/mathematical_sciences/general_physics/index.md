@@ -1,6 +1,6 @@
 # 普通物理 (General Physics)
 
-> 课程笔记索引 · 共 25 篇
+> 课程笔记索引 · 共 28 篇
 
 ## 电磁学
 
@@ -50,3 +50,9 @@
 23. [薛定谔方程](23_schrodinger_eq.md)
 24. [量子阱](24_quantum_wells.md)
 25. [氢原子](25_hydrogen_atom.md)
+26. [角动量与电子自旋](26_angular_momentum_and_spin.md)
+27. [从氦原子到元素周期表](27_helium_and_periodic_table.md)
+
+## 期末总复习
+
+28. [期末总复习与高频考点速查](28_final_review.md)
