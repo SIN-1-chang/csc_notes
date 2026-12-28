@@ -2795,13 +2795,13 @@
 <tbody>
 <tr>
 <td style="text-align: left;">电场高斯定律</td>
-<td style="text-align: left;"><span class="arithmatex">\(\displaystyle\oiint \vec{E}\cdot d\vec{S} = \frac{q_{\mathrm{enc}}}{\epsilon_0}\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(\displaystyle\oint_S \vec{E}\cdot d\vec{S} = \frac{q_{\mathrm{enc}}}{\epsilon_0}\)</span></td>
 <td style="text-align: left;"><span class="arithmatex">\(\nabla\cdot\vec{E} = \dfrac{\rho}{\epsilon_0}\)</span></td>
 <td style="text-align: left;">电荷激发有源电场</td>
 </tr>
 <tr>
 <td style="text-align: left;">磁场高斯定律</td>
-<td style="text-align: left;"><span class="arithmatex">\(\displaystyle\oiint \vec{B}\cdot d\vec{S} = 0\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(\displaystyle\oint_S \vec{B}\cdot d\vec{S} = 0\)</span></td>
 <td style="text-align: left;"><span class="arithmatex">\(\nabla\cdot\vec{B} = 0\)</span></td>
 <td style="text-align: left;">无磁单极子，磁感线闭合</td>
 </tr>
@@ -2926,7 +2926,7 @@
 <li><strong>旧量子论常用数</strong>：</li>
 <li>光子：<span class="arithmatex">\(E = hf = \hbar\omega\)</span>，<span class="arithmatex">\(p = h/\lambda = \hbar k\)</span>；康普顿散射 <span class="arithmatex">\(\Delta\lambda = \dfrac{h}{mc}(1-\cos\phi)\)</span>。</li>
 <li>德布罗意波：<span class="arithmatex">\(\lambda = h/p\)</span>；海森堡不确定度：<span class="arithmatex">\(\Delta x\,\Delta p_x \ge \hbar/2\)</span>（估算基态能量常用 <span class="arithmatex">\(\Delta p \sim \hbar/\Delta x\)</span>）。</li>
-<li>玻尔氢原子：<span class="arithmatex">\(L = n\hbar\)</span>，<span class="arithmatex">\(E_n = -\dfrac{E_R}{n^2}\)</span>（<span class="arithmatex">\(E_R = 13.6\ \mathrm{eV}\)</span>），<span class="arithmatex">\(r_n = n^2 a_B\)</span>（<span class="arithmatex">\(a_B = 0.529\text{ \AA}\)</span>），<span class="arithmatex">\(\dfrac{hc}{E_R} = 912\text{ \AA}\)</span>。</li>
+<li>玻尔氢原子：<span class="arithmatex">\(L = n\hbar\)</span>，<span class="arithmatex">\(E_n = -\dfrac{E_R}{n^2}\)</span>（<span class="arithmatex">\(E_R = 13.6\ \mathrm{eV}\)</span>），<span class="arithmatex">\(r_n = n^2 a_B\)</span>（<span class="arithmatex">\(a_B = 0.529\text{ Å}\)</span>），<span class="arithmatex">\(\dfrac{hc}{E_R} = 912\text{ Å}\)</span>。</li>
 <li><strong>一维分段势定态薛定谔方程四步求解法（<code>review.pdf</code> p. 24）</strong>：</li>
 <li>分区写通解：允许区（<span class="arithmatex">\(E &gt; U\)</span>）写 <span class="arithmatex">\(Ae^{ikx} + Be^{-ikx}\)</span>，<span class="arithmatex">\(k = \sqrt{2m(E-U)}/\hbar\)</span>；禁区（<span class="arithmatex">\(E &lt; U\)</span>）写 <span class="arithmatex">\(Ce^{\kappa x} + De^{-\kappa x}\)</span>，<span class="arithmatex">\(\kappa = \sqrt{2m(U-E)}/\hbar\)</span>。</li>
 <li>边值衔接：有限跳变处匹配 <span class="arithmatex">\(\psi\)</span> 与 <span class="arithmatex">\(\psi'\)</span> 连续；无限高壁处 <span class="arithmatex">\(\psi = 0\)</span>；<strong><span class="arithmatex">\(\delta\)</span> 势 <span class="arithmatex">\(U = \gamma\delta(x)\)</span> 处 <span class="arithmatex">\(\psi\)</span> 连续、<span class="arithmatex">\(\psi'(0^+) - \psi'(0^-) = \frac{2m\gamma}{\hbar^2}\psi(0)\)</span></strong>。</li>

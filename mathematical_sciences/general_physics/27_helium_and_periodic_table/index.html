@@ -2921,37 +2921,39 @@
 H_i = -\frac{\hbar^2}{2m}\nabla_i^2 - \frac{2e^2}{4\pi\epsilon_0 r_i}, \qquad V_{12} = \frac{e^2}{4\pi\epsilon_0 \lvert\vec{r}_1 - \vec{r}_2\rvert}
 \]</div>
 <p>由于电子间库仑排斥项 <span class="arithmatex">\(V_{12}\)</span> 耦合了两个电子坐标，方程<strong>无法精确解析求解</strong>。课程采用两步近似估算基态能量：</p>
-<ol>
-<li><strong>忽略相互作用 <span class="arithmatex">\(V_{12}\)</span></strong>（独立类氢离子近似）：
-   每个电子在 <span class="arithmatex">\(Z=2\)</span> 核场中的基态能量为 <span class="arithmatex">\(-Z^2 E_R = -4 E_R\)</span>，波函数为 <span class="arithmatex">\(\psi_{100}(\vec{r}) = \frac{1}{\sqrt{\pi}}\left(\frac{2}{a_B}\right)^{3/2}e^{-2r/a_B}\)</span>。双电子总能量为：
-   $$
-   E_0 = -4E_R - 4E_R = -8E_R \approx -109\ \mathrm{eV}
-   $$</li>
-<li><strong>一阶微扰 / 哈特里近似（Hartree approximation）计入排斥能</strong>：
-   $$
-   \langle V_{12}\rangle = \iint d\vec{r}<em 100="100">1\,d\vec{r}_2\,\lvert\psi</em>}(\vec{r<em 100="100">1)\rvert^2 \lvert\psi</em>}(\vec{r<em _mathrm_He="\mathrm{He">2)\rvert^2 \frac{e^2}{4\pi\epsilon_0\lvert\vec{r}_1 - \vec{r}_2\rvert} \approx +34\ \mathrm{eV}
-   $$
-   因此氦原子基态总能量近似为：
-   $$
-   E</em>
-   $$
-   （因排斥会改变真实波函数使其略向外舒展，严格变分与实验值为 }} \approx -109 + 34 = -75\ \mathrm{eV<span class="arithmatex">\(-79.0\ \mathrm{eV}\)</span>。）</li>
-<li><strong>第一电离能</strong>：移走一个电子后剩下类氢 <span class="arithmatex">\(\mathrm{He}^+\)</span> 离子，其基态能量为 <span class="arithmatex">\(-4E_R \approx -54.4\ \mathrm{eV}\)</span>，故估算第一电离能为：
-   $$
-   I_1 = E(\mathrm{He}^+) - E(\mathrm{He}) \approx -54.4 - (-75) \approx 21\ \mathrm{eV} \qquad (\text{实验值 } 24.6\ \mathrm{eV})
-   $$</li>
-</ol>
+<p><strong>第一步：忽略相互作用 <span class="arithmatex">\(V_{12}\)</span>（独立类氢离子近似）</strong></p>
+<p>每个电子在 <span class="arithmatex">\(Z=2\)</span> 核场中的基态能量为 <span class="arithmatex">\(-Z^2 E_R = -4 E_R\)</span>，波函数为 <span class="arithmatex">\(\psi_{100}(\vec{r}) = \frac{1}{\sqrt{\pi}}\left(\frac{2}{a_B}\right)^{3/2}e^{-2r/a_B}\)</span>。双电子总能量为：</p>
+<div class="arithmatex">\[
+E_0 = -4E_R - 4E_R = -8E_R \approx -109\ \mathrm{eV}
+\]</div>
+<p><strong>第二步：一阶微扰 / 哈特里近似（Hartree approximation）计入排斥能</strong></p>
+<div class="arithmatex">\[
+\langle V_{12}\rangle = \iint d\vec{r}_1\,d\vec{r}_2\,\lvert\psi_{100}(\vec{r}_1)\rvert^2 \lvert\psi_{100}(\vec{r}_2)\rvert^2 \frac{e^2}{4\pi\epsilon_0\lvert\vec{r}_1 - \vec{r}_2\rvert} \approx +34\ \mathrm{eV}
+\]</div>
+<p>因此氦原子基态总能量近似为：</p>
+<div class="arithmatex">\[
+E_{\mathrm{He}} \approx -109 + 34 = -75\ \mathrm{eV}
+\]</div>
+<p><em>（因排斥会改变真实波函数使其略向外舒展，严格变分与实验值为 <span class="arithmatex">\(-79.0\ \mathrm{eV}\)</span>。）</em></p>
+<p><strong>第三步：第一电离能</strong></p>
+<p>移走一个电子后剩下类氢 <span class="arithmatex">\(\mathrm{He}^+\)</span> 离子，其基态能量为 <span class="arithmatex">\(-4E_R \approx -54.4\ \mathrm{eV}\)</span>，故估算第一电离能为：</p>
+<div class="arithmatex">\[
+I_1 = E(\mathrm{He}^+) - E(\mathrm{He}) \approx -54.4 - (-75) \approx 21\ \mathrm{eV} \qquad (\text{实验值 } 24.6\ \mathrm{eV})
+\]</div>
 <hr />
 <h2 id="3-x-shells-x-rays-moseleys-law">3 壳层容量、X 射线谱与莫塞莱定律 (Shells, X-Rays &amp; Moseley's Law)<a class="headerlink" href="#3-x-shells-x-rays-moseleys-law" title="Permanent link">&para;</a></h2>
 <h3 id="31">3.1 壳层与子壳层电子容量<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>子壳层 <span class="arithmatex">\((n, \ell)\)</span></strong>：给定 <span class="arithmatex">\(\ell\)</span> 有 <span class="arithmatex">\(2\ell + 1\)</span> 个 <span class="arithmatex">\(m_\ell\)</span> 取值，每个轨道容纳 2 个自旋态，共 <strong><span class="arithmatex">\(2(2\ell+1)\)</span></strong> 个态（<span class="arithmatex">\(s, p, d, f\)</span> 分别容纳 <strong><span class="arithmatex">\(2, 6, 10, 14\)</span></strong> 个电子）。</li>
-<li><strong>主壳层 <span class="arithmatex">\(n\)</span></strong>：
-  $$
-  \sum_{\ell=0}^{n-1} 2(2\ell + 1) = 2n^2
-  $$</li>
+<li>
+<p><strong>主壳层 <span class="arithmatex">\(n\)</span></strong>：</p>
+<div class="arithmatex">\[
+\sum_{\ell=0}^{n-1} 2(2\ell + 1) = 2n^2
+\]</div>
+</li>
 </ul>
 <h3 id="32-x">3.2 X 射线的连续谱与特征谱<a class="headerlink" href="#32-x" title="Permanent link">&para;</a></h3>
+<p><img alt="X 射线发射谱连续谱与特征峰" src="../assets/27/xray_spectrum.svg" /></p>
 <p>动能为 <span class="arithmatex">\(K_0\)</span>（如 <span class="arithmatex">\(35\ \mathrm{keV}\)</span>）的高能电子轰击金属靶时发出两种叠加的 X 射线谱：</p>
 <table>
 <thead>
@@ -3037,6 +3039,7 @@ H_i = -\frac{\hbar^2}{2m}\nabla_i^2 - \frac{2e^2}{4\pi\epsilon_0 r_i}, \qquad V_
 </ol>
 <p>热平衡下按玻尔兹曼分布 <span class="arithmatex">\(N_x = N_0 e^{-(E_x - E_0)/(k_B T)} &lt; N_0\)</span>，由于单原子受激吸收与受激辐射概率相等，净效果必然是<strong>吸收</strong>。要实现光放大（<strong>LASER</strong>），必须打破热平衡，建立<strong>粒子数反转（Population Inversion，<span class="arithmatex">\(N_x &gt; N_0\)</span>）</strong>。</p>
 <h3 id="53-hene-laser-1961">5.3 氦氖激光器 (He–Ne Laser, 1961)<a class="headerlink" href="#53-hene-laser-1961" title="Permanent link">&para;</a></h3>
+<p><img alt="He-Ne 激光器能级与共振泵浦" src="../assets/27/hene_laser_levels.svg" /></p>
 <ul>
 <li>放电管内充入约 <strong>20:80 的 He:Ne 混合气体</strong>（<strong>Ne 是发光工作物质</strong>）。</li>
 <li><strong>泵浦机制</strong>：电流电子先碰撞激发较轻的 <strong>He 原子</strong>到 <span class="arithmatex">\(20.61\ \mathrm{eV}\)</span> 亚稳态；该能级与 <strong>Ne 原子</strong>的 <span class="arithmatex">\(20.66\ \mathrm{eV}\)</span> 亚稳态 <span class="arithmatex">\(E_2\)</span> 极其接近，He–Ne 碰撞将能量共振转移至 Ne。</li>
@@ -3049,21 +3052,29 @@ H_i = -\frac{\hbar^2}{2m}\nabla_i^2 - \frac{2e^2}{4\pi\epsilon_0 r_i}, \qquad V_
 \Psi = \Phi_{\mathrm{sym}}(\vec{r}_1,\vec{r}_2)\,\chi_{\mathrm{as}}(m_1,m_2) \qquad \text{或} \qquad \Psi = \Phi_{\mathrm{as}}(\vec{r}_1,\vec{r}_2)\,\chi_{\mathrm{sym}}(m_1,m_2)
 \]</div>
 <ul>
-<li><strong>自旋单重态（Singlet，<span class="arithmatex">\(S = 0\)</span>，仲氦 parahelium）</strong>：
-  $$
-  \chi_{\mathrm{as}} = \frac{1}{\sqrt{2}}(\lvert\uparrow\downarrow\rangle - \lvert\downarrow\uparrow\rangle)
-  $$</li>
-<li><strong>自旋三重态（Triplet，<span class="arithmatex">\(S = 1\)</span>，<span class="arithmatex">\(S_z = +1, 0, -1\)</span>，正氦 orthohelium）</strong>：
-  $$
-  \chi_{\mathrm{sym}} \in \left{\lvert\uparrow\uparrow\rangle,\; \frac{1}{\sqrt{2}}(\lvert\uparrow\downarrow\rangle + \lvert\downarrow\uparrow\rangle),\; \lvert\downarrow\downarrow\rangle\right}
-  $$</li>
-<li><strong>为何氦基态 <span class="arithmatex">\(1s^2\)</span> 没有三重态？</strong> 基态两电子同处 <span class="arithmatex">\(\psi_{100}\)</span>，无法构造非零反对称空间波函数 <span class="arithmatex">\(\Phi_{\mathrm{as}} = 0\)</span>，故只允许单重态（泡利原理的直接推论！）。</li>
-<li><strong>交换能（Exchange Energy）</strong>：对激发态 <span class="arithmatex">\(1sn\ell\)</span>，单重态（空间对称、两电子靠得更近、排斥更大）与三重态（空间反对称、<span class="arithmatex">\(\Phi_{\mathrm{as}}(\vec{r},\vec{r})=0\)</span> 自动避开）存在能量差：
-  $$
-  E^T - E^S = -2J
-  $$
-  其中 <span class="arithmatex">\(J\)</span> 为交换积分（源自<strong>库仑相互作用 + 波函数对称化</strong>，而非微弱的磁偶极作用！<span class="arithmatex">\(J&gt;0\)</span> 时自旋倾向平行，即铁磁性与洪特第一定则的微观根源）。光学偶极选择定则 <span class="arithmatex">\(\Delta S = 0\)</span> 禁止单重态与三重态之间的直接跃迁。</li>
+<li>
+<p><strong>自旋单重态（Singlet，<span class="arithmatex">\(S = 0\)</span>，仲氦 parahelium）</strong>：</p>
+<div class="arithmatex">\[
+\chi_{\mathrm{as}} = \frac{1}{\sqrt{2}}(\lvert\uparrow\downarrow\rangle - \lvert\downarrow\uparrow\rangle)
+\]</div>
+</li>
+<li>
+<p><strong>自旋三重态（Triplet，<span class="arithmatex">\(S = 1\)</span>，<span class="arithmatex">\(S_z = +1, 0, -1\)</span>，正氦 orthohelium）</strong>：</p>
+<div class="arithmatex">\[
+\chi_{\mathrm{sym}} \in \left\{\lvert\uparrow\uparrow\rangle,\; \frac{1}{\sqrt{2}}(\lvert\uparrow\downarrow\rangle + \lvert\downarrow\uparrow\rangle),\; \lvert\downarrow\downarrow\rangle\right\}
+\]</div>
+</li>
+<li>
+<p><strong>为何氦基态 <span class="arithmatex">\(1s^2\)</span> 没有三重态？</strong> 基态两电子同处 <span class="arithmatex">\(\psi_{100}\)</span>，无法构造非零反对称空间波函数 <span class="arithmatex">\(\Phi_{\mathrm{as}} = 0\)</span>，故只允许单重态（泡利原理的直接推论！）。</p>
+</li>
+<li>
+<p><strong>交换能（Exchange Energy）</strong>：对激发态 <span class="arithmatex">\(1sn\ell\)</span>，单重态（空间对称、两电子靠得更近、排斥更大）与三重态（空间反对称、<span class="arithmatex">\(\Phi_{\mathrm{as}}(\vec{r},\vec{r})=0\)</span> 自动避开）存在能量差：</p>
+<div class="arithmatex">\[
+E^T - E^S = -2J
+\]</div>
+</li>
 </ul>
+<p>其中 <span class="arithmatex">\(J\)</span> 为交换积分（源自<strong>库仑相互作用 + 波函数对称化</strong>，而非微弱的磁偶极作用！<span class="arithmatex">\(J&gt;0\)</span> 时自旋倾向平行，即铁磁性与洪特第一定则的微观根源）。光学偶极选择定则 <span class="arithmatex">\(\Delta S = 0\)</span> 禁止单重态与三重态之间的直接跃迁。</p>
 <hr />
 <h2 id="7-appendix-27b">7 Appendix 27B: 周期表结构、马德隆规则与洪特规则<a class="headerlink" href="#7-appendix-27b" title="Permanent link">&para;</a></h2>
 <ol>
@@ -3074,12 +3085,18 @@ H_i = -\frac{\hbar^2}{2m}\nabla_i^2 - \frac{2e^2}{4\pi\epsilon_0 r_i}, \qquad V_
 <li><strong>六大完整周期元素数</strong>：<span class="arithmatex">\(2,\; 8(2+6),\; 8,\; 18(2+10+6),\; 18,\; 32(2+14+10+6)\)</span>。</li>
 <li><strong>洪特规则（Hund's Rules，未满壳层）</strong>：</li>
 <li><strong>第一规则</strong>：尽可能使电子<strong>自旋平行排列</strong>（最大化总自旋 <span class="arithmatex">\(S\)</span>），本质是库仑能与交换能降低。</li>
-<li><strong>第二规则</strong>：在满足第一规则与泡利原理前提下，尽可能<strong>最大化总轨道角动量 <span class="arithmatex">\(L\)</span></strong>。</li>
-<li><strong>第三规则</strong>（源自自旋-轨道耦合）：总角动量为：
-     $$
-     J = \begin{cases} \lvert L - S \rvert, &amp; \text{子壳层}\textbf{半满以下} \ L + S, &amp; \text{子壳层}\textbf{半满以上} \end{cases}
-     $$</li>
-<li><strong>课件例题（镨 Pr，<span class="arithmatex">\(4f^3\)</span>，<span class="arithmatex">\(\ell = 3\)</span>）</strong>：3 个电子自旋全朝上占据 <span class="arithmatex">\(m_\ell = +3, +2, +1\)</span>，故 <span class="arithmatex">\(S = 3/2\)</span>，<span class="arithmatex">\(L = 3+2+1 = 6\)</span>；<span class="arithmatex">\(4f\)</span> 最多 14 个电子，当前 3 个属半满以下，故 <strong><span class="arithmatex">\(J = \lvert 6 - 3/2\rvert = 9/2\)</span></strong>。</li>
+<li>
+<p><strong>第二规则</strong>：在满足第一规则与泡利原理前提下，尽可能<strong>最大化总轨道角动量 <span class="arithmatex">\(L\)</span></strong>。</p>
+<ul>
+<li>
+<p><strong>第三规则</strong>（源自自旋-轨道耦合）：总角动量为（半满以下取负号、半满以上取正号）：</p>
+<p><span class="arithmatex">\(J = \lvert L - S \rvert\)</span>（子壳层半满以下），<span class="arithmatex">\(\quad J = L + S\)</span>（子壳层半满以上）。</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>课件例题（镨 Pr，<span class="arithmatex">\(4f^3\)</span>，<span class="arithmatex">\(\ell = 3\)</span>）</strong>：3 个电子自旋全朝上占据 <span class="arithmatex">\(m_\ell = +3, +2, +1\)</span>，故 <span class="arithmatex">\(S = 3/2\)</span>，<span class="arithmatex">\(L = 3+2+1 = 6\)</span>；<span class="arithmatex">\(4f\)</span> 最多 14 个电子，当前 3 个属半满以下，故 <strong><span class="arithmatex">\(J = \lvert 6 - 3/2\rvert = 9/2\)</span></strong>。</p>
+</li>
 </ol>
 
 

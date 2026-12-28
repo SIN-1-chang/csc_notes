@@ -2898,16 +2898,20 @@
 <ol>
 <li><strong>轨道角动量</strong>：<span class="arithmatex">\(L_{\mathrm{orb}} = mrv\)</span>。</li>
 <li><strong>等效电流</strong>：<span class="arithmatex">\(i = \dfrac{e}{T} = \dfrac{e}{2\pi r / v} = \dfrac{ev}{2\pi r}\)</span>。</li>
-<li><strong>轨道磁偶极矩大小</strong>：
-   $$
-   \mu_{\mathrm{orb}} = i(\pi r^2) = \frac{evr}{2} = \frac{e}{2m} L_{\mathrm{orb}}
-   $$</li>
-<li><strong>矢量关系（负号源于电子带负电）</strong>：
-   $$
-   \vec{\mu}<em _mathrm_orb="\mathrm{orb">{\mathrm{orb}} = -\frac{e}{2m}\,\vec{L}</em>
-   $$
-   其中 }} \equiv \gamma\,\vec{L}_{\mathrm{orb}}, \qquad \gamma = -\frac{e}{2m<span class="arithmatex">\(\gamma\)</span> 称为<strong>磁旋比（gyromagnetic ratio）</strong>。因电子带负电，<span class="arithmatex">\(\vec{\mu}_{\mathrm{orb}}\)</span> 与 <span class="arithmatex">\(\vec{L}_{\mathrm{orb}}\)</span> <strong>方向相反</strong>；而质子带正电，其磁矩与自旋方向<strong>相同</strong>。</li>
+<li>
+<p><strong>轨道磁偶极矩大小</strong>：</p>
+<div class="arithmatex">\[
+\mu_{\mathrm{orb}} = i(\pi r^2) = \frac{evr}{2} = \frac{e}{2m} L_{\mathrm{orb}}
+\]</div>
+</li>
+<li>
+<p><strong>矢量关系（负号源于电子带负电）</strong>：</p>
+<div class="arithmatex">\[
+\vec{\mu}_{\mathrm{orb}} = -\frac{e}{2m}\,\vec{L}_{\mathrm{orb}} \equiv \gamma\,\vec{L}_{\mathrm{orb}}, \qquad \gamma = -\frac{e}{2m}
+\]</div>
+</li>
 </ol>
+<p>其中 <span class="arithmatex">\(\gamma\)</span> 称为<strong>磁旋比（gyromagnetic ratio）</strong>。因电子带负电，<span class="arithmatex">\(\vec{\mu}_{\mathrm{orb}}\)</span> 与 <span class="arithmatex">\(\vec{L}_{\mathrm{orb}}\)</span> <strong>方向相反</strong>；而质子带正电，其磁矩与自旋方向<strong>相同</strong>。</p>
 <hr />
 <h2 id="2-orbital-angular-momentum">2 轨道角动量量子化 (Orbital Angular Momentum)<a class="headerlink" href="#2-orbital-angular-momentum" title="Permanent link">&para;</a></h2>
 <h3 id="21">2.1 角动量算符与对易直觉<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
@@ -2929,11 +2933,15 @@ x &amp; y &amp; z \\
 </ul>
 <h3 id="22-s-p">2.2 典型轨道验证：<span class="arithmatex">\(s\)</span> 轨道与 <span class="arithmatex">\(p\)</span> 轨道<a class="headerlink" href="#22-s-p" title="Permanent link">&para;</a></h3>
 <ul>
-<li><strong><span class="arithmatex">\(s\)</span> 轨道（<span class="arithmatex">\(\ell = 0, m_\ell = 0\)</span>）</strong>：仅依赖径向坐标 <span class="arithmatex">\(\psi_{n00}(r,\theta,\varphi) = f(r)\)</span>，因不含 <span class="arithmatex">\(\varphi, \theta\)</span>：
-  $$
-  \hat{L}^2 \psi_{n00} = 0, \qquad \hat{L}<em n00="n00">z \psi</em> = 0
-  $$</li>
-<li><strong><span class="arithmatex">\(p\)</span> 轨道（<span class="arithmatex">\(\ell = 1, m_\ell = +1, 0, -1\)</span>）</strong>：</li>
+<li>
+<p><strong><span class="arithmatex">\(s\)</span> 轨道（<span class="arithmatex">\(\ell = 0, m_\ell = 0\)</span>）</strong>：仅依赖径向坐标 <span class="arithmatex">\(\psi_{n00}(r,\theta,\varphi) = f(r)\)</span>，因不含 <span class="arithmatex">\(\varphi, \theta\)</span>：</p>
+<div class="arithmatex">\[
+\hat{L}^2 \psi_{n00} = 0, \qquad \hat{L}_z \psi_{n00} = 0
+\]</div>
+</li>
+<li>
+<p><strong><span class="arithmatex">\(p\)</span> 轨道（<span class="arithmatex">\(\ell = 1, m_\ell = +1, 0, -1\)</span>）</strong>：</p>
+</li>
 <li><span class="arithmatex">\(p_x + ip_y\)</span>（<span class="arithmatex">\(m_\ell = +1\)</span>）：<span class="arithmatex">\(g(r)(x+iy) = \tilde{g}(r)\sin\theta\,e^{i\varphi} \implies \hat{L}_z = +\hbar\)</span></li>
 <li><span class="arithmatex">\(p_z\)</span>（<span class="arithmatex">\(m_\ell = 0\)</span>）：<span class="arithmatex">\(g(r)z = \tilde{g}(r)\cos\theta \implies \hat{L}_z = 0\)</span></li>
 <li><span class="arithmatex">\(p_x - ip_y\)</span>（<span class="arithmatex">\(m_\ell = -1\)</span>）：<span class="arithmatex">\(g(r)(x-iy) = \tilde{g}(r)\sin\theta\,e^{-i\varphi} \implies \hat{L}_z = -\hbar\)</span></li>
@@ -2990,6 +2998,7 @@ F_z = -\frac{dU}{dz} = \mu_z \frac{dB}{dz}
 <li><strong>结论</strong>：Uhlenbeck &amp; Goudsmit（1925–1926）提出电子必然具有一种无经典对应的内禀角动量——<strong>自旋（Spin）</strong>。</li>
 </ul>
 <hr />
+<p><img alt="角动量空间量子化与施特恩-格拉赫实验" src="../assets/26/stern_gerlach_and_cone.svg" /></p>
 <h2 id="4-electron-spin">4 电子自旋与五大量子数汇总 (Electron Spin)<a class="headerlink" href="#4-electron-spin" title="Permanent link">&para;</a></h2>
 <p>电子的自旋是与其质量、电荷同样基本的内禀属性（并非经典意义上的“小球自转”；其严格理论基础由狄拉克相对论量子力学给出）。对于电子（以及质子、中子）：</p>
 <div class="arithmatex">\[
@@ -3055,13 +3064,15 @@ s = \frac{1}{2}, \qquad S = \sqrt{s(s+1)}\,\hbar = \frac{\sqrt{3}}{2}\hbar, \qqu
 <ul>
 <li><strong>自旋向上（<span class="arithmatex">\(\mu_z &gt; 0\)</span>，与 <span class="arithmatex">\(\vec{B}\)</span> 同向）</strong>：<strong>低能态</strong> <span class="arithmatex">\(U_{\uparrow} = -\mu_z B\)</span>（<em>注意与电子相反！</em>）</li>
 <li><strong>自旋向下（<span class="arithmatex">\(\mu_z &lt; 0\)</span>，与 <span class="arithmatex">\(\vec{B}\)</span> 反向）</strong>：<strong>高能态</strong> <span class="arithmatex">\(U_{\downarrow} = +\mu_z B\)</span></li>
-<li><strong>共振跃迁能差</strong>（射频 RF 波段光子）：
-  $$
-  \Delta E = \hbar\omega = hf = 2\mu_z B
-  $$
-  其中 <span class="arithmatex">\(B = \lvert\vec{B}_{\mathrm{ext}} + \vec{B}_{\mathrm{int}}\rvert\)</span>。由于分子内不同化学基团（如乙醇 <span class="arithmatex">\(\mathrm{CH_3CH_2OH}\)</span> 中的 <span class="arithmatex">\(\mathrm{CH_3}\)</span>、<span class="arithmatex">\(\mathrm{CH_2}\)</span>、<span class="arithmatex">\(\mathrm{OH}\)</span>）周围的<strong>局部内磁场 <span class="arithmatex">\(\vec{B}_{\mathrm{int}}\)</span></strong> 不同，固定 RF 频率扫描外场 <span class="arithmatex">\(B_{\mathrm{ext}}\)</span> 即可测得特征吸收峰（<strong>NMR 谱</strong>）。</li>
-<li><strong>MRI 成像原理</strong>：强磁场使人体质子部分极化，施加射频脉冲激发自旋翻转，关闭脉冲后质子弛豫发射拉莫尔频率 <span class="arithmatex">\(\omega_L = \gamma_p B\)</span> 的 RF 信号；<strong>在空间施加磁场梯度</strong>即可让不同位置对应不同拉莫尔频率，从而实现空间定位成像。</li>
+<li>
+<p><strong>共振跃迁能差</strong>（射频 RF 波段光子）：</p>
+<div class="arithmatex">\[
+\Delta E = \hbar\omega = hf = 2\mu_z B
+\]</div>
+</li>
 </ul>
+<p>其中 <span class="arithmatex">\(B = \lvert\vec{B}_{\mathrm{ext}} + \vec{B}_{\mathrm{int}}\rvert\)</span>。由于分子内不同化学基团（如乙醇 <span class="arithmatex">\(\mathrm{CH_3CH_2OH}\)</span> 中的 <span class="arithmatex">\(\mathrm{CH_3}\)</span>、<span class="arithmatex">\(\mathrm{CH_2}\)</span>、<span class="arithmatex">\(\mathrm{OH}\)</span>）周围的<strong>局部内磁场 <span class="arithmatex">\(\vec{B}_{\mathrm{int}}\)</span></strong> 不同，固定 RF 频率扫描外场 <span class="arithmatex">\(B_{\mathrm{ext}}\)</span> 即可测得特征吸收峰（<strong>NMR 谱</strong>）。
+* <strong>MRI 成像原理</strong>：强磁场使人体质子部分极化，施加射频脉冲激发自旋翻转，关闭脉冲后质子弛豫发射拉莫尔频率 <span class="arithmatex">\(\omega_L = \gamma_p B\)</span> 的 RF 信号；<strong>在空间施加磁场梯度</strong>即可让不同位置对应不同拉莫尔频率，从而实现空间定位成像。</p>
 <hr />
 <h2 id="6-appendix-26a-fine-structure-zeeman-effect">6 Appendix 26A: 自旋-轨道耦合与塞曼效应 (Fine Structure &amp; Zeeman Effect)<a class="headerlink" href="#6-appendix-26a-fine-structure-zeeman-effect" title="Permanent link">&para;</a></h2>
 <h3 id="61-spinorbit-coupling">6.1 自旋-轨道耦合 (Spin–Orbit Coupling)<a class="headerlink" href="#61-spinorbit-coupling" title="Permanent link">&para;</a></h3>
