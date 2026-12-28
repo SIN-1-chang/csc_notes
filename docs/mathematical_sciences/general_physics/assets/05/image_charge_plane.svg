@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 206" width="360" height="206" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="206" fill="#ffffff"/>
+  <line x1="180.0" y1="22.0" x2="180.0" y2="174.0" stroke="#111111" stroke-width="2.2"/>
+  <line x1="180.0" y1="174.0" x2="180.0" y2="186.0" stroke="#111111" stroke-width="1.1"/>
+  <line x1="166.0" y1="186.0" x2="194.0" y2="186.0" stroke="#111111" stroke-width="1.2"/>
+  <line x1="171.0" y1="191.0" x2="189.0" y2="191.0" stroke="#111111" stroke-width="1.1"/>
+  <line x1="175.0" y1="196.0" x2="185.0" y2="196.0" stroke="#111111" stroke-width="1.0"/>
+  <text x="180.0" y="16.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">V = 0</text>
+  <line x1="44.0" y1="96.0" x2="316.0" y2="96.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="4,3"/>
+  <circle cx="96.0" cy="96.0" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <line x1="92.0" y1="96.0" x2="100.0" y2="96.0" stroke="#111111" stroke-width="1.1"/>
+  <line x1="96.0" y1="92.0" x2="96.0" y2="100.0" stroke="#111111" stroke-width="1.1"/>
+  <text x="96.0" y="78.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" fill="#111111">+q（真实）</text>
+  <circle cx="264.0" cy="96.0" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <line x1="260.0" y1="96.0" x2="268.0" y2="96.0" stroke="#111111" stroke-width="1.1"/>
+  <text x="264.0" y="78.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" fill="#111111">−q（镜像）</text>
+  <line x1="96.0" y1="128.0" x2="180.0" y2="128.0" stroke="#111111" stroke-width="0.9" marker-start="url(#tkArr)" marker-end="url(#tkArr)"/>
+  <text x="138.0" y="144.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" fill="#111111">d</text>
+  <line x1="180.0" y1="128.0" x2="264.0" y2="128.0" stroke="#111111" stroke-width="0.9" marker-start="url(#tkArr)" marker-end="url(#tkArr)"/>
+  <text x="222.0" y="144.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" fill="#111111">d</text>
+  <path d="M 103,87.7 Q 146,50.0 180,50.0" fill="none" stroke="#111111" stroke-width="1.0" marker-end="url(#rayArr)"/>
+  <path d="M 180,50.0 Q 214,50.0 257,87.7" fill="none" stroke="#111111" stroke-width="0.85" stroke-dasharray="3,2.5"/>
+  <path d="M 103,91.7 Q 146,72.0 180,72.0" fill="none" stroke="#111111" stroke-width="1.0" marker-end="url(#rayArr)"/>
+  <path d="M 180,72.0 Q 214,72.0 257,91.7" fill="none" stroke="#111111" stroke-width="0.85" stroke-dasharray="3,2.5"/>
+  <path d="M 103,100.3 Q 146,120.0 180,120.0" fill="none" stroke="#111111" stroke-width="1.0" marker-end="url(#rayArr)"/>
+  <path d="M 180,120.0 Q 214,120.0 257,100.3" fill="none" stroke="#111111" stroke-width="0.85" stroke-dasharray="3,2.5"/>
+  <path d="M 103,104.3 Q 146,142.0 180,142.0" fill="none" stroke="#111111" stroke-width="1.0" marker-end="url(#rayArr)"/>
+  <path d="M 180,142.0 Q 214,142.0 257,104.3" fill="none" stroke="#111111" stroke-width="0.85" stroke-dasharray="3,2.5"/>
+</svg>

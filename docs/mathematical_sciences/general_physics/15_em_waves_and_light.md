@@ -218,6 +218,18 @@ $$
 
 ---
 
+![费马原理折射最速路径](assets/15/fermat_refraction.svg)
+
+*图 15.1　费马原理推导折射定律的光程极值路径*
+
+![惠更斯原理子波折射作图](assets/15/huygens_refraction.svg)
+
+*图 15.2　惠更斯次波包络面作图推导斯涅耳折射定律*
+
+![布儒斯特角偏振反射](assets/15/brewster_angle.svg)
+
+*图 15.3　布儒斯特角入射：反射光与折射光垂直且反射光为完全线偏振*
+
 ## 4 Appendix 15A：另一惯性系中的光与电磁场洛伦兹不变量
 
 设惯性系 $F'$ 相对 $F$ 沿 $+x$ 方向以速度 $v$ 匀速运动（$\beta = v/c, \ \gamma = 1/\sqrt{1-\beta^2}$），坐标满足标准洛伦兹变换 $x' = \gamma(x - \beta ct), \ y'=y, \ z'=z, \ t' = \gamma(t - \beta x/c)$。

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 178" width="386" height="178" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="386" height="178" fill="#ffffff"/>
+  <line x1="92.0" y1="22.0" x2="92.0" y2="54.0" stroke="#111111" stroke-width="3.0"/>
+  <line x1="92.0" y1="138.0" x2="92.0" y2="172.0" stroke="#111111" stroke-width="3.0"/>
+  <line x1="92.0" y1="96.0" x2="338.0" y2="96.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="12,3,2,3"/>
+  <line x1="338.0" y1="22.0" x2="338.0" y2="172.0" stroke="#111111" stroke-width="2.0"/>
+  <line x1="92.0" y1="54.0" x2="338.0" y2="44.0" stroke="#111111" stroke-width="1.15"/>
+  <line x1="92.0" y1="96.0" x2="338.0" y2="44.0" stroke="#111111" stroke-width="1.15"/>
+  <line x1="92.0" y1="96.0" x2="108.0" y2="60.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="3,2.5"/>
+  <line x1="92.0" y1="96.0" x2="108.0" y2="60.0" stroke="#111111" stroke-width="0.9"/>
+  <line x1="74.0" y1="54.0" x2="74.0" y2="96.0" stroke="#111111" stroke-width="0.85" marker-start="url(#tkArr)" marker-end="url(#tkArr)"/>
+  <text x="60.0" y="79.0" text-anchor="end" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">a/2</text>
+  <line x1="74.0" y1="96.0" x2="74.0" y2="138.0" stroke="#111111" stroke-width="0.85" marker-start="url(#tkArr)" marker-end="url(#tkArr)"/>
+  <text x="60.0" y="121.0" text-anchor="end" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">a/2</text>
+  <circle cx="338.0" cy="44.0" r="2.4" fill="#111111"/>
+  <text x="350.0" y="48.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">P<tspan font-style="normal" font-size="9" dy="3">1</tspan><tspan dy="-3"></tspan></text>
+  <text x="180.0" y="158.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">配对相消：(a/2) sinθ = λ/2  ⇒  a sinθ = λ</text>
+</svg>

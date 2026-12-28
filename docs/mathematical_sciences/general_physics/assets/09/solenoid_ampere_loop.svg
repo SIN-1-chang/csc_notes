@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 162" width="360" height="162" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="162" fill="#ffffff"/>
+  <line x1="42.0" y1="86.0" x2="336.0" y2="86.0" stroke="#111111" stroke-width="1.0" stroke-dasharray="10,3,2,3"/>
+  <circle cx="74.0" cy="54.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="74.0" cy="54.0" r="1.8" fill="#111111"/>
+  <circle cx="74.0" cy="118.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <line x1="70.8" y1="114.8" x2="77.2" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <line x1="77.2" y1="114.8" x2="70.8" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <circle cx="102.0" cy="54.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="102.0" cy="54.0" r="1.8" fill="#111111"/>
+  <circle cx="102.0" cy="118.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <line x1="98.8" y1="114.8" x2="105.2" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <line x1="105.2" y1="114.8" x2="98.8" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <circle cx="130.0" cy="54.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="130.0" cy="54.0" r="1.8" fill="#111111"/>
+  <circle cx="130.0" cy="118.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <line x1="126.8" y1="114.8" x2="133.2" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <line x1="133.2" y1="114.8" x2="126.8" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <circle cx="158.0" cy="54.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="158.0" cy="54.0" r="1.8" fill="#111111"/>
+  <circle cx="158.0" cy="118.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <line x1="154.8" y1="114.8" x2="161.2" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <line x1="161.2" y1="114.8" x2="154.8" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <circle cx="186.0" cy="54.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="186.0" cy="54.0" r="1.8" fill="#111111"/>
+  <circle cx="186.0" cy="118.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <line x1="182.8" y1="114.8" x2="189.2" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <line x1="189.2" y1="114.8" x2="182.8" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <circle cx="214.0" cy="54.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="214.0" cy="54.0" r="1.8" fill="#111111"/>
+  <circle cx="214.0" cy="118.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <line x1="210.8" y1="114.8" x2="217.2" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <line x1="217.2" y1="114.8" x2="210.8" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <circle cx="242.0" cy="54.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="242.0" cy="54.0" r="1.8" fill="#111111"/>
+  <circle cx="242.0" cy="118.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <line x1="238.8" y1="114.8" x2="245.2" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <line x1="245.2" y1="114.8" x2="238.8" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <circle cx="270.0" cy="54.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="270.0" cy="54.0" r="1.8" fill="#111111"/>
+  <circle cx="270.0" cy="118.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <line x1="266.8" y1="114.8" x2="273.2" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <line x1="273.2" y1="114.8" x2="266.8" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <circle cx="298.0" cy="54.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="298.0" cy="54.0" r="1.8" fill="#111111"/>
+  <circle cx="298.0" cy="118.0" r="6" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <line x1="294.8" y1="114.8" x2="301.2" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <line x1="301.2" y1="114.8" x2="294.8" y2="121.2" stroke="#111111" stroke-width="0.9"/>
+  <line x1="86.0" y1="74.0" x2="284.0" y2="74.0" stroke="#111111" stroke-width="0.95" marker-end="url(#tkArr)"/>
+  <line x1="86.0" y1="86.0" x2="284.0" y2="86.0" stroke="#111111" stroke-width="0.95" marker-end="url(#tkArr)"/>
+  <line x1="86.0" y1="98.0" x2="284.0" y2="98.0" stroke="#111111" stroke-width="0.95" marker-end="url(#tkArr)"/>
+  <text x="294.0" y="90.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12.5" font-style="italic" font-weight="bold" fill="#111111">B</text>
+  <rect x="122" y="28" width="120" height="58" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="4,2.5"/>
+  <line x1="166.0" y1="28.0" x2="198.0" y2="28.0" stroke="#111111" stroke-width="1.2" marker-end="url(#tkArr)"/>
+  <text x="182.0" y="20.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">安培环路 C（长 L）</text>
+  <text x="182.0" y="146.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" fill="#111111">B = μ₀nI（内部均匀，外部 ≈ 0）</text>
+</svg>

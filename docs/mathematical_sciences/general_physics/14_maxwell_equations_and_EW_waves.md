@@ -56,6 +56,10 @@ $$
 
 **深刻的物理对称性**：位移电流 $i_d$ 在形式上将导线中的传导电流 $i$ 连续地“接力延续”穿过了电容器极板间隙。更重要的是，在电容器两极板之间虽无任何传导电流（$j = 0$），但变化的电场 $\frac{\partial\vec{E}}{\partial t}$ 依然在极板间激发出了环绕轴线的真实磁场 $\vec{B}$。**正如法拉第定律指出“变化的磁场激发电场”，麦克斯韦位移电流揭示了其逆过程——“变化的电场激发磁场”**！
 
+![充电电容器的张成曲面佯谬](assets/14/capacitor_displacement_current.svg)
+
+*图 14.1　充电电容器旁同一环路 C 所张的两曲面 S1 与 S2（位移电流补全环流）*
+
 ### 1.3 麦克斯韦方程组汇总与磁单极子讨论
 
 至此，经典电动力学的全部理论大厦由**麦克斯韦方程组**（Maxwell's Equations）与**洛伦兹力定律**（Lorentz Force Law）完整概括：
@@ -145,6 +149,10 @@ $$
    这表明：**$\vec{E}$ 与 $\vec{B}$ 处处相互垂直（$\vec{E} \perp \vec{B}$）**，且 $(\vec{E}, \vec{B}, \hat{k})$ 严格构成**右手正交螺旋系**（$\vec{E} \times \vec{B}$ 指向波的传播方向 $\hat{k}$）。
 
 ---
+
+![平面电磁波 E、B、k 正交关系](assets/14/em_plane_wave.svg)
+
+*图 14.2　沿 +x 方向传播的线偏振平面电磁波（E ⊥ B ⊥ k）*
 
 ## 3 电磁波的能量传输与动量光压 (Energy Transport, Poynting Vector & Radiation Pressure)
 

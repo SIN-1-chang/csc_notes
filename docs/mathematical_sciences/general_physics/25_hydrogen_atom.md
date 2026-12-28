@@ -70,7 +70,9 @@ $$
   * $k_B T_{\text{room}} = 1/40\text{ eV}$
   * *验算示例*：$a_B = \dfrac{(\hbar c)^2}{(m_e c^2)[e^2/(4\pi\epsilon_0)]} = \dfrac{1973^2}{511{,}000 \times 14.4} \approx 0.529\text{ Å}$。
 
-![氢原子能级图与三大谱线系](assets/25/hydrogen_bohr_levels.svg)
+![氢原子玻尔能级与三大谱线系](assets/25/hydrogen_bohr_levels.svg)
+
+*图 25.1　氢原子玻尔能级图与莱曼、巴耳末、帕申三大线系跃迁*
 
 ### 2.3 氢原子光谱与三大线系
 
@@ -163,6 +165,10 @@ $$
 </details>
 
 ---
+
+![氢原子径向概率密度曲线](assets/25/hydrogen_radial_prob.svg)
+
+*图 25.2　氢原子 1s、2s、2p 态径向概率密度 P(r)（1s 极大位于 r = aB）*
 
 ## 5 课后作业重点精解 (Homework 11: P11-2 & P11-3)
 

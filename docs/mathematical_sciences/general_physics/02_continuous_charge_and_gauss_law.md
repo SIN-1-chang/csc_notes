@@ -172,6 +172,10 @@ $$
 
 ---
 
+![三种典型对称高斯面](assets/02/gauss_surfaces.svg)
+
+*图 2.1　长直导线、球对称电荷分布与无限大平面对应的高斯面*
+
 ## 4 数学工具附录：球坐标系与曲面积分 (Appendices 2A & 2B)
 
 <details markdown="1">

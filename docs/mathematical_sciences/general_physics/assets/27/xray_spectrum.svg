@@ -1,37 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 264" width="680" height="264" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 174" width="412" height="174" shape-rendering="geometricPrecision" style="background:#ffffff">
   <defs>
-    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
     </marker>
-    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb"/>
-    </marker>
-    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626"/>
-    </marker>
-    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0d9488"/>
-    </marker>
-    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#d97706"/>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
     </marker>
   </defs>
-  <rect x="1" y="1" width="678" height="262" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
-  <text x="340.0" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">X 射线发射谱：连续谱截止波长与特征谱峰</text>
-
-  <line x1="68" y1="212" x2="646" y2="212" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
-  <line x1="68" y1="212" x2="68" y2="48" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
-  <text x="646" y="232" text-anchor="end" font-size="11.5" fill="#334155">波长 λ (pm)</text>
-  <text x="58" y="60" text-anchor="end" font-size="11" fill="#334155">相对强度</text>
-    <polyline points="135.00,212.00 138.00,208.08 141.00,204.25 144.00,200.51 147.00,196.85 150.00,193.27 153.00,189.78 156.00,186.36 159.00,183.02 162.00,179.76 165.00,176.58 168.00,173.46 171.00,170.43 174.00,167.46 177.00,164.57 180.00,161.74 183.00,158.99 186.00,156.30 189.00,153.67 192.00,151.12 195.00,148.62 198.00,146.19 201.00,143.82 204.00,141.51 207.00,139.26 210.00,137.07 213.00,134.94 216.00,132.86 219.00,130.84 222.00,128.87 225.00,126.96 228.00,125.10 231.00,123.29 234.00,121.53 237.00,119.82 240.00,118.16 243.00,116.55 246.00,114.98 249.00,113.47 252.00,111.99 255.00,110.57 258.00,109.18 261.00,107.84 264.00,106.54 267.00,105.29 270.00,104.07 273.00,102.89 276.00,101.75 279.00,100.52 282.00,98.54 285.00,93.14 288.00,79.40 291.00,56.92 294.00,39.08 297.00,42.08 300.00,61.90 303.00,80.43 306.00,89.09 309.00,91.09 312.00,90.87 315.00,90.24 318.00,89.59 321.00,88.95 324.00,88.32 327.00,87.45 330.00,85.27 333.00,78.38 336.00,60.65 339.00,28.83 342.00,-6.69 345.00,-23.07 348.00,-7.49 351.00,27.23 354.00,58.25 357.00,75.18 360.00,81.25 363.00,82.62 366.00,82.67 369.00,82.48 372.00,82.28 375.00,82.09 378.00,81.92 381.00,81.78 384.00,81.65 387.00,81.54 390.00,81.45 393.00,81.38 396.00,81.32 399.00,81.29 402.00,81.27 405.00,81.26 408.00,81.27 411.00,81.30 414.00,81.35 417.00,81.40 420.00,81.48 423.00,81.56 426.00,81.67 429.00,81.78 432.00,81.91 435.00,82.05 438.00,82.21 441.00,82.38 444.00,82.55 447.00,82.75 450.00,82.95 453.00,83.16 456.00,83.39 459.00,83.63 462.00,83.87 465.00,84.13 468.00,84.40 471.00,84.67 474.00,84.96 477.00,85.26 480.00,85.56 483.00,85.88 486.00,86.20 489.00,86.53 492.00,86.87 495.00,87.21 498.00,87.57 501.00,87.93 504.00,88.30 507.00,88.68 510.00,89.06 513.00,89.45 516.00,89.85 519.00,90.25 522.00,90.66 525.00,91.07 528.00,91.49 531.00,91.92 534.00,92.35 537.00,92.78 540.00,93.22 543.00,93.67 546.00,94.12 549.00,94.58 552.00,95.04 555.00,95.50 558.00,95.97 561.00,96.44 564.00,96.92 567.00,97.40 570.00,97.88 573.00,98.36 576.00,98.85 579.00,99.35 582.00,99.84 585.00,100.34 588.00,100.84 591.00,101.35 594.00,101.85 597.00,102.36 600.00,102.87 603.00,103.38 606.00,103.90 609.00,104.42 612.00,104.94 615.00,105.46 618.00,105.98" fill="none" stroke="#2563eb" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <line x1="135" y1="212" x2="135" y2="176" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
-  <text x="135" y="230" text-anchor="middle" font-size="11" font-weight="600" fill="#dc2626">λ<tspan font-size="8.5" dy="2.5">min</tspan><tspan dy="-2.5"></tspan> = hc / K₀</text>
-  <text x="135" y="168" text-anchor="middle" font-size="10.2" fill="#dc2626">与靶材无关！</text>
-  <text x="295" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">K<tspan font-size="8.5" dy="2.5">β</tspan><tspan dy="-2.5"></tspan> (3→1)</text>
-  <text x="366" y="54" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">K<tspan font-size="8.5" dy="2.5">α</tspan><tspan dy="-2.5"></tspan> (2→1)</text>
-  <text x="520" y="138" text-anchor="middle" font-size="11" fill="#1e40af">韧致辐射连续谱</text>
-  <text x="360" y="250" text-anchor="middle" font-size="11" fill="#475569">
-    特征谱满足莫塞莱定律：ħω = Z<tspan font-size="8.5" dy="2.5">eff</tspan><tspan dy="-2.5"></tspan>² E<tspan font-size="8.5" dy="2.5">R</tspan><tspan dy="-2.5"></tspan> (1/n² − 1/m²)，其中 K<tspan font-size="8.5" dy="2.5">α</tspan><tspan dy="-2.5"></tspan> 取 Z<tspan font-size="8.5" dy="2.5">eff</tspan><tspan dy="-2.5"></tspan> = Z − 1
-  </text>
-
+  <rect x="0" y="0" width="412" height="174" fill="#ffffff"/>
+  <line x1="42.0" y1="146.0" x2="382.0" y2="146.0" stroke="#111111" stroke-width="1.05" marker-end="url(#tkArr)"/>
+  <line x1="42.0" y1="146.0" x2="42.0" y2="20.0" stroke="#111111" stroke-width="1.05" marker-end="url(#tkArr)"/>
+  <polyline points="86.00,146.00 88.00,142.99 90.00,140.05 92.00,137.19 94.00,134.40 96.00,131.69 98.00,129.05 100.00,126.47 102.00,123.96 104.00,121.53 106.00,119.15 108.00,116.84 110.00,114.60 112.00,112.41 114.00,110.29 116.00,108.22 118.00,106.22 120.00,104.27 122.00,102.37 124.00,100.54 126.00,98.75 128.00,97.02 130.00,95.34 132.00,93.71 134.00,92.13 136.00,90.60 138.00,89.11 140.00,87.68 142.00,86.28 144.00,84.94 146.00,83.64 148.00,82.38 150.00,81.16 152.00,79.98 154.00,78.85 156.00,77.75 158.00,76.69 160.00,75.67 162.00,74.69 164.00,73.74 166.00,72.83 168.00,71.95 170.00,71.11 172.00,70.30 174.00,69.45 176.00,68.09 178.00,64.07 180.00,53.41 182.00,37.14 184.00,28.11 186.00,35.93 188.00,50.97 190.00,60.41 192.00,63.21 194.00,63.34 196.00,62.95 198.00,62.52 200.00,62.11 202.00,61.72 204.00,61.30 206.00,60.50 208.00,57.65 210.00,48.24 212.00,27.46 214.00,0.78 216.00,-12.36 218.00,0.33 220.00,26.56 222.00,46.89 224.00,55.85 226.00,58.24 228.00,58.58 230.00,58.53 232.00,58.45 234.00,58.37 236.00,58.32 238.00,58.28 240.00,58.25 242.00,58.24 244.00,58.25 246.00,58.27 248.00,58.30 250.00,58.35 252.00,58.40 254.00,58.48 256.00,58.56 258.00,58.65 260.00,58.76 262.00,58.88 264.00,59.01 266.00,59.15 268.00,59.30 270.00,59.46 272.00,59.63 274.00,59.82 276.00,60.01 278.00,60.20 280.00,60.41 282.00,60.63 284.00,60.85 286.00,61.09 288.00,61.33 290.00,61.58 292.00,61.83 294.00,62.10 296.00,62.37 298.00,62.64 300.00,62.92 302.00,63.21 304.00,63.51 306.00,63.81 308.00,64.12 310.00,64.43 312.00,64.75 314.00,65.07 316.00,65.40 318.00,65.73 320.00,66.07 322.00,66.41 324.00,66.75 326.00,67.10 328.00,67.46 330.00,67.81 332.00,68.18 334.00,68.54 336.00,68.91 338.00,69.28 340.00,69.65 342.00,70.03 344.00,70.41 346.00,70.79 348.00,71.18 350.00,71.56 352.00,71.95 354.00,72.34 356.00,72.74 358.00,73.13 360.00,73.53 362.00,73.93 364.00,74.33" fill="none" stroke="#111111" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="86.0" y1="146.0" x2="86.0" y2="118.0" stroke="#111111" stroke-width="0.85" stroke-dasharray="3,2.5"/>
+  <text x="86.0" y="162.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">λ<tspan font-style="normal" font-size="9" dy="3">min</tspan><tspan dy="-3"></tspan></text>
+  <text x="184.0" y="52.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">K<tspan font-style="normal" font-size="9" dy="3">β</tspan><tspan dy="-3"></tspan></text>
+  <text x="216.0" y="28.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">K<tspan font-style="normal" font-size="9" dy="3">α</tspan><tspan dy="-3"></tspan></text>
+  <text x="386.0" y="150.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" fill="#111111">λ</text>
+  <text x="34.0" y="28.0" text-anchor="end" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">I</text>
 </svg>

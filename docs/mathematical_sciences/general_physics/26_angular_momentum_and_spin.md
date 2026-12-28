@@ -38,6 +38,10 @@
 
 ---
 
+![电子绕核轨道角动量与磁矩](assets/26/electron_orbit_magnetic.svg)
+
+*图 26.1　电子绕核轨道运动的角动量 L、角速度 ω 与相反方向的轨道磁矩 μorb*
+
 ## 2 轨道角动量量子化 (Orbital Angular Momentum)
 
 ### 2.1 角动量算符与对易直觉
@@ -147,7 +151,9 @@ $$
 
 ---
 
-![角动量空间量子化与施特恩-格拉赫实验](assets/26/stern_gerlach_and_cone.svg)
+![空间量子化与施特恩-格拉赫实验](assets/26/stern_gerlach_and_cone.svg)
+
+*图 26.2　轨道角动量空间量子化（ℓ = 2）与施特恩-格拉赫两束分裂实验*
 
 ## 4 电子自旋与五大量子数汇总 (Electron Spin)
 
@@ -233,6 +239,10 @@ $$
 \Delta E = \frac{1}{2}\xi_{3p} - (-\xi_{3p}) = \frac{3}{2}\xi_{3p} = 2.1\ \mathrm{meV} \implies \boxed{\xi_{3p} = 1.4\ \mathrm{meV}}
 $$
 
+![钠原子 3p 自旋-轨道耦合劈裂](assets/26/na_spin_orbit.svg)
+
+*图 26.3　钠原子 3p 能级自旋-轨道耦合劈裂与 D 双线跃迁*
+
 ### 6.3 塞曼效应 (Zeeman Effect)
 
 若再施加弱外磁场 $\vec{B}$，能级进一步按总磁量子数 $m_j$ 劈裂（由**朗德 $g_j$ 因子**决定）：
@@ -246,6 +256,10 @@ $$
 
 <details markdown="1">
 <summary>P11-4: 泡利矩阵、自旋本征态与级联施特恩-格拉赫实验（高频必考！）</summary>
+
+![级联施特恩-格拉赫实验框图](assets/26/sg_cascade.svg)
+
+*图 26.4（习题 P11-4）　先测 Sx、仅保留 |+⟩ 再测 Sz 的级联测量结果*
 
 **题目**：泡利矩阵定义为：
 

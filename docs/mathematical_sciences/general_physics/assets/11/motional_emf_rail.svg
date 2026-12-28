@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 178" width="360" height="178" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="360" height="178" fill="#ffffff"/>
+  <polyline points="60.00,46.00 290.00,46.00" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="60.00,136.00 290.00,136.00" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="60.0" y1="46.0" x2="60.0" y2="136.0" stroke="#111111" stroke-width="1.6"/>
+  <rect x="52" y="74" width="16" height="34" fill="#ffffff" stroke="#111111" stroke-width="1.25"/>
+  <text x="42.0" y="95.0" text-anchor="end" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" fill="#111111">R</text>
+  <line x1="204.0" y1="38.0" x2="204.0" y2="144.0" stroke="#111111" stroke-width="2.6"/>
+  <line x1="204.0" y1="91.0" x2="250.0" y2="91.0" stroke="#111111" stroke-width="1.3" marker-end="url(#tkArr)"/>
+  <text x="256.0" y="95.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="13" font-style="italic" font-weight="bold" fill="#111111">v</text>
+  <line x1="94.5" y1="66.5" x2="101.5" y2="73.5" stroke="#111111" stroke-width="0.9"/>
+  <line x1="101.5" y1="66.5" x2="94.5" y2="73.5" stroke="#111111" stroke-width="0.9"/>
+  <line x1="94.5" y1="110.5" x2="101.5" y2="117.5" stroke="#111111" stroke-width="0.9"/>
+  <line x1="101.5" y1="110.5" x2="94.5" y2="117.5" stroke="#111111" stroke-width="0.9"/>
+  <line x1="144.5" y1="66.5" x2="151.5" y2="73.5" stroke="#111111" stroke-width="0.9"/>
+  <line x1="151.5" y1="66.5" x2="144.5" y2="73.5" stroke="#111111" stroke-width="0.9"/>
+  <line x1="144.5" y1="110.5" x2="151.5" y2="117.5" stroke="#111111" stroke-width="0.9"/>
+  <line x1="151.5" y1="110.5" x2="144.5" y2="117.5" stroke="#111111" stroke-width="0.9"/>
+  <line x1="244.5" y1="66.5" x2="251.5" y2="73.5" stroke="#111111" stroke-width="0.9"/>
+  <line x1="251.5" y1="66.5" x2="244.5" y2="73.5" stroke="#111111" stroke-width="0.9"/>
+  <line x1="244.5" y1="110.5" x2="251.5" y2="117.5" stroke="#111111" stroke-width="0.9"/>
+  <line x1="251.5" y1="110.5" x2="244.5" y2="117.5" stroke="#111111" stroke-width="0.9"/>
+  <text x="276.0" y="66.0" text-anchor="start" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">B（入纸）</text>
+  <text x="196.0" y="30.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" fill="#111111">L</text>
+  <text x="175.0" y="162.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">ε = −dΦ<tspan font-style="normal" font-size="8.5" dy="2.5">B</tspan><tspan dy="-2.5"></tspan>/dt = BLv</text>
+</svg>

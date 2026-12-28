@@ -108,6 +108,10 @@ $$
 
 ---
 
+![一维势阶波函数对比](assets/23/potential_step.svg)
+
+*图 23.1　一维势阶处 E > Ub（部分反射）与 E < Ub（全反射+衰减尾）对比*
+
 ## 3 方势垒量子隧穿与扫描隧道显微镜 (Tunneling & STM)
 
 ### 3.1 一维方势垒模型
@@ -136,7 +140,9 @@ $$
     核心敏感性：指数因子 $e^{-2\kappa L}$ 对**势垒宽度 $L$、粒子质量 $m$ 和势垒高度差 $U_b - E$** 极其敏感；在 $E < U_b$ 区间内，$\ln T$ 随 $E/U_b$ 近似线性增长。
   * **势垒上方（$E > U_b$）**：令 $\kappa = -ik_b$（$k_b = \sqrt{2m(E - U_b)}/\hbar$），得 $T(E) = \dfrac{1}{1 + \frac{U_b^2}{4E(E - U_b)}\sin^2(k_b L)}$；随 $E/U_b$ 增大，$T(E)$ 围绕 1 振荡并渐近趋于 1，且在 **$k_b L = n\pi$**（$n = 1, 2, \dots$）处达到 **100% 透射**。
 
-![一维方势垒量子隧穿波函数三区衔接](assets/23/potential_barrier_tunneling.svg)
+![一维方势垒量子隧穿波函数](assets/23/potential_barrier_tunneling.svg)
+
+*图 23.2　一维方势垒量子隧穿三区波函数衔接（E < Ub）*
 
 ### 3.2 扫描隧道显微镜 (Scanning Tunneling Microscope, STM)
 
@@ -246,7 +252,9 @@ $$
   $$
   *(排斥 $\delta$ 势 $\gamma > 0$ 无束缚态。)*
 
-![一维吸引 Dirac δ 势阱束缚态与导数跳跃](assets/23/dirac_delta_potential.svg)
+![一维吸引 Dirac δ 势阱束缚态](assets/23/dirac_delta_potential.svg)
+
+*图 23.3　一维吸引 Dirac δ 势阱的唯一束缚态波函数及导数跳跃尖角*
 
 ### 3. 散射态（$E > 0$）：反射率 $R$、透射率 $T$ 与概率守恒
 

@@ -150,6 +150,10 @@ $$\vec{E}(\vec{r}) = \frac{1}{4\pi\epsilon_0} \frac{1}{r^3} \left[ 3(\vec{p}\cdo
 
 ---
 
+![电偶极子在匀强电场中的受力与力矩](assets/01/dipole_torque.svg)
+
+*图 1.1　外电场中的电偶极子受力与力矩（电偶极矩 p 由 −q 指向 +q）*
+
 ## 5 连续电荷分布与积分计算 (Continuous Charge Distribution)
 
 在宏观尺度下，包含海量元电荷的带电体可视为**连续电荷分布**（Continuous Charge Distribution）。采用微元法（Slicing into infinitesimal charge elements $dq$），点电荷 $q_0$ 所受库仑力与空间位置 $\vec{r}$ 处的电场强度转化为积分形式：
@@ -187,6 +191,10 @@ $$\vec{F}_0 = \frac{1}{4\pi\epsilon_0} \int_q \frac{q_0\,dq}{r_q^2} \hat{r}_q, \
 </details>
 
 ---
+
+![均匀带电圆环轴线上的电场微元分解](assets/01/ring_axis_efield.svg)
+
+*图 1.2　均匀带电圆环轴线上的电场微元分解（径向分量抵消）*
 
 ## 6 Chapter 1 核心课后习题精解 (Selected Exercises)
 

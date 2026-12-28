@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 374 178" width="374" height="178" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="374" height="178" fill="#ffffff"/>
+  <line x1="62.0" y1="100.0" x2="344.0" y2="100.0" stroke="#111111" stroke-width="1.0" stroke-dasharray="12,3,2,3" marker-end="url(#tkArr)"/>
+  <text x="350.0" y="104.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="13" font-style="italic" fill="#111111">z</text>
+  <ellipse cx="110" cy="100" rx="22" ry="60" fill="none" stroke="#111111" stroke-width="1.45"/>
+  <circle cx="110.0" cy="40.0" r="2.8" fill="#111111"/>
+  <text x="110.0" y="30.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">I dl′</text>
+  <line x1="110.0" y1="40.0" x2="260.0" y2="100.0" stroke="#111111" stroke-width="1.0" stroke-dasharray="4,3"/>
+  <circle cx="260.0" cy="100.0" r="2.5" fill="#111111"/>
+  <text x="260.0" y="120.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" fill="#111111">P</text>
+  <line x1="260.0" y1="100.0" x2="279.3" y2="51.7" stroke="#111111" stroke-width="1.35" marker-end="url(#tkArr)"/>
+  <line x1="260.0" y1="100.0" x2="279.3" y2="100.0" stroke="#111111" stroke-width="1.15" marker-end="url(#tkArr)"/>
+  <line x1="279.3" y1="100.0" x2="279.3" y2="51.7" stroke="#111111" stroke-width="0.9" stroke-dasharray="3,2.5"/>
+  <text x="287.3" y="49.7" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" font-weight="bold" fill="#111111">dB</text>
+  <text x="281.3" y="115.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">dB<tspan font-style="normal" font-size="9" dy="3">z</tspan><tspan dy="-3"></tspan></text>
+  <text x="182.0" y="62.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" fill="#111111">s</text>
+  <text x="100.0" y="74.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">R</text>
+  <line x1="110.0" y1="100.0" x2="110.0" y2="40.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="3,2.5"/>
+  <text x="186.0" y="115.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-style="italic" fill="#111111">z</text>
+</svg>

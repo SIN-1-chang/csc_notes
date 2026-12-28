@@ -169,6 +169,10 @@ $$
 
 ---
 
+![铁磁质磁滞回线](assets/10/magnetic_hysteresis.svg)
+
+*图 10.1　铁磁质的磁滞回线（B–H 关系、剩磁 Br 与矫顽力 Hc）*
+
 ## 3 磁场强度 $\vec{H}$ 与束缚电流 (Magnetic Field Strength $\vec{H}$ and Bound Currents)
 
 ### 3.1 磁场强度 $\vec{H}$、磁化率 $\chi$ 与相对磁导率 $\mu_r$

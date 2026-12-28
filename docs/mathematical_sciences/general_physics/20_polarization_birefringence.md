@@ -35,6 +35,8 @@ $$
 
 ![常用偏振基态与圆偏振光转向](assets/20/polarization_states.svg)
 
+*图 20.1　常用正交偏振基态（迎光向 −z 观察，行波因子 e^{i(kz−ωt)}）*
+
 ### 1.2 琼斯矢量 (Jones Vector) 与狄拉克符号
 
 1941 年 R. Clark Jones 提出用二元复列矢量描述相干偏振光。将 $\hat{i} \doteq \begin{pmatrix} 1 \\ 0 \end{pmatrix}, \ \hat{j} \doteq \begin{pmatrix} 0 \\ 1 \end{pmatrix}$ 并采用复指数形式（最终物理场取实部）：
@@ -207,6 +209,10 @@ $\Delta\theta$ 越小，透过光强比越大（$\Delta\theta = 0^\circ$ 最大�
 * **正晶体 vs. 负晶体**：
   * **正晶体**（如石英）：垂直光轴方向 $v_e < v_o \iff n_e > n_o$（椭球面内切于球面）；
   * **负晶体**（如方解石）：垂直光轴方向 $v_e > v_o \iff n_e < n_o$（球面内切于椭球面）。
+
+![单轴负晶体 o 光与 e 光波面](assets/20/birefringence_huygens.svg)
+
+*图 20.2　单轴负晶体（如方解石）中 o 光球面与 e 光椭球面子波示意*
 
 ### 4.2 惠更斯作图法的四种典型情形
 

@@ -90,6 +90,10 @@ $$\lambda = \frac{h}{\sqrt{2m_e E_K}} = \frac{hc}{\sqrt{2(m_e c^2)E_K}}$$
 
 ---
 
+![双缝电子概率分布：干涉 vs 路径观测](assets/22/double_slit_probability.svg)
+
+*图 22.1　电子双缝实验：无路径探测干涉条纹 vs. 路径探测概率相加*
+
 ## 4 海森堡不确定度原理 (Heisenberg's Uncertainty Principle)
 
 ### 4.1 位置-动量不确定度不等式（1927）
@@ -143,6 +147,10 @@ $$\Psi(x, t) = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty} \phi(k) e^{i\left(kx
 *(注：波包与时间演化将在第 23 章结合薛定谔方程进一步展开。)*
 
 ---
+
+![波包的相速度与群速度](assets/22/wave_packet_vg_vp.svg)
+
+*图 22.2　自由粒子波包：高频波纹相速度 vp 与包络群速度 vg*
 
 ## 6 课后作业重点精解 (Homework 10: P10-7 & P10-8)
 

@@ -102,6 +102,10 @@ $$
 
 ---
 
+![动生电动势导轨模型](assets/11/motional_emf_rail.svg)
+
+*图 11.1　切割磁感线的动生电动势滑轨与闭合回路*
+
 ## 3 感生电场与法拉第定律的微分形式 (Induced Electric Fields & Differential Form)
 
 ### 3.1 动生电动势 vs. 感生电场
@@ -144,6 +148,10 @@ $$
     - **唯一例外（动生电动势）**：在静磁场（$\frac{\partial\vec{B}}{\partial t} = \vec{0}$）中由导体切割磁感线产生的动生电动势中，空间静电场依然满足 $\nabla\times\vec{E} = \vec{0}$（保守场），因此各点电势 $V$ 依然有明确定义（见 Exercise 11.2）。
 
 ---
+
+![变化磁场激发的感生涡旋电场](assets/11/induced_efield_circle.svg)
+
+*图 11.2　柱对称变化磁场在空间激发的闭合感生电场线*
 
 ## 4 狭义相对论与电磁场的参考系变换 (Relativity of $\vec{E}$ and $\vec{B}$, Appendices 11A–11C)
 

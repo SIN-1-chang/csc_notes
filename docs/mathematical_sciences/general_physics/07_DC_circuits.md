@@ -256,6 +256,10 @@ RC 电路充电与放电全套物理量的解析表达式及渐近特征汇总�
 
 ---
 
+![RC 充电电路与电荷暂态曲线](assets/07/rc_circuit_transient.svg)
+
+*图 7.1　RC 串联充电电路及电容器电荷量随时间变化曲线（τ = RC）*
+
 ## 5 电介质电容器与原子极化微观机制 (Capacitors with Dielectrics & Atomic View)
 
 ### 5.1 介电常数、击穿场强与感应束缚电荷

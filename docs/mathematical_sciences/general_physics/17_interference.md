@@ -99,6 +99,8 @@ $$
 
 ![杨氏双缝干涉与远场光程差](assets/17/double_slit_geometry.svg)
 
+*图 17.1　杨氏双缝干涉光路与远场光程差 ΔL ≈ d sinθ*
+
 ## 4 薄膜干涉与牛顿环 (Thin-Film Interference & Newton's Rings)
 
 ### 4.1 反射相位突变（半波损失）与介质内波长
@@ -110,6 +112,8 @@ $$
 * **介质内波长缩短**：设真空波长为 $\lambda$，折射率为 $n_2$ 的薄膜内波长为 $\lambda_2 = \dfrac{v_2}{f} = \dfrac{\lambda}{n_2}$，故垂直入射（$\theta \approx 0$）时往返几何路程 $2L$ 对应的光程差为 $2n_2 L$。
 
 ![三层薄膜反射干涉与半波损失](assets/17/thin_film_interference.svg)
+
+*图 17.2　三层薄膜反射光路及两界面的相位突变点*
 
 ### 4.2 一般三层薄膜（$n_1 \mid n_2 \mid n_3$）反射与透射条件总表
 
@@ -155,6 +159,10 @@ $$
 </details>
 
 ---
+
+![牛顿环空气层厚度几何推导](assets/17/newtons_rings.svg)
+
+*图 17.3　牛顿环装置与空气隙厚度近似关系 r² ≈ 2Rd*
 
 ## 5 课后作业重点精解 (Homework 09: P9-1 ～ P9-3)
 

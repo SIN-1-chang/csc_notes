@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 418 198" width="418" height="198" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="418" height="198" fill="#ffffff"/>
+  <rect x="30" y="96" width="330" height="72" fill="#f6f6f6"/>
+  <line x1="30.0" y1="96.0" x2="360.0" y2="96.0" stroke="#111111" stroke-width="1.3"/>
+  <line x1="195.0" y1="22.0" x2="195.0" y2="168.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="4,3"/>
+  <line x1="90.0" y1="26.0" x2="195.0" y2="96.0" stroke="#111111" stroke-width="1.35"/>
+  <line x1="90.0" y1="26.0" x2="142.0" y2="61.0" stroke="#111111" stroke-width="1.35" marker-end="url(#rayArr)"/>
+  <line x1="195.0" y1="96.0" x2="300.0" y2="26.0" stroke="#111111" stroke-width="1.35"/>
+  <line x1="195.0" y1="96.0" x2="248.0" y2="61.0" stroke="#111111" stroke-width="1.35" marker-end="url(#rayArr)"/>
+  <line x1="195.0" y1="96.0" x2="244.0" y2="170.0" stroke="#111111" stroke-width="1.35"/>
+  <line x1="195.0" y1="96.0" x2="220.0" y2="134.0" stroke="#111111" stroke-width="1.35" marker-end="url(#rayArr)"/>
+  <polyline points="212,85 223,102 206,113" fill="none" stroke="#111111" stroke-width="0.95"/>
+  <circle cx="231.8" cy="71.5" r="2.2" fill="#111111"/>
+  <circle cx="263.2" cy="50.5" r="2.2" fill="#111111"/>
+  <text x="174.0" y="62.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">θ<tspan font-style="normal" font-size="9" dy="3">B</tspan><tspan dy="-3"></tspan></text>
+  <text x="236.0" y="94.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" fill="#111111">90°</text>
+  <text x="116.0" y="28.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">自然光</text>
+  <text x="312.0" y="34.0" text-anchor="start" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">完全线偏振光 (s)</text>
+  <text x="195.0" y="184.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">tanθ<tspan font-style="normal" font-size="8.5" dy="2.5">B</tspan><tspan dy="-2.5"></tspan> = n₂ / n₁</text>
+</svg>

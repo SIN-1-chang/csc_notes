@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 192" width="408" height="192" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="408" height="192" fill="#ffffff"/>
+  <path d="M 55,95 C 55,38 195,28 215,92 C 232,148 160,175 95,165 C 58,158 55,132 55,95 Z" fill="#f3f3f3" stroke="#111111" stroke-width="1.4"/>
+  <path d="M 105,98 C 105,72 155,70 162,98 C 168,124 128,136 108,120 Z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="133.0" cy="98.0" r="7.5" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <line x1="129.5" y1="98.0" x2="136.5" y2="98.0" stroke="#111111" stroke-width="1.0"/>
+  <line x1="133.0" y1="94.5" x2="133.0" y2="101.5" stroke="#111111" stroke-width="1.0"/>
+  <text x="133.0" y="86.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">+q</text>
+  <text x="99.0" y="101.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" fill="#111111">−</text>
+  <text x="115.0" y="72.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" fill="#111111">−</text>
+  <text x="146.0" y="75.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" fill="#111111">−</text>
+  <text x="168.0" y="99.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" fill="#111111">−</text>
+  <text x="145.0" y="137.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" fill="#111111">−</text>
+  <text x="112.0" y="132.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" fill="#111111">−</text>
+  <text x="48.0" y="98.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" fill="#111111">+</text>
+  <text x="85.0" y="39.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" fill="#111111">+</text>
+  <text x="148.0" y="33.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" fill="#111111">+</text>
+  <text x="210.0" y="59.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" fill="#111111">+</text>
+  <text x="225.0" y="115.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" fill="#111111">+</text>
+  <text x="172.0" y="175.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" fill="#111111">+</text>
+  <text x="96.0" y="177.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" fill="#111111">+</text>
+  <text x="262.0" y="66.0" text-anchor="start" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11.5" fill="#111111">导体内部：E = 0</text>
+  <text x="262.0" y="94.0" text-anchor="start" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11.5" fill="#111111">内壁感应：−q</text>
+  <text x="262.0" y="122.0" text-anchor="start" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11.5" fill="#111111">外壁净荷：q<tspan font-style="normal" font-size="8" dy="2.5">导</tspan><tspan dy="-2.5"></tspan> + q</text>
+  <text x="262.0" y="150.0" text-anchor="start" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">（若空腔接地，屏蔽外界）</text>
+</svg>

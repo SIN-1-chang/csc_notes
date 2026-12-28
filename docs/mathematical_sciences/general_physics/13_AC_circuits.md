@@ -190,6 +190,10 @@ $$
 \text{串联（Series）：}\tilde{Z}_{\text{eq}} = \sum_k \tilde{Z}_k, \qquad \text{并联（Parallel）：}\frac{1}{\tilde{Z}_{\text{eq}}} = \sum_k \frac{1}{\tilde{Z}_k}
 $$
 
+![RLC 串联相量图与阻抗三角形](assets/13/rlc_phasor_diagram.svg)
+
+*图 13.1　串联 RLC 交流电路相量图（感性情形 VL > VC）*
+
 ### 3.3 串联 RLC 电路与谐振现象 (Series RLC Circuit and Resonance)
 
 **1. 串联 RLC 电路的总复阻抗**
@@ -235,6 +239,10 @@ $$
     当驱动频率达到 $\omega_d = \omega_0 = \frac{1}{\sqrt{LC}}$ 时，分母为零，**并联总阻抗趋于无穷大（$|\tilde{Z}| \to \infty$，对外电路相当于开路断路）**！这是因为电感支路与电容支路的电流振幅相等但相位相反（相差 $\pi$），干路总电流完全抵消为零，能量在并联 LC 内部循环吞吐（若计入电感线圈内阻 $r$，详见 Exercise 13.8）。
 
 ---
+
+![RLC 串联谐振曲线](assets/13/rlc_resonance_curve.svg)
+
+*图 13.2　不同电阻 R 下串联 RLC 电路的幅频谐振曲线*
 
 ## 4 Chapter 13 核心课后习题精解 (Selected Exercises)
 

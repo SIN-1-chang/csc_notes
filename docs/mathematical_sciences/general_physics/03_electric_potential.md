@@ -88,6 +88,10 @@ $$
 
 ---
 
+![等势面与电场线正交关系](assets/03/equipotential_efield.svg)
+
+*图 3.1　点电荷电场线与等势面正交，且电场指向电势降低的方向*
+
 ## 3 分立点电荷系的电势与静电能 (Discrete Charge Systems)
 
 ### 3.1 点电荷与点电荷系的电势

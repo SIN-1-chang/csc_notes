@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 198" width="390" height="198" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="390" height="198" fill="#ffffff"/>
+  <rect x="30" y="96" width="330" height="72" fill="#f6f6f6" stroke="none"/>
+  <line x1="30.0" y1="96.0" x2="360.0" y2="96.0" stroke="#111111" stroke-width="1.3"/>
+  <line x1="186.0" y1="26.0" x2="186.0" y2="168.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="4,3"/>
+  <circle cx="82.0" cy="42.0" r="2.5" fill="#111111"/>
+  <text x="70.0" y="42.0" text-anchor="end" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12.5" font-style="italic" fill="#111111">S</text>
+  <circle cx="298.0" cy="152.0" r="2.5" fill="#111111"/>
+  <text x="310.0" y="156.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12.5" font-style="italic" fill="#111111">P</text>
+  <line x1="82.0" y1="42.0" x2="186.0" y2="96.0" stroke="#111111" stroke-width="1.3"/>
+  <line x1="82.0" y1="42.0" x2="134.0" y2="69.0" stroke="#111111" stroke-width="1.3" marker-end="url(#rayArr)"/>
+  <line x1="186.0" y1="96.0" x2="298.0" y2="152.0" stroke="#111111" stroke-width="1.3"/>
+  <line x1="186.0" y1="96.0" x2="242.0" y2="124.0" stroke="#111111" stroke-width="1.3" marker-end="url(#rayArr)"/>
+  <line x1="82.0" y1="42.0" x2="214.0" y2="96.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="3,2.5"/>
+  <line x1="214.0" y1="96.0" x2="298.0" y2="152.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="3,2.5"/>
+  <circle cx="186.0" cy="96.0" r="2.2" fill="#111111"/>
+  <text x="176.0" y="112.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">O</text>
+  <text x="186.0" y="86.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">x</text>
+  <text x="150.0" y="62.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">θ<tspan font-style="normal" font-size="9" dy="3">1</tspan><tspan dy="-3"></tspan></text>
+  <text x="214.0" y="130.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">θ<tspan font-style="normal" font-size="9" dy="3">2</tspan><tspan dy="-3"></tspan></text>
+  <text x="50.0" y="84.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12.5" font-style="italic" fill="#111111">n<tspan font-style="normal" font-size="9" dy="3">1</tspan><tspan dy="-3"></tspan></text>
+  <text x="50.0" y="116.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12.5" font-style="italic" fill="#111111">n<tspan font-style="normal" font-size="9" dy="3">2</tspan><tspan dy="-3"></tspan></text>
+  <text x="195.0" y="184.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">dt/dx = 0  ⇒  n₁ sinθ₁ = n₂ sinθ₂</text>
+</svg>

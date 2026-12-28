@@ -56,6 +56,10 @@ $$
 
 ---
 
+![光电效应遏止电压与频率关系](assets/21/photoelectric_stopping.svg)
+
+*图 21.1　光电效应遏止电压 Us–ν 直线（斜率 h/e，横截距 ν0）*
+
 ## 2 光子动量与康普顿散射 (Photon Momentum & Compton Scattering)
 
 ### 2.1 零质量相对论粒子的动量
@@ -127,6 +131,10 @@ $$
     * $e^2/(4\pi\epsilon_0) \approx 14.4\text{ eV}\cdot\text{Å}$（*注：`quantum part textbook.pdf` p. 12 简写作 $e^2 \approx 14.4\text{ eV}\cdot\text{Å}$，使用时勿漏 $4\pi\epsilon_0$*）
 
 ---
+
+![康普顿散射几何示意图](assets/21/compton_scattering.svg)
+
+*图 21.2　康普顿散射过程：光子与静止自由电子弹性碰撞*
 
 ## 3 光子角动量与偏振的量子概率诠释 (Photon Spin & Polarization)
 
@@ -293,6 +301,10 @@ $$
 
 <details markdown="1">
 <summary>Homework 11 · P11-6: 黑体辐射腔模密度、瑞利-金斯定律、普朗克极限与维恩位移定律</summary>
+
+![黑体辐射普朗克曲线与瑞利-金斯紫外灾难](assets/21/blackbody_planck.svg)
+
+*图 21.3（习题 P11-6）　普朗克黑体辐射曲线与经典瑞利-金斯定律对比*
 
 **题目**：考虑体积为 $V$ 的立方体空腔内的电磁驻波，模式数 $N \propto V$。
 

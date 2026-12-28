@@ -141,6 +141,10 @@ $$
 
 ---
 
+![RL 电路暂态曲线](assets/12/rl_transient.svg)
+
+*图 12.1　RL 电路电流建立（实线）与衰减（虚线）过程（τ = L/R）*
+
 ## 4 磁场储能与磁能密度 (Energy Stored in a Magnetic Field)
 
 ### 4.1 电感器的磁能推导
@@ -183,6 +187,10 @@ $$
 虽然上式由理想螺线管导出，但它**对空间任意磁场分布均普适成立**！对于非均匀磁场（如同轴电缆或螺绕环），既可以先求自感 $L$ 再算 $\frac{1}{2}Li^2$，也可以先对全空间积分磁能密度 $U_B = \int \frac{B^2}{2\mu_0}\,dV$，进而利用 $L = \frac{2U_B}{i^2}$ 反推复杂导体系统的自感（见 Exercise 12.7）。
 
 ---
+
+![LC 电磁振荡与波形](assets/12/lc_oscillation.svg)
+
+*图 12.2　无阻尼 LC 振荡电路及电荷 q(t)、电流 i(t) 相位差 π/2*
 
 ## 5 互感现象与电感矩阵 (Mutual Induction and Inductance Matrix)
 

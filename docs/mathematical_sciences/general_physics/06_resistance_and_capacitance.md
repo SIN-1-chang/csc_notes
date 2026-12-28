@@ -143,6 +143,10 @@ $$
 
 ---
 
+![三大经典电容器截面](assets/06/capacitors_geometry.svg)
+
+*图 6.1　平行板、同轴圆柱与同心球形电容器几何结构与电容公式*
+
 ## 4 电介质中的静电场与材料物理拓展 (Dielectrics, Semiconductors & Superconductors)
 
 ### 4.1 电介质、电位移矢量 $\vec{D}$ 与极化强度 $\vec{P}$

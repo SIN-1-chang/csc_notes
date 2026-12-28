@@ -70,6 +70,10 @@
 
 ---
 
+![空腔导体与静电屏蔽](assets/05/conductor_cavity_shield.svg)
+
+*图 5.1　含电荷空腔导体的静电平衡与内外表面感应电荷分布*
+
 ## 3 唯一性定理与镜像法 (Uniqueness Theorem and Method of Image Charges)
 
 ### 3.1 理论基础与镜像法三条基本准则
@@ -114,6 +118,10 @@
      U = -\int_\infty^d F_z(z')\,dz' = \int_\infty^d \frac{q^2}{16\pi\epsilon_0 z'^2}\,dz' = -\frac{1}{4\pi\epsilon_0}\frac{q^2}{4d} = \frac{1}{2}\left(-\frac{1}{4\pi\epsilon_0}\frac{q^2}{2d}\right)
      $$
      该能量**恰好是没有导体时将 $+q$ 与 $-q$ 移至相距 $2d$ 所需能量的一半**！物理原因在于：双点电荷系统中上下整个全空间都存在电场；而在接地导体板系统中，电场仅存在于上半空间（$z > 0$），下半空间（$z < 0$）内部 $\vec{E} = \vec{0}$ 不储存任何电场能（从做功角度看，只移动了真实电荷 $+q$，而导体上的感应电荷是在 $V = 0$ 的等势面上移动的，不做功）。
+
+![镜像法：点电荷与接地导体平面](assets/05/image_charge_plane.svg)
+
+*图 5.2　镜像法等效模型：接地导体平面上方 +q 与虚像电荷 −q*
 
 ### 3.3 模型二：接地导体球壳外的点电荷 (Point Charge Outside a Grounded Sphere)
 
