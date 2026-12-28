@@ -1,0 +1,3150 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://SIN-1-chang.github.io/csc_notes/mathematical_sciences/general_physics/27_helium_and_periodic_table/">
+      
+      
+        <link rel="prev" href="../26_angular_momentum_and_spin/">
+      
+      
+        <link rel="next" href="../28_final_review/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>27 从氦原子到元素周期表 - csc_notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+SC:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans SC";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#chapter-27-from-helium-to-the-periodic-table" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../../.." title="csc_notes" class="md-header__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            csc_notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              27 从氦原子到元素周期表
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到科幻深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到科幻深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到清新浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到清新浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../computer_science/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  计算机科学
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  数理基础
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../artificial_intelligence/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  人工智能
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../misc/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  其他与杂项
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  关于
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="csc_notes" class="md-nav__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    csc_notes
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../computer_science/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算机科学
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    计算机科学
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../computer_science/advanced_data_structures/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    高级数据结构
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    高级数据结构
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/01_avl_splay_trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 AVL树和Splay树,摊还分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/03_inverted_file_index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 倒排索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/04_leftist_skew_heaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 左势堆与斜堆
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/05_binomial_queue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 二项队列
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/06_backtracking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 回溯法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/07_divide_and_conquer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 分治算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/08_dynamic_programing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 动态规划
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../computer_science/advanced_data_structures/09_greedy_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 贪心算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数理基础
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数理基础
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    普通物理
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    普通物理
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01_coulombs_law_and_electric_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 库仑定律与电场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_continuous_charge_and_gauss_law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 连续电荷与高斯定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03_electric_potential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 电势
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_electrostatics_triangle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 静电学三角关系
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05_electrical_properties_of_conductors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 导体的电学性质
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06_resistance_and_capacitance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 电阻与电容
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07_DC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 直流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08_magnetic_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09_magnetic_field_of_current/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 电流的磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_magnetism_of_materials/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 物质的磁性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_faraday_law_of_induction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 法拉第电磁感应定律
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_inductors_and_inductance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 电感器与电感
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../13_AC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 交流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_maxwell_equations_and_EW_waves/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 麦克斯韦方程组与电磁波
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../15_em_waves_and_light/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15 作为电磁波的光
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../16_geometrical_optics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    16 几何光学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../17_interference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    17 光的干涉
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../18_diffraction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    18 光的衍射
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../19_grating_spectra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 光栅与光谱
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../20_polarization_birefringence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    20 光的偏振与双折射
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../21_quantum_light/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    21 光的量子本性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../22_matter_waves/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    22 物质波与波粒二象性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../23_schrodinger_eq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    23 薛定谔方程与量子隧穿
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../24_quantum_wells/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    24 量子阱与束缚态
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../25_hydrogen_atom/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    25 氢原子
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../26_angular_momentum_and_spin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 角动量与电子自旋
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    27 从氦原子到元素周期表
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    27 从氦原子到元素周期表
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-pauli-exclusion-principle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1 泡利不相容原理与费米子/玻色子 (Pauli Exclusion Principle)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1 泡利不相容原理与费米子/玻色子 (Pauli Exclusion Principle)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 不相容原理与二维势阱多电子填充
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-fermions-bosons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 费米子 (Fermions) 与玻色子 (Bosons)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-helium-atom" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 氦原子 (The Helium Atom) 与哈特里近似
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-x-shells-x-rays-moseleys-law" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3 壳层容量、X 射线谱与莫塞莱定律 (Shells, X-Rays &amp; Moseley's Law)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3 壳层容量、X 射线谱与莫塞莱定律 (Shells, X-Rays &amp; Moseley&#39;s Law)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 壳层与子壳层电子容量
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-x" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 X 射线的连续谱与特征谱
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-moseleys-law-1913" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 莫塞莱定律 (Moseley's Law, 1913)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-sp3-hybridization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4 轨道杂化：碳与甲烷的 \(sp^3\) 杂化 (Hybridization)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-lasers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5 光与物质相互作用及氦氖激光器 (Lasers)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5 光与物质相互作用及氦氖激光器 (Lasers)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 电磁波谱与物质响应总表
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 三种基本跃迁过程与粒子数反转
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-hene-laser-1961" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 氦氖激光器 (He–Ne Laser, 1961)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-appendix-27a" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6 Appendix 27A: 全同粒子、单重态/三重态与交换能
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-appendix-27b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7 Appendix 27B: 周期表结构、马德隆规则与洪特规则
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../28_final_review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期末总复习与速查
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../probability_theory_and_statistics/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概率论与数理统计
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    概率论与数理统计
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/1_basic_concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 基本概念
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/2_random_variables_and_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/3_multivariate_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 多维随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/4_numerical_characteristics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4 随机变量的数字特征
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/5_laws_of_large_numbers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5 大数定律与中心极限定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/6_sampling_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6 样本及抽样分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../probability_theory_and_statistics/7_point_estimation_and_evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7 点估计与估计量评价标准
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../numerical_analysis/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值分析
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数值分析
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../numerical_analysis/numerical_errors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值误差
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../artificial_intelligence/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    人工智能
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    人工智能
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../misc/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    其他与杂项
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    其他与杂项
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-pauli-exclusion-principle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1 泡利不相容原理与费米子/玻色子 (Pauli Exclusion Principle)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1 泡利不相容原理与费米子/玻色子 (Pauli Exclusion Principle)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 不相容原理与二维势阱多电子填充
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-fermions-bosons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 费米子 (Fermions) 与玻色子 (Bosons)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-helium-atom" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 氦原子 (The Helium Atom) 与哈特里近似
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-x-shells-x-rays-moseleys-law" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3 壳层容量、X 射线谱与莫塞莱定律 (Shells, X-Rays &amp; Moseley's Law)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3 壳层容量、X 射线谱与莫塞莱定律 (Shells, X-Rays &amp; Moseley&#39;s Law)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 壳层与子壳层电子容量
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-x" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 X 射线的连续谱与特征谱
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-moseleys-law-1913" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 莫塞莱定律 (Moseley's Law, 1913)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-sp3-hybridization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4 轨道杂化：碳与甲烷的 \(sp^3\) 杂化 (Hybridization)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-lasers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5 光与物质相互作用及氦氖激光器 (Lasers)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5 光与物质相互作用及氦氖激光器 (Lasers)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 电磁波谱与物质响应总表
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 三种基本跃迁过程与粒子数反转
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-hene-laser-1961" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 氦氖激光器 (He–Ne Laser, 1961)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-appendix-27a" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6 Appendix 27A: 全同粒子、单重态/三重态与交换能
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-appendix-27b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7 Appendix 27B: 周期表结构、马德隆规则与洪特规则
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="导航栏" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    首页
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    数理基础
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    普通物理
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="chapter-27-from-helium-to-the-periodic-table">Chapter 27: From Helium to the Periodic Table（从氦原子到元素周期表）<a class="headerlink" href="#chapter-27-from-helium-to-the-periodic-table" title="Permanent link">&para;</a></h1>
+<div class="admonition abstract">
+<p class="admonition-title">Abstract</p>
+<p>General Physics II | 第二十七章课堂、附录与进阶专题整合笔记</p>
+<p>参考：</p>
+<ul>
+<li>课堂课件 <code>lecture27.pdf</code>: <em>From Helium to the Periodic Table</em>（Xin Lu / Gentaro Watanabe）</li>
+<li>附录课件 <code>lecture27.pdf</code>, <strong>Appendix 27A</strong>: <em>More on Helium</em>（全同粒子对称化、单重态/三重态与交换能）</li>
+<li>附录课件 <code>lecture27.pdf</code>, <strong>Appendix 27B</strong>: <em>Structure of the Periodic Table</em>（构造原理、马德隆规则与洪特规则）</li>
+<li>延伸阅读：Halliday, Resnick &amp; Krane, Chapter 48: <em>Properties of Atoms</em></li>
+<li>关联作业：<code>homework11_25.pdf</code>（<strong>P11-5</strong>：三维方势阱中 8 个电子的基态填充，详见第 24 章 §5）</li>
+</ul>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">期末复习提示（来自 CC98 与课程 <code>review.pdf</code>）</p>
+<ul>
+<li>官方 <code>review.pdf</code> 明确标注：<code>[L27] Keep in mind the Pauli exclusion principle in the case of a system of multiple electrons.</code></li>
+<li>24–25 / 23–24 期末均重视多电子高维势阱填充、泡利不相容原理、以及课程后段内容（激光、X 射线、莫塞莱定律、全同粒子等）。</li>
+</ul>
+</div>
+<hr />
+<h2 id="1-pauli-exclusion-principle">1 泡利不相容原理与费米子/玻色子 (Pauli Exclusion Principle)<a class="headerlink" href="#1-pauli-exclusion-principle" title="Permanent link">&para;</a></h2>
+<h3 id="11">1.1 不相容原理与二维势阱多电子填充<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
+<p><strong>泡利不相容原理（1925）</strong>：在同一个束缚势阱中，<strong>没有任何两个电子能拥有完全相同的一组量子数</strong>（对原子即 <span class="arithmatex">\((n, \ell, m_\ell, m_s)\)</span> 不能全同）。等价地说，每个空间轨道能级最多容纳 <strong>2 个自旋相反的电子</strong>。</p>
+<blockquote>
+<p><strong>典型例题（课件 p. 7 / Halliday Sample Problem 40.02）</strong>：边长为 <span class="arithmatex">\(L\)</span> 的二维无限深方势阱中有 <strong>7 个无相互作用电子</strong>，能级 <span class="arithmatex">\(E_{n_x,n_y} = (n_x^2 + n_y^2)\dfrac{h^2}{8mL^2}\)</span>。</p>
+<ul>
+<li>基态填充：<span class="arithmatex">\((1,1)\)</span> 放 2 个（能 <span class="arithmatex">\(2\times 2 = 4\)</span>）；简并的 <span class="arithmatex">\((2,1), (1,2)\)</span> 各放 2 个，共 4 个（能 <span class="arithmatex">\(4\times 5 = 20\)</span>）；第 7 个电子只能进入 <span class="arithmatex">\((2,2)\)</span>（能 <span class="arithmatex">\(8\)</span>）。总基态能量 <span class="arithmatex">\(E_{\mathrm{gr}} = 4 + 20 + 8 = 32\dfrac{h^2}{8mL^2}\)</span>。</li>
+<li>第一激发态：考察最低的可能跃迁 <span class="arithmatex">\((2,2)\to(3,1)/(1,3)\)</span>（<span class="arithmatex">\(\Delta E = 10-8 = 2\)</span>）、<span class="arithmatex">\((2,1)\to(2,2)\)</span>（<span class="arithmatex">\(\Delta E = 8-5 = 3\)</span>）、<span class="arithmatex">\((1,1)\to(2,2)\)</span>（<span class="arithmatex">\(\Delta E = 8-2 = 6\)</span>），故第一激发态能量为 <span class="arithmatex">\(E_{\mathrm{fe}} = 32 + 2 = 34\dfrac{h^2}{8mL^2}\)</span>。</li>
+<li><em>(三维 8 电子立方体势阱见第 24 章 §5 </em><em>P11-5</em><em>。)</em></li>
+</ul>
+</blockquote>
+<h3 id="12-fermions-bosons">1.2 费米子 (Fermions) 与玻色子 (Bosons)<a class="headerlink" href="#12-fermions-bosons" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">类别</th>
+<th style="text-align: center;">自旋 <span class="arithmatex">\(s\)</span></th>
+<th style="text-align: center;">遵循泡利原理？</th>
+<th style="text-align: center;">交换对称性</th>
+<th style="text-align: left;">常见粒子 / 复合粒子判断法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>费米子 (Fermion)</strong></td>
+<td style="text-align: center;">半整数（<span class="arithmatex">\(1/2, 3/2, \dots\)</span>）</td>
+<td style="text-align: center;"><strong>是</strong></td>
+<td style="text-align: center;">交换两粒子<strong>反对称</strong>（多出负号）</td>
+<td style="text-align: left;">电子、质子、中子；<strong>奇数个</strong>费米子复合体（如 <span class="arithmatex">\({}^{3}\mathrm{He}\)</span>：<span class="arithmatex">\(2p+1n+2e=5\)</span>）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>玻色子 (Boson)</strong></td>
+<td style="text-align: center;">整数（<span class="arithmatex">\(0, 1, 2, \dots\)</span>）</td>
+<td style="text-align: center;"><strong>否</strong>（可无限凝聚于同态）</td>
+<td style="text-align: center;">交换两粒子<strong>对称</strong></td>
+<td style="text-align: left;">光子（<span class="arithmatex">\(s=1\)</span>）；<strong>偶数个</strong>费米子复合体（如 <span class="arithmatex">\({}^{4}\mathrm{He}\)</span>：<span class="arithmatex">\(2p+2n+2e=6\)</span>）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="2-the-helium-atom">2 氦原子 (The Helium Atom) 与哈特里近似<a class="headerlink" href="#2-the-helium-atom" title="Permanent link">&para;</a></h2>
+<p>氦原子含核电荷 <span class="arithmatex">\(+2e\)</span> 与两个 <span class="arithmatex">\(1s\)</span> 电子（自旋相反），其定态薛定谔方程为：</p>
+<div class="arithmatex">\[
+(H_1 + H_2 + V_{12})\Psi(\vec{r}_1, \vec{r}_2) = E\Psi(\vec{r}_1, \vec{r}_2)
+\]</div>
+<div class="arithmatex">\[
+H_i = -\frac{\hbar^2}{2m}\nabla_i^2 - \frac{2e^2}{4\pi\epsilon_0 r_i}, \qquad V_{12} = \frac{e^2}{4\pi\epsilon_0 \lvert\vec{r}_1 - \vec{r}_2\rvert}
+\]</div>
+<p>由于电子间库仑排斥项 <span class="arithmatex">\(V_{12}\)</span> 耦合了两个电子坐标，方程<strong>无法精确解析求解</strong>。课程采用两步近似估算基态能量：</p>
+<ol>
+<li><strong>忽略相互作用 <span class="arithmatex">\(V_{12}\)</span></strong>（独立类氢离子近似）：
+   每个电子在 <span class="arithmatex">\(Z=2\)</span> 核场中的基态能量为 <span class="arithmatex">\(-Z^2 E_R = -4 E_R\)</span>，波函数为 <span class="arithmatex">\(\psi_{100}(\vec{r}) = \frac{1}{\sqrt{\pi}}\left(\frac{2}{a_B}\right)^{3/2}e^{-2r/a_B}\)</span>。双电子总能量为：
+   $$
+   E_0 = -4E_R - 4E_R = -8E_R \approx -109\ \mathrm{eV}
+   $$</li>
+<li><strong>一阶微扰 / 哈特里近似（Hartree approximation）计入排斥能</strong>：
+   $$
+   \langle V_{12}\rangle = \iint d\vec{r}<em 100="100">1\,d\vec{r}_2\,\lvert\psi</em>}(\vec{r<em 100="100">1)\rvert^2 \lvert\psi</em>}(\vec{r<em _mathrm_He="\mathrm{He">2)\rvert^2 \frac{e^2}{4\pi\epsilon_0\lvert\vec{r}_1 - \vec{r}_2\rvert} \approx +34\ \mathrm{eV}
+   $$
+   因此氦原子基态总能量近似为：
+   $$
+   E</em>
+   $$
+   （因排斥会改变真实波函数使其略向外舒展，严格变分与实验值为 }} \approx -109 + 34 = -75\ \mathrm{eV<span class="arithmatex">\(-79.0\ \mathrm{eV}\)</span>。）</li>
+<li><strong>第一电离能</strong>：移走一个电子后剩下类氢 <span class="arithmatex">\(\mathrm{He}^+\)</span> 离子，其基态能量为 <span class="arithmatex">\(-4E_R \approx -54.4\ \mathrm{eV}\)</span>，故估算第一电离能为：
+   $$
+   I_1 = E(\mathrm{He}^+) - E(\mathrm{He}) \approx -54.4 - (-75) \approx 21\ \mathrm{eV} \qquad (\text{实验值 } 24.6\ \mathrm{eV})
+   $$</li>
+</ol>
+<hr />
+<h2 id="3-x-shells-x-rays-moseleys-law">3 壳层容量、X 射线谱与莫塞莱定律 (Shells, X-Rays &amp; Moseley's Law)<a class="headerlink" href="#3-x-shells-x-rays-moseleys-law" title="Permanent link">&para;</a></h2>
+<h3 id="31">3.1 壳层与子壳层电子容量<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>子壳层 <span class="arithmatex">\((n, \ell)\)</span></strong>：给定 <span class="arithmatex">\(\ell\)</span> 有 <span class="arithmatex">\(2\ell + 1\)</span> 个 <span class="arithmatex">\(m_\ell\)</span> 取值，每个轨道容纳 2 个自旋态，共 <strong><span class="arithmatex">\(2(2\ell+1)\)</span></strong> 个态（<span class="arithmatex">\(s, p, d, f\)</span> 分别容纳 <strong><span class="arithmatex">\(2, 6, 10, 14\)</span></strong> 个电子）。</li>
+<li><strong>主壳层 <span class="arithmatex">\(n\)</span></strong>：
+  $$
+  \sum_{\ell=0}^{n-1} 2(2\ell + 1) = 2n^2
+  $$</li>
+</ul>
+<h3 id="32-x">3.2 X 射线的连续谱与特征谱<a class="headerlink" href="#32-x" title="Permanent link">&para;</a></h3>
+<p>动能为 <span class="arithmatex">\(K_0\)</span>（如 <span class="arithmatex">\(35\ \mathrm{keV}\)</span>）的高能电子轰击金属靶时发出两种叠加的 X 射线谱：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">谱类型</th>
+<th style="text-align: left;">物理机制</th>
+<th style="text-align: left;">核心公式 / 性质</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>连续谱（韧致辐射）</strong></td>
+<td style="text-align: left;">电子在原子核库仑场中受“刹车”减速，损失动能 <span class="arithmatex">\(\Delta K\)</span> 转化为 X 射线光子</td>
+<td style="text-align: left;">存在<strong>最短截止波长</strong> <span class="arithmatex">\(\lambda_{\min} = \dfrac{hc}{K_0}\)</span>（一次碰撞损失全部动能），<strong>完全与靶材无关</strong>！</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>特征谱（<span class="arithmatex">\(K_\alpha, K_\beta\)</span> 等）</strong></td>
+<td style="text-align: left;">入射电子敲出内层（低 <span class="arithmatex">\(n\)</span>）电子形成空穴，外层（高 <span class="arithmatex">\(n\)</span>）电子跃迁填补空穴放光子</td>
+<td style="text-align: left;">波长尖峰<strong>由靶材原子序数 <span class="arithmatex">\(Z\)</span> 唯一决定</strong>（如 <span class="arithmatex">\(K_\alpha\)</span>: <span class="arithmatex">\(2\to 1\)</span>；<span class="arithmatex">\(K_\beta\)</span>: <span class="arithmatex">\(3\to 1\)</span>）</td>
+</tr>
+</tbody>
+</table>
+<h3 id="33-moseleys-law-1913">3.3 莫塞莱定律 (Moseley's Law, 1913)<a class="headerlink" href="#33-moseleys-law-1913" title="Permanent link">&para;</a></h3>
+<p>莫塞莱作 <span class="arithmatex">\(\sqrt{f}\)</span> 对元素序数的图发现严格直线关系，证明决定元素周期表顺序的本质是<strong>核电荷数（原子序数 <span class="arithmatex">\(Z\)</span>）</strong>而非原子量：</p>
+<div class="arithmatex">\[
+\hbar\omega_{nm} = Z_{\mathrm{eff}}^2 E_R \left(\frac{1}{n^2} - \frac{1}{m^2}\right)
+\]</div>
+<ul>
+<li><strong><span class="arithmatex">\(K_\alpha\)</span> 线（<span class="arithmatex">\(n=1, m=2\)</span>）</strong>：内层 <span class="arithmatex">\(K\)</span> 壳层剩 1 个电子屏蔽，故 <strong><span class="arithmatex">\(Z_{\mathrm{eff}} = Z - 1\)</span></strong>。</li>
+<li><strong><span class="arithmatex">\(L_\alpha\)</span> 线（<span class="arithmatex">\(n=2, m=3\)</span>）</strong>：屏蔽系数更大，经验值为 <strong><span class="arithmatex">\(Z_{\mathrm{eff}} = Z - 7.4\)</span></strong>。</li>
+</ul>
+<hr />
+<h2 id="4-sp3-hybridization">4 轨道杂化：碳与甲烷的 <span class="arithmatex">\(sp^3\)</span> 杂化 (Hybridization)<a class="headerlink" href="#4-sp3-hybridization" title="Permanent link">&para;</a></h2>
+<p>碳原子（<span class="arithmatex">\(Z=6\)</span>）基态为 <span class="arithmatex">\(1s^2 2s^2 2p^2\)</span>。在形成甲烷（<span class="arithmatex">\(\mathrm{CH_4}\)</span>）等四面体分子时，能量接近的 <span class="arithmatex">\(2s\)</span> 与 <span class="arithmatex">\(2p_x, 2p_y, 2p_z\)</span> 轨道线性组合为四个等价正四面体指向的 <strong><span class="arithmatex">\(sp^3\)</span> 杂化轨道</strong>：</p>
+<div class="arithmatex">\[
+\begin{aligned}
+\phi_1 &amp;= \frac{1}{2}(s + p_x + p_y + p_z) \\
+\phi_2 &amp;= \frac{1}{2}(s - p_x - p_y + p_z) \\
+\phi_3 &amp;= \frac{1}{2}(s + p_x - p_y - p_z) \\
+\phi_4 &amp;= \frac{1}{2}(s - p_x + p_y - p_z)
+\end{aligned}
+\]</div>
+<p><em>(这四个组合相互正交归一化，分别指向立方体互不相邻的四个顶点，键角约 <span class="arithmatex">\(109.5^\circ\)</span>。)</em></p>
+<hr />
+<h2 id="5-lasers">5 光与物质相互作用及氦氖激光器 (Lasers)<a class="headerlink" href="#5-lasers" title="Permanent link">&para;</a></h2>
+<h3 id="51">5.1 电磁波谱与物质响应总表<a class="headerlink" href="#51" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">波段</th>
+<th style="text-align: left;">主要微观作用机制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">X 射线</td>
+<td style="text-align: left;">康普顿散射、内层光电离</td>
+</tr>
+<tr>
+<td style="text-align: left;">紫外光 (UV)</td>
+<td style="text-align: left;">光电离（高能）、近紫外电子跃迁（晒伤）</td>
+</tr>
+<tr>
+<td style="text-align: left;">可见光</td>
+<td style="text-align: left;">原子外层电子能级跃迁吸收</td>
+</tr>
+<tr>
+<td style="text-align: left;">红外光 (IR)</td>
+<td style="text-align: left;">分子振动、晶格振动（致热）</td>
+</tr>
+<tr>
+<td style="text-align: left;">微波</td>
+<td style="text-align: left;">分子转动与扭转</td>
+</tr>
+</tbody>
+</table>
+<h3 id="52">5.2 三种基本跃迁过程与粒子数反转<a class="headerlink" href="#52" title="Permanent link">&para;</a></h3>
+<p>设低能级 <span class="arithmatex">\(E_0\)</span>、激发态 <span class="arithmatex">\(E_x\)</span>，光子满足 <span class="arithmatex">\(hf = E_x - E_0\)</span>：</p>
+<ol>
+<li><strong>吸收（Absorption）</strong>：低能态原子吸光子跃迁至高能态。</li>
+<li><strong>自发辐射（Spontaneous emission）</strong>：激发态原子随机衰变放光子（普通光源机制；一般寿命约 <span class="arithmatex">\(10^{-8}\ \mathrm{s}\)</span>，<strong>亚稳态 metastable</strong> 寿命可长约 <span class="arithmatex">\(10^5\)</span> 倍）。</li>
+<li><strong>受激辐射（Stimulated emission）</strong>：入射光子触发激发态原子跃迁，<strong>发射出与入射光子完全全同的光子</strong>（相同能量、相位、偏振、传播方向——激光相干性、单色性、准直性的根源）。</li>
+</ol>
+<p>热平衡下按玻尔兹曼分布 <span class="arithmatex">\(N_x = N_0 e^{-(E_x - E_0)/(k_B T)} &lt; N_0\)</span>，由于单原子受激吸收与受激辐射概率相等，净效果必然是<strong>吸收</strong>。要实现光放大（<strong>LASER</strong>），必须打破热平衡，建立<strong>粒子数反转（Population Inversion，<span class="arithmatex">\(N_x &gt; N_0\)</span>）</strong>。</p>
+<h3 id="53-hene-laser-1961">5.3 氦氖激光器 (He–Ne Laser, 1961)<a class="headerlink" href="#53-hene-laser-1961" title="Permanent link">&para;</a></h3>
+<ul>
+<li>放电管内充入约 <strong>20:80 的 He:Ne 混合气体</strong>（<strong>Ne 是发光工作物质</strong>）。</li>
+<li><strong>泵浦机制</strong>：电流电子先碰撞激发较轻的 <strong>He 原子</strong>到 <span class="arithmatex">\(20.61\ \mathrm{eV}\)</span> 亚稳态；该能级与 <strong>Ne 原子</strong>的 <span class="arithmatex">\(20.66\ \mathrm{eV}\)</span> 亚稳态 <span class="arithmatex">\(E_2\)</span> 极其接近，He–Ne 碰撞将能量共振转移至 Ne。</li>
+<li><strong>激光产生</strong>：Ne 在 <span class="arithmatex">\(E_2 \to E_1\)</span> 之间形成粒子数反转，发射 <strong><span class="arithmatex">\(632.8\ \mathrm{nm}\)</span> 红光</strong>，经两端反射镜 <span class="arithmatex">\(M_1, M_2\)</span>（半透）谐振放大后输出。</li>
+</ul>
+<hr />
+<h2 id="6-appendix-27a">6 Appendix 27A: 全同粒子、单重态/三重态与交换能<a class="headerlink" href="#6-appendix-27a" title="Permanent link">&para;</a></h2>
+<p>两个全同电子不能写成可区分的 <span class="arithmatex">\(\psi_{100}(\vec{r}_1)\psi_{100}(\vec{r}_2)\lvert\uparrow\rangle_1\lvert\downarrow\rangle_2\)</span>，必须满足<strong>交换反对称要求</strong>。无自旋-轨道耦合时，双电子波函数可写为“空间 × 自旋”乘积，且两者对称性必须互补：</p>
+<div class="arithmatex">\[
+\Psi = \Phi_{\mathrm{sym}}(\vec{r}_1,\vec{r}_2)\,\chi_{\mathrm{as}}(m_1,m_2) \qquad \text{或} \qquad \Psi = \Phi_{\mathrm{as}}(\vec{r}_1,\vec{r}_2)\,\chi_{\mathrm{sym}}(m_1,m_2)
+\]</div>
+<ul>
+<li><strong>自旋单重态（Singlet，<span class="arithmatex">\(S = 0\)</span>，仲氦 parahelium）</strong>：
+  $$
+  \chi_{\mathrm{as}} = \frac{1}{\sqrt{2}}(\lvert\uparrow\downarrow\rangle - \lvert\downarrow\uparrow\rangle)
+  $$</li>
+<li><strong>自旋三重态（Triplet，<span class="arithmatex">\(S = 1\)</span>，<span class="arithmatex">\(S_z = +1, 0, -1\)</span>，正氦 orthohelium）</strong>：
+  $$
+  \chi_{\mathrm{sym}} \in \left{\lvert\uparrow\uparrow\rangle,\; \frac{1}{\sqrt{2}}(\lvert\uparrow\downarrow\rangle + \lvert\downarrow\uparrow\rangle),\; \lvert\downarrow\downarrow\rangle\right}
+  $$</li>
+<li><strong>为何氦基态 <span class="arithmatex">\(1s^2\)</span> 没有三重态？</strong> 基态两电子同处 <span class="arithmatex">\(\psi_{100}\)</span>，无法构造非零反对称空间波函数 <span class="arithmatex">\(\Phi_{\mathrm{as}} = 0\)</span>，故只允许单重态（泡利原理的直接推论！）。</li>
+<li><strong>交换能（Exchange Energy）</strong>：对激发态 <span class="arithmatex">\(1sn\ell\)</span>，单重态（空间对称、两电子靠得更近、排斥更大）与三重态（空间反对称、<span class="arithmatex">\(\Phi_{\mathrm{as}}(\vec{r},\vec{r})=0\)</span> 自动避开）存在能量差：
+  $$
+  E^T - E^S = -2J
+  $$
+  其中 <span class="arithmatex">\(J\)</span> 为交换积分（源自<strong>库仑相互作用 + 波函数对称化</strong>，而非微弱的磁偶极作用！<span class="arithmatex">\(J&gt;0\)</span> 时自旋倾向平行，即铁磁性与洪特第一定则的微观根源）。光学偶极选择定则 <span class="arithmatex">\(\Delta S = 0\)</span> 禁止单重态与三重态之间的直接跃迁。</li>
+</ul>
+<hr />
+<h2 id="7-appendix-27b">7 Appendix 27B: 周期表结构、马德隆规则与洪特规则<a class="headerlink" href="#7-appendix-27b" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>构造原理（Aufbau Principle）与马德隆规则（Madelung's Rule）</strong>：</li>
+<li>电子优先填入 <strong><span class="arithmatex">\(n + \ell\)</span> 最小</strong>的子壳层；</li>
+<li>若 <span class="arithmatex">\(n + \ell\)</span> 相同，先填 <strong><span class="arithmatex">\(n\)</span> 较小</strong>的。</li>
+<li>填充顺序：<span class="arithmatex">\(1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p, 6s, 4f, \dots\)</span>（<em>例外如铜 Cu 会从 <span class="arithmatex">\(4s\)</span> “借”一个电子填满 <span class="arithmatex">\(3d^{10}\)</span></em>）。</li>
+<li><strong>六大完整周期元素数</strong>：<span class="arithmatex">\(2,\; 8(2+6),\; 8,\; 18(2+10+6),\; 18,\; 32(2+14+10+6)\)</span>。</li>
+<li><strong>洪特规则（Hund's Rules，未满壳层）</strong>：</li>
+<li><strong>第一规则</strong>：尽可能使电子<strong>自旋平行排列</strong>（最大化总自旋 <span class="arithmatex">\(S\)</span>），本质是库仑能与交换能降低。</li>
+<li><strong>第二规则</strong>：在满足第一规则与泡利原理前提下，尽可能<strong>最大化总轨道角动量 <span class="arithmatex">\(L\)</span></strong>。</li>
+<li><strong>第三规则</strong>（源自自旋-轨道耦合）：总角动量为：
+     $$
+     J = \begin{cases} \lvert L - S \rvert, &amp; \text{子壳层}\textbf{半满以下} \ L + S, &amp; \text{子壳层}\textbf{半满以上} \end{cases}
+     $$</li>
+<li><strong>课件例题（镨 Pr，<span class="arithmatex">\(4f^3\)</span>，<span class="arithmatex">\(\ell = 3\)</span>）</strong>：3 个电子自旋全朝上占据 <span class="arithmatex">\(m_\ell = +3, +2, +1\)</span>，故 <span class="arithmatex">\(S = 3/2\)</span>，<span class="arithmatex">\(L = 3+2+1 = 6\)</span>；<span class="arithmatex">\(4f\)</span> 最多 14 个电子，当前 3 个属半满以下，故 <strong><span class="arithmatex">\(J = \lvert 6 - 3/2\rvert = 9/2\)</span></strong>。</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -873,6 +873,12 @@
       
         
           
+        
+      
+        
+      
+        
+      
         
       
         
@@ -1939,6 +1945,90 @@
     
   
     25 氢原子
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../26_angular_momentum_and_spin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 角动量与电子自旋
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../27_helium_and_periodic_table/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    27 从氦原子到元素周期表
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../28_final_review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期末总复习与速查
   
 
     
@@ -3183,6 +3273,54 @@ V_{\text{stop}} = \left(\frac{h}{e}\right) f - \frac{W}{e}
 <li><strong>高能极限（<span class="arithmatex">\(E_0 \gg mc^2 \iff \lambda \ll \lambda_C\)</span>）</strong>：<span class="arithmatex">\(K_{e,\max} \approx E_0 - \dfrac{1}{2}mc^2\)</span>，绝大部分光子能量转移给电子，散射光子仅保留约 <span class="arithmatex">\(\frac{1}{2}mc^2 \approx 0.256\text{ MeV}\)</span> 的能量（波长约 <span class="arithmatex">\(2\lambda_C\)</span>）。</li>
 </ul>
 </details>
+<details>
+<summary>Homework 11 · P11-6: 黑体辐射腔模密度、瑞利-金斯定律、普朗克极限与维恩位移定律</summary>
+<p><strong>题目</strong>：考虑体积为 <span class="arithmatex">\(V\)</span> 的立方体空腔内的电磁驻波，模式数 <span class="arithmatex">\(N \propto V\)</span>。</p>
+<ol>
+<li><strong>(a)</strong> 用量纲分析证明单位波长内的模式数满足 <span class="arithmatex">\(\dfrac{dN}{d\lambda} \propto \dfrac{V}{\lambda^4}\)</span>。</li>
+<li><strong>(b)</strong> 经典能量均分给每个模式平均能量 <span class="arithmatex">\(k_B T\)</span>，求光谱辐射出射度 <span class="arithmatex">\(S(\lambda)\)</span>。</li>
+<li><strong>(c)</strong> 普朗克假定每模式平均能量 <span class="arithmatex">\(\langle E(\lambda)\rangle = \dfrac{hc/\lambda}{e^{hc/(\lambda k_B T)} - 1}\)</span>，证明长波极限退化到经典结果。</li>
+<li><strong>(d)</strong> 推导维恩位移定律 <span class="arithmatex">\(\lambda_{\max} T = 2898\ \mu\mathrm{m\cdot K}\)</span>。</li>
+<li><strong>(e)</strong> 太阳表面温度 <span class="arithmatex">\(T = 6000\ \mathrm{K}\)</span>，解释为何我们常看到金色阳光。</li>
+</ol>
+<hr />
+<p><strong>详细解答</strong>：</p>
+<p><strong>(a) 量纲分析</strong>
+- <span class="arithmatex">\(N\)</span> 无量纲，故 <span class="arithmatex">\(\dfrac{dN}{d\lambda}\)</span> 的量纲为 <span class="arithmatex">\([\mathrm{L}]^{-1}\)</span>；
+- <span class="arithmatex">\(V\)</span> 的量纲为 <span class="arithmatex">\([\mathrm{L}]^3\)</span>，又因 <span class="arithmatex">\(N \propto V\)</span>，需乘以 <span class="arithmatex">\(\lambda^{-4}\)</span>（量纲 <span class="arithmatex">\([\mathrm{L}]^{-4}\)</span>）方得 <span class="arithmatex">\([\mathrm{L}]^3[\mathrm{L}]^{-4} = [\mathrm{L}]^{-1}\)</span>：
+  $$
+  \frac{dN}{d\lambda} = C\,\frac{V}{\lambda^4} \qquad \left(\text{三维严格计入两个偏振态后 } C = 8\pi\text{，即 }\frac{dN}{d\lambda} = \frac{8\pi V}{\lambda^4}\right)
+  $$</p>
+<p><strong>(b) 瑞利-金斯（Rayleigh–Jeans）经典光谱辐射出射度</strong>
+空腔内单位体积、单位波长的能量密度为 <span class="arithmatex">\(u(\lambda) = \frac{1}{V}\frac{dN}{d\lambda}\langle E\rangle = \frac{8\pi k_B T}{\lambda^4}\)</span>。小孔辐射出射度与腔内能量密度满足 <span class="arithmatex">\(S(\lambda) = \dfrac{c}{4}u(\lambda)\)</span>，故：
+$$
+S_{\mathrm{RJ}}(\lambda) = \frac{2\pi c k_B T}{\lambda^4}
+$$
+<em>短波 <span class="arithmatex">\(\lambda \to 0\)</span> 时 <span class="arithmatex">\(S_{\mathrm{RJ}} \to \infty\)</span>，即著名的“</em><em>紫外灾难（Ultraviolet Catastrophe）</em><em>”。</em></p>
+<p><strong>(c) 普朗克公式的长波极限</strong>
+$$
+S(\lambda) = \frac{c}{4}\cdot\frac{8\pi}{\lambda^4}\cdot\frac{hc/\lambda}{e^{hc/(\lambda k_B T)} - 1} = \frac{2\pi h c^2}{\lambda^5}\frac{1}{e^{hc/(\lambda k_B T)} - 1}
+$$
+当长波极限满足 <span class="arithmatex">\(\lambda \gg \dfrac{hc}{k_B T}\)</span>（即 <span class="arithmatex">\(x \equiv \dfrac{hc}{\lambda k_B T} \ll 1\)</span>）时，泰勒展开 <span class="arithmatex">\(e^x - 1 \approx x\)</span>：
+$$
+\langle E(\lambda)\rangle \approx \frac{hc/\lambda}{hc/(\lambda k_B T)} = k_B T \implies S(\lambda) \approx \frac{2\pi c k_B T}{\lambda^4} = S_{\mathrm{RJ}}(\lambda)
+$$</p>
+<p><strong>(d) 维恩位移定律</strong>
+令无量纲变量 <span class="arithmatex">\(x = \dfrac{hc}{\lambda k_B T}\)</span>，则 <span class="arithmatex">\(S(\lambda) \propto \dfrac{x^5}{e^x - 1}\)</span>。对 <span class="arithmatex">\(x\)</span> 求极值：
+$$
+\frac{d}{dx}\left(\frac{x^5}{e^x - 1}\right) = 0 \implies 5(e^x - 1) - x e^x = 0 \implies (5 - x)e^x = 5
+$$
+数值解得非零根 <strong><span class="arithmatex">\(x_0 \approx 4.9651\)</span></strong>，因此：
+$$
+\lambda_{\max} T = \frac{hc}{x_0 k_B} = \frac{6.626\times 10^{-34}\times 3.00\times 10^8}{4.9651\times 1.381\times 10^{-23}} \approx 2.898\times 10^{-3}\ \mathrm{m\cdot K} = \mathbf{2898\ \mu\mathrm{m\cdot K}}
+$$</p>
+<p><strong>(e) 太阳呈金黄色的原因</strong>
+代入 <span class="arithmatex">\(T = 6000\ \mathrm{K}\)</span> 得太阳辐射峰值波长：
+$$
+\lambda_{\max} = \frac{2898\ \mu\mathrm{m\cdot K}}{6000\ \mathrm{K}} \approx 0.483\ \mu\mathrm{m} = 483\ \mathrm{nm} \quad (\text{青绿光区})
+$$
+太阳在可见光波段近似白光（略偏青绿）；穿过地球大气层时，<strong>瑞利散射</strong>（散射强度 <span class="arithmatex">\(\propto \lambda^{-4}\)</span>）强烈散射掉较短波长的蓝紫光（使天空呈蓝色），剩余直射光以黄、橙、红等较长波长为主，因此我们看到<strong>金色阳光</strong>。</p>
+</details>
 
 
 
@@ -3238,10 +3376,10 @@ V_{\text{stop}} = \left(\frac{h}{e}\right) f - \frac{W}{e}
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       
