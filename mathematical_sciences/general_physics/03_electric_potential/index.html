@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2974,6 +2974,8 @@ V_f - V_i = \frac{U_f - U_i}{q_0} = \frac{-W}{q_0} = -\int_i^f \vec{E} \cdot d\v
 这意味着<strong>即使在电场强度 <span class="arithmatex">\(\vec{E}\)</span> 发生跃变（Jump）的带电曲面上（如均匀带电球壳表面或无限大带电平板），电势 <span class="arithmatex">\(V(\vec{r})\)</span> 依然是连续跨过分界面的</strong>，发生突变的仅仅是电势的空间梯度（即 <span class="arithmatex">\(-\nabla V\)</span>）。</p>
 </div>
 <h3 id="22-equipotential-surfaces">2.2 等势面 (Equipotential Surfaces)<a class="headerlink" href="#22-equipotential-surfaces" title="Permanent link">&para;</a></h3>
+<p><img alt="等势面与电场线正交关系" src="../assets/03/equipotential_efield.svg" /></p>
+<p><em>图 3.1　点电荷电场线与等势面正交，且电场指向电势降低的方向</em></p>
 <p>空间中电势相等的相邻点构成的曲面 <span class="arithmatex">\(V(\vec{r}) = V_0\)</span> 称为<strong>等势面</strong>（Equipotential Surface / Isosurface of electric potential）。等势面具有以下三条核心几何与物理性质：</p>
 <ol>
 <li><strong>沿等势面移动不做功</strong>：当带电粒子在同一等势面上的任意两点间移动（或沿任意路径离开后又回到同一等势面）时，由于 <span class="arithmatex">\(\Delta V = 0\)</span>，电场力所做的净功恒为零（<span class="arithmatex">\(W = -q\Delta V = 0\)</span>）。</li>
@@ -2982,8 +2984,6 @@ V_f - V_i = \frac{U_f - U_i}{q_0} = \frac{-W}{q_0} = -\int_i^f \vec{E} \cdot d\v
    <em>反证法</em>：假设电场 <span class="arithmatex">\(\vec{E}\)</span> 与等势面不垂直，则 <span class="arithmatex">\(\vec{E}\)</span> 必有一个平行于等势面的切向分量（Tangential component）。当检验电荷沿等势面移动时，该切向分量就会对电荷做非零功，这与“沿等势面移动不做功”的定义矛盾。因此，<strong>电场线与电场矢量 <span class="arithmatex">\(\vec{E}\)</span> 在任何位置都必然垂直于该处的等势面</strong>。</li>
 </ol>
 <hr />
-<p><img alt="等势面与电场线正交关系" src="../assets/03/equipotential_efield.svg" /></p>
-<p><em>图 3.1　点电荷电场线与等势面正交，且电场指向电势降低的方向</em></p>
 <h2 id="3-discrete-charge-systems">3 分立点电荷系的电势与静电能 (Discrete Charge Systems)<a class="headerlink" href="#3-discrete-charge-systems" title="Permanent link">&para;</a></h2>
 <h3 id="31">3.1 点电荷与点电荷系的电势<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
 <p>选取无穷远处为电势零点（<span class="arithmatex">\(V(\infty) = 0\)</span>），将位于原点的单个点电荷电场 <span class="arithmatex">\(\vec{E}(\vec{r}) = \frac{1}{4\pi\epsilon_0}\frac{q}{r^2}\hat{r}\)</span> 代入定义式积分：</p>
@@ -3361,10 +3361,10 @@ E(r) = \begin{cases}
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       

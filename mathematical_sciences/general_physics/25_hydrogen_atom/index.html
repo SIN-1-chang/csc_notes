@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2829,9 +2829,9 @@ E_C = -\frac{e^2}{4\pi\epsilon_0 r} = -mv^2 = -2E_K \implies E = E_K + E_C = \fr
 <li><span class="arithmatex">\(k_B T_{\text{room}} = 1/40\text{ eV}\)</span></li>
 <li><em>验算示例</em>：<span class="arithmatex">\(a_B = \dfrac{(\hbar c)^2}{(m_e c^2)[e^2/(4\pi\epsilon_0)]} = \dfrac{1973^2}{511{,}000 \times 14.4} \approx 0.529\text{ Å}\)</span>。</li>
 </ul>
+<h3 id="23">2.3 氢原子光谱与三大线系<a class="headerlink" href="#23" title="Permanent link">&para;</a></h3>
 <p><img alt="氢原子玻尔能级与三大谱线系" src="../assets/25/hydrogen_bohr_levels.svg" /></p>
 <p><em>图 25.1　氢原子玻尔能级图与莱曼、巴耳末、帕申三大线系跃迁</em></p>
-<h3 id="23">2.3 氢原子光谱与三大线系<a class="headerlink" href="#23" title="Permanent link">&para;</a></h3>
 <p>电子在能级 <span class="arithmatex">\(m\)</span> 与 <span class="arithmatex">\(n\)</span>（<span class="arithmatex">\(m &gt; n\)</span>）之间跃迁时，吸收或发射单个光子，频率与波长满足：</p>
 <div class="arithmatex">\[
 \hbar\omega_{nm} = E_R\left(\frac{1}{n^2} - \frac{1}{m^2}\right), \qquad \frac{1}{\lambda} = \frac{E_R}{hc}\left(\frac{1}{n^2} - \frac{1}{m^2}\right), \qquad \frac{hc}{E_R} = 912\text{ Å}
@@ -2931,6 +2931,10 @@ E_{\min} = \frac{\hbar^2}{2m a_B^2} - \frac{e^2}{4\pi\epsilon_0 a_B} = -\frac{m\
   P(r) = 4\pi r^2 \lvert\psi_{100}(r)\rvert^2 = \frac{1}{a_B}\left(\frac{2r}{a_B}\right)^2 e^{-2r/a_B}
   $$
   求导 <span class="arithmatex">\(\frac{dP}{dr} = 0\)</span> 可验证 <strong><span class="arithmatex">\(P(r)\)</span> 在 <span class="arithmatex">\(r = a_B = 0.529\text{ Å}\)</span> 处取得极大值</strong>（但在原点 <span class="arithmatex">\(r = 0\)</span> 处 <span class="arithmatex">\(P(0) = 0\)</span>，尽管 <span class="arithmatex">\(\lvert\psi_{100}(0)\rvert^2\)</span> 最大）。</li>
+</ul>
+<p><img alt="氢原子径向概率密度曲线" src="../assets/25/hydrogen_radial_prob.svg" /></p>
+<p><em>图 25.2　氢原子 1s、2s、2p 态径向概率密度 P(r)（1s 极大位于 r = aB）</em></p>
+<ul>
 <li><strong><span class="arithmatex">\(n = 2\)</span> 激发态（<span class="arithmatex">\(2s\)</span> 与 <span class="arithmatex">\(2p\)</span>）</strong>：</li>
 <li><strong><span class="arithmatex">\(s\)</span> 态（<span class="arithmatex">\(l = 0, m_l = 0\)</span>）</strong>：<span class="arithmatex">\(\psi = f(r)\)</span>，处处球对称，无特定对称轴；</li>
 <li><strong><span class="arithmatex">\(p\)</span> 态（<span class="arithmatex">\(l = 1\)</span>）</strong>：实轨道形式为 <span class="arithmatex">\(p_x: g(r)x = \tilde{g}(r)\sin\theta\cos\phi\)</span>，<span class="arithmatex">\(p_y: g(r)y = \tilde{g}(r)\sin\theta\sin\phi\)</span>，<span class="arithmatex">\(p_z: g(r)z = \tilde{g}(r)\cos\theta\)</span>；角动量本征态 <span class="arithmatex">\(m_l = \pm 1\)</span> 为 <span class="arithmatex">\(g(r)(x \pm iy) = \tilde{g}(r)\sin\theta e^{\pm i\phi}\)</span>，关于 <span class="arithmatex">\(z\)</span> 轴旋转对称但非球对称。</li>
@@ -2955,8 +2959,6 @@ E_{\min} = \frac{\hbar^2}{2m a_B^2} - \frac{e^2}{4\pi\epsilon_0 a_B} = -\frac{m\
 </ol>
 </details>
 <hr />
-<p><img alt="氢原子径向概率密度曲线" src="../assets/25/hydrogen_radial_prob.svg" /></p>
-<p><em>图 25.2　氢原子 1s、2s、2p 态径向概率密度 P(r)（1s 极大位于 r = aB）</em></p>
 <h2 id="5-homework-11-p11-2-p11-3">5 课后作业重点精解 (Homework 11: P11-2 &amp; P11-3)<a class="headerlink" href="#5-homework-11-p11-2-p11-3" title="Permanent link">&para;</a></h2>
 <details>
 <summary>P11-2: 从氢灯四条可见光谱线提取量子数对 $(n, m)$</summary>
@@ -3062,7 +3064,7 @@ E_{\min} = \frac{\hbar^2}{2m a_B^2} - \frac{e^2}{4\pi\epsilon_0 a_B} = -\frac{m\
    $$</p>
 </li>
 </ol>
-<p><em>(严谨下界说明：若改用严格标准差下界 <span class="arithmatex">\(\Delta x \cdot \Delta p \ge \hbar / 2\)</span>，即 <span class="arithmatex">\(\Delta p \ge \dfrac{\hbar}{2\Delta x}\)</span>，代入 <span class="arithmatex">\(E \ge \dfrac{\hbar^2}{8m(\Delta x)^2} + \dfrac{1}{2}k(\Delta x)^2\)</span> 极小化后，可得 <span class="arithmatex">\(\Delta x = \sqrt{\dfrac{\hbar}{2m\omega}}\)</span> 以及精确的一维谐振子零点能 </em><em><span class="arithmatex">\(E_0 = \dfrac{1}{2}\hbar\omega = \dfrac{1}{2}\hbar\sqrt{\dfrac{k}{m}}\)</span></em><em>，恰好等于高斯基态波函数的严格结果！)</em></p>
+<p><em>(严谨下界说明：若改用严格标准差下界 <span class="arithmatex">\(\Delta x \cdot \Delta p \ge \hbar / 2\)</span>，即 <span class="arithmatex">\(\Delta p \ge \dfrac{\hbar}{2\Delta x}\)</span>，代入 <span class="arithmatex">\(E \ge \dfrac{\hbar^2}{8m(\Delta x)^2} + \dfrac{1}{2}k(\Delta x)^2\)</span> 极小化后，可得 <span class="arithmatex">\(\Delta x = \sqrt{\dfrac{\hbar}{2m\omega}}\)</span> 以及精确的一维谐振子零点能 <strong><span class="arithmatex">\(E_0 = \dfrac{1}{2}\hbar\omega = \dfrac{1}{2}\hbar\sqrt{\dfrac{k}{m}}\)</span></strong>，恰好等于高斯基态波函数的严格结果！)</em></p>
 </details>
 
 
@@ -3119,10 +3121,10 @@ E_{\min} = \frac{\hbar^2}{2m a_B^2} - \frac{e^2}{4\pi\epsilon_0 a_B} = -\frac{m\
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       

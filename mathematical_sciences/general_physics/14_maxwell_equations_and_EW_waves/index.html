@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2800,6 +2800,8 @@
 \]</div>
 <p>此时再取散度：<span class="arithmatex">\(\nabla \cdot (\nabla \times \vec{B}) = \mu_0\left(\nabla \cdot \vec{j} + \epsilon_0\frac{\partial}{\partial t}\nabla \cdot \vec{E}\right) = \mu_0\left(\nabla \cdot \vec{j} + \frac{\partial\rho}{\partial t}\right) = 0\)</span>，数学矛盾彻底消除！</p>
 <h3 id="12">1.2 充电电容器的张成曲面佯谬与物理意义<a class="headerlink" href="#12" title="Permanent link">&para;</a></h3>
+<p><img alt="充电电容器的张成曲面佯谬" src="../assets/14/capacitor_displacement_current.svg" /></p>
+<p><em>图 14.1　充电电容器旁同一环路 C 所张的两曲面 S1 与 S2（位移电流补全环流）</em></p>
 <p>考察正在通过直导线以电流 <span class="arithmatex">\(i = \frac{dq}{dt}\)</span> 充电的平行板电容器（极板面积为 <span class="arithmatex">\(A\)</span>，忽略边缘效应）。围绕左端输电导线取一个闭合安培环路 <span class="arithmatex">\(C\)</span>，并根据斯托克斯定理任选以 <span class="arithmatex">\(C\)</span> 为边界的张成曲面：</p>
 <ul>
 <li><strong>选取平坦圆盘面 <span class="arithmatex">\(S_1\)</span>（直接切割导线）</strong>：穿过 <span class="arithmatex">\(S_1\)</span> 的传导电流为 <span class="arithmatex">\(i_{\text{enc}} = i\)</span>，而导线外无电场（<span class="arithmatex">\(\Phi_E = 0 \implies i_d = 0\)</span>），安培环路积分给出 <span class="arithmatex">\(\oint_C \vec{B}\cdot d\vec{l} = \mu_0 i\)</span>。</li>
@@ -2810,8 +2812,6 @@
   因此，在计入位移电流项后，曲面 <span class="arithmatex">\(S_2\)</span> 同样给出 <span class="arithmatex">\(\oint_C \vec{B}\cdot d\vec{l} = \mu_0(0 + i_d) = \mu_0 i\)</span>！</li>
 </ul>
 <p><strong>深刻的物理对称性</strong>：位移电流 <span class="arithmatex">\(i_d\)</span> 在形式上将导线中的传导电流 <span class="arithmatex">\(i\)</span> 连续地“接力延续”穿过了电容器极板间隙。更重要的是，在电容器两极板之间虽无任何传导电流（<span class="arithmatex">\(j = 0\)</span>），但变化的电场 <span class="arithmatex">\(\frac{\partial\vec{E}}{\partial t}\)</span> 依然在极板间激发出了环绕轴线的真实磁场 <span class="arithmatex">\(\vec{B}\)</span>。<strong>正如法拉第定律指出“变化的磁场激发电场”，麦克斯韦位移电流揭示了其逆过程——“变化的电场激发磁场”</strong>！</p>
-<p><img alt="充电电容器的张成曲面佯谬" src="../assets/14/capacitor_displacement_current.svg" /></p>
-<p><em>图 14.1　充电电容器旁同一环路 C 所张的两曲面 S1 与 S2（位移电流补全环流）</em></p>
 <h3 id="13">1.3 麦克斯韦方程组汇总与磁单极子讨论<a class="headerlink" href="#13" title="Permanent link">&para;</a></h3>
 <p>至此，经典电动力学的全部理论大厦由<strong>麦克斯韦方程组</strong>（Maxwell's Equations）与<strong>洛伦兹力定律</strong>（Lorentz Force Law）完整概括：</p>
 <table>
@@ -2887,6 +2887,8 @@ c = \frac{1}{\sqrt{\mu_0 \epsilon_0}} = \frac{1}{\sqrt{(4\pi \times 10^{-7}\text
 <p><strong>电磁波谱（The Electromagnetic Spectrum）与电磁波的发射</strong>：
 所有电磁波在真空中均以同一光速 <span class="arithmatex">\(c = \lambda f = \omega/k\)</span> 传播。按波长 <span class="arithmatex">\(\lambda\)</span> 从长到短（频率从低到高），电磁波谱依次涵盖：<strong>无线电波</strong>（Radio waves, <span class="arithmatex">\(\lambda &gt; 0.1\text{ m}\)</span>）、<strong>微波</strong>（Microwaves）、<strong>红外线</strong>（Infrared）、<strong>可见光</strong>（Visible light，仅占 <span class="arithmatex">\(400\text{ nm} \sim 700\text{ nm}\)</span> 的极窄窗口）、<strong>紫外线</strong>（Ultraviolet）、<strong>X 射线</strong>（X-rays）与 <strong><span class="arithmatex">\(\gamma\)</span> 射线</strong>（Gamma rays, <span class="arithmatex">\(\lambda &lt; 10^{-11}\text{ m}\)</span>）。宏观上，电磁波由<strong>加速运动的电荷</strong>（Accelerating charges，如 LC 振荡器通过传输线驱动电偶极天线 Electric dipole antenna 中的振荡电荷）向外辐射产生。</p>
 <h3 id="22">2.2 平面电磁波的三大结构性质<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
+<p><img alt="平面电磁波 E、B、k 正交关系" src="../assets/14/em_plane_wave.svg" /></p>
+<p><em>图 14.2　沿 +x 方向传播的线偏振平面电磁波（E ⊥ B ⊥ k）</em></p>
 <p>考察沿 <span class="arithmatex">\(+x\)</span> 方向（波矢 <span class="arithmatex">\(\vec{k} = k\hat{x}\)</span>，其中波数 <span class="arithmatex">\(k = \frac{2\pi}{\lambda}\)</span>，角频率 <span class="arithmatex">\(\omega = \frac{2\pi}{T} = ck\)</span>，传播方向单位矢量 <span class="arithmatex">\(\hat{k} = \hat{x}\)</span>）传播的单色平面电磁波试探解：</p>
 <div class="arithmatex">\[
 \vec{E}(x, t) = \vec{E}_0 \cos[k(x - ct) + \phi] = \vec{E}_0 \cos(kx - \omega t + \phi), \qquad \vec{B}(x, t) = \vec{B}_0 \cos[k'(x - ct) + \phi']
@@ -2913,8 +2915,6 @@ c = \frac{1}{\sqrt{\mu_0 \epsilon_0}} = \frac{1}{\sqrt{(4\pi \times 10^{-7}\text
    这表明：<strong><span class="arithmatex">\(\vec{E}\)</span> 与 <span class="arithmatex">\(\vec{B}\)</span> 处处相互垂直（<span class="arithmatex">\(\vec{E} \perp \vec{B}\)</span>）</strong>，且 <span class="arithmatex">\((\vec{E}, \vec{B}, \hat{k})\)</span> 严格构成<strong>右手正交螺旋系</strong>（<span class="arithmatex">\(\vec{E} \times \vec{B}\)</span> 指向波的传播方向 <span class="arithmatex">\(\hat{k}\)</span>）。</li>
 </ol>
 <hr />
-<p><img alt="平面电磁波 E、B、k 正交关系" src="../assets/14/em_plane_wave.svg" /></p>
-<p><em>图 14.2　沿 +x 方向传播的线偏振平面电磁波（E ⊥ B ⊥ k）</em></p>
 <h2 id="3-energy-transport-poynting-vector-radiation-pressure">3 电磁波的能量传输与动量光压 (Energy Transport, Poynting Vector &amp; Radiation Pressure)<a class="headerlink" href="#3-energy-transport-poynting-vector-radiation-pressure" title="Permanent link">&para;</a></h2>
 <h3 id="31-poyntings-theorem-and-poynting-vector">3.1 坡印廷定理与坡印廷矢量 (Poynting's Theorem and Poynting Vector)<a class="headerlink" href="#31-poyntings-theorem-and-poynting-vector" title="Permanent link">&para;</a></h3>
 <p>空间电磁场的总能量密度为电场能密度与磁场能密度之和：</p>
@@ -3323,10 +3323,10 @@ I\frac{d\omega_z}{dt} = -\frac{1}{3}Q r_1^2 \frac{dB_z}{dt} - \frac{1}{3}(-Q) r_
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       

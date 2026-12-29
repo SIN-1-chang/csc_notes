@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2992,12 +2992,12 @@
 <ol>
 <li><strong>净平动力为零</strong>：正负电荷所受电场力分别为 <span class="arithmatex">\(\vec{F}_+ = +q\vec{E}\)</span> 与 <span class="arithmatex">\(\vec{F}_- = -q\vec{E}\)</span>，合力 <span class="arithmatex">\(\vec{F}_{\text{net}} = 0\)</span>，因此偶极子的质心（Center of mass）不会发生平动。</li>
 <li><strong>合力矩（Net Torque）</strong>：设 <span class="arithmatex">\(\vec{p}\)</span> 与 <span class="arithmatex">\(\vec{E}\)</span> 夹角为 <span class="arithmatex">\(\theta\)</span>，一对等大反向的力对质心产生恢复力矩 <span class="arithmatex">\(\tau = -Fd\sin\theta = -pE\sin\theta\)</span>，写成矢量叉乘形式为：
-   $<span class="arithmatex">\(\vec{\tau} = \vec{p} \times \vec{E}\)</span>$
-   该力矩总是试图将电偶极矩 <span class="arithmatex">\(\vec{p}\)</span> 旋转到与外电场 <span class="arithmatex">\(\vec{E}\)</span> 一致的方向（即减小夹角 <span class="arithmatex">\(\theta\)</span>）。若置于非匀强电场中，偶极子除受力矩外还会受到净平动力 <span class="arithmatex">\(\vec{F} = (\vec{p}\cdot\nabla)\vec{E}\)</span>。</li>
+   $<span class="arithmatex">\(\vec{\tau} = \vec{p} \times \vec{E}\)</span>$</li>
 </ol>
-<hr />
 <p><img alt="电偶极子在匀强电场中的受力与力矩" src="../assets/01/dipole_torque.svg" /></p>
 <p><em>图 1.1　外电场中的电偶极子受力与力矩（电偶极矩 p 由 −q 指向 +q）</em></p>
+<p>该力矩总是试图将电偶极矩 <span class="arithmatex">\(\vec{p}\)</span> 旋转到与外电场 <span class="arithmatex">\(\vec{E}\)</span> 一致的方向（即减小夹角 <span class="arithmatex">\(\theta\)</span>）。若置于非匀强电场中，偶极子除受力矩外还会受到净平动力 <span class="arithmatex">\(\vec{F} = (\vec{p}\cdot\nabla)\vec{E}\)</span>。</p>
+<hr />
 <h2 id="5-continuous-charge-distribution">5 连续电荷分布与积分计算 (Continuous Charge Distribution)<a class="headerlink" href="#5-continuous-charge-distribution" title="Permanent link">&para;</a></h2>
 <p>在宏观尺度下，包含海量元电荷的带电体可视为<strong>连续电荷分布</strong>（Continuous Charge Distribution）。采用微元法（Slicing into infinitesimal charge elements <span class="arithmatex">\(dq\)</span>），点电荷 <span class="arithmatex">\(q_0\)</span> 所受库仑力与空间位置 <span class="arithmatex">\(\vec{r}\)</span> 处的电场强度转化为积分形式：</p>
 <div class="arithmatex">\[\vec{F}_0 = \frac{1}{4\pi\epsilon_0} \int_q \frac{q_0\,dq}{r_q^2} \hat{r}_q, \qquad \vec{E}(\vec{r}) = \frac{1}{4\pi\epsilon_0} \int_q \frac{dq}{r_q^2} \hat{r}_q\]</div>
@@ -3006,6 +3006,10 @@
 <p>设半径为 <span class="arithmatex">\(R\)</span> 的圆盘均匀携带总电荷 <span class="arithmatex">\(Q&gt;0\)</span>，面电荷密度（Surface charge density）为 <span class="arithmatex">\(\sigma = \frac{Q}{\pi R^2}\)</span>。求圆盘中心轴线上距盘心为 <span class="arithmatex">\(z \ (z &gt; 0)\)</span> 的点 <span class="arithmatex">\(P\)</span> 处的电场：</p>
 <ol>
 <li><strong>取微元</strong>：在极坐标 <span class="arithmatex">\((r, \phi)\)</span> 下，取半径 <span class="arithmatex">\(r \to r+dr\)</span>、方位角 <span class="arithmatex">\(\phi \to \phi+d\phi\)</span> 的面元 <span class="arithmatex">\(dS = r\,dr\,d\phi\)</span>，电荷微元为 <span class="arithmatex">\(dq = \sigma r\,dr\,d\phi\)</span>，到点 <span class="arithmatex">\(P\)</span> 的距离为 <span class="arithmatex">\(r_q = \sqrt{z^2 + r^2}\)</span>。</li>
+</ol>
+<p><img alt="均匀带电圆环轴线上的电场微元分解" src="../assets/01/ring_axis_efield.svg" /></p>
+<p><em>图 1.2　均匀带电圆环轴线上的电场微元分解（径向分量抵消）</em></p>
+<ol>
 <li><strong>对称性简化</strong>：由轴对称性（Axial symmetry），垂直于 <span class="arithmatex">\(z\)</span> 轴的径向分量两两抵消，只需积分沿 <span class="arithmatex">\(z\)</span> 轴的分量 <span class="arithmatex">\(dE_z = \frac{1}{4\pi\epsilon_0}\frac{dq}{r_q^2}\cos\theta = \frac{1}{4\pi\epsilon_0}\frac{\sigma z r\,dr\,d\phi}{(z^2+r^2)^{3/2}}\)</span>。</li>
 <li><strong>二重积分求解</strong>：
    $<span class="arithmatex">\(E_z = \frac{\sigma z}{4\pi\epsilon_0} \int_0^R dr \int_0^{2\pi} d\phi \frac{r}{(z^2 + r^2)^{3/2}} = \frac{\sigma z}{2\epsilon_0} \int_0^R \frac{r\,dr}{(z^2 + r^2)^{3/2}} = \frac{\sigma}{2\epsilon_0}\left(1 - \frac{z}{\sqrt{z^2 + R^2}}\right)\)</span>$
@@ -3047,8 +3051,6 @@
 </ul>
 </details>
 <hr />
-<p><img alt="均匀带电圆环轴线上的电场微元分解" src="../assets/01/ring_axis_efield.svg" /></p>
-<p><em>图 1.2　均匀带电圆环轴线上的电场微元分解（径向分量抵消）</em></p>
 <h2 id="6-chapter-1-selected-exercises">6 Chapter 1 核心课后习题精解 (Selected Exercises)<a class="headerlink" href="#6-chapter-1-selected-exercises" title="Permanent link">&para;</a></h2>
 <details>
 <summary>Exercise 1.1: Electric Quadrupole（电四极子的远场展开）</summary>
@@ -3276,10 +3278,10 @@ E_z(r) = \frac{Q}{16\pi\epsilon_0 r^2 R} \int_{|r - R|}^{r + R} \left(1 + \frac{
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       

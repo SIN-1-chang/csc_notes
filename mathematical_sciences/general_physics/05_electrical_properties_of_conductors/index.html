@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2836,6 +2836,10 @@
 <li><strong>内外表面感应电荷定量关系</strong>：
    仍取完全位于金属实体内部、包围空腔的高斯面 <span class="arithmatex">\(\Sigma\)</span>。因金属内 <span class="arithmatex">\(\vec{E} = \vec{0}\)</span>，必有 <span class="arithmatex">\(Q_{\text{enc}} = Q + q_{\text{inner}} = 0\)</span>，因此<strong>空腔内壁必然感应出总量为 <span class="arithmatex">\(q_{\text{inner}} = -Q\)</span> 的异号电荷</strong>！
    再由导体整体电荷守恒（<span class="arithmatex">\(q_{\text{inner}} + q_{\text{outer}} = Q_c\)</span>），<strong>导体外表面必然带有总量为 <span class="arithmatex">\(q_{\text{outer}} = Q_c + Q\)</span> 的电荷</strong>（若导体原本电中性，则内壁为 <span class="arithmatex">\(-Q\)</span>，外壁为 <span class="arithmatex">\(+Q\)</span>）。</li>
+</ol>
+<p><img alt="空腔导体与静电屏蔽" src="../assets/05/conductor_cavity_shield.svg" /></p>
+<p><em>图 5.1　含电荷空腔导体的静电平衡与内外表面感应电荷分布</em></p>
+<ol>
 <li><strong>偏心放置时的对称性解耦（Lecture 5 Slides 17–19 重点辨析）</strong>：
    若球形金属壳空腔内的点电荷偏离球心（Off-center，例如位于距球心 <span class="arithmatex">\(R/2\)</span> 处），则：</li>
 <li><strong>空腔内壁（Inner wall）</strong>：感应电荷虽然总量恒为 <span class="arithmatex">\(-Q\)</span>，但因点电荷偏心吸引，<strong>分布是不均匀的</strong>（靠近点电荷一侧更密集）；内壁感应电荷的作用是与腔内点电荷共同在金属壳实体及外部空间产生完全相消的零电场。</li>
@@ -2868,8 +2872,6 @@
 </tbody>
 </table>
 <hr />
-<p><img alt="空腔导体与静电屏蔽" src="../assets/05/conductor_cavity_shield.svg" /></p>
-<p><em>图 5.1　含电荷空腔导体的静电平衡与内外表面感应电荷分布</em></p>
 <h2 id="3-uniqueness-theorem-and-method-of-image-charges">3 唯一性定理与镜像法 (Uniqueness Theorem and Method of Image Charges)<a class="headerlink" href="#3-uniqueness-theorem-and-method-of-image-charges" title="Permanent link">&para;</a></h2>
 <h3 id="31">3.1 理论基础与镜像法三条基本准则<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
 <p>在导体外部的无电荷空间区域内，电势满足拉普拉斯方程 <span class="arithmatex">\(\nabla^2 V = 0\)</span>。该方程具有两个核心数学性质：</p>
@@ -2884,6 +2886,8 @@
 <li><strong>准则 3（多镜像叠加）</strong>：当存在多个导电边界或孤立带电导体时，可利用线性叠加原理同时引入多个镜像电荷。</li>
 </ol>
 <h3 id="32-point-charge-above-a-grounded-plane">3.2 模型一：无限大接地导体平面上方的点电荷 (Point Charge Above a Grounded Plane)<a class="headerlink" href="#32-point-charge-above-a-grounded-plane" title="Permanent link">&para;</a></h3>
+<p><img alt="镜像法：点电荷与接地导体平面" src="../assets/05/image_charge_plane.svg" /></p>
+<p><em>图 5.2　镜像法等效模型：接地导体平面上方 +q 与虚像电荷 −q</em></p>
 <p>设无限大接地导体平面位于 <span class="arithmatex">\(z = 0\)</span>（边界条件 <span class="arithmatex">\(V(x, y, 0) = 0\)</span>，且下半空间 <span class="arithmatex">\(z &lt; 0\)</span> 在导体内恒有 <span class="arithmatex">\(\vec{E} = \vec{0}\)</span>），点电荷 <span class="arithmatex">\(+q\)</span> 位于上方 <span class="arithmatex">\((0, 0, d)\)</span> 处（Example 5.3）：</p>
 <ol>
 <li><strong>镜像系统构造与上半空间电势</strong>：
@@ -2912,8 +2916,6 @@
      $$
      该能量<strong>恰好是没有导体时将 <span class="arithmatex">\(+q\)</span> 与 <span class="arithmatex">\(-q\)</span> 移至相距 <span class="arithmatex">\(2d\)</span> 所需能量的一半</strong>！物理原因在于：双点电荷系统中上下整个全空间都存在电场；而在接地导体板系统中，电场仅存在于上半空间（<span class="arithmatex">\(z &gt; 0\)</span>），下半空间（<span class="arithmatex">\(z &lt; 0\)</span>）内部 <span class="arithmatex">\(\vec{E} = \vec{0}\)</span> 不储存任何电场能（从做功角度看，只移动了真实电荷 <span class="arithmatex">\(+q\)</span>，而导体上的感应电荷是在 <span class="arithmatex">\(V = 0\)</span> 的等势面上移动的，不做功）。</li>
 </ol>
-<p><img alt="镜像法：点电荷与接地导体平面" src="../assets/05/image_charge_plane.svg" /></p>
-<p><em>图 5.2　镜像法等效模型：接地导体平面上方 +q 与虚像电荷 −q</em></p>
 <h3 id="33-point-charge-outside-a-grounded-sphere">3.3 模型二：接地导体球壳外的点电荷 (Point Charge Outside a Grounded Sphere)<a class="headerlink" href="#33-point-charge-outside-a-grounded-sphere" title="Permanent link">&para;</a></h3>
 <p>设半径为 <span class="arithmatex">\(R\)</span> 的接地导体球壳中心位于原点（球面边界条件 <span class="arithmatex">\(V(r = R) = 0\)</span>），点电荷 <span class="arithmatex">\(+Q\)</span> 位于球外 <span class="arithmatex">\((d, 0, 0)\)</span> 处，其中 <span class="arithmatex">\(d &gt; R\)</span>（Example 5.4）：</p>
 <ol>
@@ -3181,10 +3183,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       

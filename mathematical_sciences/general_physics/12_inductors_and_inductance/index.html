@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -3002,6 +3002,8 @@ V_a - V_b = +L\frac{di}{dt} \qquad (\text{电流 } i \text{ 的正方向规定�
 <hr />
 <h2 id="3-rl-rl-circuits">3 RL 暂态电路 (RL Circuits)<a class="headerlink" href="#3-rl-rl-circuits" title="Permanent link">&para;</a></h2>
 <h3 id="31">3.1 电流的建立（增长）与衰减过程<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
+<p><img alt="RL 电路暂态曲线" src="../assets/12/rl_transient.svg" /></p>
+<p><em>图 12.1　RL 电路电流建立（实线）与衰减（虚线）过程（τ = L/R）</em></p>
 <p>将电阻 <span class="arithmatex">\(R\)</span>、电感器 <span class="arithmatex">\(L\)</span> 与电动势为 <span class="arithmatex">\(\mathcal{E}\)</span> 的理想电源串联构成 <strong>RL 电路</strong>。</p>
 <p><strong>1. 接通电源时的电流增长过程（Current Rise，初始条件 <span class="arithmatex">\(i(0) = 0\)</span>）</strong></p>
 <p>在 <span class="arithmatex">\(t = 0\)</span> 时刻合上开关接通电源 <span class="arithmatex">\(\mathcal{E}\)</span>，顺着电流方向应用基尔霍夫回路定律：</p>
@@ -3079,8 +3081,6 @@ L\frac{di}{dt} + Ri = 0 \implies i(t) = i_0 e^{-t/\tau_L} = \frac{\mathcal{E}}{R
 </tbody>
 </table>
 <hr />
-<p><img alt="RL 电路暂态曲线" src="../assets/12/rl_transient.svg" /></p>
-<p><em>图 12.1　RL 电路电流建立（实线）与衰减（虚线）过程（τ = L/R）</em></p>
 <h2 id="4-energy-stored-in-a-magnetic-field">4 磁场储能与磁能密度 (Energy Stored in a Magnetic Field)<a class="headerlink" href="#4-energy-stored-in-a-magnetic-field" title="Permanent link">&para;</a></h2>
 <h3 id="41">4.1 电感器的磁能推导<a class="headerlink" href="#41" title="Permanent link">&para;</a></h3>
 <p>将 RL 电路的回路方程 <span class="arithmatex">\(\mathcal{E} = iR + L\frac{di}{dt}\)</span> 两边同乘以瞬时电流 <span class="arithmatex">\(i\)</span>，得到电路的瞬时功率平衡方程：</p>
@@ -3111,8 +3111,6 @@ u_B = \frac{U_B}{Sl} = \frac{B^2}{2\mu_0} \quad (\text{真空或非磁性介质�
 \]</div>
 <p>虽然上式由理想螺线管导出，但它<strong>对空间任意磁场分布均普适成立</strong>！对于非均匀磁场（如同轴电缆或螺绕环），既可以先求自感 <span class="arithmatex">\(L\)</span> 再算 <span class="arithmatex">\(\frac{1}{2}Li^2\)</span>，也可以先对全空间积分磁能密度 <span class="arithmatex">\(U_B = \int \frac{B^2}{2\mu_0}\,dV\)</span>，进而利用 <span class="arithmatex">\(L = \frac{2U_B}{i^2}\)</span> 反推复杂导体系统的自感（见 Exercise 12.7）。</p>
 <hr />
-<p><img alt="LC 电磁振荡与波形" src="../assets/12/lc_oscillation.svg" /></p>
-<p><em>图 12.2　无阻尼 LC 振荡电路及电荷 q(t)、电流 i(t) 相位差 π/2</em></p>
 <h2 id="5-mutual-induction-and-inductance-matrix">5 互感现象与电感矩阵 (Mutual Induction and Inductance Matrix)<a class="headerlink" href="#5-mutual-induction-and-inductance-matrix" title="Permanent link">&para;</a></h2>
 <h3 id="51">5.1 互感系数与互感电动势<a class="headerlink" href="#51" title="Permanent link">&para;</a></h3>
 <p>当两个线圈（Coil 1，匝数 <span class="arithmatex">\(N_1\)</span>；Coil 2，匝数 <span class="arithmatex">\(N_2\)</span>）彼此靠近放置时，线圈 1 中的电流 <span class="arithmatex">\(i_1\)</span> 激发的磁场 <span class="arithmatex">\(\vec{B}_1\)</span> 会有一部分穿过线圈 2，在线圈 2 的每一匝中产生磁通量 <span class="arithmatex">\(\Phi_{21}\)</span>。这种通过磁通耦合在两个电路之间产生感应的物理过程称为<strong>互感</strong>（Mutual Induction）。</p>
@@ -3489,10 +3487,10 @@ B_1(d) = \frac{\mu_0 i_1 R_1^2}{2(R_1^2 + d^2)^{3/2}} \approx \frac{\mu_0 i_1 R_
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       

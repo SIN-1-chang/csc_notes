@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2869,6 +2869,8 @@ E_0^2 = E_{01}^2 + E_{02}^2 + 2E_{01}E_{02}\cos\delta
 3. <strong>振幅相近/相等（衬比度最高）</strong>：回答课件“Why?”——条纹可见度（对比度）定义为 <span class="arithmatex">\(V = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}} = \frac{2E_{01}E_{02}}{E_{01}^2 + E_{02}^2}\)</span>；由均值不等式知当且仅当 <span class="arithmatex">\(E_{01} = E_{02}\)</span> 时 <span class="arithmatex">\(V = 1\)</span>（暗纹光强降为零，明暗对比最鲜明）。</p>
 <hr />
 <h2 id="3-youngs-double-slit-experiment-1801">3 杨氏双缝干涉实验 (Young's Double-Slit Experiment, 1801)<a class="headerlink" href="#3-youngs-double-slit-experiment-1801" title="Permanent link">&para;</a></h2>
+<p><img alt="杨氏双缝干涉与远场光程差" src="../assets/17/double_slit_geometry.svg" /></p>
+<p><em>图 17.1　杨氏双缝干涉光路与远场光程差 ΔL ≈ d sinθ</em></p>
 <ul>
 <li><strong>前置单缝 <span class="arithmatex">\(S_0\)</span> 的作用</strong>：现实普通光源在空间上是非相干的。在双缝屏 <span class="arithmatex">\(B\)</span> 之前加一道窄单缝 <span class="arithmatex">\(S_0\)</span>（基于惠更斯原理，孔径小于或接近波长时波向前散开），可制备出<strong>空间相干</strong>的波阵面，使 <span class="arithmatex">\(S_1\)</span> 和 <span class="arithmatex">\(S_2\)</span> 被同一波阵面同相位照明（现代实验可直接用激光平面波替代 <span class="arithmatex">\(S_0\)</span>）。</li>
 <li><strong>远场光程差与相位差</strong>：设双缝间距为 <span class="arithmatex">\(d\)</span>，双缝到屏幕距离为 <span class="arithmatex">\(D\)</span>（满足远场条件 <span class="arithmatex">\(d \ll D\)</span>），屏幕上某点 <span class="arithmatex">\(P\)</span> 的角位置为 <span class="arithmatex">\(\theta\)</span>（垂直偏移 <span class="arithmatex">\(y\)</span>）：
@@ -2886,17 +2888,15 @@ E_0^2 = E_{01}^2 + E_{02}^2 + 2E_{01}E_{02}\cos\delta
 <li><strong>小角近似（<span class="arithmatex">\(y \ll D \implies \sin\theta \approx \tan\theta = y/D\)</span>）</strong>：相邻明纹（或暗纹）间距 <span class="arithmatex">\(\Delta y = \dfrac{\lambda D}{d}\)</span>。</li>
 </ul>
 <hr />
-<p><img alt="杨氏双缝干涉与远场光程差" src="../assets/17/double_slit_geometry.svg" /></p>
-<p><em>图 17.1　杨氏双缝干涉光路与远场光程差 ΔL ≈ d sinθ</em></p>
 <h2 id="4-thin-film-interference-newtons-rings">4 薄膜干涉与牛顿环 (Thin-Film Interference &amp; Newton's Rings)<a class="headerlink" href="#4-thin-film-interference-newtons-rings" title="Permanent link">&para;</a></h2>
 <h3 id="41">4.1 反射相位突变（半波损失）与介质内波长<a class="headerlink" href="#41" title="Permanent link">&para;</a></h3>
+<p><img alt="三层薄膜反射干涉与半波损失" src="../assets/17/thin_film_interference.svg" /></p>
+<p><em>图 17.2　三层薄膜反射光路及两界面的相位突变点</em></p>
 <p>光在两种折射率不同的介质界面发生反射或折射时：
 * <strong>折射（透射）</strong>：<strong>无</strong>附加相位突变（<span class="arithmatex">\(0\)</span>）。
 * <strong>从光密射向光疏（Off lower index，<span class="arithmatex">\(n_{\text{inc}} &gt; n_{\text{ref}}\)</span>）反射</strong>：<strong>无</strong>附加相位突变（<span class="arithmatex">\(0\)</span>）。
 * <strong>从光疏射向光密（Off higher index，<span class="arithmatex">\(n_{\text{inc}} &lt; n_{\text{ref}}\)</span>）反射</strong>：产生 <strong><span class="arithmatex">\(\lambda/2\)</span>（即 <span class="arithmatex">\(\pi\)</span> rad，半个波长）的附加相位突变（半波损失）</strong>。
 * <strong>介质内波长缩短</strong>：设真空波长为 <span class="arithmatex">\(\lambda\)</span>，折射率为 <span class="arithmatex">\(n_2\)</span> 的薄膜内波长为 <span class="arithmatex">\(\lambda_2 = \dfrac{v_2}{f} = \dfrac{\lambda}{n_2}\)</span>，故垂直入射（<span class="arithmatex">\(\theta \approx 0\)</span>）时往返几何路程 <span class="arithmatex">\(2L\)</span> 对应的光程差为 <span class="arithmatex">\(2n_2 L\)</span>。</p>
-<p><img alt="三层薄膜反射干涉与半波损失" src="../assets/17/thin_film_interference.svg" /></p>
-<p><em>图 17.2　三层薄膜反射光路及两界面的相位突变点</em></p>
 <h3 id="42-n_1-mid-n_2-mid-n_3">4.2 一般三层薄膜（<span class="arithmatex">\(n_1 \mid n_2 \mid n_3\)</span>）反射与透射条件总表<a class="headerlink" href="#42-n_1-mid-n_2-mid-n_3" title="Permanent link">&para;</a></h3>
 <p>下表总结了<strong>垂直入射</strong>时，薄膜厚度 <span class="arithmatex">\(L\)</span>、折射率 <span class="arithmatex">\(n_2\)</span> 与明暗条纹的判据（<span class="arithmatex">\(m = 0, 1, 2, \dots\)</span>）：</p>
 <table>
@@ -2933,6 +2933,8 @@ E_0^2 = E_{01}^2 + E_{02}^2 + 2E_{01}E_{02}\cos\delta
 <h3 id="43-newtons-rings">4.3 牛顿环 (Newton's Rings) 半径公式推导（回应课件思考题）<a class="headerlink" href="#43-newtons-rings" title="Permanent link">&para;</a></h3>
 <details>
 <summary>展开推导：牛顿环的明环与暗环半径（对应课件 p. 35）</summary>
+<p><img alt="牛顿环空气层厚度几何推导" src="../assets/17/newtons_rings.svg" /></p>
+<p><em>图 17.3　牛顿环装置与空气隙厚度近似关系 r² ≈ 2Rd</em></p>
 <p>将曲率半径为 <span class="arithmatex">\(R\)</span> 的平凸透镜置于平板玻璃上，两者之间形成中心厚度为零、向外逐渐增厚的<strong>空气薄膜</strong>（<span class="arithmatex">\(n_{\text{air}} \approx 1 &lt; n_{\text{glass}}\)</span>）。</p>
 <ol>
 <li><strong>几何厚度 <span class="arithmatex">\(t(r)\)</span></strong>：在距接触中心水平距离为 <span class="arithmatex">\(r\)</span> 处，由直角三角形勾股定理（斜边为 <span class="arithmatex">\(R\)</span>，两直角边为 <span class="arithmatex">\(R - t\)</span> 和 <span class="arithmatex">\(r\)</span>）：
@@ -2955,12 +2957,10 @@ E_0^2 = E_{01}^2 + E_{02}^2 + 2E_{01}E_{02}\cos\delta
      $$
      r_{\text{bright}} = \sqrt{\left(m + \frac{1}{2}\right)\lambda R}
      $$
-   <em>(注：越向外圆环间距越密；若在缝隙中充入折射率为 <span class="arithmatex">\(n\)</span> 的液体且 <span class="arithmatex">\(n &lt; n_{\text{glass}}\)</span>，则将 <span class="arithmatex">\(\lambda\)</span> 替换为 <span class="arithmatex">\(\lambda/n\)</span>；若从</em><em>透射光</em><em>观察，明环与暗环位置互换，中心为亮斑。)</em></li>
+   <em>(注：越向外圆环间距越密；若在缝隙中充入折射率为 <span class="arithmatex">\(n\)</span> 的液体且 <span class="arithmatex">\(n &lt; n_{\text{glass}}\)</span>，则将 <span class="arithmatex">\(\lambda\)</span> 替换为 <span class="arithmatex">\(\lambda/n\)</span>；若从<strong>透射光</strong>观察，明环与暗环位置互换，中心为亮斑。)</em></li>
 </ol>
 </details>
 <hr />
-<p><img alt="牛顿环空气层厚度几何推导" src="../assets/17/newtons_rings.svg" /></p>
-<p><em>图 17.3　牛顿环装置与空气隙厚度近似关系 r² ≈ 2Rd</em></p>
 <h2 id="5-homework-09-p9-1-p9-3">5 课后作业重点精解 (Homework 09: P9-1 ～ P9-3)<a class="headerlink" href="#5-homework-09-p9-1-p9-3" title="Permanent link">&para;</a></h2>
 <div class="admonition tip">
 <p class="admonition-title">作业章节对应说明</p>
@@ -3044,7 +3044,7 @@ y = y_1 + y_2 + y_3 \approx \mathbf{26.8\sin(\omega t + 8.50^\circ)}
    $$
    \Delta L = L_{\text{right}} - L_{\text{left}} = \frac{9\lambda}{2n} = 9 \times 210\text{ nm} = 1890\text{ nm} = \mathbf{1.89\text{ }\mu\text{m}}
    $$
-   <em>（严谨说明：若薄膜左、右边界不恰好落在亮纹中心，而是各自向外延伸不足半个条纹间距但又尚未出现第 10 条暗纹，则严格范围为 <span class="arithmatex">\(9\frac{\lambda}{2n} \le \Delta L &lt; 10\frac{\lambda}{2n}\)</span>，即 <span class="arithmatex">\(1.89\text{ }\mu\text{m} \le \Delta L &lt; 2.10\text{ }\mu\text{m}\)</span>；标准教材按两端取第 1 与第 10 条亮纹中心计算，结果为 </em><em><span class="arithmatex">\(1.89\text{ }\mu\text{m}\)</span></em><em>。）</em></p>
+   <em>（严谨说明：若薄膜左、右边界不恰好落在亮纹中心，而是各自向外延伸不足半个条纹间距但又尚未出现第 10 条暗纹，则严格范围为 <span class="arithmatex">\(9\frac{\lambda}{2n} \le \Delta L &lt; 10\frac{\lambda}{2n}\)</span>，即 <span class="arithmatex">\(1.89\text{ }\mu\text{m} \le \Delta L &lt; 2.10\text{ }\mu\text{m}\)</span>；标准教材按两端取第 1 与第 10 条亮纹中心计算，结果为 <strong><span class="arithmatex">\(1.89\text{ }\mu\text{m}\)</span></strong>。）</em></p>
 </details>
 
 
@@ -3101,10 +3101,10 @@ y = y_1 + y_2 + y_3 \approx \mathbf{26.8\sin(\omega t + 8.50^\circ)}
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       

@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2966,6 +2966,8 @@
 <hr />
 <h2 id="2-single-slit-diffraction">2 单缝夫琅禾费衍射 (Single-Slit Diffraction)<a class="headerlink" href="#2-single-slit-diffraction" title="Permanent link">&para;</a></h2>
 <h3 id="21">2.1 暗纹位置（半波带配对法）<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
+<p><img alt="单缝半波带配对法光路" src="../assets/18/single_slit_pairings.svg" /></p>
+<p><em>图 18.1　单缝衍射第一暗纹的半波带配对相消示意</em></p>
 <p>设平面波（波长 <span class="arithmatex">\(\lambda\)</span>）垂直入射宽为 <span class="arithmatex">\(a\)</span> 的长狭缝，远场条件下（<span class="arithmatex">\(D \gg a\)</span>）各条光线以近似相同的角度 <span class="arithmatex">\(\theta\)</span> 射向屏幕：</p>
 <ol>
 <li><strong>第一级暗纹（<span class="arithmatex">\(m = 1\)</span>）</strong>：将狭缝平分为上下两个宽为 <span class="arithmatex">\(a/2\)</span> 的子带。取上子带顶端光线 <span class="arithmatex">\(r_1\)</span> 与下子带顶端光线 <span class="arithmatex">\(r_2\)</span>，若它们到达屏幕时程差为 <span class="arithmatex">\(\lambda/2\)</span>，则两子带内任意对应位置的光线均成对相消：
@@ -2987,9 +2989,9 @@
 <p><strong>临界情形 <span class="arithmatex">\(a = \lambda\)</span></strong>：第一级暗纹出现在 <span class="arithmatex">\(\sin\theta = 1 \implies \theta = \pm 90^\circ\)</span>，此时<strong>中央亮纹铺满整个观察屏</strong>；若 <span class="arithmatex">\(a &lt; \lambda\)</span>，则屏幕上不再出现衍射暗纹（退化为近似均匀扩散的球面/柱面波）。</p>
 </li>
 </ol>
-<p><img alt="单缝半波带配对法光路" src="../assets/18/single_slit_pairings.svg" /></p>
-<p><em>图 18.1　单缝衍射第一暗纹的半波带配对相消示意</em></p>
 <h3 id="22">2.2 光强分布公式与三种等价推导<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
+<p><img alt="单缝夫琅禾费衍射光强分布" src="../assets/18/single_slit_diffraction.svg" /></p>
+<p><em>图 18.2　单缝夫琅禾费衍射相对光强曲线 I/Im = (sinα/α)²</em></p>
 <p>将单缝产生的总光强分布记为（其中 <span class="arithmatex">\(\phi = 2\alpha = ka\sin\theta\)</span> 为缝顶与缝底边缘光线的相位差）：</p>
 <div class="arithmatex">\[
 I(\theta) = I_{\max}\left(\frac{\sin\alpha}{\alpha}\right)^2, \qquad \alpha \equiv \frac{ka}{2}\sin\theta = \frac{\pi a}{\lambda}\sin\theta
@@ -3108,8 +3110,6 @@ I_{\text{sq}}(\theta) = \left\lvert\frac{1}{a}\tilde{E}_{\text{sq}}(k_x)\right\r
 <p><strong>夫琅禾费衍射远场的复振幅分布，正是孔径平面上场分布的傅里叶变换。</strong> 这一结论将在第 19 章结合卷积定理直接秒杀有限缝宽双缝的衍射-干涉图样。</p>
 </div>
 </details>
-<p><img alt="单缝夫琅禾费衍射光强分布" src="../assets/18/single_slit_diffraction.svg" /></p>
-<p><em>图 18.2　单缝夫琅禾费衍射相对光强曲线 I/Im = (sinα/α)²</em></p>
 <h3 id="23-alambda-p-19">2.3 缝宽 <span class="arithmatex">\(a/\lambda\)</span> 变化对图样的影响（回应课件 p. 19 提问）<a class="headerlink" href="#23-alambda-p-19" title="Permanent link">&para;</a></h3>
 <p>对比 <span class="arithmatex">\(a = \lambda, \ 5\lambda, \ 10\lambda\)</span> 的相对光强曲线，随着相对缝宽 <span class="arithmatex">\(a/\lambda\)</span> 增大：</p>
 <ul>
@@ -3120,6 +3120,8 @@ I_{\text{sq}}(\theta) = \left\lvert\frac{1}{a}\tilde{E}_{\text{sq}}(k_x)\right\r
 <hr />
 <h2 id="3-circular-aperture-resolvability">3 圆孔衍射、瑞利判据与实际应用 (Circular Aperture &amp; Resolvability)<a class="headerlink" href="#3-circular-aperture-resolvability" title="Permanent link">&para;</a></h2>
 <h3 id="31">3.1 艾里斑与瑞利判据<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
+<p><img alt="瑞利判据重叠光强曲线" src="../assets/18/rayleigh_criterion.svg" /></p>
+<p><em>图 18.3　瑞利判据：两相邻艾里斑刚好分辨时的合成光强曲线</em></p>
 <p>当光通过直径为 <span class="arithmatex">\(a\)</span>（或记作 <span class="arithmatex">\(d\)</span>）的圆孔（如透镜光圈、望远镜口径、人眼瞳孔）时，远场图样是圆盘二维傅里叶变换（含一阶贝塞尔函数 <span class="arithmatex">\(J_1\)</span>）形成的<strong>艾里斑（Airy Pattern）</strong>——中央亮圆盘外围环绕若干渐暗同心亮环。</p>
 <ul>
 <li><strong>圆孔第一级暗环条件</strong>（对比单缝 <span class="arithmatex">\(\sin\theta = \lambda/a\)</span>，多出几何因子 <strong>1.22</strong>）：
@@ -3135,8 +3137,6 @@ I_{\text{sq}}(\theta) = \left\lvert\frac{1}{a}\tilde{E}_{\text{sq}}(k_x)\right\r
   L &gt; 1.22\frac{\lambda D}{a}
   $$</li>
 </ul>
-<p><img alt="瑞利判据重叠光强曲线" src="../assets/18/rayleigh_criterion.svg" /></p>
-<p><em>图 18.3　瑞利判据：两相邻艾里斑刚好分辨时的合成光强曲线</em></p>
 <h3 id="32">3.2 典型应用：人眼分辨极限与芯片光刻<a class="headerlink" href="#32" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>人眼视觉与点彩画派（回应课件总结提问）</strong>：人眼瞳孔（pupil）与晶状体系统构成直径约 <span class="arithmatex">\(a \approx 2\text{–}8\text{ mm}\)</span> 的圆孔。取典型明亮环境 <span class="arithmatex">\(a \approx 2\text{–}3\text{ mm}\)</span>、敏感黄绿光 <span class="arithmatex">\(\lambda \approx 550\text{ nm}\)</span>，衍射极限分辨角约 <span class="arithmatex">\(\theta_R \approx 2.2\times 10^{-4}\text{–}3.4\times 10^{-4}\text{ rad}\)</span>（约 <span class="arithmatex">\(0.8'\text{–}1.2'\)</span> 角分，在明视近点 <span class="arithmatex">\(25\text{ cm}\)</span> 处对应约 <span class="arithmatex">\(0.06\text{–}0.08\text{ mm}\)</span>）。因此当观察者远离 GIMP 点阵化图片或马西米利安·吕斯（Maximilien Luce）的点彩画（Pointillism）时，相邻色点张角 <span class="arithmatex">\(\theta &lt; \theta_R\)</span>，艾里斑重叠混合成连续色调。</li>
@@ -3173,7 +3173,7 @@ I_{\text{sq}}(\theta) = \left\lvert\frac{1}{a}\tilde{E}_{\text{sq}}(k_x)\right\r
 <div class="arithmatex">\[
 \alpha^{(k+1)} = \alpha^{(k)} - \frac{\sin\alpha^{(k)} - \alpha^{(k)}\cos\alpha^{(k)}}{\alpha^{(k)}\sin\alpha^{(k)}}
 \]</div>
-<p><em>(注：前几项渐近展开为 <span class="arithmatex">\(\alpha_m \approx \beta - \dfrac{1}{\beta} - \dfrac{2}{3\beta^3} - \cdots\)</span>，其中 <span class="arithmatex">\(\beta = \left(m + \frac{1}{2}\right)\pi\)</span>；由此可见随着 <span class="arithmatex">\(m\)</span> 增大，精确次极大位置越来越逼近两暗纹正中点 <span class="arithmatex">\(\left(m + \frac{1}{2}\right)\pi\)</span>，但总是</em><em>略微偏向中央主极大一侧</em><em>。)</em></p>
+<p><em>(注：前几项渐近展开为 <span class="arithmatex">\(\alpha_m \approx \beta - \dfrac{1}{\beta} - \dfrac{2}{3\beta^3} - \cdots\)</span>，其中 <span class="arithmatex">\(\beta = \left(m + \frac{1}{2}\right)\pi\)</span>；由此可见随着 <span class="arithmatex">\(m\)</span> 增大，精确次极大位置越来越逼近两暗纹正中点 <span class="arithmatex">\(\left(m + \frac{1}{2}\right)\pi\)</span>，但总是<strong>略微偏向中央主极大一侧</strong>。)</em></p>
 <h4 id="4-vs">4. 前三级次极大精确值 vs. 中点近似对比表<a class="headerlink" href="#4-vs" title="Permanent link">&para;</a></h4>
 <table>
 <thead>
@@ -3277,10 +3277,10 @@ I_{\text{sq}}(\theta) = \left\lvert\frac{1}{a}\tilde{E}_{\text{sq}}(k_x)\right\r
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       

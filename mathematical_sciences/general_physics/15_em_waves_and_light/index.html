@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2961,8 +2961,11 @@ n_1 \sin\theta_c = n_2 \sin\frac{\pi}{2} \implies \sin\theta_c = \frac{n_2}{n_1}
 <ol>
 <li><strong>均匀介质</strong>：直线是两点间最短路径，因而光沿直线传播。</li>
 <li><strong>反射定律</strong>：光从 <span class="arithmatex">\(S\)</span> 经界面点 <span class="arithmatex">\(B\)</span> 到 <span class="arithmatex">\(P\)</span>。作 <span class="arithmatex">\(S\)</span> 关于镜面的像点 <span class="arithmatex">\(S'\)</span>，由于折线长 <span class="arithmatex">\(SBP = S'BP\)</span>，根据“两点之间线段最短”，当 <span class="arithmatex">\(S', B, P\)</span> 共线时总光程（及总时间）最小，由几何对称即得 <span class="arithmatex">\(\theta_i = \theta_r\)</span>。</li>
-<li><strong>折射定律</strong>：设 <span class="arithmatex">\(S\)</span> 在介质 <span class="arithmatex">\(n_i\)</span> 中距界面高 <span class="arithmatex">\(h\)</span>，<span class="arithmatex">\(P\)</span> 在介质 <span class="arithmatex">\(n_t\)</span> 中距界面深 <span class="arithmatex">\(b\)</span>，两点水平距离为 <span class="arithmatex">\(a\)</span>，折射点距 <span class="arithmatex">\(S\)</span> 的水平投影为 <span class="arithmatex">\(x\)</span>。总传输时间为：
-   $$
+<li><strong>折射定律</strong>：设 <span class="arithmatex">\(S\)</span> 在介质 <span class="arithmatex">\(n_i\)</span> 中距界面高 <span class="arithmatex">\(h\)</span>，<span class="arithmatex">\(P\)</span> 在介质 <span class="arithmatex">\(n_t\)</span> 中距界面深 <span class="arithmatex">\(b\)</span>，两点水平距离为 <span class="arithmatex">\(a\)</span>，折射点距 <span class="arithmatex">\(S\)</span> 的水平投影为 <span class="arithmatex">\(x\)</span>。总传输时间为：</li>
+</ol>
+<p><img alt="费马原理折射最速路径" src="../assets/15/fermat_refraction.svg" /></p>
+<p><em>图 15.1　费马原理推导折射定律的光程极值路径</em></p>
+<p>$$
    t(x) = \frac{\overline{SO}}{v_i} + \frac{\overline{OP}}{v_t} = \frac{\sqrt{h^2 + x^2}}{c / n_i} + \frac{\sqrt{b^2 + (a - x)^2}}{c / n_t}
    $$
    令一阶导数为零求极值：
@@ -2970,26 +2973,29 @@ n_1 \sin\theta_c = n_2 \sin\frac{\pi}{2} \implies \sin\theta_c = \frac{n_2}{n_1}
    \frac{dt}{dx} = \frac{n_i}{c}\frac{x}{\sqrt{h^2 + x^2}} - \frac{n_t}{c}\frac{a - x}{\sqrt{b^2 + (a - x)^2}} = \frac{n_i}{c}\sin\theta_i - \frac{n_t}{c}\sin\theta_t = 0
    $$
    整理即得斯涅尔定律 <strong><span class="arithmatex">\(n_i \sin\theta_i = n_t \sin\theta_t\)</span></strong>（二阶导数 <span class="arithmatex">\(\frac{d^2 t}{dx^2} = \frac{n_i h^2}{c(h^2+x^2)^{3/2}} + \frac{n_t b^2}{c[b^2+(a-x)^2]^{3/2}} &gt; 0\)</span>，确为极小值）。
-   <em>注意：极小化的对象是</em><em>总时间</em><em>，而非总几何长度。</em></li>
-<li><strong>海市蜃楼（下蜃景，Pool Mirage）</strong>：炎热沙漠或夏季公路表面附近空气温度随高度下降（越贴近地面越热、密度越低、折射率越小、光速越快）。来自天空的光线在掠射角很小时，为使到达观察者眼睛的<strong>总时间最短</strong>，会向下弯曲并在靠近热路面处多走一段“更快”的路径再折回上方，观察者逆着光线望去便会在路面上看到倒立的天空虚像，宛如积水倒影。</li>
-</ol>
+   <em>注意：极小化的对象是<strong>总时间</strong>，而非总几何长度。</em>
+4. <strong>海市蜃楼（下蜃景，Pool Mirage）</strong>：炎热沙漠或夏季公路表面附近空气温度随高度下降（越贴近地面越热、密度越低、折射率越小、光速越快）。来自天空的光线在掠射角很小时，为使到达观察者眼睛的<strong>总时间最短</strong>，会向下弯曲并在靠近热路面处多走一段“更快”的路径再折回上方，观察者逆着光线望去便会在路面上看到倒立的天空虚像，宛如积水倒影。</p>
 </details>
 <details>
 <summary>展开推导 2：惠更斯原理（Huygens' Principle）推导折射定律</summary>
-<p>选取入射平面波中相邻两个间距为 <span class="arithmatex">\(\lambda_1\)</span>（介质 1 中波长）的波阵面，波速分别为 <span class="arithmatex">\(v_1\)</span> 和 <span class="arithmatex">\(v_2\)</span>。
-* 当波阵面一端 <span class="arithmatex">\(h\)</span> 刚触及界面时，另一端 <span class="arithmatex">\(e\)</span> 在空气中尚需经过时间 <span class="arithmatex">\(\Delta t = \lambda_1 / v_1\)</span> 才能到达界面上的 <span class="arithmatex">\(c\)</span> 点（<span class="arithmatex">\(\overline{ec} = \lambda_1\)</span>）。
-* 在同一时间 <span class="arithmatex">\(\Delta t\)</span> 内，<span class="arithmatex">\(h\)</span> 点发出的次级子波在介质 2（玻璃）中以速度 <span class="arithmatex">\(v_2\)</span> 扩散形成半径为 <span class="arithmatex">\(\overline{hg} = v_2 \Delta t = \lambda_2\)</span> 的球面波，因此满足：
+<p>选取入射平面波中相邻两个间距为 <span class="arithmatex">\(\lambda_1\)</span>（介质 1 中波长）的波阵面，波速分别为 <span class="arithmatex">\(v_1\)</span> 和 <span class="arithmatex">\(v_2\)</span>。</p>
+<p><img alt="惠更斯原理子波折射作图" src="../assets/15/huygens_refraction.svg" /></p>
+<p><em>图 15.2　惠更斯次波包络面作图推导斯涅耳折射定律</em></p>
+<ul>
+<li>当波阵面一端 <span class="arithmatex">\(h\)</span> 刚触及界面时，另一端 <span class="arithmatex">\(e\)</span> 在空气中尚需经过时间 <span class="arithmatex">\(\Delta t = \lambda_1 / v_1\)</span> 才能到达界面上的 <span class="arithmatex">\(c\)</span> 点（<span class="arithmatex">\(\overline{ec} = \lambda_1\)</span>）。</li>
+<li>在同一时间 <span class="arithmatex">\(\Delta t\)</span> 内，<span class="arithmatex">\(h\)</span> 点发出的次级子波在介质 2（玻璃）中以速度 <span class="arithmatex">\(v_2\)</span> 扩散形成半径为 <span class="arithmatex">\(\overline{hg} = v_2 \Delta t = \lambda_2\)</span> 的球面波，因此满足：
   $$
   \frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2}
-  $$
-* 新的折射波阵面必为同时相切于 <span class="arithmatex">\(c\)</span> 点与半径 <span class="arithmatex">\(\lambda_2\)</span> 圆弧（切点 <span class="arithmatex">\(g\)</span>）的平面 <span class="arithmatex">\(cg\)</span>。在直角三角形 <span class="arithmatex">\(ehc\)</span> 与 <span class="arithmatex">\(hgc\)</span> 中，共同斜边为 <span class="arithmatex">\(\overline{hc}\)</span>，故：
+  $$</li>
+<li>新的折射波阵面必为同时相切于 <span class="arithmatex">\(c\)</span> 点与半径 <span class="arithmatex">\(\lambda_2\)</span> 圆弧（切点 <span class="arithmatex">\(g\)</span>）的平面 <span class="arithmatex">\(cg\)</span>。在直角三角形 <span class="arithmatex">\(ehc\)</span> 与 <span class="arithmatex">\(hgc\)</span> 中，共同斜边为 <span class="arithmatex">\(\overline{hc}\)</span>，故：
   $$
   \sin\theta_1 = \frac{\lambda_1}{\overline{hc}}, \qquad \sin\theta_2 = \frac{\lambda_2}{\overline{hc}}
-  $$
-* 两式相除并代入 <span class="arithmatex">\(n = c/v\)</span>：
+  $$</li>
+<li>两式相除并代入 <span class="arithmatex">\(n = c/v\)</span>：
   $$
   \frac{\sin\theta_1}{\sin\theta_2} = \frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2} = \frac{c/n_1}{c/n_2} = \frac{n_2}{n_1} \implies n_1\sin\theta_1 = n_2\sin\theta_2
-  $$</p>
+  $$</li>
+</ul>
 </details>
 <details>
 <summary>展开推导 3：电磁场边值条件推导反射与折射定律</summary>
@@ -3031,12 +3037,6 @@ n_1 \sin\theta_c = n_2 \sin\frac{\pi}{2} \implies \sin\theta_c = \frac{n_2}{n_1}
 </ol>
 </details>
 <hr />
-<p><img alt="费马原理折射最速路径" src="../assets/15/fermat_refraction.svg" /></p>
-<p><em>图 15.1　费马原理推导折射定律的光程极值路径</em></p>
-<p><img alt="惠更斯原理子波折射作图" src="../assets/15/huygens_refraction.svg" /></p>
-<p><em>图 15.2　惠更斯次波包络面作图推导斯涅耳折射定律</em></p>
-<p><img alt="布儒斯特角偏振反射" src="../assets/15/brewster_angle.svg" /></p>
-<p><em>图 15.3　布儒斯特角入射：反射光与折射光垂直且反射光为完全线偏振</em></p>
 <h2 id="4-appendix-15a">4 Appendix 15A：另一惯性系中的光与电磁场洛伦兹不变量<a class="headerlink" href="#4-appendix-15a" title="Permanent link">&para;</a></h2>
 <p>设惯性系 <span class="arithmatex">\(F'\)</span> 相对 <span class="arithmatex">\(F\)</span> 沿 <span class="arithmatex">\(+x\)</span> 方向以速度 <span class="arithmatex">\(v\)</span> 匀速运动（<span class="arithmatex">\(\beta = v/c, \ \gamma = 1/\sqrt{1-\beta^2}\)</span>），坐标满足标准洛伦兹变换 <span class="arithmatex">\(x' = \gamma(x - \beta ct), \ y'=y, \ z'=z, \ t' = \gamma(t - \beta x/c)\)</span>。</p>
 <p><strong>电磁场的洛伦兹变换公式</strong>：</p>
@@ -3205,10 +3205,10 @@ n = \frac{\sin\frac{1}{2}(\psi + \phi)}{\sin\frac{1}{2}\phi}
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       

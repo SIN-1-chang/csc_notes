@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -3137,6 +3137,8 @@ U(x) = \begin{cases} 0, &amp; x &lt; 0 \quad (\text{区域 1}) \\ U_b, &amp; x &
   $$</li>
 </ul>
 <h3 id="22-r-t">2.2 概率流守恒、反射系数 <span class="arithmatex">\(R\)</span> 与透射系数 <span class="arithmatex">\(T\)</span><a class="headerlink" href="#22-r-t" title="Permanent link">&para;</a></h3>
+<p><img alt="一维势阶波函数对比" src="../assets/23/potential_step.svg" /></p>
+<p><em>图 23.1　一维势阶处 E &gt; Ub（部分反射）与 E &lt; Ub（全反射+衰减尾）对比</em></p>
 <p>类比电流密度 <span class="arithmatex">\(J = nqv\)</span>（量子力学中严格的概率流密度为 <span class="arithmatex">\(j = \frac{\hbar}{2mi}\left(\psi^*\frac{\partial\psi}{\partial x} - \psi\frac{\partial\psi^*}{\partial x}\right)\)</span>，对平面波 <span class="arithmatex">\(Ae^{ikx}\)</span> 给出 <span class="arithmatex">\(j = \lvert A\rvert^2 \frac{\hbar k}{m} = \lvert\psi\rvert^2 v\)</span>），反射与透射系数定义为流密度之比：</p>
 <div class="arithmatex">\[
 R \equiv \frac{J_{\text{ref}}}{J_{\text{inc}}} = \frac{\lvert B\rvert^2}{\lvert A\rvert^2} = \left\lvert\frac{k - k_b}{k + k_b}\right\rvert^2, \qquad T \equiv \frac{J_{\text{trans}}}{J_{\text{inc}}} = \frac{4k\operatorname{Re}(k_b)}{\lvert k + k_b\rvert^2} = 1 - R
@@ -3172,8 +3174,6 @@ R \equiv \frac{J_{\text{ref}}}{J_{\text{inc}}} = \frac{\lvert B\rvert^2}{\lvert 
 <li><strong>波包撞击势阶（教材 Fig. 3.2）</strong>：波包撞到 <span class="arithmatex">\(x = 0\)</span> 后分裂为两股——动量分布 <span class="arithmatex">\(\lvert\psi(k)\rvert\)</span> 中一股位于 <span class="arithmatex">\(k \approx -k_0\)</span>（反射波包），另一股位于 <span class="arithmatex">\(k \approx +k_b &lt; +k_0\)</span>（减速透射波包）。</li>
 </ul>
 <hr />
-<p><img alt="一维势阶波函数对比" src="../assets/23/potential_step.svg" /></p>
-<p><em>图 23.1　一维势阶处 E &gt; Ub（部分反射）与 E &lt; Ub（全反射+衰减尾）对比</em></p>
 <h2 id="3-tunneling-stm">3 方势垒量子隧穿与扫描隧道显微镜 (Tunneling &amp; STM)<a class="headerlink" href="#3-tunneling-stm" title="Permanent link">&para;</a></h2>
 <h3 id="31">3.1 一维方势垒模型<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
 <p>势垒在 <span class="arithmatex">\(0 &lt; x &lt; L\)</span> 区间内具有高度 <span class="arithmatex">\(U_b = qV_b &gt; 0\)</span>（对电子而言即厚度为 <span class="arithmatex">\(L\)</span> 的负电势区 <span class="arithmatex">\(V_b &lt; 0\)</span>），两侧为零势区：</p>
@@ -3186,6 +3186,10 @@ U(x) = \begin{cases} 0, &amp; x &lt; 0 \quad (\text{区域 1}) \\ U_b, &amp; 0 &
 <li><strong>区域 1（<span class="arithmatex">\(x &lt; 0\)</span>）</strong>：入射波与振幅略小的反射波相向干涉，形成<strong>振荡驻波图样</strong>；</li>
 <li><strong>区域 2（<span class="arithmatex">\(0 &lt; x &lt; L\)</span>）</strong>：概率密度大致按 <span class="arithmatex">\(e^{-2\kappa x}\)</span> <strong>指数衰减</strong>（其中衰减常数 <span class="arithmatex">\(\kappa = \dfrac{\sqrt{2m(U_b - E)}}{\hbar}\)</span>）；</li>
 <li><strong>区域 3（<span class="arithmatex">\(x &gt; L\)</span>）</strong>：振幅极小但<strong>恒定</strong>的纯右行透射平面波。</li>
+</ul>
+<p><img alt="一维方势垒量子隧穿波函数" src="../assets/23/potential_barrier_tunneling.svg" /></p>
+<p><em>图 23.2　一维方势垒量子隧穿三区波函数衔接（E &lt; Ub）</em></p>
+<ul>
 <li><strong>精确与近似透射系数</strong>（完整证明见 §5 <strong>P11-1</strong>）：</li>
 <li><strong>精确解（<span class="arithmatex">\(E &lt; U_b\)</span>）</strong>：
     $$
@@ -3198,8 +3202,6 @@ U(x) = \begin{cases} 0, &amp; x &lt; 0 \quad (\text{区域 1}) \\ U_b, &amp; 0 &
     核心敏感性：指数因子 <span class="arithmatex">\(e^{-2\kappa L}\)</span> 对<strong>势垒宽度 <span class="arithmatex">\(L\)</span>、粒子质量 <span class="arithmatex">\(m\)</span> 和势垒高度差 <span class="arithmatex">\(U_b - E\)</span></strong> 极其敏感；在 <span class="arithmatex">\(E &lt; U_b\)</span> 区间内，<span class="arithmatex">\(\ln T\)</span> 随 <span class="arithmatex">\(E/U_b\)</span> 近似线性增长。</li>
 <li><strong>势垒上方（<span class="arithmatex">\(E &gt; U_b\)</span>）</strong>：令 <span class="arithmatex">\(\kappa = -ik_b\)</span>（<span class="arithmatex">\(k_b = \sqrt{2m(E - U_b)}/\hbar\)</span>），得 <span class="arithmatex">\(T(E) = \dfrac{1}{1 + \frac{U_b^2}{4E(E - U_b)}\sin^2(k_b L)}\)</span>；随 <span class="arithmatex">\(E/U_b\)</span> 增大，<span class="arithmatex">\(T(E)\)</span> 围绕 1 振荡并渐近趋于 1，且在 <strong><span class="arithmatex">\(k_b L = n\pi\)</span></strong>（<span class="arithmatex">\(n = 1, 2, \dots\)</span>）处达到 <strong>100% 透射</strong>。</li>
 </ul>
-<p><img alt="一维方势垒量子隧穿波函数" src="../assets/23/potential_barrier_tunneling.svg" /></p>
-<p><em>图 23.2　一维方势垒量子隧穿三区波函数衔接（E &lt; Ub）</em></p>
 <h3 id="32-scanning-tunneling-microscope-stm">3.2 扫描隧道显微镜 (Scanning Tunneling Microscope, STM)<a class="headerlink" href="#32-scanning-tunneling-microscope-stm" title="Permanent link">&para;</a></h3>
 <p>由宾尼（Binnig）和罗雷尔（Rohrer）于 <strong>1982 年</strong>发明，突破光学显微镜衍射极限（紫外光约 ~300 nm），实现<strong>原子尺度成像与操控</strong>。</p>
 <ul>
@@ -3339,7 +3341,7 @@ T(E) \approx \frac{16k_0^2\kappa^2}{(k_0^2 + \kappa^2)^2}e^{-2\kappa L} \sim e^{
 \text{区域 3 } (x &gt; L):\quad &amp; \psi_3(x) = Fe^{ik_0 x}.
 \end{aligned}
 \]</div>
-<p><em>(注：因为 <span class="arithmatex">\(0 &lt; x &lt; L\)</span> 是</em><em>有限区间</em><em>，指数增长项 <span class="arithmatex">\(Ce^{\kappa x}\)</span> </em><em>不会发散</em><em>，不能直接丢弃！)</em></p>
+<p><em>(注：因为 <span class="arithmatex">\(0 &lt; x &lt; L\)</span> 是<strong>有限区间</strong>，指数增长项 <span class="arithmatex">\(Ce^{\kappa x}\)</span> <strong>不会发散</strong>，不能直接丢弃！)</em></p>
 <h4 id="2-4">2. 边界连续性衔接条件（共 4 个线性方程）<a class="headerlink" href="#2-4" title="Permanent link">&para;</a></h4>
 <p>波函数 <span class="arithmatex">\(\psi\)</span> 及其一阶导数 <span class="arithmatex">\(\psi'\)</span> 在 <span class="arithmatex">\(x = 0\)</span> 和 <span class="arithmatex">\(x = L\)</span> 处必须连续：</p>
 <div class="arithmatex">\[
@@ -3456,10 +3458,10 @@ T(E) \approx \frac{1}{\dfrac{(k_0^2 + \kappa^2)^2}{4k_0^2\kappa^2}\cdot\dfrac{1}
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       

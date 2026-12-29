@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2867,7 +2867,7 @@ R = \frac{V}{I}
 <div class="arithmatex">\[
 R = \frac{V}{I} = \frac{EL}{\sigma E S} = \frac{L}{\sigma S} = \rho_e \frac{L}{S}
 \]</div>
-<p><em>注：电阻 <span class="arithmatex">\(R\)</span> 是特定几何形状</em><em>物体（Object）</em><em>的属性，而电阻率 <span class="arithmatex">\(\rho_e\)</span> 是</em><em>材料（Material）</em><em>的本征属性。若材料的 <span class="arithmatex">\(\rho_e\)</span> 不随外加电场或电压变化，则称该器件遵循</em><em>欧姆定律</em><em>（Ohm's Law，如正常条件下的金属）；而半导体 <span class="arithmatex">\(p\text{-}n\)</span> 结二极管（Diode）的 <span class="arithmatex">\(I\text{-}V\)</span> 曲线呈指数非线性，不遵循欧姆定律。</em></p>
+<p><em>注：电阻 <span class="arithmatex">\(R\)</span> 是特定几何形状<strong>物体（Object）</strong>的属性，而电阻率 <span class="arithmatex">\(\rho_e\)</span> 是<strong>材料（Material）</strong>的本征属性。若材料的 <span class="arithmatex">\(\rho_e\)</span> 不随外加电场或电压变化，则称该器件遵循<strong>欧姆定律</strong>（Ohm's Law，如正常条件下的金属）；而半导体 <span class="arithmatex">\(p\text{-}n\)</span> 结二极管（Diode）的 <span class="arithmatex">\(I\text{-}V\)</span> 曲线呈指数非线性，不遵循欧姆定律。</em></p>
 <h3 id="22-drude-model">2.2 自由电子模型（Drude Model）对欧姆定律的微观解释<a class="headerlink" href="#22-drude-model" title="Permanent link">&para;</a></h3>
 <p>在金属自由电子模型中，传导电子不断与金属晶格正离子发生碰撞（注：电子与电子之间的碰撞满足总动量守恒，本身不会改变宏观总电流；真正产生电阻的是<strong>电子与金属离子的碰撞</strong>）。</p>
 <ol>
@@ -2912,6 +2912,8 @@ q = CV \iff C = \frac{q}{V}
 <p><strong>为什么电容 <span class="arithmatex">\(C\)</span> 与带电量 <span class="arithmatex">\(q\)</span> 及电压 <span class="arithmatex">\(V\)</span> 无关？</strong>
 根据第五章拉普拉斯方程的线性叠加性与唯一性定理，当固定形状和相对位置的两导体间为真空（或线性电介质）时，若将两极板上的电荷量翻倍（<span class="arithmatex">\(\pm q \to \pm 2q\)</span>），则空间各处的电场强度 <span class="arithmatex">\(\vec{E}\)</span> 精确翻倍，从而两极板间的线积分电势差 <span class="arithmatex">\(V\)</span> 也精确翻倍。因此比值 <span class="arithmatex">\(C = q/V\)</span> 完全独立于 <span class="arithmatex">\(q\)</span> 和 <span class="arithmatex">\(V\)</span>，<strong>仅由导体的几何尺寸（形状、大小、相对位置）以及极板间的电介质材料决定</strong>，通用量纲形式可写为 <span class="arithmatex">\(C = \epsilon_0 L_{\text{eff}}\)</span>（<span class="arithmatex">\(L_{\text{eff}}\)</span> 为等效特征长度）。</p>
 <h3 id="32">3.2 电容计算的通用四步法与三大经典模型<a class="headerlink" href="#32" title="Permanent link">&para;</a></h3>
+<p><img alt="三大经典电容器截面" src="../assets/06/capacitors_geometry.svg" /></p>
+<p><em>图 6.1　平行板、同轴圆柱与同心球形电容器几何结构与电容公式</em></p>
 <p>忽略极板边缘电场向外弯曲发散的<strong>边缘效应</strong>（Fringing / Edge effect），计算任意给定几何构型电容器电容 <span class="arithmatex">\(C\)</span> 的标准四步法如下：</p>
 <ol>
 <li><strong>设电荷</strong>：假设两极板分别带有等量异号电荷 <span class="arithmatex">\(+q\)</span> 和 <span class="arithmatex">\(-q\)</span>；</li>
@@ -2951,8 +2953,6 @@ q = CV \iff C = \frac{q}{V}
 </tbody>
 </table>
 <hr />
-<p><img alt="三大经典电容器截面" src="../assets/06/capacitors_geometry.svg" /></p>
-<p><em>图 6.1　平行板、同轴圆柱与同心球形电容器几何结构与电容公式</em></p>
 <h2 id="4-dielectrics-semiconductors-superconductors">4 电介质中的静电场与材料物理拓展 (Dielectrics, Semiconductors &amp; Superconductors)<a class="headerlink" href="#4-dielectrics-semiconductors-superconductors" title="Permanent link">&para;</a></h2>
 <h3 id="41-vecd-vecp">4.1 电介质、电位移矢量 <span class="arithmatex">\(\vec{D}\)</span> 与极化强度 <span class="arithmatex">\(\vec{P}\)</span><a class="headerlink" href="#41-vecd-vecp" title="Permanent link">&para;</a></h3>
 <p>在金属导体中，自由电子的移动可完全屏蔽外电场，使导体内 <span class="arithmatex">\(\vec{E} = \vec{0}\)</span>。而在绝缘体或<strong>电介质</strong>（Dielectrics）中，电荷被束缚在原子或分子内部，电场可以穿透介质。为了避免处理在 <span class="arithmatex">\(1\text{ \AA}\)</span> 微观尺度上剧烈震荡的微观电场 <span class="arithmatex">\(\vec{E}_m\)</span>，我们在宏观上考察其空间平均值 <span class="arithmatex">\(\vec{E} = \langle\vec{E}_m\rangle\)</span>。</p>
@@ -3259,10 +3259,10 @@ V = \int_0^{h - a} \frac{\lambda}{2\pi\epsilon_0}\left(\frac{1}{h - z} + \frac{1
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       

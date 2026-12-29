@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2885,9 +2885,11 @@ L\frac{d^2q}{dt^2} + \frac{1}{C}q = 0 \iff \frac{d^2q}{dt^2} + \omega_0^2 q = 0 
 <div class="arithmatex">\[
 q(t) = Q\cos(\omega_0 t + \phi)
 \]</div>
-<div class="arithmatex">\[
-i(t) = \frac{dq}{dt} = -\omega_0 Q\sin(\omega_0 t + \phi) = -I\sin(\omega_0 t + \phi) = I\cos\left(\omega_0 t + \phi + \frac{\pi}{2}\right)
-\]</div>
+<p>$$
+i(t) = \frac{dq}{dt} = -\omega_0 Q\sin(\omega_0 t + \phi) = -I\sin(\omega_0 t + \phi) = I\cos\left(\omega_0 t + \phi + \frac{\pi}{2}\right)</p>
+<p>$$</p>
+<p><img alt="LC 电磁振荡与波形" src="../assets/13/lc_oscillation.svg" /></p>
+<p><em>图 13.1　无阻尼 LC 振荡电路及电荷 q(t)、电流 i(t) 相位差 π/2</em></p>
 <p>其中电流振幅为 <span class="arithmatex">\(I = \omega_0 Q = \frac{Q}{\sqrt{LC}}\)</span>，且<strong>电流 <span class="arithmatex">\(i(t)\)</span> 在相位上超前于极板电荷 <span class="arithmatex">\(q(t)\)</span>（及电容端电压 <span class="arithmatex">\(v_C = q/C\)</span>）<span class="arithmatex">\(\dfrac{\pi}{2}\)</span>（即 <span class="arithmatex">\(90^\circ\)</span>）</strong>。</p>
 <p><strong>2. 电场能与磁场能的交替振荡</strong></p>
 <p>将 <span class="arithmatex">\(q(t)\)</span> 与 <span class="arithmatex">\(i(t)\)</span> 代入电场能与磁场能表达式（利用 <span class="arithmatex">\(LI^2 = L\omega_0^2 Q^2 = \frac{Q^2}{C}\)</span>）：</p>
@@ -3033,8 +3035,6 @@ v(t) = \mathfrak{R}\left(\tilde{V} e^{i\omega_d t}\right), \qquad i(t) = \mathfr
 <div class="arithmatex">\[
 \text{串联（Series）：}\tilde{Z}_{\text{eq}} = \sum_k \tilde{Z}_k, \qquad \text{并联（Parallel）：}\frac{1}{\tilde{Z}_{\text{eq}}} = \sum_k \frac{1}{\tilde{Z}_k}
 \]</div>
-<p><img alt="RLC 串联相量图与阻抗三角形" src="../assets/13/rlc_phasor_diagram.svg" /></p>
-<p><em>图 13.1　串联 RLC 交流电路相量图（感性情形 VL &gt; VC）</em></p>
 <h3 id="33-rlc-series-rlc-circuit-and-resonance">3.3 串联 RLC 电路与谐振现象 (Series RLC Circuit and Resonance)<a class="headerlink" href="#33-rlc-series-rlc-circuit-and-resonance" title="Permanent link">&para;</a></h3>
 <p><strong>1. 串联 RLC 电路的总复阻抗</strong></p>
 <p>当电阻 <span class="arithmatex">\(R\)</span>、电感 <span class="arithmatex">\(L\)</span> 与电容 <span class="arithmatex">\(C\)</span> 串联接入驱动频率为 <span class="arithmatex">\(\omega_d\)</span> 的交流电路时，总复阻抗为三者之和：</p>
@@ -3042,9 +3042,11 @@ v(t) = \mathfrak{R}\left(\tilde{V} e^{i\omega_d t}\right), \qquad i(t) = \mathfr
 \tilde{Z} = \tilde{Z}_R + \tilde{Z}_L + \tilde{Z}_C = R + i\left(\omega_d L - \frac{1}{\omega_d C}\right) = Z e^{i\phi}
 \]</div>
 <p>由复数的实部 <span class="arithmatex">\(Z\cos\phi = R\)</span> 与虚部 <span class="arithmatex">\(Z\sin\phi = \omega_d L - \frac{1}{\omega_d C}\)</span>，立即得到<strong>串联 RLC 电路的总阻抗大小 <span class="arithmatex">\(Z\)</span>、相位角 <span class="arithmatex">\(\phi\)</span> 及稳态电流振幅 <span class="arithmatex">\(I\)</span></strong>：</p>
-<div class="arithmatex">\[
-Z = \sqrt{R^2 + \left(\omega_d L - \frac{1}{\omega_d C}\right)^2}, \qquad \tan\phi = \frac{\omega_d L - \dfrac{1}{\omega_d C}}{R}, \qquad I = \frac{\mathcal{E}_m}{Z} = \frac{\mathcal{E}_m}{\sqrt{R^2 + \left(\omega_d L - \dfrac{1}{\omega_d C}\right)^2}}
-\]</div>
+<p>$$
+Z = \sqrt{R^2 + \left(\omega_d L - \frac{1}{\omega_d C}\right)^2}, \qquad \tan\phi = \frac{\omega_d L - \dfrac{1}{\omega_d C}}{R}, \qquad I = \frac{\mathcal{E}_m}{Z} = \frac{\mathcal{E}_m}{\sqrt{R^2 + \left(\omega_d L - \dfrac{1}{\omega_d C}\right)^2}}</p>
+<p>$$</p>
+<p><img alt="RLC 串联相量图与阻抗三角形" src="../assets/13/rlc_phasor_diagram.svg" /></p>
+<p><em>图 13.2　串联 RLC 交流电路相量图（感性情形 VL &gt; VC）</em></p>
 <p><strong>2. 串联谐振（Series Resonance）与选频特性</strong></p>
 <p>当外加交流电源的驱动角频率 <span class="arithmatex">\(\omega_d\)</span> 恰好等于电路的固有角频率 <span class="arithmatex">\(\omega_0\)</span> 时，电路发生<strong>谐振</strong>（Resonance）：</p>
 <div class="arithmatex">\[
@@ -3055,6 +3057,10 @@ Z = \sqrt{R^2 + \left(\omega_d L - \frac{1}{\omega_d C}\right)^2}, \qquad \tan\p
 <li><strong>感抗与容抗完全抵消</strong>：<span class="arithmatex">\(\omega_0 L = \dfrac{1}{\omega_0 C}\)</span>（电感与电容上的瞬时电压等大反向，<span class="arithmatex">\(v_L(t) + v_C(t) \equiv 0\)</span>）；</li>
 <li><strong>总阻抗达到最小值</strong>：虚部电抗清零，总阻抗简化为纯电阻 <span class="arithmatex">\(Z_{\min} = R\)</span>；</li>
 <li><strong>电流振幅达到最大值</strong>：<span class="arithmatex">\(I_{\max} = \dfrac{\mathcal{E}_m}{R}\)</span>（在固定 <span class="arithmatex">\(L, C\)</span> 下，电阻 <span class="arithmatex">\(R\)</span> 越小，谐振峰越高越尖锐，选频调谐 Selectivity 越灵敏）；</li>
+</ol>
+<p><img alt="RLC 串联谐振曲线" src="../assets/13/rlc_resonance_curve.svg" /></p>
+<p><em>图 13.3　不同电阻 R 下串联 RLC 电路的幅频谐振曲线</em></p>
+<ol>
 <li><strong>电流与驱动电动势完全同相</strong>：<span class="arithmatex">\(\tan\phi = 0 \implies \phi = 0\)</span>。</li>
 </ol>
 <table>
@@ -3100,8 +3106,6 @@ $$
 当驱动频率达到 <span class="arithmatex">\(\omega_d = \omega_0 = \frac{1}{\sqrt{LC}}\)</span> 时，分母为零，<strong>并联总阻抗趋于无穷大（<span class="arithmatex">\(|\tilde{Z}| \to \infty\)</span>，对外电路相当于开路断路）</strong>！这是因为电感支路与电容支路的电流振幅相等但相位相反（相差 <span class="arithmatex">\(\pi\)</span>），干路总电流完全抵消为零，能量在并联 LC 内部循环吞吐（若计入电感线圈内阻 <span class="arithmatex">\(r\)</span>，详见 Exercise 13.8）。</p>
 </div>
 <hr />
-<p><img alt="RLC 串联谐振曲线" src="../assets/13/rlc_resonance_curve.svg" /></p>
-<p><em>图 13.2　不同电阻 R 下串联 RLC 电路的幅频谐振曲线</em></p>
 <h2 id="4-chapter-13-selected-exercises">4 Chapter 13 核心课后习题精解 (Selected Exercises)<a class="headerlink" href="#4-chapter-13-selected-exercises" title="Permanent link">&para;</a></h2>
 <details>
 <summary>Exercise 13.1, 13.2 &amp; 13.3: Series RL, Mixed RLC Network &amp; LC Voltage Divider（串联 RL、混联 RLC 电流与 LC 分压滤波器）</summary>
@@ -3360,10 +3364,10 @@ L = \frac{11}{\omega^2 C} = \frac{11}{(120\pi)^2 \times 10^{-5}} \approx 7.74\te
   在谐振频率 <span class="arithmatex">\(\omega_0 = \frac{1}{\sqrt{LC}}\)</span> 下，总阻抗 <span class="arithmatex">\(Z = R\)</span>，电源峰值电动势为 <span class="arithmatex">\(\mathcal{E}_m = \sqrt{2}\,\mathcal{E}_{\text{rms}}\)</span>。
   因此峰值电流及三个元件上的峰值电压分别为：
   $$
-  I_{\text{peak}} = \frac{\sqrt{2}\,\mathcal{E}<em R_text_peak="R,\text{peak">{\text{rms}}}{R}, \qquad V</em>}} = I_{\text{peak}}R = \sqrt{2}\,\mathcal{E<em L_text_peak="L,\text{peak">{\text{rms}} = \mathcal{E}_m
+  I_{\text{peak}} = \frac{\sqrt{2}\,\mathcal{E}<em R_text_peak="R,\text{peak">{\text{rms}}}{R}, \qquad V</em>}} = I_{\text{peak}}R = \sqrt{2}\,\mathcal{E<em _text_peak="\text{peak">{\text{rms}} = \mathcal{E}<em L_text_peak="L,\text{peak">m
   $$
   $$
-  V</em>}} = I_{\text{peak}}\omega_0 L = \frac{\sqrt{2}\,\mathcal{E<em C_text_peak="C,\text{peak">{\text{rms}}}{R}\sqrt{\frac{L}{C}}, \qquad V</em>}} = \frac{I_{\text{peak}}}{\omega_0 C} = \frac{\sqrt{2}\,\mathcal{E<em _text_peak="\text{peak">{\text{rms}}}{R}\sqrt{\frac{L}{C}}
+  V</em> = I}</em>}}\omega_0 L = \frac{\sqrt{2}\,\mathcal{E<em C_text_peak="C,\text{peak">{\text{rms}}}{R}\sqrt{\frac{L}{C}}, \qquad V</em>}} = \frac{I_{\text{peak}}}{\omega_0 C} = \frac{\sqrt{2}\,\mathcal{E<em _text_peak="\text{peak">{\text{rms}}}{R}\sqrt{\frac{L}{C}}
   $$
   代入数值 <span class="arithmatex">\(R = 10.0\ \Omega, \ L = 0.100\text{ H}, \ C = 1.00 \times 10^{-6}\text{ F}, \ \mathcal{E}_{\text{rms}} = 10.0\text{ V}\)</span>（此时 <span class="arithmatex">\(\mathcal{E}_m = 10\sqrt{2} \approx 14.14\text{ V}\)</span>，<span class="arithmatex">\(\omega_0 = \frac{1}{\sqrt{10^{-7}}} = \sqrt{10}\times 10^3 \approx 3162.3\text{ rad/s}\)</span>，<span class="arithmatex">\(\sqrt{L/C} = 100\sqrt{10} \approx 316.23\ \Omega\)</span>）：
   $$
@@ -3451,10 +3455,10 @@ L = \frac{11}{\omega^2 C} = \frac{11}{(120\pi)^2 \times 10^{-5}} \approx 7.74\te
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       

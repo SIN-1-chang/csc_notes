@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -3037,6 +3037,8 @@
 </tbody>
 </table>
 <h3 id="22-f-r2">2.2 旁轴近似 <span class="arithmatex">\(f = r/2\)</span> 与球面像差<a class="headerlink" href="#22-f-r2" title="Permanent link">&para;</a></h3>
+<p><img alt="凹球面镜旁轴反射聚焦" src="../assets/16/spherical_mirror_focus.svg" /></p>
+<p><em>图 16.1　凹球面镜旁轴光线反射与焦距 f = r/2</em></p>
 <p>实际制造球面镜比抛物面镜容易得多，且球面法线总过球心 <span class="arithmatex">\(C\)</span> 便于分析。在<strong>旁轴近似</strong>（光线靠近主光轴、夹角很小）下，用半径为 <span class="arithmatex">\(r\)</span> 的球面去逼近焦点距离为 <span class="arithmatex">\(f\)</span> 的抛物面底部，得：</p>
 <div class="arithmatex">\[
 f = \frac{r}{2}
@@ -3067,8 +3069,6 @@ f = \frac{r}{2}
    （亦可直接由平面曲线曲率半径公式 <span class="arithmatex">\(r = \left.\frac{(1 + x'^2)^{3/2}}{\lvert x'' \rvert}\right|_{y=0} = \frac{1}{1/(2f)} = 2f\)</span> 得到。）</li>
 </ol>
 </details>
-<p><img alt="凹球面镜旁轴反射聚焦" src="../assets/16/spherical_mirror_focus.svg" /></p>
-<p><em>图 16.1　凹球面镜旁轴光线反射与焦距 f = r/2</em></p>
 <h3 id="23">2.3 球面镜成像公式、放大率与四条作图光线<a class="headerlink" href="#23" title="Permanent link">&para;</a></h3>
 <p>在光线与主光轴夹角均很小（旁轴近似）的条件下，物距 <span class="arithmatex">\(p\)</span>、像距 <span class="arithmatex">\(i\)</span> 与焦距 <span class="arithmatex">\(f\)</span> 满足统一公式（适用于凹面镜 <span class="arithmatex">\(f &gt; 0\)</span>、凸面镜 <span class="arithmatex">\(f &lt; 0\)</span> 及平面镜 <span class="arithmatex">\(f = \infty\)</span>）：</p>
 <div class="arithmatex">\[
@@ -3120,6 +3120,8 @@ m \equiv \frac{h'}{h} = -\frac{i}{p}
 <h2 id="3-spherical-refraction-thin-lenses">3 球面折射与薄透镜 (Spherical Refraction &amp; Thin Lenses)<a class="headerlink" href="#3-spherical-refraction-thin-lenses" title="Permanent link">&para;</a></h2>
 <h3 id="31">3.1 球面折射成像<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
 <p>当点光源 <span class="arithmatex">\(O\)</span> 位于折射率为 <span class="arithmatex">\(n_1\)</span> 的介质中，光线经曲率半径为 <span class="arithmatex">\(r\)</span> 的球面折射进入折射率为 <span class="arithmatex">\(n_2\)</span> 的介质时（旁轴小角近似 <span class="arithmatex">\(\sin\theta \approx \theta\)</span>），满足<strong>球面折射公式</strong>（严格推导见 §5 <strong>P8-4</strong>）：</p>
+<p><img alt="凸球面折射成像公式光路" src="../assets/16/spherical_refraction.svg" /></p>
+<p><em>图 16.2　凸球面折射成像光路与旁轴角度关系（n1/p + n2/i = (n2 − n1)/r）</em></p>
 <div class="arithmatex">\[
 \frac{n_1}{p} + \frac{n_2}{i} = \frac{n_2 - n_1}{r}
 \]</div>
@@ -3129,8 +3131,6 @@ m \equiv \frac{h'}{h} = -\frac{i}{p}
 <li><strong>平面折射特例（<span class="arithmatex">\(r \to \infty\)</span>）</strong>：<span class="arithmatex">\(\frac{n_1}{p} + \frac{n_2}{i} = 0 \implies i = -\frac{n_2}{n_1}p\)</span>（即日常观察水底物体“变浅”的视深公式）。</li>
 <li><strong>光路可逆性（讲义补充）</strong>：将空气→玻璃的凸面/凹面折射情形直接反向追踪光线，即可自动得到玻璃→空气对应的全部折射情形。</li>
 </ul>
-<p><img alt="凸球面折射成像公式光路" src="../assets/16/spherical_refraction.svg" /></p>
-<p><em>图 16.2　凸球面折射成像光路与旁轴角度关系（n1/p + n2/i = (n2 − n1)/r）</em></p>
 <h3 id="32">3.2 薄透镜与磨镜者公式<a class="headerlink" href="#32" title="Permanent link">&para;</a></h3>
 <p><strong>透镜（Lens）</strong>是由两个共轴折射面组成的透明光学元件，只有当透镜折射率 <span class="arithmatex">\(n\)</span> 与周围介质折射率 <span class="arithmatex">\(n_{\text{medium}}\)</span> 不同时才能使光线偏折成像。<strong>薄透镜（Thin lens）</strong>指透镜最大厚度远小于物距 <span class="arithmatex">\(p\)</span>、像距 <span class="arithmatex">\(i\)</span> 以及两表面曲率半径 <span class="arithmatex">\(\lvert r_1 \rvert, \lvert r_2 \rvert\)</span>。</p>
 <p><strong>1. 磨镜者公式（Lens Maker's Equation，推导见 §5 P8-5）</strong>：
@@ -3208,7 +3208,7 @@ m \equiv \frac{h'}{h} = -\frac{i}{p}
 </tr>
 </tbody>
 </table>
-<p><em>(横向放大率统一为 <span class="arithmatex">\(m = h'/h = -i/p\)</span>：实物成</em><em>实像</em><em>时 <span class="arithmatex">\(i&gt;0 \implies m&lt;0\)</span> 倒立；成</em><em>虚像</em><em>时 <span class="arithmatex">\(i&lt;0 \implies m&gt;0\)</span> 正立。)</em></p>
+<p><em>(横向放大率统一为 <span class="arithmatex">\(m = h'/h = -i/p\)</span>：实物成<strong>实像</strong>时 <span class="arithmatex">\(i&gt;0 \implies m&lt;0\)</span> 倒立；成<strong>虚像</strong>时 <span class="arithmatex">\(i&lt;0 \implies m&gt;0\)</span> 正立。)</em></p>
 <hr />
 <h2 id="4-human-eyes-optical-instruments">4 人眼成像、透镜组合与光学仪器 (Human Eyes &amp; Optical Instruments)<a class="headerlink" href="#4-human-eyes-optical-instruments" title="Permanent link">&para;</a></h2>
 <h3 id="41-8">4.1 人眼成像与常见视力缺陷（讲义 §8 补充）<a class="headerlink" href="#41-8" title="Permanent link">&para;</a></h3>
@@ -3255,16 +3255,19 @@ n_i(\hat{k}_i \times \hat{u}_n) = n_t(\hat{k}_t \times \hat{u}_n)
 \]</div>
 <hr />
 <p><strong>证明</strong>：
-1. <strong>外角定理建立角度关系</strong>：设从 <span class="arithmatex">\(O\)</span> 发出的光线与主光轴夹角为 <span class="arithmatex">\(\alpha\)</span>，在点 <span class="arithmatex">\(a\)</span> 处入射球面（入射角 <span class="arithmatex">\(\theta_1\)</span>，折射角 <span class="arithmatex">\(\theta_2\)</span>），法线 <span class="arithmatex">\(aC\)</span> 与主光轴夹角为 <span class="arithmatex">\(\beta\)</span>，折射光线 <span class="arithmatex">\(aI\)</span> 与主光轴夹角为 <span class="arithmatex">\(\gamma\)</span>。
-   * 在 <span class="arithmatex">\(\triangle OaC\)</span> 中，外角等于两不相邻内角之和：
+1. <strong>外角定理建立角度关系</strong>：设从 <span class="arithmatex">\(O\)</span> 发出的光线与主光轴夹角为 <span class="arithmatex">\(\alpha\)</span>，在点 <span class="arithmatex">\(a\)</span> 处入射球面（入射角 <span class="arithmatex">\(\theta_1\)</span>，折射角 <span class="arithmatex">\(\theta_2\)</span>），法线 <span class="arithmatex">\(aC\)</span> 与主光轴夹角为 <span class="arithmatex">\(\beta\)</span>，折射光线 <span class="arithmatex">\(aI\)</span> 与主光轴夹角为 <span class="arithmatex">\(\gamma\)</span>。</p>
+<p><img alt="凸球面折射成像公式光路" src="../assets/16/spherical_refraction.svg" /></p>
+<p><em>图 16.2（复引）　球面折射外角定理与旁轴角度 α, β, γ, θ1, θ2 定义</em></p>
+<ul>
+<li>在 <span class="arithmatex">\(\triangle OaC\)</span> 中，外角等于两不相邻内角之和：
      $$
      \theta_1 = \alpha + \beta
-     $$
-   * 在 <span class="arithmatex">\(\triangle aCI\)</span> 中，外角 <span class="arithmatex">\(\beta = \theta_2 + \gamma\)</span>，故：
+     $$</li>
+<li>在 <span class="arithmatex">\(\triangle aCI\)</span> 中，外角 <span class="arithmatex">\(\beta = \theta_2 + \gamma\)</span>，故：
      $$
      \theta_2 = \beta - \gamma
-     $$
-2. <strong>斯涅尔定律与小角近似</strong>：
+     $$</li>
+<li><strong>斯涅尔定律与小角近似</strong>：
    由斯涅尔定律 <span class="arithmatex">\(n_1 \sin\theta_1 = n_2 \sin\theta_2\)</span>，在旁轴小角近似（<span class="arithmatex">\(\sin\theta \approx \theta\)</span>）下化为：
    $$
    n_1 \theta_1 \approx n_2 \theta_2 \implies n_1(\alpha + \beta) \approx n_2(\beta - \gamma)
@@ -3272,16 +3275,17 @@ n_i(\hat{k}_i \times \hat{u}_n) = n_t(\hat{k}_t \times \hat{u}_n)
    整理得：
    $$
    n_1 \alpha + n_2 \gamma \approx (n_2 - n_1)\beta
-   $$
-3. <strong>几何长度替换</strong>：从入射点 <span class="arithmatex">\(a\)</span> 向主光轴作垂线，设垂足距顶点 <span class="arithmatex">\(c\)</span> 的水平小偏移为 <span class="arithmatex">\(\delta\)</span>、垂线高为 <span class="arithmatex">\(h\)</span>。因角均很小，<span class="arithmatex">\(\delta \approx h^2/(2r)\)</span> 为高阶小量可忽略（<span class="arithmatex">\(\tan\theta \approx \theta\)</span>）：
+   $$</li>
+<li><strong>几何长度替换</strong>：从入射点 <span class="arithmatex">\(a\)</span> 向主光轴作垂线，设垂足距顶点 <span class="arithmatex">\(c\)</span> 的水平小偏移为 <span class="arithmatex">\(\delta\)</span>、垂线高为 <span class="arithmatex">\(h\)</span>。因角均很小，<span class="arithmatex">\(\delta \approx h^2/(2r)\)</span> 为高阶小量可忽略（<span class="arithmatex">\(\tan\theta \approx \theta\)</span>）：
    $$
    \alpha \approx \tan\alpha = \frac{h}{p + \delta} \approx \frac{h}{p}, \qquad \beta \approx \tan\beta = \frac{h}{r - \delta} \approx \frac{h}{r}, \qquad \gamma \approx \tan\gamma = \frac{h}{i - \delta} \approx \frac{h}{i}
-   $$
-4. <strong>代入消去 <span class="arithmatex">\(h\)</span></strong>：
+   $$</li>
+<li><strong>代入消去 <span class="arithmatex">\(h\)</span></strong>：
    $$
    n_1\frac{h}{p} + n_2\frac{h}{i} = (n_2 - n_1)\frac{h}{r} \implies \frac{n_1}{p} + \frac{n_2}{i} = \frac{n_2 - n_1}{r}
    $$
-   （按§3.3 的符号规则，该公式可推广到任意凹凸组合以及虚像 <span class="arithmatex">\(i &lt; 0\)</span> 的情况。）</p>
+   （按§3.3 的符号规则，该公式可推广到任意凹凸组合以及虚像 <span class="arithmatex">\(i &lt; 0\)</span> 的情况。）</li>
+</ul>
 </details>
 <details>
 <summary>P8-5: 一般介质中薄透镜的磨镜者公式推导</summary>
@@ -3328,13 +3332,13 @@ n_i(\hat{k}_i \times \hat{u}_n) = n_t(\hat{k}_t \times \hat{u}_n)
 <h3 id="51-hw8-p8-3">5.1 补充：三棱镜最小偏向角（HW8 P8-3）与薄透镜作图速查<a class="headerlink" href="#51-hw8-p8-3" title="Permanent link">&para;</a></h3>
 <details>
 <summary>P8-3: 三棱镜对称光路与最小偏向角公式证明</summary>
-<p><img alt="三棱镜对称光路与最小偏向角" src="../assets/16/prism_min_deviation.svg" /></p>
-<p><em>图 16.4（习题 P8-3）　三棱镜对称入射与最小偏向角几何关系</em></p>
 <p><strong>题目</strong>：光线以入射角 <span class="arithmatex">\(\theta\)</span> 射入空气中顶角为 <span class="arithmatex">\(\phi\)</span>、折射率为 <span class="arithmatex">\(n\)</span> 的玻璃三棱镜，并恰好以<strong>相同角度 <span class="arithmatex">\(\theta\)</span></strong> 从另一侧出射。证明：</p>
 <div class="arithmatex">\[
 n = \frac{\sin\frac{1}{2}(\psi + \phi)}{\sin\frac{1}{2}\phi}
 \]</div>
 <p>其中 <span class="arithmatex">\(\psi\)</span> 为总偏向角（最小偏向角）。</p>
+<p><img alt="三棱镜对称光路与最小偏向角" src="../assets/16/prism_min_deviation.svg" /></p>
+<p><em>图 16.4（习题 P8-3）　三棱镜对称入射与最小偏向角几何关系</em></p>
 <p><strong>证明</strong>：
 1. 设两折射面内的折射角分别为 <span class="arithmatex">\(\theta_1', \theta_2'\)</span>。由对称出射与斯涅耳定律 <span class="arithmatex">\(\sin\theta = n\sin\theta_1' = n\sin\theta_2'\)</span>，得 <span class="arithmatex">\(\theta_1' = \theta_2' \equiv \theta'\)</span>。
 2. 由棱镜内部三角形（两法线夹角为 <span class="arithmatex">\(\pi - \phi\)</span>）：<span class="arithmatex">\(\theta_1' + \theta_2' = \phi \implies \theta' = \dfrac{\phi}{2}\)</span>。
@@ -3344,11 +3348,11 @@ n = \frac{\sin\frac{1}{2}(\psi + \phi)}{\sin\frac{1}{2}\phi}
    n = \frac{\sin\frac{1}{2}(\psi + \phi)}{\sin\frac{1}{2}\phi}
    $$</p>
 </details>
-<p><img alt="薄透镜三条主光线成像作图对比" src="../assets/16/thin_lens_ray_tracing.svg" /></p>
-<p><em>图 16.3　凸透镜（实像）与凹透镜（虚像）三条主光线作图对比</em></p>
 <div class="admonition tip">
 <p class="admonition-title">薄透镜作图三条主光线速查（24–25 / 25–26 期末高频！）</p>
 <p>画图时务必标清<strong>虚线（反向延长线）</strong>与<strong>焦点 <span class="arithmatex">\(F\)</span>、<span class="arithmatex">\(F'\)</span></strong>，切忌把凹透镜画成会聚：</p>
+<p><img alt="薄透镜三条主光线成像作图对比" src="../assets/16/thin_lens_ray_tracing.svg" /></p>
+<p><em>图 16.3　凸透镜（实像）与凹透镜（虚像）三条主光线作图对比</em></p>
 <ul>
 <li><strong>凸透镜（会聚，<span class="arithmatex">\(f &gt; 0\)</span>）</strong>：</li>
 <li>平行主轴入射 <span class="arithmatex">\(\to\)</span> 折射后<strong>穿过像方实焦点 <span class="arithmatex">\(F'\)</span></strong>；</li>
@@ -3358,7 +3362,7 @@ n = \frac{\sin\frac{1}{2}(\psi + \phi)}{\sin\frac{1}{2}\phi}
 <li>平行主轴入射 <span class="arithmatex">\(\to\)</span> 折射光线的<strong>反向延长线过物方虚焦点 <span class="arithmatex">\(F\)</span></strong>；</li>
 <li>延长线指向像方虚焦点 <span class="arithmatex">\(F'\)</span> 的入射光 <span class="arithmatex">\(\to\)</span> 折射后<strong>平行主轴</strong>出射；</li>
 <li>过光心 <span class="arithmatex">\(O\)</span> <span class="arithmatex">\(\to\)</span> <strong>方向不变</strong>直线穿过。</li>
-<li><em>注意：凹透镜对实物（<span class="arithmatex">\(p &gt; 0\)</span>）</em><em>只能成正立缩小虚像</em><em>（<span class="arithmatex">\(i &lt; 0, \; 0 &lt; m &lt; 1\)</span>），但对虚物（<span class="arithmatex">\(p &lt; 0\)</span>）可以成实像！</em></li>
+<li><em>注意：凹透镜对实物（<span class="arithmatex">\(p &gt; 0\)</span>）<strong>只能成正立缩小虚像</strong>（<span class="arithmatex">\(i &lt; 0, \; 0 &lt; m &lt; 1\)</span>），但对虚物（<span class="arithmatex">\(p &lt; 0\)</span>）可以成实像！</em></li>
 </ul>
 </div>
 
@@ -3416,10 +3420,10 @@ n = \frac{\sin\frac{1}{2}(\psi + \phi)}{\sin\frac{1}{2}\phi}
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       

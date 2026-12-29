@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2876,6 +2876,8 @@
 </div>
 <h2 id="1-double-slit-diffraction-convolution">1 有限缝宽的双缝衍射与干涉 (Double-Slit Diffraction &amp; Convolution)<a class="headerlink" href="#1-double-slit-diffraction-convolution" title="Permanent link">&para;</a></h2>
 <h3 id="11">1.1 光强公式与包络调制效应<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
+<p><img alt="有限缝宽双缝衍射包络与缺级" src="../assets/19/double_slit_envelope.svg" /></p>
+<p><em>图 19.1　有限缝宽双缝衍射光强曲线及缺级（示例 d = 3a）</em></p>
 <p>在杨氏双缝干涉（第 17 章）中，我们理想化地假设缝宽 <span class="arithmatex">\(a \ll \lambda\)</span>，此时单缝衍射的中央主极大铺满整个屏幕，各干涉亮纹亮度几乎相等。但在可见光实验中，缝宽往往不能忽略，<strong>每条缝自身的单缝衍射会对双缝干涉条纹施加一个强度包络（Envelope）</strong>。</p>
 <ul>
 <li><strong>物理效果</strong>：干涉条纹的<strong>位置不变</strong>，仅相对亮度被单缝衍射因子压低；若某个干涉亮纹恰好落在单缝衍射的暗纹处，该级亮纹就会消失，即<strong>缺级（Missing Order）</strong>。</li>
@@ -2895,8 +2897,6 @@
     $$</li>
 <li><strong>数条纹定 <span class="arithmatex">\(d/a\)</span></strong>：由于 <span class="arithmatex">\(d\)</span> 和 <span class="arithmatex">\(a\)</span> 在角度空间（或 <span class="arithmatex">\(k_x = k\sin\theta\)</span>）内呈倒易关系——<strong>缝距或缝宽越大，对应的条纹角间隔越小</strong>——在中央衍射包络（<span class="arithmatex">\(-\pi &lt; \alpha &lt; \pi\)</span>）内可数出的干涉亮纹总数满足 <span class="arithmatex">\(N_{\text{central}} = 2m_{\max} + 1\)</span>（<span class="arithmatex">\(m_{\max}\)</span> 为严格小于 <span class="arithmatex">\(d/a\)</span> 的最大整数；若 <span class="arithmatex">\(d/a\)</span> 为整数，则 <span class="arithmatex">\(d/a = (N_{\text{central}} + 1)/2\)</span>）。</li>
 </ul>
-<p><img alt="有限缝宽双缝衍射包络与缺级" src="../assets/19/double_slit_envelope.svg" /></p>
-<p><em>图 19.1　有限缝宽双缝衍射光强曲线及缺级（示例 d = 3a）</em></p>
 <h3 id="12">1.2 极限退化与干涉/衍射辨析<a class="headerlink" href="#12" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
@@ -2988,6 +2988,8 @@
 <hr />
 <h2 id="2-diffraction-gratings-linewidth">2 衍射光栅与光谱分辨 (Diffraction Gratings &amp; Linewidth)<a class="headerlink" href="#2-diffraction-gratings-linewidth" title="Permanent link">&para;</a></h2>
 <h3 id="21">2.1 多缝干涉光强与主极大条件<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
+<p><img alt="多缝光栅随 N 增加的锐化效应" src="../assets/19/grating_n_comparison.svg" /></p>
+<p><em>图 19.2　多缝光栅（N = 2, 3, 5）归一化光强分布对比</em></p>
 <p>双缝干涉（<span class="arithmatex">\(N = 2\)</span>）的亮纹很宽，不同波长的条纹容易严重重叠。<strong>衍射光栅（Diffraction Grating）</strong>在很小宽度内刻划极大数量 <span class="arithmatex">\(N\)</span> 的等距平行狭缝/刻槽（rulings，常达每毫米数千条），使亮峰极度锐利成为<strong>谱线（Lines）</strong>。光盘（CD）表面紧密排列的轨道也构成反射式衍射光栅，从而呈现出彩虹色散。</p>
 <p>设相邻两缝间距为 <span class="arithmatex">\(d\)</span>（光栅常数），相邻两缝光线的相位差为：</p>
 <div class="arithmatex">\[
@@ -3093,8 +3095,6 @@ I(\theta) = I_1 \frac{\sin^2(N\delta_N / 2)}{\sin^2(\delta_N / 2)}
    <em>注意：23–24 期末有大题只要求快速写出 <span class="arithmatex">\(m, a, d\)</span> 的关系，直接联立两条件消去 <span class="arithmatex">\(\sin\theta/\lambda\)</span> 即可，不必做冗长积分推导。</em></li>
 </ol>
 </div>
-<p><img alt="多缝光栅随 N 增加的锐化效应" src="../assets/19/grating_n_comparison.svg" /></p>
-<p><em>图 19.2　多缝光栅（N = 2, 3, 5）归一化光强分布对比</em></p>
 <h3 id="22">2.2 谱线半宽与光谱仪分辨特征<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
 <p>中央谱线（<span class="arithmatex">\(m = 0\)</span>）的<strong>角半宽 <span class="arithmatex">\(\Delta\theta_{\text{hw}}\)</span></strong>定义为从峰值（<span class="arithmatex">\(\theta = 0\)</span>）到两侧第一个极小值（此时 <span class="arithmatex">\(N\)</span> 支相量首尾恰围成封闭正 <span class="arithmatex">\(N\)</span> 边形，总相位差 <span class="arithmatex">\(N\delta_N = 2\pi\)</span>）的角距离：</p>
 <div class="arithmatex">\[
@@ -3122,6 +3122,8 @@ I(\theta) = I_1 \frac{\sin^2(N\delta_N / 2)}{\sin^2(\delta_N / 2)}
 <li><strong>1912 年</strong>，劳厄（Max von Laue）首次提出晶体可作为 X 射线的天然三维衍射光栅。</li>
 </ul>
 <h3 id="32-braggs-law">3.2 布拉格定律 (Bragg's Law) 与衍射实验<a class="headerlink" href="#32-braggs-law" title="Permanent link">&para;</a></h3>
+<p><img alt="X 射线布拉格衍射光程差" src="../assets/19/bragg_diffraction.svg" /></p>
+<p><em>图 19.3　晶体原子层对 X 射线的布拉格反射与光程差 2d sinθ</em></p>
 <div class="admonition warning">
 <p class="admonition-title">角度定义易错点！</p>
 <p>在光学折射/反射定律与普通光栅方程中，角度均相对于<strong>法线</strong>度量；而在晶体 X 射线衍射（布拉格定律）中，掠射角 <span class="arithmatex">\(\theta\)</span> 是相对于<strong>平行原子晶面（Reflecting plane）</strong>度量的。</p>
@@ -3136,8 +3138,6 @@ I(\theta) = I_1 \frac{\sin^2(N\delta_N / 2)}{\sin^2(\delta_N / 2)}
 <li><strong>单晶（Single Crystal）</strong>：固定取向，在探测屏上形成分立、锐利的<strong>衍射斑点</strong>；</li>
 <li><strong>粉末（Powder）</strong>：包含成千上万个随机取向的微晶粒，所有方向平均后形成<strong>同心圆环</strong>；通过最小二乘曲线拟合将实测衍射谱与理论计算模型比对，即可反推出晶格结构。</li>
 </ul>
-<p><img alt="X 射线布拉格衍射光程差" src="../assets/19/bragg_diffraction.svg" /></p>
-<p><em>图 19.3　晶体原子层对 X 射线的布拉格反射与光程差 2d sinθ</em></p>
 <h3 id="33-dna-franklin-watson-crick">3.3 DNA 双螺旋结构的发现 (Franklin, Watson &amp; Crick)<a class="headerlink" href="#33-dna-franklin-watson-crick" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>历史贡献</strong>：罗莎琳德·富兰克林（Rosalind Franklin）与其学生高斯林（R. G. Gosling）拍摄了湿润 DNA 纤维的 X 射线衍射图（经典的 X 形“十字”图样）；结合查伽夫（Erwin Chargaff）发现的碱基等量关系（<span class="arithmatex">\(\text{A}\approx\text{T}, \ \text{G}\approx\text{C}\)</span>），启发沃森（Watson）与克里克（Crick）提出了双螺旋结构模型。</li>
@@ -3214,7 +3214,7 @@ I(\theta) = I_1 (1 + 2\cos\delta)^2 = I_1 \left(1 + 4\cos\delta + 4\cos^2\delta\
 <div class="arithmatex">\[
 I(\theta) = \frac{I_m}{9}(1 + 2\cos\delta)^2 = \frac{I_m}{9}\left(1 + 4\cos\delta + 4\cos^2\delta\right)
 \]</div>
-<p><em>(注：若题目采用</em><em>半相位差</em><em> <span class="arithmatex">\(\beta = \delta/2 = \dfrac{\pi d}{\lambda}\sin\theta\)</span>，利用 <span class="arithmatex">\(\cos\delta = 2\cos^2\beta - 1\)</span> 可等价化为 <span class="arithmatex">\(I(\theta) = \dfrac{I_m}{9}(4\cos^2\beta - 1)^2 = \dfrac{I_m}{9}\left(\dfrac{\sin 3\beta}{\sin\beta}\right)^2\)</span>；若考虑有限缝宽 <span class="arithmatex">\(a\)</span>，再整体乘上单缝衍射因子 <span class="arithmatex">\(\left(\dfrac{\sin\alpha}{\alpha}\right)^2\)</span>。)</em></p>
+<p><em>(注：若题目采用<strong>半相位差</strong> <span class="arithmatex">\(\beta = \delta/2 = \dfrac{\pi d}{\lambda}\sin\theta\)</span>，利用 <span class="arithmatex">\(\cos\delta = 2\cos^2\beta - 1\)</span> 可等价化为 <span class="arithmatex">\(I(\theta) = \dfrac{I_m}{9}(4\cos^2\beta - 1)^2 = \dfrac{I_m}{9}\left(\dfrac{\sin 3\beta}{\sin\beta}\right)^2\)</span>；若考虑有限缝宽 <span class="arithmatex">\(a\)</span>，再整体乘上单缝衍射因子 <span class="arithmatex">\(\left(\dfrac{\sin\alpha}{\alpha}\right)^2\)</span>。)</em></p>
 <h4 id="_2">方法二：相量法（几何交叉验证）<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h4>
 <p>三支等长（<span class="arithmatex">\(E_0\)</span>）相量相邻夹角为 <span class="arithmatex">\(\delta\)</span>。将第 1 支（角度 <span class="arithmatex">\(-\delta\)</span>）与第 3 支（角度 <span class="arithmatex">\(+\delta\)</span>）按对称性合并，其垂直分量相抵消，水平分量叠加为 <span class="arithmatex">\(2E_0\cos\delta\)</span>；再与沿参考轴的第 2 支相量（<span class="arithmatex">\(E_0\)</span>）相加，合振幅为：</p>
 <div class="arithmatex">\[
@@ -3319,10 +3319,10 @@ E_\theta = \lvert E_0 + 2E_0\cos\delta \rvert = E_0\lvert 1 + 2\cos\delta \rvert
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       
