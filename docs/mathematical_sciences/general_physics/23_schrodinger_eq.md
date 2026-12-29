@@ -90,6 +90,11 @@ $$
 
 ### 2.2 概率流守恒、反射系数 $R$ 与透射系数 $T$
 
+![一维势阶波函数对比](assets/23/potential_step.svg)
+
+*图 23.1　一维势阶处 E > Ub（部分反射）与 E < Ub（全反射+衰减尾）对比*
+
+
 类比电流密度 $J = nqv$（量子力学中严格的概率流密度为 $j = \frac{\hbar}{2mi}\left(\psi^*\frac{\partial\psi}{\partial x} - \psi\frac{\partial\psi^*}{\partial x}\right)$，对平面波 $Ae^{ikx}$ 给出 $j = \lvert A\rvert^2 \frac{\hbar k}{m} = \lvert\psi\rvert^2 v$），反射与透射系数定义为流密度之比：
 
 $$
@@ -108,10 +113,6 @@ $$
 
 ---
 
-![一维势阶波函数对比](assets/23/potential_step.svg)
-
-*图 23.1　一维势阶处 E > Ub（部分反射）与 E < Ub（全反射+衰减尾）对比*
-
 ## 3 方势垒量子隧穿与扫描隧道显微镜 (Tunneling & STM)
 
 ### 3.1 一维方势垒模型
@@ -128,6 +129,11 @@ $$
   * **区域 1（$x < 0$）**：入射波与振幅略小的反射波相向干涉，形成**振荡驻波图样**；
   * **区域 2（$0 < x < L$）**：概率密度大致按 $e^{-2\kappa x}$ **指数衰减**（其中衰减常数 $\kappa = \dfrac{\sqrt{2m(U_b - E)}}{\hbar}$）；
   * **区域 3（$x > L$）**：振幅极小但**恒定**的纯右行透射平面波。
+
+![一维方势垒量子隧穿波函数](assets/23/potential_barrier_tunneling.svg)
+
+*图 23.2　一维方势垒量子隧穿三区波函数衔接（E < Ub）*
+
 * **精确与近似透射系数**（完整证明见 §5 **P11-1**）：
   * **精确解（$E < U_b$）**：
     $$
@@ -139,10 +145,6 @@ $$
     $$
     核心敏感性：指数因子 $e^{-2\kappa L}$ 对**势垒宽度 $L$、粒子质量 $m$ 和势垒高度差 $U_b - E$** 极其敏感；在 $E < U_b$ 区间内，$\ln T$ 随 $E/U_b$ 近似线性增长。
   * **势垒上方（$E > U_b$）**：令 $\kappa = -ik_b$（$k_b = \sqrt{2m(E - U_b)}/\hbar$），得 $T(E) = \dfrac{1}{1 + \frac{U_b^2}{4E(E - U_b)}\sin^2(k_b L)}$；随 $E/U_b$ 增大，$T(E)$ 围绕 1 振荡并渐近趋于 1，且在 **$k_b L = n\pi$**（$n = 1, 2, \dots$）处达到 **100% 透射**。
-
-![一维方势垒量子隧穿波函数](assets/23/potential_barrier_tunneling.svg)
-
-*图 23.2　一维方势垒量子隧穿三区波函数衔接（E < Ub）*
 
 ### 3.2 扫描隧道显微镜 (Scanning Tunneling Microscope, STM)
 
@@ -255,6 +257,7 @@ $$
 ![一维吸引 Dirac δ 势阱束缚态](assets/23/dirac_delta_potential.svg)
 
 *图 23.3　一维吸引 Dirac δ 势阱的唯一束缚态波函数及导数跳跃尖角*
+
 
 ### 3. 散射态（$E > 0$）：反射率 $R$、透射率 $T$ 与概率守恒
 

@@ -222,6 +222,11 @@ $$
 
 ### 4.2 电容器的充电与放电过程对比
 
+![RC 充电电路与电荷暂态曲线](assets/07/rc_circuit_transient.svg)
+
+*图 7.1　RC 串联充电电路及电容器电荷量随时间变化曲线（τ = RC）*
+
+
 **1. 充电过程（Charging a Capacitor，初始条件 $q(0) = 0$）**
 
 合上开关接通电源 $\mathcal{E}$，电源输出的功率 $i\mathcal{E}$ 一部分被电阻以热功率 $i^2 R$ 耗散，另一部分转化为电容器储能的增长率 $\frac{d}{dt}\left(\frac{q^2}{2C}\right) = \frac{q}{C}\frac{dq}{dt} = i\frac{q}{C}$：
@@ -255,10 +260,6 @@ RC 电路充电与放电全套物理量的解析表达式及渐近特征汇总�
     可以看到，**无论串联电阻 $R$ 的阻值取多大，电源输出的总能量中恒有一半（$50\%$）储存在电容器内，另一半（$50\%$）在电阻上转化为焦耳热耗散掉**！
 
 ---
-
-![RC 充电电路与电荷暂态曲线](assets/07/rc_circuit_transient.svg)
-
-*图 7.1　RC 串联充电电路及电容器电荷量随时间变化曲线（τ = RC）*
 
 ## 5 电介质电容器与原子极化微观机制 (Capacitors with Dielectrics & Atomic View)
 

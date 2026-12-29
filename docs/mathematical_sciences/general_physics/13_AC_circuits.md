@@ -64,7 +64,13 @@ $$
 
 $$
 i(t) = \frac{dq}{dt} = -\omega_0 Q\sin(\omega_0 t + \phi) = -I\sin(\omega_0 t + \phi) = I\cos\left(\omega_0 t + \phi + \frac{\pi}{2}\right)
+
 $$
+
+![LC 电磁振荡与波形](assets/13/lc_oscillation.svg)
+
+*图 13.1　无阻尼 LC 振荡电路及电荷 q(t)、电流 i(t) 相位差 π/2*
+
 
 其中电流振幅为 $I = \omega_0 Q = \frac{Q}{\sqrt{LC}}$，且**电流 $i(t)$ 在相位上超前于极板电荷 $q(t)$（及电容端电压 $v_C = q/C$）$\dfrac{\pi}{2}$（即 $90^\circ$）**。
 
@@ -190,10 +196,6 @@ $$
 \text{串联（Series）：}\tilde{Z}_{\text{eq}} = \sum_k \tilde{Z}_k, \qquad \text{并联（Parallel）：}\frac{1}{\tilde{Z}_{\text{eq}}} = \sum_k \frac{1}{\tilde{Z}_k}
 $$
 
-![RLC 串联相量图与阻抗三角形](assets/13/rlc_phasor_diagram.svg)
-
-*图 13.1　串联 RLC 交流电路相量图（感性情形 VL > VC）*
-
 ### 3.3 串联 RLC 电路与谐振现象 (Series RLC Circuit and Resonance)
 
 **1. 串联 RLC 电路的总复阻抗**
@@ -208,7 +210,13 @@ $$
 
 $$
 Z = \sqrt{R^2 + \left(\omega_d L - \frac{1}{\omega_d C}\right)^2}, \qquad \tan\phi = \frac{\omega_d L - \dfrac{1}{\omega_d C}}{R}, \qquad I = \frac{\mathcal{E}_m}{Z} = \frac{\mathcal{E}_m}{\sqrt{R^2 + \left(\omega_d L - \dfrac{1}{\omega_d C}\right)^2}}
+
 $$
+
+![RLC 串联相量图与阻抗三角形](assets/13/rlc_phasor_diagram.svg)
+
+*图 13.2　串联 RLC 交流电路相量图（感性情形 VL > VC）*
+
 
 **2. 串联谐振（Series Resonance）与选频特性**
 
@@ -223,6 +231,11 @@ $$
 1. **感抗与容抗完全抵消**：$\omega_0 L = \dfrac{1}{\omega_0 C}$（电感与电容上的瞬时电压等大反向，$v_L(t) + v_C(t) \equiv 0$）；
 2. **总阻抗达到最小值**：虚部电抗清零，总阻抗简化为纯电阻 $Z_{\min} = R$；
 3. **电流振幅达到最大值**：$I_{\max} = \dfrac{\mathcal{E}_m}{R}$（在固定 $L, C$ 下，电阻 $R$ 越小，谐振峰越高越尖锐，选频调谐 Selectivity 越灵敏）；
+
+![RLC 串联谐振曲线](assets/13/rlc_resonance_curve.svg)
+
+*图 13.3　不同电阻 R 下串联 RLC 电路的幅频谐振曲线*
+
 4. **电流与驱动电动势完全同相**：$\tan\phi = 0 \implies \phi = 0$。
 
 | 驱动频率区间 | 电抗主导关系 | 相位角 $\phi$ 符号 | 电流与电动势相位关系 | 电路整体性质 |
@@ -239,10 +252,6 @@ $$
     当驱动频率达到 $\omega_d = \omega_0 = \frac{1}{\sqrt{LC}}$ 时，分母为零，**并联总阻抗趋于无穷大（$|\tilde{Z}| \to \infty$，对外电路相当于开路断路）**！这是因为电感支路与电容支路的电流振幅相等但相位相反（相差 $\pi$），干路总电流完全抵消为零，能量在并联 LC 内部循环吞吐（若计入电感线圈内阻 $r$，详见 Exercise 13.8）。
 
 ---
-
-![RLC 串联谐振曲线](assets/13/rlc_resonance_curve.svg)
-
-*图 13.2　不同电阻 R 下串联 RLC 电路的幅频谐振曲线*
 
 ## 4 Chapter 13 核心课后习题精解 (Selected Exercises)
 

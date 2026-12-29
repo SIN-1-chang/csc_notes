@@ -70,11 +70,12 @@ $$
   * $k_B T_{\text{room}} = 1/40\text{ eV}$
   * *验算示例*：$a_B = \dfrac{(\hbar c)^2}{(m_e c^2)[e^2/(4\pi\epsilon_0)]} = \dfrac{1973^2}{511{,}000 \times 14.4} \approx 0.529\text{ Å}$。
 
+### 2.3 氢原子光谱与三大线系
+
 ![氢原子玻尔能级与三大谱线系](assets/25/hydrogen_bohr_levels.svg)
 
 *图 25.1　氢原子玻尔能级图与莱曼、巴耳末、帕申三大线系跃迁*
 
-### 2.3 氢原子光谱与三大线系
 
 电子在能级 $m$ 与 $n$（$m > n$）之间跃迁时，吸收或发射单个光子，频率与波长满足：
 
@@ -139,6 +140,11 @@ $$
   P(r) = 4\pi r^2 \lvert\psi_{100}(r)\rvert^2 = \frac{1}{a_B}\left(\frac{2r}{a_B}\right)^2 e^{-2r/a_B}
   $$
   求导 $\frac{dP}{dr} = 0$ 可验证 **$P(r)$ 在 $r = a_B = 0.529\text{ Å}$ 处取得极大值**（但在原点 $r = 0$ 处 $P(0) = 0$，尽管 $\lvert\psi_{100}(0)\rvert^2$ 最大）。
+
+![氢原子径向概率密度曲线](assets/25/hydrogen_radial_prob.svg)
+
+*图 25.2　氢原子 1s、2s、2p 态径向概率密度 P(r)（1s 极大位于 r = aB）*
+
 * **$n = 2$ 激发态（$2s$ 与 $2p$）**：
   * **$s$ 态（$l = 0, m_l = 0$）**：$\psi = f(r)$，处处球对称，无特定对称轴；
   * **$p$ 态（$l = 1$）**：实轨道形式为 $p_x: g(r)x = \tilde{g}(r)\sin\theta\cos\phi$，$p_y: g(r)y = \tilde{g}(r)\sin\theta\sin\phi$，$p_z: g(r)z = \tilde{g}(r)\cos\theta$；角动量本征态 $m_l = \pm 1$ 为 $g(r)(x \pm iy) = \tilde{g}(r)\sin\theta e^{\pm i\phi}$，关于 $z$ 轴旋转对称但非球对称。
@@ -165,10 +171,6 @@ $$
 </details>
 
 ---
-
-![氢原子径向概率密度曲线](assets/25/hydrogen_radial_prob.svg)
-
-*图 25.2　氢原子 1s、2s、2p 态径向概率密度 P(r)（1s 极大位于 r = aB）*
 
 ## 5 课后作业重点精解 (Homework 11: P11-2 & P11-3)
 

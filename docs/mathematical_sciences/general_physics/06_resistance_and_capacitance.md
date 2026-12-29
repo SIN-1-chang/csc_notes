@@ -126,6 +126,11 @@ $$
 
 ### 3.2 电容计算的通用四步法与三大经典模型
 
+![三大经典电容器截面](assets/06/capacitors_geometry.svg)
+
+*图 6.1　平行板、同轴圆柱与同心球形电容器几何结构与电容公式*
+
+
 忽略极板边缘电场向外弯曲发散的**边缘效应**（Fringing / Edge effect），计算任意给定几何构型电容器电容 $C$ 的标准四步法如下：
 
 1. **设电荷**：假设两极板分别带有等量异号电荷 $+q$ 和 $-q$；
@@ -142,10 +147,6 @@ $$
 | **3. 孤立导体球电容器**<br>（Isolated Sphere，半径 $a$，外极板在 $\infty$） | $E(r) = \dfrac{q}{4\pi\epsilon_0 r^2} \quad (r > a)$ | $V = \displaystyle\int_a^\infty E(r)\,dr = \frac{q}{4\pi\epsilon_0 a}$ | $C = 4\pi\epsilon_0 a$<br>（同心球壳 $b \to \infty$ 的极限） |
 
 ---
-
-![三大经典电容器截面](assets/06/capacitors_geometry.svg)
-
-*图 6.1　平行板、同轴圆柱与同心球形电容器几何结构与电容公式*
 
 ## 4 电介质中的静电场与材料物理拓展 (Dielectrics, Semiconductors & Superconductors)
 

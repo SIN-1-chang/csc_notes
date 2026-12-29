@@ -79,6 +79,11 @@ $$
 
 ### 2.2 等势面 (Equipotential Surfaces)
 
+![等势面与电场线正交关系](assets/03/equipotential_efield.svg)
+
+*图 3.1　点电荷电场线与等势面正交，且电场指向电势降低的方向*
+
+
 空间中电势相等的相邻点构成的曲面 $V(\vec{r}) = V_0$ 称为**等势面**（Equipotential Surface / Isosurface of electric potential）。等势面具有以下三条核心几何与物理性质：
 
 1. **沿等势面移动不做功**：当带电粒子在同一等势面上的任意两点间移动（或沿任意路径离开后又回到同一等势面）时，由于 $\Delta V = 0$，电场力所做的净功恒为零（$W = -q\Delta V = 0$）。
@@ -87,10 +92,6 @@ $$
    *反证法*：假设电场 $\vec{E}$ 与等势面不垂直，则 $\vec{E}$ 必有一个平行于等势面的切向分量（Tangential component）。当检验电荷沿等势面移动时，该切向分量就会对电荷做非零功，这与“沿等势面移动不做功”的定义矛盾。因此，**电场线与电场矢量 $\vec{E}$ 在任何位置都必然垂直于该处的等势面**。
 
 ---
-
-![等势面与电场线正交关系](assets/03/equipotential_efield.svg)
-
-*图 3.1　点电荷电场线与等势面正交，且电场指向电势降低的方向*
 
 ## 3 分立点电荷系的电势与静电能 (Discrete Charge Systems)
 

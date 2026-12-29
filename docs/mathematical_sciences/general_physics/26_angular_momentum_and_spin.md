@@ -36,11 +36,12 @@
 
    其中 $\gamma$ 称为**磁旋比（gyromagnetic ratio）**。因电子带负电，$\vec{\mu}_{\mathrm{orb}}$ 与 $\vec{L}_{\mathrm{orb}}$ **方向相反**；而质子带正电，其磁矩与自旋方向**相同**。
 
----
-
 ![电子绕核轨道角动量与磁矩](assets/26/electron_orbit_magnetic.svg)
 
 *图 26.1　电子绕核轨道运动的角动量 L、角速度 ω 与相反方向的轨道磁矩 μorb*
+
+
+---
 
 ## 2 轨道角动量量子化 (Orbital Angular Momentum)
 
@@ -140,6 +141,11 @@ $$
 
 ### 3.3 施特恩-格拉赫实验 (Stern–Gerlach Experiment, 1922)
 
+![空间量子化与施特恩-格拉赫实验](assets/26/stern_gerlach_and_cone.svg)
+
+*图 26.2　轨道角动量空间量子化（ℓ = 2）与施特恩-格拉赫两束分裂实验*
+
+
 银原子束（电中性）经准直狭缝穿过强梯度非均匀磁场后打在玻璃板上：
 
 * **经典预期**：$\mu_z$ 可在 $[-\mu, +\mu]$ 间连续取值，玻璃板上应出现一条**连续竖直条带**（中间最浓）。
@@ -150,10 +156,6 @@ $$
   * **结论**：Uhlenbeck & Goudsmit（1925–1926）提出电子必然具有一种无经典对应的内禀角动量——**自旋（Spin）**。
 
 ---
-
-![空间量子化与施特恩-格拉赫实验](assets/26/stern_gerlach_and_cone.svg)
-
-*图 26.2　轨道角动量空间量子化（ℓ = 2）与施特恩-格拉赫两束分裂实验*
 
 ## 4 电子自旋与五大量子数汇总 (Electron Spin)
 
@@ -237,11 +239,13 @@ $$
 
 $$
 \Delta E = \frac{1}{2}\xi_{3p} - (-\xi_{3p}) = \frac{3}{2}\xi_{3p} = 2.1\ \mathrm{meV} \implies \boxed{\xi_{3p} = 1.4\ \mathrm{meV}}
+
 $$
 
 ![钠原子 3p 自旋-轨道耦合劈裂](assets/26/na_spin_orbit.svg)
 
 *图 26.3　钠原子 3p 能级自旋-轨道耦合劈裂与 D 双线跃迁*
+
 
 ### 6.3 塞曼效应 (Zeeman Effect)
 
@@ -257,10 +261,6 @@ $$
 <details markdown="1">
 <summary>P11-4: 泡利矩阵、自旋本征态与级联施特恩-格拉赫实验（高频必考！）</summary>
 
-![级联施特恩-格拉赫实验框图](assets/26/sg_cascade.svg)
-
-*图 26.4（习题 P11-4）　先测 Sx、仅保留 |+⟩ 再测 Sz 的级联测量结果*
-
 **题目**：泡利矩阵定义为：
 
 $$
@@ -275,6 +275,11 @@ $$
 2. **(b)** 用 $\lvert 0\rangle, \lvert 1\rangle$ 表示 $X$ 的归一化本征态 $\lvert +\rangle, \lvert -\rangle$（满足 $X\lvert\pm\rangle = \pm\lvert\pm\rangle$）。
 3. **(c)** 将处于 $\lvert +\rangle$ 态的电子束射入测 $S_z$ 的 SG 装置，求得到 $\pm\hbar/2$ 的概率 $P(\pm\hbar/2)$。
 4. **(d)** 级联装置：先经 $S_x$ 测量，再经 $S_z$ 测量。若入射 $N$ 个 $S_z = +\hbar/2$ 的电子，最终从 $S_z = \pm\hbar/2$ 出射的电子数各为多少？
+
+![级联施特恩-格拉赫实验框图](assets/26/sg_cascade.svg)
+
+*图 26.4（习题 P11-4）　先测 Sx、仅保留 |+⟩ 再测 Sz 的级联测量结果*
+
 5. **(e)** 同上装置，若入射 $N$ 个 $S_x = +\hbar/2$ 的电子呢？
 
 ---

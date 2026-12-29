@@ -33,6 +33,11 @@
 
 ### 1.3 光子能量、光电方程与光子数密度
 
+![光电效应遏止电压与频率关系](assets/21/photoelectric_stopping.svg)
+
+*图 21.1　光电效应遏止电压 Us–ν 直线（斜率 h/e，横截距 ν0）*
+
+
 爱因斯坦（1905）提出：电磁辐射以离散的能量量子——**光子（Photon）**——的形式存在，频率为 $f$（角频率 $\omega = 2\pi f$）的单个光子能量为：
 
 $$
@@ -55,10 +60,6 @@ $$
 * **现实与生物医学联系**：皮肤癌常由紫外线诱发而不易由频率更低的可见光引起，关键在于分子/化学键响应依赖光子能量（频率）阈值而非总光强；人眼视觉极限方面，Hecht 等人（1942）测定可感知低至几个光子，Tinsley 等人（2016）还报告了显著高于随机水平的单光子探测证据。
 
 ---
-
-![光电效应遏止电压与频率关系](assets/21/photoelectric_stopping.svg)
-
-*图 21.1　光电效应遏止电压 Us–ν 直线（斜率 h/e，横截距 ν0）*
 
 ## 2 光子动量与康普顿散射 (Photon Momentum & Compton Scattering)
 
@@ -92,6 +93,11 @@ $$
 <summary>展开推导：相对论能量-动量守恒导出康普顿频移公式</summary>
 
 设入射光子波长 $\lambda$（沿 $+x$ 方向），撞击静止质量为 $m$ 的目标粒子后，散射光子波长 $\lambda'$、散射角为 $\phi$，目标粒子以速度 $v$（洛伦兹因子 $\gamma = 1/\sqrt{1 - v^2/c^2}$）沿角度 $\theta$（位于 $-y$ 半平面）反冲。
+
+![康普顿散射几何示意图](assets/21/compton_scattering.svg)
+
+*图 21.2　康普顿散射几何与动量关系（散射角 φ、电子反冲角 θ）*
+
 
 1. **写出三个守恒方程**：
    $$
@@ -131,10 +137,6 @@ $$
     * $e^2/(4\pi\epsilon_0) \approx 14.4\text{ eV}\cdot\text{Å}$（*注：`quantum part textbook.pdf` p. 12 简写作 $e^2 \approx 14.4\text{ eV}\cdot\text{Å}$，使用时勿漏 $4\pi\epsilon_0$*）
 
 ---
-
-![康普顿散射几何示意图](assets/21/compton_scattering.svg)
-
-*图 21.2　康普顿散射过程：光子与静止自由电子弹性碰撞*
 
 ## 3 光子角动量与偏振的量子概率诠释 (Photon Spin & Polarization)
 
@@ -302,10 +304,6 @@ $$
 <details markdown="1">
 <summary>Homework 11 · P11-6: 黑体辐射腔模密度、瑞利-金斯定律、普朗克极限与维恩位移定律</summary>
 
-![黑体辐射普朗克曲线与瑞利-金斯紫外灾难](assets/21/blackbody_planck.svg)
-
-*图 21.3（习题 P11-6）　普朗克黑体辐射曲线与经典瑞利-金斯定律对比*
-
 **题目**：考虑体积为 $V$ 的立方体空腔内的电磁驻波，模式数 $N \propto V$。
 
 1. **(a)** 用量纲分析证明单位波长内的模式数满足 $\dfrac{dN}{d\lambda} \propto \dfrac{V}{\lambda^4}$。
@@ -331,6 +329,11 @@ $$
 S_{\mathrm{RJ}}(\lambda) = \frac{2\pi c k_B T}{\lambda^4}
 $$
 *短波 $\lambda \to 0$ 时 $S_{\mathrm{RJ}} \to \infty$，即著名的“**紫外灾难（Ultraviolet Catastrophe）**”。*
+
+![黑体辐射普朗克曲线与瑞利-金斯紫外灾难](assets/21/blackbody_planck.svg)
+
+*图 21.3（习题 P11-6）　普朗克黑体辐射曲线与经典瑞利-金斯定律对比*
+
 
 **(c) 普朗克公式的长波极限**
 $$

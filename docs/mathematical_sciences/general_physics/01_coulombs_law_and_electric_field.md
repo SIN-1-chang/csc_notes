@@ -146,13 +146,14 @@ $$\vec{E}(\vec{r}) = \frac{1}{4\pi\epsilon_0} \frac{1}{r^3} \left[ 3(\vec{p}\cdo
 1. **净平动力为零**：正负电荷所受电场力分别为 $\vec{F}_+ = +q\vec{E}$ 与 $\vec{F}_- = -q\vec{E}$，合力 $\vec{F}_{\text{net}} = 0$，因此偶极子的质心（Center of mass）不会发生平动。
 2. **合力矩（Net Torque）**：设 $\vec{p}$ 与 $\vec{E}$ 夹角为 $\theta$，一对等大反向的力对质心产生恢复力矩 $\tau = -Fd\sin\theta = -pE\sin\theta$，写成矢量叉乘形式为：
    $$\vec{\tau} = \vec{p} \times \vec{E}$$
-   该力矩总是试图将电偶极矩 $\vec{p}$ 旋转到与外电场 $\vec{E}$ 一致的方向（即减小夹角 $\theta$）。若置于非匀强电场中，偶极子除受力矩外还会受到净平动力 $\vec{F} = (\vec{p}\cdot\nabla)\vec{E}$。
-
----
 
 ![电偶极子在匀强电场中的受力与力矩](assets/01/dipole_torque.svg)
 
 *图 1.1　外电场中的电偶极子受力与力矩（电偶极矩 p 由 −q 指向 +q）*
+
+   该力矩总是试图将电偶极矩 $\vec{p}$ 旋转到与外电场 $\vec{E}$ 一致的方向（即减小夹角 $\theta$）。若置于非匀强电场中，偶极子除受力矩外还会受到净平动力 $\vec{F} = (\vec{p}\cdot\nabla)\vec{E}$。
+
+---
 
 ## 5 连续电荷分布与积分计算 (Continuous Charge Distribution)
 
@@ -167,6 +168,11 @@ $$\vec{F}_0 = \frac{1}{4\pi\epsilon_0} \int_q \frac{q_0\,dq}{r_q^2} \hat{r}_q, \
 设半径为 $R$ 的圆盘均匀携带总电荷 $Q>0$，面电荷密度（Surface charge density）为 $\sigma = \frac{Q}{\pi R^2}$。求圆盘中心轴线上距盘心为 $z \ (z > 0)$ 的点 $P$ 处的电场：
 
 1. **取微元**：在极坐标 $(r, \phi)$ 下，取半径 $r \to r+dr$、方位角 $\phi \to \phi+d\phi$ 的面元 $dS = r\,dr\,d\phi$，电荷微元为 $dq = \sigma r\,dr\,d\phi$，到点 $P$ 的距离为 $r_q = \sqrt{z^2 + r^2}$。
+
+![均匀带电圆环轴线上的电场微元分解](assets/01/ring_axis_efield.svg)
+
+*图 1.2　均匀带电圆环轴线上的电场微元分解（径向分量抵消）*
+
 2. **对称性简化**：由轴对称性（Axial symmetry），垂直于 $z$ 轴的径向分量两两抵消，只需积分沿 $z$ 轴的分量 $dE_z = \frac{1}{4\pi\epsilon_0}\frac{dq}{r_q^2}\cos\theta = \frac{1}{4\pi\epsilon_0}\frac{\sigma z r\,dr\,d\phi}{(z^2+r^2)^{3/2}}$。
 3. **二重积分求解**：
    $$E_z = \frac{\sigma z}{4\pi\epsilon_0} \int_0^R dr \int_0^{2\pi} d\phi \frac{r}{(z^2 + r^2)^{3/2}} = \frac{\sigma z}{2\epsilon_0} \int_0^R \frac{r\,dr}{(z^2 + r^2)^{3/2}} = \frac{\sigma}{2\epsilon_0}\left(1 - \frac{z}{\sqrt{z^2 + R^2}}\right)$$
@@ -191,10 +197,6 @@ $$\vec{F}_0 = \frac{1}{4\pi\epsilon_0} \int_q \frac{q_0\,dq}{r_q^2} \hat{r}_q, \
 </details>
 
 ---
-
-![均匀带电圆环轴线上的电场微元分解](assets/01/ring_axis_efield.svg)
-
-*图 1.2　均匀带电圆环轴线上的电场微元分解（径向分量抵消）*
 
 ## 6 Chapter 1 核心课后习题精解 (Selected Exercises)
 

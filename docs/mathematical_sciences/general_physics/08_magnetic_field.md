@@ -50,6 +50,11 @@ $$
 
 ### 2.1 匀强磁场中的圆周与螺旋运动 (Circulating Charges and Helical Path)
 
+![带电粒子在均匀磁场中的螺旋运动](assets/08/charged_particle_helical.svg)
+
+*图 8.1　带电粒子在匀强磁场中的螺旋轨迹与螺距 p = v∥T*
+
+
 设质量为 $m$、带电量为 $q$ 的粒子以初速度 $\vec{v}$ 进入匀强磁场 $\vec{B}$（速度与磁场夹角为 $\phi$）。将速度分解为平行于磁场的分量 $v_\parallel = v\cos\phi$ 和垂直于磁场的分量 $v_\perp = v\sin\phi$：
 
 1. **平行方向（匀速直线运动）**：沿 $\vec{B}$ 方向不受磁场力，$v_\parallel$ 保持恒定不变。
@@ -75,10 +80,6 @@ f_{\text{osc}} = f_{\text{cyclotron}} = \frac{\omega}{2\pi} = \frac{|q|B}{2\pi m
 $$
 
 粒子每次穿过狭缝时都会恰好遇到正向加速电场，动能不断增加，轨道半径 $R = \frac{mv}{|q|B}$ 随之逐圈向外呈螺旋状扩大，最终从边缘偏转板（Deflector plate）引出高能粒子束。
-
-![带电粒子在均匀磁场中的螺旋运动](assets/08/charged_particle_helical.svg)
-
-*图 8.1　带电粒子在匀强磁场中的螺旋轨迹与螺距 p = v∥T*
 
 ### 2.2 匀强复合电磁场中的运动与 $\vec{E}\times\vec{B}$ 漂移 (Combined $\vec{E}$ and $\vec{B}$ Fields)
 
@@ -131,6 +132,11 @@ $$
 
 ### 2.3 汤姆孙发现电子 (Discovery of the Electron, 1897) 与霍尔效应 (The Hall Effect, 1879)
 
+![霍尔效应示意图](assets/08/hall_effect.svg)
+
+*图 8.2　霍尔效应：洛伦兹力偏转电荷形成横向霍尔电场与霍尔电压*
+
+
 **1. 汤姆孙阴极射线管测定电子荷质比（J. J. Thomson's Experiment）**
 
 1897 年，J. J. Thomson 利用阴极射线管（Cathode ray tube）测量了当时未知的阴极射线粒子的荷质比，发现其质量比氢原子轻一千倍以上（现代精确值为 $1/1836.15$），从而发现了**电子**（Electron）：
@@ -166,10 +172,6 @@ $$
    在极低温和强磁场下的二维电子气中，由于量子力学朗道能级分立化（Level discretization），横向霍尔电阻 $R_{xy}$ 不再随磁场线性增长，而是出现一系列极其平坦的量子化平台 $R_{xy} = \frac{h}{\nu e^2}$（其中电阻量子 $h/e^2 = 25,812.807449(86)\ \Omega$，$\nu$ 取整数或特定分数），同时在平台区纵向电阻 $R_{xx}$ 降为零。
 
 ---
-
-![霍尔效应示意图](assets/08/hall_effect.svg)
-
-*图 8.2　霍尔效应：洛伦兹力偏转电荷形成横向霍尔电场与霍尔电压*
 
 ## 3 载流导线在磁场中所受的安培力 (Magnetic Force on a Current-Carrying Wire)
 

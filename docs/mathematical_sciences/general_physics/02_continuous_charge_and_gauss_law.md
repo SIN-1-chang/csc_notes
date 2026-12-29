@@ -115,6 +115,11 @@ $$
 
 ## 3 高斯定理在对称绝缘带电体中的应用 (Applications to Charged Insulators)
 
+![三种典型对称高斯面](assets/02/gauss_surfaces.svg)
+
+*图 2.1　长直导线、球对称电荷分布与无限大平面对应的高斯面*
+
+
 当电荷分布具有**球对称**（Spherical symmetry）、**平面对称**（Planar symmetry）或**柱对称**（Cylindrical symmetry）时，通过构造与对称性匹配的高斯面，可将场强模长 $E$ 移出积分号，仅用几行代数即可求出电场分布。
 
 ### 3.1 球对称体系 (Spherical Symmetry)
@@ -171,10 +176,6 @@ $$
 | **无限长均匀带电细直杆**（线密度 $\lambda$） | 同轴圆柱面（半径 $r$，高 $h$） | $\epsilon_0(2\pi r h E) = \lambda h$ | $E = \dfrac{\lambda}{2\pi\epsilon_0 r}$（反比于轴距 $r$） |
 
 ---
-
-![三种典型对称高斯面](assets/02/gauss_surfaces.svg)
-
-*图 2.1　长直导线、球对称电荷分布与无限大平面对应的高斯面*
 
 ## 4 数学工具附录：球坐标系与曲面积分 (Appendices 2A & 2B)
 

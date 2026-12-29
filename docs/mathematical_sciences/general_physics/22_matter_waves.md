@@ -71,6 +71,11 @@ $$\lambda = \frac{h}{\sqrt{2m_e E_K}} = \frac{hc}{\sqrt{2(m_e c^2)E_K}}$$
 
 ### 3.1 经典粒子 vs. 量子概率幅叠加对比
 
+![双缝电子概率分布：干涉 vs 路径观测](assets/22/double_slit_probability.svg)
+
+*图 22.1　电子双缝实验：无路径探测干涉条纹 vs. 路径探测概率相加*
+
+
 | 规则 / 物理情景 | 经典牛顿粒子 | 量子微观粒子（概率幅规则） |
 | :--- | :--- | :--- |
 | **规则 1：单路径概率** | 粒子落在屏幕某处的概率 $P_1, P_2$ 非负叠加 | $\psi$ 必须为**复函数**；探测概率密度为 $P \propto \lvert\psi\rvert^2 = \psi^*\psi$。自由平面波为 $\psi(\vec{r}, t) = e^{i(\vec{k}\cdot\vec{r} - \omega t)}$（$\vec{p}=\hbar\vec{k}, \ E=\hbar\omega$） |
@@ -89,10 +94,6 @@ $$\lambda = \frac{h}{\sqrt{2m_e E_K}} = \frac{hc}{\sqrt{2(m_e c^2)E_K}}$$
     虽然上述“光子看电子”的理想实验直观展示了不确定度原理，但**海森堡不确定度原理并非仅仅由测量动作的机械扰动引起，而是物质内禀波动性的数学必然结果**——即便不执行任何测量，量子对象自身的状态依然受该不等式约束。
 
 ---
-
-![双缝电子概率分布：干涉 vs 路径观测](assets/22/double_slit_probability.svg)
-
-*图 22.1　电子双缝实验：无路径探测干涉条纹 vs. 路径探测概率相加*
 
 ## 4 海森堡不确定度原理 (Heisenberg's Uncertainty Principle)
 
@@ -129,6 +130,11 @@ $$\Delta x \cdot \Delta p_x \ge \frac{\hbar}{2}, \qquad \Delta y \cdot \Delta p_
 
 ## 5 自由粒子波包初探：相速度与群速度 (Wave Packet — 教材 §2.5)
 
+![波包的相速度与群速度](assets/22/wave_packet_vg_vp.svg)
+
+*图 22.2　自由粒子波包：高频波纹相速度 vp 与包络群速度 vg*
+
+
 单色平面波 $\psi(x, t) = Ae^{i(kx - \omega t)}$（其中 $\omega = \dfrac{E}{\hbar} = \dfrac{\hbar k^2}{2m}$）虽然满足 $p = \hbar k$，但不能直接代表一个真实的经典自由粒子，原因有二：
 
 1. **相速度仅为经典速度的一半**：
@@ -147,10 +153,6 @@ $$\Psi(x, t) = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty} \phi(k) e^{i\left(kx
 *(注：波包与时间演化将在第 23 章结合薛定谔方程进一步展开。)*
 
 ---
-
-![波包的相速度与群速度](assets/22/wave_packet_vg_vp.svg)
-
-*图 22.2　自由粒子波包：高频波纹相速度 vp 与包络群速度 vg*
 
 ## 6 课后作业重点精解 (Homework 10: P10-7 & P10-8)
 

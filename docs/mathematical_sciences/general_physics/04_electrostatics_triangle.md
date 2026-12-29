@@ -9,11 +9,12 @@
     - Course Handout Chapter 4: *Triangle of Electrostatics*
     - D. J. Griffiths, *Introduction to Electrodynamics* & Halliday, Resnick & Krane, *Physics*, Chapters 25–28
 
+## 1 矢量微积分基础 (Vector Calculus in Electrostatics)
+
 ![静电学三角关系图](assets/04/electrostatics_triangle.svg)
 
 *图 4.1　静电学三角关系：电荷密度 ρ、电场 E 与电势 V 的互求路径*
 
-## 1 矢量微积分基础 (Vector Calculus in Electrostatics)
 
 ### 1.1 梯度算符与电势梯度 (Gradient)
 

@@ -147,6 +147,11 @@ $$
 
 ### 2.3 铁磁性 (Ferromagnetism)、磁滞回线与居里温度
 
+![铁磁质磁滞回线](assets/10/magnetic_hysteresis.svg)
+
+*图 10.1　铁磁质的磁滞回线（B–H 关系、剩磁 Br 与矫顽力 Hc）*
+
+
 **铁磁性**（Ferromagnetism，典型元素包括铁 $\text{Fe}$、钴 $\text{Co}$、镍 $\text{Ni}$、钆 $\text{Gd}$、镝 $\text{Dy}$ 及其合金）表现出极强的永久磁性。
 
 1. **交换相互作用（Exchange Interaction）**：
@@ -168,10 +173,6 @@ $$
    在铁磁材料中，由于材料自身的自发磁化强度 $\vec{M}$，即使外加磁场 $B = 0$，霍尔电阻率 $R_H$ 依然非零（且随 $B$ 呈现出与磁滞回线一致的回滞环）。在特定拓扑磁性材料中，甚至可以在零外磁场下观测到霍尔电导量子化的**量子反常霍尔效应**（Quantum Anomalous Hall Effect，薛其坤团队于 2013 年首次实验发现）。
 
 ---
-
-![铁磁质磁滞回线](assets/10/magnetic_hysteresis.svg)
-
-*图 10.1　铁磁质的磁滞回线（B–H 关系、剩磁 Br 与矫顽力 Hc）*
 
 ## 3 磁场强度 $\vec{H}$ 与束缚电流 (Magnetic Field Strength $\vec{H}$ and Bound Currents)
 
