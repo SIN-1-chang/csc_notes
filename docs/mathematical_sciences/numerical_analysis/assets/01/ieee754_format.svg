@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 148" width="450" height="148" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="450" height="148" fill="#ffffff"/>
+  <rect x="28" y="42" width="38" height="44" fill="#f5f5f5" stroke="#111111" stroke-width="1.3"/>
+  <rect x="66" y="42" width="112" height="44" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+  <rect x="178" y="42" width="244" height="44" fill="#f9f9f9" stroke="#111111" stroke-width="1.3"/>
+  <text x="47.0" y="69.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="14" font-style="italic" font-weight="bold" fill="#111111">S</text>
+  <text x="122.0" y="69.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12.5" font-style="italic" fill="#111111">Exponent (E)</text>
+  <text x="300.0" y="69.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12.5" font-style="italic" fill="#111111">Fraction / Mantissa (F)</text>
+  <text x="47.0" y="32.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">1 bit</text>
+  <text x="122.0" y="32.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">8 bits</text>
+  <text x="300.0" y="32.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">23 bits</text>
+  <text x="32.0" y="102.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" fill="#111111">31</text>
+  <text x="70.0" y="102.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" fill="#111111">30</text>
+  <text x="174.0" y="102.0" text-anchor="end" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" fill="#111111">23</text>
+  <text x="182.0" y="102.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" fill="#111111">22</text>
+  <text x="418.0" y="102.0" text-anchor="end" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" fill="#111111">0</text>
+  <text x="225.0" y="130.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" fill="#111111">数值 = (−1)<tspan font-size="8.5" dy="-3.5">S</tspan><tspan dy="3.5"></tspan> × (1 + F) × 2<tspan font-size="8.5" dy="-3.5">E − 127</tspan><tspan dy="3.5"></tspan>（Bias = 127；隐藏前导位 1）</text>
+</svg>

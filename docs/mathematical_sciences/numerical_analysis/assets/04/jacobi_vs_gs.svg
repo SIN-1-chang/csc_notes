@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 418 140" width="418" height="140" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="418" height="140" fill="#ffffff"/>
+  <text x="106.0" y="24.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" fill="#111111">Jacobi（同步使用旧值）</text>
+  <line x1="48.0" y1="52.0" x2="166.0" y2="52.0" stroke="#111111" stroke-width="1.0" stroke-dasharray="3,2.5"/>
+  <line x1="48.0" y1="108.0" x2="166.0" y2="108.0" stroke="#111111" stroke-width="1.0" stroke-dasharray="3,2.5"/>
+  <circle cx="58.0" cy="52.0" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.15"/>
+  <text x="58.0" y="56.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">1</tspan><tspan dy="-2.5"></tspan></text>
+  <circle cx="58.0" cy="108.0" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.15"/>
+  <text x="58.0" y="112.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">1</tspan><tspan dy="-2.5"></tspan></text>
+  <circle cx="106.0" cy="52.0" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.15"/>
+  <text x="106.0" y="56.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">2</tspan><tspan dy="-2.5"></tspan></text>
+  <circle cx="106.0" cy="108.0" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.15"/>
+  <text x="106.0" y="112.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">2</tspan><tspan dy="-2.5"></tspan></text>
+  <circle cx="154.0" cy="52.0" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.15"/>
+  <text x="154.0" y="56.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">3</tspan><tspan dy="-2.5"></tspan></text>
+  <circle cx="154.0" cy="108.0" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.15"/>
+  <text x="154.0" y="112.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">3</tspan><tspan dy="-2.5"></tspan></text>
+  <line x1="58.0" y1="62.0" x2="106.0" y2="98.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+  <line x1="154.0" y1="62.0" x2="106.0" y2="98.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+  <text x="26.0" y="56.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">k</text>
+  <text x="26.0" y="112.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">k+1</text>
+  <line x1="206.0" y1="18.0" x2="206.0" y2="128.0" stroke="#111111" stroke-width="0.8" stroke-dasharray="3,3"/>
+  <text x="312.0" y="24.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" fill="#111111">Gauss–Seidel（就地用新值）</text>
+  <circle cx="264.0" cy="52.0" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.15"/>
+  <text x="264.0" y="56.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">1</tspan><tspan dy="-2.5"></tspan></text>
+  <circle cx="264.0" cy="108.0" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.15"/>
+  <text x="264.0" y="112.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">1</tspan><tspan dy="-2.5"></tspan></text>
+  <circle cx="312.0" cy="52.0" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.15"/>
+  <text x="312.0" y="56.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">2</tspan><tspan dy="-2.5"></tspan></text>
+  <circle cx="312.0" cy="108.0" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.15"/>
+  <text x="312.0" y="112.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">2</tspan><tspan dy="-2.5"></tspan></text>
+  <circle cx="360.0" cy="52.0" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.15"/>
+  <text x="360.0" y="56.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">3</tspan><tspan dy="-2.5"></tspan></text>
+  <circle cx="360.0" cy="108.0" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.15"/>
+  <text x="360.0" y="112.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">3</tspan><tspan dy="-2.5"></tspan></text>
+  <line x1="274.0" y1="108.0" x2="302.0" y2="108.0" stroke="#111111" stroke-width="1.15" marker-end="url(#tkArr)"/>
+  <line x1="360.0" y1="62.0" x2="312.0" y2="98.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+</svg>

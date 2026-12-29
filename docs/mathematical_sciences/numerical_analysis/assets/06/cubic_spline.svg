@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 426 186" width="426" height="186" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="426" height="186" fill="#ffffff"/>
+  <line x1="30.0" y1="140.0" x2="404.0" y2="140.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+  <path d="M 48,118 C 80,68 102,60 128,66 C 166,76 190,118 224,108 C 262,96 286,42 316,48 C 344,54 360,78 380,92" fill="none" stroke="#111111" stroke-width="1.5"/>
+  <line x1="48.0" y1="140.0" x2="48.0" y2="118.0" stroke="#111111" stroke-width="0.8" stroke-dasharray="3,2.5"/>
+  <circle cx="48.0" cy="118.0" r="2.6" fill="#111111"/>
+  <text x="48.0" y="155.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">0</tspan><tspan dy="-2.5"></tspan></text>
+  <line x1="128.0" y1="140.0" x2="128.0" y2="66.0" stroke="#111111" stroke-width="0.8" stroke-dasharray="3,2.5"/>
+  <circle cx="128.0" cy="66.0" r="2.6" fill="#111111"/>
+  <text x="128.0" y="155.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">1</tspan><tspan dy="-2.5"></tspan></text>
+  <line x1="224.0" y1="140.0" x2="224.0" y2="108.0" stroke="#111111" stroke-width="0.8" stroke-dasharray="3,2.5"/>
+  <circle cx="224.0" cy="108.0" r="2.6" fill="#111111"/>
+  <text x="224.0" y="155.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">2</tspan><tspan dy="-2.5"></tspan></text>
+  <line x1="316.0" y1="140.0" x2="316.0" y2="48.0" stroke="#111111" stroke-width="0.8" stroke-dasharray="3,2.5"/>
+  <circle cx="316.0" cy="48.0" r="2.6" fill="#111111"/>
+  <text x="316.0" y="155.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">3</tspan><tspan dy="-2.5"></tspan></text>
+  <line x1="380.0" y1="140.0" x2="380.0" y2="92.0" stroke="#111111" stroke-width="0.8" stroke-dasharray="3,2.5"/>
+  <circle cx="380.0" cy="92.0" r="2.6" fill="#111111"/>
+  <text x="380.0" y="155.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">x<tspan font-style="normal" font-size="8.5" dy="2.5">4</tspan><tspan dy="-2.5"></tspan></text>
+  <text x="72.0" y="102.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">S″(x₀)=0</text>
+  <text x="356.0" y="46.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">S″(x₄)=0</text>
+  <text x="214.0" y="174.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.2" fill="#111111">内节点满足 S、S′、S″ 连续（自然样条两端二阶导为零）</text>
+</svg>

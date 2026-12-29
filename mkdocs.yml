@@ -99,7 +99,17 @@ nav:
           - 7 点估计与估计量评价标准: mathematical_sciences/probability_theory_and_statistics/7_point_estimation_and_evaluation.md
       - 数值分析:
           - mathematical_sciences/numerical_analysis/index.md
-          - 数值误差: mathematical_sciences/numerical_analysis/numerical_errors.md
+          - 01 数学基础与误差分析: mathematical_sciences/numerical_analysis/numerical_errors.md
+          - 02 单变量方程求根: mathematical_sciences/numerical_analysis/02_nonlinear_equations.md
+          - 03 线性方程组直接解法: mathematical_sciences/numerical_analysis/03_direct_linear_solvers.md
+          - 04 线性方程组迭代解法: mathematical_sciences/numerical_analysis/04_iterative_linear_solvers.md
+          - 05 特征值与特征向量近似: mathematical_sciences/numerical_analysis/05_eigenvalues.md
+          - 06 插值与多项式逼近: mathematical_sciences/numerical_analysis/06_interpolation.md
+          - 07 逼近论与最小二乘法: mathematical_sciences/numerical_analysis/07_approximation.md
+          - 08 数值微分与积分: mathematical_sciences/numerical_analysis/08_diff_and_integration.md
+          - 09 常微分方程初值问题: mathematical_sciences/numerical_analysis/09_ode_ivp.md
+          - 10 选讲：数值优化基础: mathematical_sciences/numerical_analysis/10_optimization_supplement.md
+          - 期末总复习与作业题号总表: mathematical_sciences/numerical_analysis/11_final_review.md
   - 人工智能:
       - artificial_intelligence/index.md
   - 其他与杂项:

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 182" width="422" height="182" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="422" height="182" fill="#ffffff"/>
+  <line x1="30.0" y1="152.0" x2="198.0" y2="152.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+  <line x1="30.0" y1="152.0" x2="30.0" y2="24.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+  <line x1="30.0" y1="152.0" x2="168.0" y2="14.0" stroke="#111111" stroke-width="0.95" stroke-dasharray="4,2.5"/>
+  <line x1="44.0" y1="38.0" x2="180.0" y2="113.0" stroke="#111111" stroke-width="1.45"/>
+  <polyline points="54.00,152.00 54.00,44.30 137.70,44.30 137.70,90.34 91.66,90.34 91.66,65.02 116.98,65.02 116.98,78.94 103.06,78.94 103.06,71.28 110.72,71.28" fill="none" stroke="#111111" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="114.0" y="170.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">|g′(x)| &lt; 1（收敛）</text>
+  <text x="176.0" y="18.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">y=x</text>
+  <line x1="236.0" y1="152.0" x2="404.0" y2="152.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+  <line x1="236.0" y1="152.0" x2="236.0" y2="24.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+  <line x1="236.0" y1="152.0" x2="374.0" y2="14.0" stroke="#111111" stroke-width="0.95" stroke-dasharray="4,2.5"/>
+  <line x1="272.0" y1="135.0" x2="354.0" y2="16.0" stroke="#111111" stroke-width="1.45"/>
+  <polyline points="322.00,152.00 322.00,62.40 325.60,62.40 325.60,57.18 330.82,57.18 330.82,49.61 338.39,49.61" fill="none" stroke="#111111" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="320.0" y="170.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">|g′(x)| &gt; 1（发散）</text>
+  <text x="382.0" y="18.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="9.5" font-style="italic" fill="#111111">y=x</text>
+</svg>

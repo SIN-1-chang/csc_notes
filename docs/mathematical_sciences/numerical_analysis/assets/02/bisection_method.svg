@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 180" width="392" height="180" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="392" height="180" fill="#ffffff"/>
+  <line x1="36.0" y1="114.0" x2="366.0" y2="114.0" stroke="#111111" stroke-width="1.05" marker-end="url(#tkArr)"/>
+  <text x="372.0" y="118.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12.5" font-style="italic" fill="#111111">x</text>
+  <polyline points="50.00,164.25 53.00,163.45 56.00,162.59 59.00,161.69 62.00,160.74 65.00,159.72 68.00,158.66 71.00,157.53 74.00,156.35 77.00,155.10 80.00,153.79 83.00,152.42 86.00,150.98 89.00,149.48 92.00,147.92 95.00,146.29 98.00,144.59 101.00,142.83 104.00,141.00 107.00,139.10 110.00,137.15 113.00,135.13 116.00,133.05 119.00,130.91 122.00,128.71 125.00,126.46 128.00,124.15 131.00,121.79 134.00,119.39 137.00,116.94 140.00,114.44 143.00,111.91 146.00,109.34 149.00,106.74 152.00,104.12 155.00,101.47 158.00,98.80 161.00,96.12 164.00,93.43 167.00,90.73 170.00,88.04 173.00,85.35 176.00,82.67 179.00,80.00 182.00,77.36 185.00,74.74 188.00,72.15 191.00,69.60 194.00,67.08 197.00,64.62 200.00,62.21 203.00,59.85 206.00,57.56 209.00,55.33 212.00,53.17 215.00,51.09 218.00,49.08 221.00,47.17 224.00,45.34 227.00,43.60 230.00,41.96 233.00,40.42 236.00,38.98 239.00,37.64 242.00,36.42 245.00,35.30 248.00,34.30 251.00,33.41 254.00,32.64 257.00,31.99 260.00,31.45 263.00,31.04 266.00,30.74 269.00,30.57 272.00,30.51 275.00,30.57 278.00,30.76 281.00,31.05 284.00,31.47 287.00,32.00 290.00,32.64 293.00,33.40 296.00,34.26 299.00,35.22 302.00,36.29 305.00,37.46 308.00,38.72 311.00,40.08 314.00,41.53 317.00,43.06 320.00,44.67 323.00,46.36 326.00,48.12 329.00,49.94 332.00,51.84 335.00,53.79 338.00,55.79 341.00,57.85 344.00,59.95 347.00,62.09" fill="none" stroke="#111111" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="76.0" y1="114.0" x2="76.0" y2="156.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="3,2.5"/>
+  <text x="76.0" y="168.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">a<tspan font-style="normal" font-size="8.5" dy="2.5">1</tspan><tspan dy="-2.5"></tspan></text>
+  <line x1="306.0" y1="114.0" x2="306.0" y2="44.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="3,2.5"/>
+  <text x="306.0" y="128.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">b<tspan font-style="normal" font-size="8.5" dy="2.5">1</tspan><tspan dy="-2.5"></tspan></text>
+  <line x1="191.0" y1="114.0" x2="191.0" y2="86.0" stroke="#111111" stroke-width="0.9" stroke-dasharray="3,2.5"/>
+  <text x="191.0" y="128.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">p<tspan font-style="normal" font-size="8.5" dy="2.5">1</tspan><tspan dy="-2.5"></tspan></text>
+  <circle cx="173.0" cy="114.0" r="2.4" fill="#111111"/>
+  <text x="166.0" y="106.0" text-anchor="end" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-style="italic" fill="#111111">p*</text>
+  <text x="133.0" y="146.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10" fill="#111111">下步保留 [a₁, p₁]</text>
+  <line x1="76.0" y1="134.0" x2="191.0" y2="134.0" stroke="#111111" stroke-width="0.9" marker-start="url(#tkArr)" marker-end="url(#tkArr)"/>
+  <text x="312.0" y="36.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">f(x)</text>
+</svg>
