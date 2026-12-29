@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 168" width="386" height="168" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="386" height="168" fill="#ffffff"/>
+  <line x1="48.0" y1="148.0" x2="356.0" y2="148.0" stroke="#111111" stroke-width="1.05" marker-end="url(#tkArr)"/>
+  <line x1="48.0" y1="148.0" x2="48.0" y2="22.0" stroke="#111111" stroke-width="1.05" marker-end="url(#tkArr)"/>
+  <text x="362.0" y="152.0" text-anchor="start" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12.5" font-style="italic" fill="#111111">n</text>
+  <text x="40.0" y="28.0" text-anchor="end" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">|E<tspan font-size="8.5" dy="2.5">n</tspan><tspan dy="-2.5"></tspan>|</text>
+  <line x1="48.0" y1="136.0" x2="336.0" y2="102.0" stroke="#111111" stroke-width="1.35"/>
+  <polyline points="48.00,136.00 51.00,135.91 54.00,135.82 57.00,135.72 60.00,135.62 63.00,135.51 66.00,135.39 69.00,135.27 72.00,135.15 75.00,135.02 78.00,134.88 81.00,134.74 84.00,134.58 87.00,134.42 90.00,134.26 93.00,134.08 96.00,133.90 99.00,133.70 102.00,133.50 105.00,133.29 108.00,133.06 111.00,132.83 114.00,132.58 117.00,132.32 120.00,132.05 123.00,131.77 126.00,131.47 129.00,131.15 132.00,130.82 135.00,130.48 138.00,130.11 141.00,129.73 144.00,129.33 147.00,128.91 150.00,128.47 153.00,128.01 156.00,127.52 159.00,127.02 162.00,126.48 165.00,125.92 168.00,125.33 171.00,124.71 174.00,124.06 177.00,123.38 180.00,122.67 183.00,121.92 186.00,121.13 189.00,120.30 192.00,119.44 195.00,118.53 198.00,117.57 201.00,116.57 204.00,115.51 207.00,114.41 210.00,113.25 213.00,112.03 216.00,110.76 219.00,109.42 222.00,108.01 225.00,106.53 228.00,104.98 231.00,103.35 234.00,101.65 237.00,99.85 240.00,97.97 243.00,96.00 246.00,93.93 249.00,91.75 252.00,89.47 255.00,87.07 258.00,84.56 261.00,81.92 264.00,79.15 267.00,76.24 270.00,73.19 273.00,69.98 276.00,66.62 279.00,63.09 282.00,59.39 285.00,55.50 288.00,51.42 291.00,47.14 294.00,42.64 297.00,37.93 300.00,32.97 303.00,27.78" fill="none" stroke="#111111" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,2.5"/>
+  <text x="272.0" y="120.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">线性：CnE<tspan font-size="8" dy="2">0</tspan><tspan dy="-2"></tspan></text>
+  <text x="220.0" y="48.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">指数：C<tspan font-size="8" dy="-3">n</tspan><tspan dy="3"></tspan>E<tspan font-size="8" dy="2">0</tspan><tspan dy="-2"></tspan>（C &gt; 1）</text>
+</svg>

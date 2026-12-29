@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 180" width="386" height="180" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="386" height="180" fill="#ffffff"/>
+  <rect x="18" y="22" width="56" height="28" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <text x="46.0" y="40.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">R₁,₁</text>
+  <rect x="18" y="72" width="56" height="28" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <text x="46.0" y="90.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">R₂,₁</text>
+  <rect x="18" y="122" width="56" height="28" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <text x="46.0" y="140.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">R₃,₁</text>
+  <rect x="128" y="72" width="56" height="28" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <text x="156.0" y="90.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">R₂,₂</text>
+  <rect x="128" y="122" width="56" height="28" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <text x="156.0" y="140.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">R₃,₂</text>
+  <rect x="238" y="122" width="56" height="28" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <text x="266.0" y="140.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11.5" font-style="italic" fill="#111111">R₃,₃</text>
+  <line x1="74.0" y1="36.0" x2="128.0" y2="86.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+  <line x1="74.0" y1="86.0" x2="128.0" y2="86.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+  <line x1="74.0" y1="86.0" x2="128.0" y2="136.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+  <line x1="74.0" y1="136.0" x2="128.0" y2="136.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+  <line x1="184.0" y1="86.0" x2="238.0" y2="136.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+  <line x1="184.0" y1="136.0" x2="238.0" y2="136.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+  <text x="236.0" y="40.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10" font-style="italic" fill="#111111">O(h²)</text>
+  <text x="236.0" y="56.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10" font-style="italic" fill="#111111">→ O(h⁴) → O(h⁶)</text>
+  <text x="196.0" y="168.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-style="italic" fill="#111111">Rₖ,ⱼ = Rₖ,ⱼ₋₁ + (Rₖ,ⱼ₋₁ − Rₖ₋₁,ⱼ₋₁) / (4ʲ⁻¹ − 1)</text>
+</svg>

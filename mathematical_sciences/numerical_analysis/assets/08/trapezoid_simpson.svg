@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 172" width="422" height="172" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="tkArr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+    <marker id="rayArr" viewBox="0 0 10 8" refX="5" refY="4" markerWidth="5.4" markerHeight="4.4" orient="auto">
+      <path d="M 0 1 L 9 4 L 0 7 L 2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="422" height="172" fill="#ffffff"/>
+  <line x1="32.0" y1="140.0" x2="200.0" y2="140.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+  <polygon points="52,140 52,105.4 172,64.3 172,140" fill="#f3f3f3" stroke="#111111" stroke-width="1.0"/>
+  <text x="116.0" y="158.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">梯形公式（直线）</text>
+  <polyline points="52.00,105.42 55.00,101.54 58.00,97.77 61.00,94.12 64.00,90.61 67.00,87.24 70.00,84.04 73.00,81.01 76.00,78.16 79.00,75.51 82.00,73.05 85.00,70.78 88.00,68.72 91.00,66.87 94.00,65.21 97.00,63.75 100.00,62.48 103.00,61.40 106.00,60.50 109.00,59.77 112.00,59.20 115.00,58.78 118.00,58.50 121.00,58.35 124.00,58.32 127.00,58.39 130.00,58.55 133.00,58.79 136.00,59.10 139.00,59.46 142.00,59.86 145.00,60.29 148.00,60.75 151.00,61.22 154.00,61.70 157.00,62.17 160.00,62.63 163.00,63.09 166.00,63.52 169.00,63.94 172.00,64.34" fill="none" stroke="#111111" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="52.0" cy="105.4" r="2.2" fill="#111111"/>
+  <circle cx="172.0" cy="64.3" r="2.2" fill="#111111"/>
+  <text x="52.0" y="152.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10" font-style="italic" fill="#111111">a</text>
+  <text x="172.0" y="152.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10" font-style="italic" fill="#111111">b</text>
+  <line x1="238.0" y1="140.0" x2="406.0" y2="140.0" stroke="#111111" stroke-width="1.0" marker-end="url(#tkArr)"/>
+  <polyline points="258.00,140.00 258.00,105.42 261.00,101.89 264.00,98.48 267.00,95.21 270.00,92.06 273.00,89.05 276.00,86.16 279.00,83.40 282.00,80.77 285.00,78.26 288.00,75.89 291.00,73.64 294.00,71.52 297.00,69.53 300.00,67.67 303.00,65.94 306.00,64.33 309.00,62.86 312.00,61.51 315.00,60.29 318.00,59.20 321.00,58.24 324.00,57.40 327.00,56.70 330.00,56.12 333.00,55.67 336.00,55.35 339.00,55.16 342.00,55.09 345.00,55.16 348.00,55.35 351.00,55.67 354.00,56.12 357.00,56.70 360.00,57.41 363.00,58.24 366.00,59.21 369.00,60.30 372.00,61.52 375.00,62.87 378.00,64.34 378.00,140.00" fill="#f3f3f3" stroke="#111111" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="258.00,105.42 261.00,101.89 264.00,98.48 267.00,95.21 270.00,92.06 273.00,89.05 276.00,86.16 279.00,83.40 282.00,80.77 285.00,78.26 288.00,75.89 291.00,73.64 294.00,71.52 297.00,69.53 300.00,67.67 303.00,65.94 306.00,64.33 309.00,62.86 312.00,61.51 315.00,60.29 318.00,59.20 321.00,58.24 324.00,57.40 327.00,56.70 330.00,56.12 333.00,55.67 336.00,55.35 339.00,55.16 342.00,55.09 345.00,55.16 348.00,55.35 351.00,55.67 354.00,56.12 357.00,56.70 360.00,57.41 363.00,58.24 366.00,59.21 369.00,60.30 372.00,61.52 375.00,62.87 378.00,64.34" fill="none" stroke="#111111" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,2"/>
+  <circle cx="318.0" cy="59.2" r="2.2" fill="#111111"/>
+  <text x="322.0" y="158.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">辛普森公式（抛物线）</text>
+  <polyline points="258.00,105.42 261.00,101.54 264.00,97.77 267.00,94.12 270.00,90.61 273.00,87.24 276.00,84.04 279.00,81.01 282.00,78.16 285.00,75.51 288.00,73.05 291.00,70.78 294.00,68.72 297.00,66.87 300.00,65.21 303.00,63.75 306.00,62.48 309.00,61.40 312.00,60.50 315.00,59.77 318.00,59.20 321.00,58.78 324.00,58.50 327.00,58.35 330.00,58.32 333.00,58.39 336.00,58.55 339.00,58.79 342.00,59.10 345.00,59.46 348.00,59.86 351.00,60.29 354.00,60.75 357.00,61.22 360.00,61.70 363.00,62.17 366.00,62.63 369.00,63.09 372.00,63.52 375.00,63.94 378.00,64.34" fill="none" stroke="#111111" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="258.0" cy="105.4" r="2.2" fill="#111111"/>
+  <circle cx="378.0" cy="64.3" r="2.2" fill="#111111"/>
+  <text x="258.0" y="152.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10" font-style="italic" fill="#111111">a</text>
+  <text x="378.0" y="152.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10" font-style="italic" fill="#111111">b</text>
+</svg>

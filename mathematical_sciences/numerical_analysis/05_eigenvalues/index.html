@@ -8,31 +8,31 @@
       
       
       
-        <link rel="canonical" href="https://SIN-1-chang.github.io/csc_notes/mathematical_sciences/numerical_analysis/numerical_errors/">
+        <link rel="canonical" href="https://SIN-1-chang.github.io/csc_notes/mathematical_sciences/numerical_analysis/05_eigenvalues/">
       
       
-        <link rel="prev" href="../">
+        <link rel="prev" href="../04_iterative_linear_solvers/">
       
       
-        <link rel="next" href="../../../artificial_intelligence/">
+        <link rel="next" href="../06_interpolation/">
       
       
         
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
     
     
       
-        <title>数值误差 - csc_notes</title>
+        <title>05 特征值与特征向量近似 - csc_notes</title>
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -77,6 +77,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#chapter-9-approximating-eigenvalues" class="md-skip">
+          跳转至
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -109,7 +114,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              数值误差
+              05 特征值与特征向量近似
             
           </span>
         </div>
@@ -2068,6 +2073,26 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -2124,6 +2149,118 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../numerical_errors.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 数学基础与误差分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_nonlinear_equations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 单变量方程求根
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03_direct_linear_solvers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 线性方程组直接解法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_iterative_linear_solvers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 线性方程组迭代解法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
@@ -2133,6 +2270,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 特征值与特征向量近似
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -2141,7 +2298,7 @@
   <span class="md-ellipsis">
     
   
-    数值误差
+    05 特征值与特征向量近似
   
 
     
@@ -2151,6 +2308,265 @@
 
       </a>
       
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-gershgorin-circle-theorem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1 盖尔圆盘定理 (Gershgorin Circle Theorem)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-power-method" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 幂法 (The Power Method)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2 幂法 (The Power Method)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 归一化幂法迭代
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 期末高频：位移加速与求模第二大特征值
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-inverse-power-method" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3 反幂法 (Inverse Power Method)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4 课后作业说明
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06_interpolation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 插值与多项式逼近
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07_approximation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 逼近论与最小二乘法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08_diff_and_integration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 数值微分与积分
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09_ode_ivp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 常微分方程初值问题
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_optimization_supplement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 选讲：数值优化基础
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_final_review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期末总复习与作业题号总表
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -2349,6 +2765,88 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-gershgorin-circle-theorem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1 盖尔圆盘定理 (Gershgorin Circle Theorem)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-the-power-method" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 幂法 (The Power Method)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2 幂法 (The Power Method)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 归一化幂法迭代
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 期末高频：位移加速与求模第二大特征值
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-inverse-power-method" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3 反幂法 (Inverse Power Method)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4 课后作业说明
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -2431,9 +2929,61 @@
 
 
 
-  <h1>数值误差</h1>
-
-
+<h1 id="chapter-9-approximating-eigenvalues">Chapter 9: Approximating Eigenvalues（特征值与特征向量近似）<a class="headerlink" href="#chapter-9-approximating-eigenvalues" title="Permanent link">&para;</a></h1>
+<div class="admonition abstract">
+<p class="admonition-title">Abstract</p>
+<p>Numerical Analysis | 第九章课堂整合笔记</p>
+<p>参考：<code>NA06_Ch9_B.ppt</code>、Burden &amp; Faires Ch 9（§9.2 幂法与反幂法 + 盖尔圆盘定理）。</p>
+</div>
+<h2 id="1-gershgorin-circle-theorem">1 盖尔圆盘定理 (Gershgorin Circle Theorem)<a class="headerlink" href="#1-gershgorin-circle-theorem" title="Permanent link">&para;</a></h2>
+<p>对 <span class="arithmatex">\(n\times n\)</span> 矩阵 <span class="arithmatex">\(A\)</span>，定义第 <span class="arithmatex">\(i\)</span> 个圆盘（以对角元 <span class="arithmatex">\(a_{ii}\)</span> 为圆心、该行其余元素绝对值之和为半径）：</p>
+<div class="arithmatex">\[
+R_i = \left\{ z \in \mathbb{C} : \lvert z - a_{ii}\rvert \le \sum_{j=1,\,j\neq i}^{n} \lvert a_{ij}\rvert \right\}
+\]</div>
+<p>则 <strong><span class="arithmatex">\(A\)</span> 的所有特征值都落在 <span class="arithmatex">\(\bigcup_{i=1}^n R_i\)</span> 中</strong>；且若某 <span class="arithmatex">\(k\)</span> 个圆盘的并集与其他圆盘互不相交，则该并集内恰有 <span class="arithmatex">\(k\)</span> 个特征值（计重数）。</p>
+<p><img alt="盖尔圆盘定理复平面示意" src="../assets/05/gershgorin_disks.svg" /></p>
+<p><em>图 5.1　复平面上的盖尔圆盘：所有特征值必落在各圆盘并集内</em></p>
+<hr />
+<h2 id="2-the-power-method">2 幂法 (The Power Method)<a class="headerlink" href="#2-the-power-method" title="Permanent link">&para;</a></h2>
+<p>假设 <span class="arithmatex">\(A\)</span> 可对角化且具有唯一<strong>主特征值（模最大）</strong>：<span class="arithmatex">\(\lvert\lambda_1\rvert &gt; \lvert\lambda_2\rvert \ge \dots \ge \lvert\lambda_n\rvert\)</span>。</p>
+<h3 id="21">2.1 归一化幂法迭代<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
+<p>任取初始非零向量 <span class="arithmatex">\(\vec{x}^{(0)}\)</span>（要求其在 <span class="arithmatex">\(\vec{v}_1\)</span> 方向有非零分量），重复：</p>
+<ol>
+<li>计算 <span class="arithmatex">\(\vec{y}^{(k)} = A\vec{x}^{(k-1)}\)</span>；</li>
+<li>取最大模分量索引 <span class="arithmatex">\(p_k\)</span>（使 <span class="arithmatex">\(\lvert y_{p_k}^{(k)}\rvert = \lVert\vec{y}^{(k)}\rVert_\infty\)</span>）；</li>
+<li>
+<p>特征值近似：<span class="arithmatex">\(\mu^{(k)} = y_{p_k}^{(k)} / x_{p_k}^{(k-1)}\)</span>；归一化：<span class="arithmatex">\(\vec{x}^{(k)} = \vec{y}^{(k)} / y_{p_k}^{(k)}\)</span>。</p>
+</li>
+<li>
+<p><strong>收敛速率</strong>：由比率 <strong><span class="arithmatex">\(\lvert \lambda_2 / \lambda_1\rvert\)</span></strong> 决定（比值越小越快）。</p>
+</li>
+<li><strong>失效情形</strong>：若 <span class="arithmatex">\(\lambda_1 = -\lambda_2\)</span>（一对等模异号特征值），或初始向量恰与主特征向量正交（<span class="arithmatex">\(\alpha_1 = 0\)</span>），幂法不收敛。可用 <strong>Aitken <span class="arithmatex">\(\Delta^2\)</span></strong> 加速 <span class="arithmatex">\(\mu^{(k)}\)</span>。</li>
+<li><strong>对称阵加速</strong>：对实对称矩阵 <span class="arithmatex">\(A\)</span>，可用 <strong>Rayleigh 商</strong> <span class="arithmatex">\(\mu^{(k)} = \dfrac{(\vec{x}^{(k)})^T A \vec{x}^{(k)}}{(\vec{x}^{(k)})^T \vec{x}^{(k)}}\)</span> 获得二阶特征值精度！</li>
+</ol>
+<h3 id="22">2.2 期末高频：位移加速与求模第二大特征值<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>位移幂法（Shift）</strong>：矩阵 <span class="arithmatex">\(A - pI\)</span> 的特征值为 <span class="arithmatex">\(\lambda_i - p\)</span>。当已知 <span class="arithmatex">\(\lambda_1 &gt; \lambda_2 \ge \dots \ge \lambda_n\)</span> 时，课件 <code>NA06_Ch9_B.ppt</code> S6 指出<strong>最优位移</strong>为：</li>
+</ol>
+<div class="arithmatex">\[
+p = \frac{\lambda_2 + \lambda_n}{2}
+\]</div>
+<p>可将最慢的次主导比值压到最小！
+2. <strong>求模第二大特征值 <span class="arithmatex">\(\lambda_2\)</span>（降阶 / 正交化 / Deflation）</strong>：
+   - 若已知主特征值 <span class="arithmatex">\(\lambda_1\)</span> 与主特征向量 <span class="arithmatex">\(\vec{v}_1\)</span>，可通过构造<strong>降阶矩阵（Wielandt deflation）</strong>消除 <span class="arithmatex">\(\lambda_1\)</span>，或每次在幂法迭代中将当前向量<strong>正交投影到 <span class="arithmatex">\(\vec{v}_1^\perp\)</span></strong>（对称阵直接 <span class="arithmatex">\(\vec{y} \leftarrow \vec{y} - \frac{\vec{v}_1^T\vec{y}}{\vec{v}_1^T\vec{v}_1}\vec{v}_1\)</span>），再运行幂法即可收敛到 <span class="arithmatex">\(\lambda_2\)</span>！</p>
+<hr />
+<h2 id="3-inverse-power-method">3 反幂法 (Inverse Power Method)<a class="headerlink" href="#3-inverse-power-method" title="Permanent link">&para;</a></h2>
+<p>若已知某个特征值 <span class="arithmatex">\(\lambda_i\)</span> 最靠近指定常数 <span class="arithmatex">\(q\)</span>（即 <span class="arithmatex">\(\lvert\lambda_i - q\rvert \ll \lvert\lambda_j - q\rvert\)</span>，<span class="arithmatex">\(j\neq i\)</span>），则 <span class="arithmatex">\((A - qI)^{-1}\)</span> 的主特征值恰为 <span class="arithmatex">\(\dfrac{1}{\lambda_i - q}\)</span>。</p>
+<p>每次不显式求逆，而是<strong>预分解 <span class="arithmatex">\(PA - PqI = LU\)</span></strong>，迭代解线性方程组：</p>
+<div class="arithmatex">\[
+(A - qI)\vec{y}^{(k)} = \vec{x}^{(k-1)}, \qquad \mu^{(k)} = \frac{y_{p_k}^{(k)}}{x_{p_k}^{(k-1)}} \implies \lambda_i \approx q + \frac{1}{\mu^{(k)}}
+\]</div>
+<ul>
+<li>取 <span class="arithmatex">\(q = 0\)</span> 即求<strong>模最小特征值</strong>；若 <span class="arithmatex">\(q\)</span> 每步更新为当前 Rayleigh 商，即得<strong>三次收敛的 Rayleigh 商迭代</strong>。</li>
+</ul>
+<h2 id="4">4 课后作业说明<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
+<ul>
+<li><code>NA06_Ch9_B.ppt</code> 未单独列出书面作业题号；建议重点掌握：归一化幂法手算 2–3 步、反幂法求靠近 <span class="arithmatex">\(q\)</span> 的特征值、降阶/正交化求 <span class="arithmatex">\(\lambda_2\)</span>、以及 CC98 提到的 Aitken 加速与最优位移。</li>
+</ul>
 
 
 
@@ -2489,10 +3039,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       
