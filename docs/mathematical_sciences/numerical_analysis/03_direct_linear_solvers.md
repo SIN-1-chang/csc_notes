@@ -43,6 +43,51 @@ $$
 * **Crout 分解**：$u_{ii} = 1$。
 * **存在唯一性**：若 $A$ 的所有 $1, \dots, n-1$ 阶顺序主子式非零，则无行交换 $LU$ 分解存在且唯一；若需要行交换，则存在置换矩阵 $P$ 使 $PA = LU$。
 
+<details markdown="1">
+<summary>手算全流程示例：Doolittle $LU$ 分解 + 前代 + 回代完整 $3\times 3$ 流程</summary>
+
+**问题**：用 Doolittle $LU$ 分解（$l_{ii}=1$）求解方程组 $A\vec{x}=\vec{b}$：
+
+$$
+A = \begin{bmatrix} 2 & 1 & 1 \\ 4 & 3 & 3 \\ 8 & 7 & 9 \end{bmatrix}, \qquad \vec{b} = \begin{bmatrix} 4 \\ 10 \\ 24 \end{bmatrix}
+$$
+
+**第 1 步：高斯消去同时记录乘子 $m_{ik}$**
+
+* **消去第 1 列**（主元 $a_{11}=2$）：
+  - 乘子 $l_{21} = m_{21} = \dfrac{4}{2} = \mathbf{2}$，$R_2 \leftarrow R_2 - 2R_1 \implies [0,\; 1,\; 1]$
+  - 乘子 $l_{31} = m_{31} = \dfrac{8}{2} = \mathbf{4}$，$R_3 \leftarrow R_3 - 4R_1 \implies [0,\; 3,\; 5]$
+  - 当前矩阵：$\begin{bmatrix} 2 & 1 & 1 \\ 0 & 1 & 1 \\ 0 & 3 & 5 \end{bmatrix}$
+
+* **消去第 2 列**（主元 $a_{22}^{(2)}=1$）：
+  - 乘子 $l_{32} = m_{32} = \dfrac{3}{1} = \mathbf{3}$，$R_3 \leftarrow R_3 - 3R_2 \implies [0,\; 0,\; 2]$
+
+**第 2 步：写出 $L$ 与 $U$（强烈建议心算验算 $LU=A$）**
+
+$$
+L = \begin{bmatrix} 1 & 0 & 0 \\ \mathbf{2} & 1 & 0 \\ \mathbf{4} & \mathbf{3} & 1 \end{bmatrix}, \qquad U = \begin{bmatrix} 2 & 1 & 1 \\ 0 & 1 & 1 \\ 0 & 0 & 2 \end{bmatrix}
+$$
+
+快速验算：$L_{3,:}\cdot U_{:,3} = 4(1) + 3(1) + 1(2) = 9 = a_{33}$，正确！
+
+**第 3 步：前代求解 $L\vec{y} = \vec{b}$（从上往下）**
+
+* $y_1 = 4$
+* $2y_1 + y_2 = 10 \implies y_2 = 10 - 8 = 2$
+* $4y_1 + 3y_2 + y_3 = 24 \implies y_3 = 24 - 16 - 6 = 2$
+
+得 $\vec{y} = [4,\; 2,\; 2]^T$。
+
+**第 4 步：回代求解 $U\vec{x} = \vec{y}$（从下往上）**
+
+* $2x_3 = 2 \implies x_3 = 1$
+* $x_2 + x_3 = 2 \implies x_2 = 2 - 1 = 1$
+* $2x_1 + x_2 + x_3 = 4 \implies x_1 = \dfrac{4 - 1 - 1}{2} = 1$
+
+最终解 $\vec{x} = [1,\; 1,\; 1]^T$。若考题紧接着要求解**同一个 $A$ 的另一个右端项 $\vec{b}'$**，无需重做第 1–2 步，直接重做第 3–4 步即可！
+
+</details>
+
 ---
 
 ## 3 特殊矩阵分解：严格对角占优、对称正定与三对角
@@ -79,46 +124,120 @@ $$
 
 ## 4 课后作业与典型例题精解（Burden & Faires 第 7 版）
 
-> 对应课件作业：`p.357–358 #8, 11`；`p.397 #7`；`p.401–402` 证明；`p.412 #17`（另附 Cholesky/SPD 判定思路与 `#16` 对比）。
+> 对应课件作业：`p.357–358 #8, 11`；`p.397 #7`；`p.412 #17`。
 
 <details markdown="1">
-<summary>§6.1 #8 & #11（作业）　Gauss–Jordan 消去法与精确运算量对比</summary>
+<summary>§6.1 #8（作业）　写出 Gauss–Jordan 消去法的规范伪代码算法</summary>
 
-**题目**：
-- **#8**：用 Gauss–Jordan 法（把主元上方和下方元素**同时**消成 0，最后每行直接除以主元）求解给定线性方程组，并对比高斯消去法。
-- **#11**：证明 Gauss–Jordan 法求解 $n\times n$ 方程组需要 **$\dfrac{n^3}{2} + n^2 - \dfrac{n}{2}$** 次乘除和 **$\dfrac{n^3}{2} - \dfrac{n}{2}$** 次加减（约为高斯消去法 $\approx \frac{1}{3}n^3$ 的 **1.5 倍**！）。
+**题目**：Gauss–Jordan 消去法是对标准高斯消去法的改造：在第 $i$ 步中，不仅消去主元**下方**行 $E_{i+1}, \dots, E_n$ 的 $x_i$ 系数，同时消去主元**上方**行 $E_1, \dots, E_{i-1}$ 的 $x_i$ 系数，最终将增广矩阵 $[A \mid \mathbf{b}]$ 化为对角矩阵，直接由 $x_i = a_{i,n+1}^{(i)} / a_{ii}^{(i)}$ 得出解（免去回代）。**请仿照教材 Algorithm 6.1 的格式构造 Gauss–Jordan 算法。**
 
-**#11 证明核心**：第 $i$ 步（$i = 1, \dots, n$）需消去**其余 $n-1$ 行**的第 $i$ 列元素，每行从第 $i+1$ 列到第 $n+1$ 列共 $(n + 1 - i)$ 个位置（另加 $n-1$ 次求乘子）：
-- 乘除总次数（含最后 $n$ 次除以对角主元）：
+**解题思路**：把 Algorithm 6.1 的内层循环 `for j = i+1 to n` 改为 `for j = 1 to n (j != i)`，并在最后把回代阶段替换为一行对角除法即可！
 
-$$
-\sum_{i=1}^{n} (n-1)\big[1 + (n+1-i)\big] + n = (n-1)\sum_{i=1}^{n}(n+2-i) + n = (n-1)\frac{n(n+3)}{2} + n = \frac{n^3}{2} + n^2 - \frac{n}{2}
-$$
+**详细算法（伪代码）**：
 
-- 加减总次数：
+- **输入**：方程阶数 $n$；增广矩阵 $A = [a_{ij}]$（$1 \le i \le n,\; 1 \le j \le n+1$）。
+- **输出**：解向量 $(x_1, \dots, x_n)$，或提示“无唯一解”。
 
-$$
-\sum_{i=1}^{n}(n-1)(n+1-i) = (n-1)\frac{n(n+1)}{2} = \frac{n^3}{2} - \frac{n}{2}
-$$
+```text
+Step 1  For i = 1, ..., n do Steps 2-4:
+Step 2      Let p be the smallest integer with i <= p <= n and a[p][i] != 0.
+            If no integer p can be found, then OUTPUT("no unique solution exists"); STOP.
+Step 3      If p != i then perform row swap (E_p <-> E_i).
+Step 4      For j = 1, ..., n do:            // 同时消去上方 (j < i) 和下方 (j > i)
+                If j != i then:
+                    Set m_ji = a[j][i] / a[i][i]
+                    Perform (E_j - m_ji * E_i) -> E_j
+Step 5  For i = 1, ..., n do:                // 免回代，直接除以主元
+            Set x[i] = a[i][n+1] / a[i][i]
+Step 6  OUTPUT(x[1], ..., x[n]); STOP.
+```
 
-*启示*：实际解方程组**优先用高斯消去 / $LU$ 分解**，Gauss–Jordan 仅适合同时求逆矩阵 $[A \mid I] \to [I \mid A^{-1}]$。
+> **易错点**：
+> 1. Step 4 必须跳过 `j == i`，否则会把当前主元行自己减成全零！
+> 2. 实际编码时，更新行 `E_j` 的列循环只需从 `k = i+1` 到 `n+1`（或把 `a[j][i]` 直接置 0），可以避免无意义的零减零运算。
 
 </details>
 
 <details markdown="1">
-<summary>§6.5 #7（作业）　$LU$ 分解与前代 $L\vec{y} = \vec{b}$ 浮点运算量证明</summary>
+<summary>§6.1 #11（作业）　Gauss–Jordan 精确运算量证明与高斯消去法数值对比表</summary>
 
-**题目**：证明在 Doolittle $LU$ 分解中（设 $l_{ii} = 1$），分解阶段需 $\frac{1}{3}n^3 - \frac{1}{3}n$ 次乘除与 $\frac{1}{3}n^3 - \frac{1}{2}n^2 + \frac{1}{6}n$ 次加减；求解 $L\vec{y} = \vec{b}$ 需 $\frac{1}{2}n^2 - \frac{1}{2}n$ 次乘除与加减。
+**题目**：
+- (a) 证明 Gauss–Jordan 法求解 $n \times n$ 线性方程组需要 $\dfrac{n^3}{2} + n^2 - \dfrac{n}{2}$ 次乘除法和 $\dfrac{n^3}{2} - \dfrac{n}{2}$ 次加减法；
+- (b) 列出 $n = 3, 10, 50, 100$ 时 Gauss–Jordan 与高斯消去法（Algorithm 6.1）的运算次数对比表，说明哪种方法计算量更少。
 
-**证明**：
-1. **分解阶段**（第 $i$ 步，$i = 1,\dots,n-1$，对 $j = i+1,\dots,n$ 消元，只更新系数矩阵 $A$，不更新 $\vec{b}$）：
-   - 计算乘子 $m_{ji} = a_{ji}/a_{ii}$：$(n-i)$ 次除法；
-   - 更新第 $j$ 行 $k = i+1,\dots,n$：$(n-i)$ 次乘法与 $(n-i)$ 次减法；
-   - 合计乘除：$\sum_{i=1}^{n-1}\big[(n-i) + (n-i)^2\big] = \frac{(n-1)n}{2} + \frac{(n-1)n(2n-1)}{6} = \mathbf{\dfrac{1}{3}n^3 - \dfrac{1}{3}n}$；
-   - 合计加减：$\sum_{i=1}^{n-1}(n-i)^2 = \mathbf{\dfrac{1}{3}n^3 - \dfrac{1}{2}n^2 + \dfrac{1}{6}n}$。
-2. **前代阶段**（$y_i = b_i - \sum_{j=1}^{i-1} l_{ij}y_j$，因 $l_{ii} = 1$ 无需除法）：
-   - 对每个 $i = 2,\dots,n$ 需 $(i-1)$ 次乘法和 $(i-1)$ 次减法；
-   - 合计各 $\sum_{i=2}^{n}(i-1) = \mathbf{\dfrac{1}{2}n^2 - \dfrac{1}{2}n}$。
+**解题思路**：把每一步需要更新的**行数**与**列数**数清楚，利用求和公式 $\sum_{i=1}^n i = \frac{n(n+1)}{2}$ 即可一次证出。
+
+**详细解答**：
+
+**(a) 精确计数证明**：
+在第 $i$ 步消元（$i = 1, \dots, n$）中：
+- 需要消去**除第 $i$ 行外的其余 $n-1$ 行**的第 $i$ 列元素；
+- 对每一行 $j \neq i$：
+  - 先做 **1 次除法**计算乘子 $m_{ji} = a_{ji}/a_{ii}$；
+  - 对列 $k = i+1, \dots, n+1$（共 **$n + 1 - i$** 列），各做 **1 次乘法与 1 次减法**。
+- 最后 Step 5 求出 $x_i = a_{i,n+1}/a_{ii}$，共需 **$n$ 次除法**。
+
+因此：
+- **乘除法总数**：
+
+$$
+\begin{aligned}
+\text{M/D} &= \sum_{i=1}^{n} (n-1)\big[1 + (n + 1 - i)\big] + n = (n-1)\sum_{i=1}^{n}(n + 2 - i) + n \\
+&= (n-1)\left[n(n+2) - \frac{n(n+1)}{2}\right] + n = (n-1)\frac{n(n+3)}{2} + n \\
+&= \frac{n(n^2 + 2n - 3) + 2n}{2} = \mathbf{\frac{n^3}{2} + n^2 - \frac{n}{2}}
+\end{aligned}
+$$
+
+- **加减法总数**：
+
+$$
+\text{A/S} = \sum_{i=1}^{n}(n-1)(n + 1 - i) = (n-1)\frac{n(n+1)}{2} = \mathbf{\frac{n^3}{2} - \frac{n}{2}}
+$$
+
+**(b) 对比表**（标准高斯消去法 Algorithm 6.1：乘除 $\frac{n^3}{3}+n^2-\frac{n}{3}$，加减 $\frac{n^3}{3}+\frac{n^2}{2}-\frac{5n}{6}$）：
+
+| $n$ | GJ 乘除 | 高斯消去 乘除 | GJ 加减 | 高斯消去 加减 |
+| :---: | :---: | :---: | :---: | :---: |
+| $3$ | `21` | `17` | `12` | `11` |
+| $10$ | `595` | `430` | `495` | `375` |
+| $50$ | `64,975` | `44,150` | `62,475` | `42,875` |
+| $100$ | `509,950` | `343,300` | `499,950` | `338,250` |
+
+> **结论**：**高斯消去法显著更省计算量**——当 $n$ 较大时，Gauss–Jordan 的计算量约为高斯消去法的 **1.5 倍**（$\frac{1}{2}n^3$ vs. $\frac{1}{3}n^3$），因此求解方程组优先用高斯消去 / $LU$ 分解，Gauss–Jordan 仅适合同时求逆矩阵 $[A\mid I]\to[I\mid A^{-1}]$。
+
+</details>
+
+<details markdown="1">
+<summary>§6.5 #7（作业）　Doolittle $LU$ 分解与前代 $L\vec{y} = \vec{b}$ 运算量证明</summary>
+
+**题目**：证明在对 $n \times n$ 矩阵做 Doolittle $LU$ 分解（约定对角元 $l_{ii} = 1$）时：
+- (a) 分解阶段需要 $\dfrac{1}{3}n^3 - \dfrac{1}{3}n$ 次乘除法和 $\dfrac{1}{3}n^3 - \dfrac{1}{2}n^2 + \dfrac{1}{6}n$ 次加减法；
+- (b) 前代求解 $L\vec{y} = \vec{b}$ 需要 $\dfrac{1}{2}n^2 - \dfrac{1}{2}n$ 次乘除法和同等次数的加减法。
+
+**解题思路**：与高斯消去法唯一区别是**分解阶段不触碰右端向量 $\vec{b}$**，故每行只需更新到第 $n$ 列（而不是 $n+1$ 列）。
+
+**详细解答**：
+
+1. **分解阶段**（外层 $i = 1, \dots, n-1$，内层消去行 $j = i+1, \dots, n$，共 $(n-i)$ 行）：
+   - 求乘子 $l_{ji} = a_{ji}^{(i)}/a_{ii}^{(i)}$：每行 1 次除法 $\implies (n-i)$ 次；
+   - 更新列 $k = i+1, \dots, n$（共 $(n-i)$ 列）：每项 1 次乘法 + 1 次减法 $\implies (n-i)^2$ 次。
+   - 令 $m = n - i$（随 $i$ 从 $1$ 到 $n-1$，$m$ 从 $n-1$ 遍历到 $1$）：
+     - 乘除总数：
+
+$$
+\sum_{m=1}^{n-1}(m + m^2) = \frac{(n-1)n}{2} + \frac{(n-1)n(2n-1)}{6} = \frac{(n-1)n(2n+2)}{6} = \frac{n(n^2-1)}{3} = \mathbf{\frac{1}{3}n^3 - \frac{1}{3}n}
+$$
+
+     - 加减总数：
+
+$$
+\sum_{m=1}^{n-1} m^2 = \frac{(n-1)n(2n-1)}{6} = \frac{2n^3 - 3n^2 + n}{6} = \mathbf{\frac{1}{3}n^3 - \frac{1}{2}n^2 + \frac{1}{6}n}
+$$
+
+2. **前代求解 $L\vec{y} = \vec{b}$**（利用 $l_{ii}=1$，公式为 $y_1 = b_1$，$y_i = b_i - \sum_{j=1}^{i-1} l_{ij}y_j$）：
+   - $i = 1$：0 次运算；
+   - $i = 2, \dots, n$：无需除法，各做 $(i-1)$ 次乘法和 $(i-1)$ 次减法；
+   - 合计乘法 = 合计减法 = $\sum_{i=2}^n (i-1) = \mathbf{\dfrac{1}{2}n^2 - \dfrac{1}{2}n}$。
 
 </details>
 
@@ -131,21 +250,40 @@ $$
 A = \begin{pmatrix} \alpha & 1 & 0 \\ \beta & 2 & 1 \\ 0 & 1 & 2 \end{pmatrix}
 $$
 
-求使 $A$ 满足以下性质的 $\alpha, \beta$：(a) 奇异；(b) 严格对角占优；(c) 对称；(d) 对称正定。
+分别求使 $A$ 满足下列性质的所有实数 $\alpha, \beta$ 条件：
+- (a) 奇异（不可逆）；
+- (b) 严格对角占优；
+- (c) 对称；
+- (d) 对称正定。
 
-**解答**：
-- **(a) 奇异（$\det A = 0$）**：按第一行展开 $\det A = \alpha(4 - 1) - 1(2\beta - 0) = 3\alpha - 2\beta = 0 \implies \mathbf{\beta = \dfrac{3}{2}\alpha}$（即 $3\alpha = 2\beta$）。
-- **(b) 严格对角占优**：逐行检验：
-  - 第 1 行：$\lvert\alpha\rvert > \lvert 1\rvert + 0 \implies \lvert\alpha\rvert > 1$；
+**解题思路**：严格套用四个判定准则——$\det A=0$、每行 $|a_{ii}| > \sum_{j\neq i}|a_{ij}|$、$a_{ij}=a_{ji}$、对称阵 Sylvester 准则（所有顺序主子式 $> 0$）。
+
+**详细解答**：
+
+- **(a) 奇异（$\det A = 0$）**：按第 1 行展开行列式：
+
+$$
+\det A = \alpha \begin{vmatrix} 2 & 1 \\ 1 & 2 \end{vmatrix} - 1 \begin{vmatrix} \beta & 1 \\ 0 & 2 \end{vmatrix} = \alpha(4-1) - 1(2\beta-0) = 3\alpha - 2\beta
+$$
+
+  令 $\det A = 0 \implies \mathbf{3\alpha = 2\beta}$（即 $\beta = \dfrac{3}{2}\alpha$）。
+
+- **(b) 严格对角占优**：逐行检查主元绝对值是否**严格大于**同行非对角元绝对值之和：
+  - 第 1 行：$\lvert\alpha\rvert > \lvert 1\rvert + \lvert 0\rvert \implies \lvert\alpha\rvert > 1$；
   - 第 2 行：$\lvert 2\rvert > \lvert\beta\rvert + \lvert 1\rvert \implies \lvert\beta\rvert < 1$；
-  - 第 3 行：$\lvert 2\rvert > 0 + \lvert 1\rvert = 1$（恒成立）。
-  - 故条件为 **$\lvert\alpha\rvert > 1$ 且 $\lvert\beta\rvert < 1$**。
-- **(c) 对称（$A = A^T$）**：唯一非对称对为 $(1,2)$ 与 $(2,1)$，故 **$\beta = 1$**（$\alpha$ 任意）。
-- **(d) 正定（对称 + 顺序主子式全 $> 0$）**：
-  - 由对称性必有 **$\beta = 1$**；
-  - 1 阶主子式：$\Delta_1 = \alpha > 0$；
-  - 2 阶主子式：$\Delta_2 = 2\alpha - 1 > 0 \implies \alpha > \frac{1}{2}$；
-  - 3 阶主子式：$\Delta_3 = 3\alpha - 2 > 0 \implies \alpha > \frac{2}{3}$。
-  - 取交集得 **$\beta = 1$ 且 $\alpha > \dfrac{2}{3}$**。
+  - 第 3 行：$\lvert 2\rvert > \lvert 0\rvert + \lvert 1\rvert = 1$（恒成立）。
+  - 综合得：**$\lvert\alpha\rvert > 1$ 且 $\lvert\beta\rvert < 1$**。
+
+- **(c) 对称（$A = A^T$）**：对比 $(i,j)$ 与 $(j,i)$：$(1,3)=(3,1)=0$，$(2,3)=(3,2)=1$，仅需 $(1,2)=(2,1)$，即 **$\beta = 1$**（$\alpha \in \mathbb{R}$ 任意）。
+
+- **(d) 对称正定（SPD）**：
+  1. 先满足对称性：$\mathbf{\beta = 1}$；
+  2. 再检验全部 3 个顺序主子式严格为正：
+     - $\Delta_1 = \alpha > 0 \implies \alpha > 0$；
+     - $\Delta_2 = \begin{vmatrix}\alpha & 1 \\ 1 & 2\end{vmatrix} = 2\alpha - 1 > 0 \implies \alpha > \dfrac{1}{2}$；
+     - $\Delta_3 = \det A = 3\alpha - 2(1) = 3\alpha - 2 > 0 \implies \alpha > \dfrac{2}{3}$。
+  3. 三者取交集得：**$\beta = 1$ 且 $\alpha > \dfrac{2}{3}$**。
+
+> **易错提醒**：正定判定必须取所有顺序主子式 $>0$ 的交集；本题中若 $\alpha = 0.6$，$\Delta_1, \Delta_2 > 0$ 但 $\Delta_3 = -0.2 < 0$，仍然不是正定阵！
 
 </details>
