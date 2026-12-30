@@ -99,7 +99,7 @@ nav:
           - 7 点估计与估计量评价标准: mathematical_sciences/probability_theory_and_statistics/7_point_estimation_and_evaluation.md
       - 数值分析:
           - mathematical_sciences/numerical_analysis/index.md
-          - 01 数学基础与误差分析: mathematical_sciences/numerical_analysis/numerical_errors.md
+          - 01 数学基础与误差分析: mathematical_sciences/numerical_analysis/01_numerical_errors.md
           - 02 单变量方程求根: mathematical_sciences/numerical_analysis/02_nonlinear_equations.md
           - 03 线性方程组直接解法: mathematical_sciences/numerical_analysis/03_direct_linear_solvers.md
           - 04 线性方程组迭代解法: mathematical_sciences/numerical_analysis/04_iterative_linear_solvers.md

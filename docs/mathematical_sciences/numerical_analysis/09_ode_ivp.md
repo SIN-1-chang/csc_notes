@@ -5,6 +5,14 @@
 
     参考：`NA12_Ch5_B.ppt`、`NA14_Ch5_B(3).ppt`、`NA15_Ch5_B.pptx`、Burden & Faires Ch 5。
 
+## 0 本章研究的基本问题
+
+- **基本问题**：已知微分方程 $y'(t) = f(t, y)$ 与初值 $y(a) = \alpha$，在无法求出解析通解时，如何在离散时间网格 $t_0 < t_1 < \dots < t_N$ 上一步步推算出近似解 $w_i \approx y(t_i)$？
+- **核心矛盾**：**单步精度、计算量（$f$ 求值次数）与数值稳定性**三角权衡——高阶显式方法看似很准，但在**刚性方程**面前只要步长稍大，误差就会指数爆炸。
+- **本章路线**：Lipschitz 适定性（确认问题本身值得算） → 欧拉/高阶 Taylor/Runge–Kutta（单步内采样多点斜率提精度） → Adams 多步法与预测-校正（复用历史斜率省计算量） → 绝对稳定域分析（用隐式方法驯服刚性方程）。
+
+---
+
 ## 1 适定性与单步法：Euler、Taylor 与 Runge–Kutta
 
 考虑初值问题 $y'(t) = f(t, y), \; a \le t \le b, \; y(a) = \alpha$。若 $f$ 对 $y$ 满足 **Lipschitz 条件** $\lvert f(t,y_1) - f(t,y_2)\rvert \le L\lvert y_1 - y_2\rvert$，则解存在、唯一且对初值稳定（**适定 well-posed**）。

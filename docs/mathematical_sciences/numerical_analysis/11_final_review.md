@@ -13,7 +13,7 @@
 
 | 高频考点章节 | 历年真题最常考操作 | 快速跳转 |
 | :--- | :--- | :--- |
-| **Ch 1 误差** | 绝对 vs. 相对误差限、IEEE 754、Horner 算法 | [numerical_errors.md](numerical_errors.md) |
+| **Ch 1 误差** | 绝对 vs. 相对误差限、IEEE 754、Horner 算法 | [01_numerical_errors.md](01_numerical_errors.md) |
 | **Ch 2 求根** | 不动点收敛区间验证、牛顿法/重根修正、Aitken/Steffensen | [02_nonlinear_equations.md](02_nonlinear_equations.md) |
 | **Ch 6 直接法** | 列主元消去、$LU$ / Cholesky 分解、严格对角占优 | [03_direct_linear_solvers.md](03_direct_linear_solvers.md) |
 | **Ch 7 迭代法** | $1/2/\infty$ 范数、Jacobi/GS 矩阵形式、$\rho(T)<1$、条件数 | [04_iterative_linear_solvers.md](04_iterative_linear_solvers.md) |

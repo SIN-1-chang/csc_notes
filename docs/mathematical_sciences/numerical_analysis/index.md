@@ -11,7 +11,7 @@
 
 ### 第一部分：基础与方程求解
 
-1. [Ch 1 · 数学基础、IEEE 754 浮点数与误差分析](numerical_errors.md)
+1. [Ch 1 · 数学基础、IEEE 754 浮点数与误差分析](01_numerical_errors.md)
 2. [Ch 2 · 单变量非线性方程求根](02_nonlinear_equations.md)
 3. [Ch 6 · 线性方程组直接解法](03_direct_linear_solvers.md)
 4. [Ch 7 · 线性方程组迭代解法](04_iterative_linear_solvers.md)
