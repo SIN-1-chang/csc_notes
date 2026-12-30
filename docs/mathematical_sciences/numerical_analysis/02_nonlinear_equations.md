@@ -106,7 +106,102 @@ $$
 
 将其套入不动点迭代中，每步计算 $p_0^{(k)}, \; p_1^{(k)} = g(p_0^{(k)}), \; p_2^{(k)} = g(p_1^{(k)})$，再用 Aitken 公式生成下一轮起点 $p_0^{(k+1)}$，即为 **Steffensen 方法**——**无需导数即可实现二阶收敛**！
 
-## 5 课后作业题号（Burden & Faires 第 7 版 · 待补题解）
+## 5 课后作业与典型例题精解（Burden & Faires 第 7 版）
 
-- `NA02_Ch2_B.ppt`：p.54 `#13, 15`；p.64 `#3`；p.65 `#19`
-- `NA03_Ch2_B(2).ppt`：p.86 `#11`
+> 对应课件作业：`p.54 #13, 15`；`p.64 #3`；`p.65 #19`；`p.86 #11`（另附体现重根二阶收敛证明思路的 `§2.4 #8`）。
+
+<details markdown="1">
+<summary>§2.1 #13（作业）　二分法精度步数上界与求解 $x^3 - x - 1 = 0$</summary>
+
+**题目**：用定理 2.1 求在 $[1,2]$ 上用二分法将 $x^3 - x - 1 = 0$ 逼近至精度 $10^{-4}$ 所需的迭代步数上界，并求出该近似根。
+
+**解答**：
+1. 端点检验：$f(1) = -1 < 0$，$f(2) = 5 > 0$，且 $f$ 连续，故区间内有根。
+2. 由误差界 $\dfrac{b-a}{2^n} = \dfrac{1}{2^n} < 10^{-4} \implies 2^n > 10^4 \implies n > 4\log_2 10 \approx 13.2877$，故至少需要 **$n = 14$ 步**。
+3. 执行 14 步二分（$p_1 = 1.5, \; p_2 = 1.25, \; p_3 = 1.375, \dots$），得 **$p_{14} \approx 1.32477$**（真根 $p^* \approx 1.324718$，误差 $\approx 5\times 10^{-5} < 10^{-4}$）。
+
+</details>
+
+<details markdown="1">
+<summary>§2.1 #15（作业）　反例：$\lvert p_n - p_{n-1}\rvert \to 0$ 不能保证序列收敛</summary>
+
+**题目**：设 $p_n = \sum_{k=1}^n \dfrac{1}{k}$。证明 $\{p_n\}$ 发散，尽管 $\lim_{n\to\infty}(p_n - p_{n-1}) = 0$。
+
+**解答**：相邻项差 $p_n - p_{n-1} = \dfrac{1}{n} \to 0$；但按柯西分组（调和级数）：
+
+$$
+p_{2^m} = 1 + \frac{1}{2} + \left(\frac{1}{3}+\frac{1}{4}\right) + \dots + \sum_{k=2^{m-1}+1}^{2^m}\frac{1}{k} > 1 + \frac{m}{2} \xrightarrow{m\to\infty} +\infty
+$$
+
+故 $\{p_n\}$ 发散。*启示*：数值停机准则仅看 $\lvert p_n - p_{n-1}\rvert < \varepsilon$ 有潜在风险，最好同时检查 $\lvert f(p_n)\rvert$ 或限制最大迭代步数。
+
+</details>
+
+<details markdown="1">
+<summary>§2.2 #3（作业）　求 $21^{1/3}$ 的四种不动点格式收敛速度排序</summary>
+
+**题目**：从 $p_0 = 1$ 出发求 $21^{1/3} \approx 2.7589$，比较四种不动点格式：(a) $g_a(x)=\frac{20x+21/x^2}{21}$；(b) $g_b(x)=x-\frac{x^3-21}{3x^2}$；(c) $g_c(x)=x-\frac{x^4-21x}{x^2-21}$；(d) $g_d(x)=(21/x)^{1/2}$。
+
+**解答**（在不动点 $p = 21^{1/3}$ 处比较导数 $\lvert g'(p)\rvert$——越小收敛越快，$0$ 为二阶以上！）：
+- **(a)** $g_a'(x) = \frac{20}{21} - \frac{2}{x^3} \implies g_a'(p) = \frac{20}{21} - \frac{2}{21} = \frac{18}{21} \approx \mathbf{0.857}$（线性收敛，慢）；
+- **(b)** 牛顿法：$g_b'(p) = \mathbf{0}$（**二阶收敛，最快！**）；
+- **(c)** $g_c(p)=p$ 但 $g_c'(p) = 1 - \frac{3p^3}{p^2-21} \approx \mathbf{5.71}$（$\lvert g_c'(p)\rvert > 1$，**发散！**）；
+- **(d)** $g_d'(x) = -\frac{1}{2}\sqrt{21}x^{-3/2} \implies g_d'(p) = \mathbf{-0.5}$（振荡线性收敛，比 (a) 快）。
+
+**收敛排序**：**(b) > (d) > (a)**，而 **(c) 不收敛**。
+
+</details>
+
+<details markdown="1">
+<summary>§2.2 #19（作业）　证明巴比伦开方迭代对任意 $x_0 > 0$ 收敛到 $\sqrt{2}$</summary>
+
+**题目**：用不动点定理（Theorem 2.3）分析 $g(x) = \dfrac{1}{2}x + \dfrac{1}{x}$，说明对任意 $x_0 > 0$ 序列均收敛至 $\sqrt{2}$。
+
+**解答**：
+1. 对任意 $x_0 > 0$，由均值不等式得 $x_1 = \frac{x_0}{2} + \frac{1}{x_0} \ge 2\sqrt{\frac{1}{2}} = \sqrt{2}$。
+2. 考察区间 $I = [\sqrt{2}, b]$（取任意 $b \ge x_1$）：
+   - **自映射**：当 $x \ge \sqrt{2}$ 时，$g'(x) = \frac{1}{2} - \frac{1}{x^2} \ge 0$（单调递增），故 $\sqrt{2} = g(\sqrt{2}) \le g(x) \le g(b) = \frac{b}{2} + \frac{1}{b} \le b$（因 $b \ge \sqrt{2} \iff b/2 \ge 1/b$）！
+   - **压缩映射**：在 $I$ 上 $0 \le g'(x) = \frac{1}{2} - \frac{1}{x^2} < \frac{1}{2} < 1$（取 $k = \frac{1}{2}$）！
+3. 由 Theorem 2.3，$x_n \to \sqrt{2}$ 必对**所有 $x_0 > 0$** 成立（且 $g'(\sqrt{2}) = 0$，实为牛顿法二阶收敛）。
+
+</details>
+
+<details markdown="1">
+<summary>§2.4 #11（作业）　三阶收敛不动点格式证明（$g'(p) = g''(p) = 0$）</summary>
+
+**题目**：证明若 $f(p)=0, \; f'(p)\neq 0$，迭代格式
+
+$$
+g(x) = x - \frac{f(x)}{f'(x)} - \frac{f''(x)}{2f'(x)}\left[\frac{f(x)}{f'(x)}\right]^2
+$$
+
+满足 $g'(p) = g''(p) = 0$，从而具有三阶收敛（$\alpha = 3$）。
+
+**证明**：令 $u(x) = \dfrac{f(x)}{f'(x)}$，则 $g(x) = x - u(x) - \dfrac{f''(x)}{2f'(x)}u(x)^2$。注意在根 $p$ 处 $u(p) = 0$，且：
+
+$$
+u'(x) = 1 - \frac{f(x)f''(x)}{[f'(x)]^2} \implies u'(p) = 1, \qquad u''(p) = -\frac{f'(p)f''(p)}{[f'(p)]^2} = -\frac{f''(p)}{f'(p)}
+$$
+
+对 $g(x)$ 求一阶、二阶导并代入 $x = p$（所有含 $u(p)$ 的项全归零！）：
+- $g'(p) = 1 - u'(p) - 0 = 1 - 1 = \mathbf{0}$；
+- $g''(p) = -u''(p) - \dfrac{f''(p)}{f'(p)}[u'(p)]^2 = -\left(-\dfrac{f''(p)}{f'(p)}\right) - \dfrac{f''(p)}{f'(p)} = \mathbf{0}$。
+
+由泰勒展开 $p_{n+1} - p = g(p_n) - g(p) = \dfrac{g'''(\xi_n)}{6}(p_n - p)^3$，故为**三阶收敛**。
+
+</details>
+
+<details markdown="1">
+<summary>拓展练习 §2.4 #8（未布置但极典型）　已知重数 $m$ 的修正牛顿法二阶收敛证明</summary>
+
+**题目**：若 $p$ 是 $f$ 的 $m$ 重根，证明 $g(x) = x - m\dfrac{f(x)}{f'(x)}$ 满足 $g'(p) = 0$。
+
+**证明**：写 $f(x) = (x - p)^m q(x)$（其中 $q(p) \neq 0$），则 $f'(x) = m(x-p)^{m-1}q(x) + (x-p)^m q'(x)$。代入化简：
+
+$$
+g(x) = x - \frac{m(x-p)q(x)}{mq(x) + (x-p)q'(x)} \implies g'(p) = 1 - \frac{mq(p)}{mq(p)} = \mathbf{0}
+$$
+
+故在 $m$ 重根附近恢复**二阶收敛**。
+
+</details>

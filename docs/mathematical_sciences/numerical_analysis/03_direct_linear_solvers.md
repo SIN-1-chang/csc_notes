@@ -77,7 +77,75 @@ $$
 
 仅主对角与上下次对角非零的三对角方程组（如三次样条与有限差分！），可利用 Crout 分解在 **$O(n)$** 时间内求解（只需 $5n-4$ 次乘除），无需存储零元素。
 
-## 4 课后作业题号（Burden & Faires 第 7 版 · 待补题解）
+## 4 课后作业与典型例题精解（Burden & Faires 第 7 版）
 
-- `NA03_Ch6_AB(1).ppt`：p.357 `#8`；p.358 `#11`
-- `NA04_Ch6_B.ppt`：p.397 `#7`；阅读证明 p.401–402；p.412 `#17`
+> 对应课件作业：`p.357–358 #8, 11`；`p.397 #7`；`p.401–402` 证明；`p.412 #17`（另附 Cholesky/SPD 判定思路与 `#16` 对比）。
+
+<details markdown="1">
+<summary>§6.1 #8 & #11（作业）　Gauss–Jordan 消去法与精确运算量对比</summary>
+
+**题目**：
+- **#8**：用 Gauss–Jordan 法（把主元上方和下方元素**同时**消成 0，最后每行直接除以主元）求解给定线性方程组，并对比高斯消去法。
+- **#11**：证明 Gauss–Jordan 法求解 $n\times n$ 方程组需要 **$\dfrac{n^3}{2} + n^2 - \dfrac{n}{2}$** 次乘除和 **$\dfrac{n^3}{2} - \dfrac{n}{2}$** 次加减（约为高斯消去法 $\approx \frac{1}{3}n^3$ 的 **1.5 倍**！）。
+
+**#11 证明核心**：第 $i$ 步（$i = 1, \dots, n$）需消去**其余 $n-1$ 行**的第 $i$ 列元素，每行从第 $i+1$ 列到第 $n+1$ 列共 $(n + 1 - i)$ 个位置（另加 $n-1$ 次求乘子）：
+- 乘除总次数（含最后 $n$ 次除以对角主元）：
+
+$$
+\sum_{i=1}^{n} (n-1)\big[1 + (n+1-i)\big] + n = (n-1)\sum_{i=1}^{n}(n+2-i) + n = (n-1)\frac{n(n+3)}{2} + n = \frac{n^3}{2} + n^2 - \frac{n}{2}
+$$
+
+- 加减总次数：
+
+$$
+\sum_{i=1}^{n}(n-1)(n+1-i) = (n-1)\frac{n(n+1)}{2} = \frac{n^3}{2} - \frac{n}{2}
+$$
+
+*启示*：实际解方程组**优先用高斯消去 / $LU$ 分解**，Gauss–Jordan 仅适合同时求逆矩阵 $[A \mid I] \to [I \mid A^{-1}]$。
+
+</details>
+
+<details markdown="1">
+<summary>§6.5 #7（作业）　$LU$ 分解与前代 $L\vec{y} = \vec{b}$ 浮点运算量证明</summary>
+
+**题目**：证明在 Doolittle $LU$ 分解中（设 $l_{ii} = 1$），分解阶段需 $\frac{1}{3}n^3 - \frac{1}{3}n$ 次乘除与 $\frac{1}{3}n^3 - \frac{1}{2}n^2 + \frac{1}{6}n$ 次加减；求解 $L\vec{y} = \vec{b}$ 需 $\frac{1}{2}n^2 - \frac{1}{2}n$ 次乘除与加减。
+
+**证明**：
+1. **分解阶段**（第 $i$ 步，$i = 1,\dots,n-1$，对 $j = i+1,\dots,n$ 消元，只更新系数矩阵 $A$，不更新 $\vec{b}$）：
+   - 计算乘子 $m_{ji} = a_{ji}/a_{ii}$：$(n-i)$ 次除法；
+   - 更新第 $j$ 行 $k = i+1,\dots,n$：$(n-i)$ 次乘法与 $(n-i)$ 次减法；
+   - 合计乘除：$\sum_{i=1}^{n-1}\big[(n-i) + (n-i)^2\big] = \frac{(n-1)n}{2} + \frac{(n-1)n(2n-1)}{6} = \mathbf{\dfrac{1}{3}n^3 - \dfrac{1}{3}n}$；
+   - 合计加减：$\sum_{i=1}^{n-1}(n-i)^2 = \mathbf{\dfrac{1}{3}n^3 - \dfrac{1}{2}n^2 + \dfrac{1}{6}n}$。
+2. **前代阶段**（$y_i = b_i - \sum_{j=1}^{i-1} l_{ij}y_j$，因 $l_{ii} = 1$ 无需除法）：
+   - 对每个 $i = 2,\dots,n$ 需 $(i-1)$ 次乘法和 $(i-1)$ 次减法；
+   - 合计各 $\sum_{i=2}^{n}(i-1) = \mathbf{\dfrac{1}{2}n^2 - \dfrac{1}{2}n}$。
+
+</details>
+
+<details markdown="1">
+<summary>§6.6 #17（作业）　含参矩阵奇异、严格对角占优、对称与正定参数判定</summary>
+
+**题目**：给定矩阵
+
+$$
+A = \begin{pmatrix} \alpha & 1 & 0 \\ \beta & 2 & 1 \\ 0 & 1 & 2 \end{pmatrix}
+$$
+
+求使 $A$ 满足以下性质的 $\alpha, \beta$：(a) 奇异；(b) 严格对角占优；(c) 对称；(d) 对称正定。
+
+**解答**：
+- **(a) 奇异（$\det A = 0$）**：按第一行展开 $\det A = \alpha(4 - 1) - 1(2\beta - 0) = 3\alpha - 2\beta = 0 \implies \mathbf{\beta = \dfrac{3}{2}\alpha}$（即 $3\alpha = 2\beta$）。
+- **(b) 严格对角占优**：逐行检验：
+  - 第 1 行：$\lvert\alpha\rvert > \lvert 1\rvert + 0 \implies \lvert\alpha\rvert > 1$；
+  - 第 2 行：$\lvert 2\rvert > \lvert\beta\rvert + \lvert 1\rvert \implies \lvert\beta\rvert < 1$；
+  - 第 3 行：$\lvert 2\rvert > 0 + \lvert 1\rvert = 1$（恒成立）。
+  - 故条件为 **$\lvert\alpha\rvert > 1$ 且 $\lvert\beta\rvert < 1$**。
+- **(c) 对称（$A = A^T$）**：唯一非对称对为 $(1,2)$ 与 $(2,1)$，故 **$\beta = 1$**（$\alpha$ 任意）。
+- **(d) 正定（对称 + 顺序主子式全 $> 0$）**：
+  - 由对称性必有 **$\beta = 1$**；
+  - 1 阶主子式：$\Delta_1 = \alpha > 0$；
+  - 2 阶主子式：$\Delta_2 = 2\alpha - 1 > 0 \implies \alpha > \frac{1}{2}$；
+  - 3 阶主子式：$\Delta_3 = 3\alpha - 2 > 0 \implies \alpha > \frac{2}{3}$。
+  - 取交集得 **$\beta = 1$ 且 $\alpha > \dfrac{2}{3}$**。
+
+</details>
