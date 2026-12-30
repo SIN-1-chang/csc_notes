@@ -2943,9 +2943,11 @@ B_k = \frac{\langle x\phi_{k-1}, \phi_{k-1}\rangle}{\langle\phi_{k-1}, \phi_{k-1
 </ul>
 <details>
 <summary>手算全流程示例：Gram–Schmidt 三项递推构造 Legendre 多项式并逼近 $e^x$</summary>
-<p><strong>问题</strong>：在 <span class="arithmatex">\([-1, 1]\)</span> 上取权函数 <span class="arithmatex">\(w(x) \equiv 1\)</span>（内积 <span class="arithmatex">\(\langle f, g \rangle = \int_{-1}^1 f(x)g(x)\,dx\)</span>）：
-1. 用三项递推公式从零构造首一正交多项式 <span class="arithmatex">\(\phi_0, \phi_1, \phi_2\)</span>；
-2. 求出 <span class="arithmatex">\(e^x\)</span> 在 <span class="arithmatex">\(\mathrm{span}\{\phi_0, \phi_1, \phi_2\}\)</span> 上的连续最小二乘最佳二次逼近 <span class="arithmatex">\(P_2^*(x)\)</span>，并在 <span class="arithmatex">\(x = 0.5\)</span> 处验证。</p>
+<p><strong>问题</strong>：在 <span class="arithmatex">\([-1, 1]\)</span> 上取权函数 <span class="arithmatex">\(w(x) \equiv 1\)</span>（内积 <span class="arithmatex">\(\langle f, g \rangle = \int_{-1}^1 f(x)g(x)\,dx\)</span>）：</p>
+<ol>
+<li>用三项递推公式从零构造首一正交多项式 <span class="arithmatex">\(\phi_0, \phi_1, \phi_2\)</span>；</li>
+<li>求出 <span class="arithmatex">\(e^x\)</span> 在 <span class="arithmatex">\(\mathrm{span}\{\phi_0, \phi_1, \phi_2\}\)</span> 上的连续最小二乘最佳二次逼近 <span class="arithmatex">\(P_2^*(x)\)</span>，并在 <span class="arithmatex">\(x = 0.5\)</span> 处验证。</li>
+</ol>
 <p><strong>第 1 步：构造首一正交基（感受奇偶对称如何砍掉一半积分！）</strong></p>
 <ol>
 <li><strong><span class="arithmatex">\(\phi_0(x) = 1\)</span></strong>，<span class="arithmatex">\(\langle \phi_0, \phi_0 \rangle = \int_{-1}^1 1\,dx = \mathbf{2}\)</span>。</li>
@@ -2954,8 +2956,10 @@ B_k = \frac{\langle x\phi_{k-1}, \phi_{k-1}\rangle}{\langle\phi_{k-1}, \phi_{k-1
 <div class="arithmatex">\[
 B_1 = \frac{\int_{-1}^1 x \cdot 1^2\,dx}{\int_{-1}^1 1^2\,dx} = \frac{0}{2} = 0 \implies \phi_1(x) = \mathbf{x}
 \]</div>
-<p>范数平方：<span class="arithmatex">\(\langle \phi_1, \phi_1 \rangle = \int_{-1}^1 x^2\,dx = \mathbf{\dfrac{2}{3}}\)</span>。
-3. <strong><span class="arithmatex">\(\phi_2(x) = (x - B_2)\phi_1(x) - C_2\phi_0(x)\)</span></strong>：</p>
+<p>范数平方：<span class="arithmatex">\(\langle \phi_1, \phi_1 \rangle = \int_{-1}^1 x^2\,dx = \mathbf{\dfrac{2}{3}}\)</span>。</p>
+<ol>
+<li><strong><span class="arithmatex">\(\phi_2(x) = (x - B_2)\phi_1(x) - C_2\phi_0(x)\)</span></strong>：</li>
+</ol>
 <div class="arithmatex">\[
 B_2 = \frac{\int_{-1}^1 x \cdot x^2\,dx}{\langle \phi_1, \phi_1 \rangle} = \frac{0}{2/3} = 0, \qquad C_2 = \frac{\langle \phi_1, \phi_1 \rangle}{\langle \phi_0, \phi_0 \rangle} = \frac{2/3}{2} = \mathbf{\frac{1}{3}}
 \]</div>
@@ -2996,9 +3000,11 @@ T_n(x) = \cos(n \arccos x), \qquad T_0(x)=1, \; T_1(x)=x, \; T_{n+1}(x) = 2xT_n(
 <div class="arithmatex">\[
 x_k = \cos\left(\frac{2k - 1}{2n}\pi\right), \qquad k = 1, 2, \dots, n
 \]</div>
-<p>（如 <span class="arithmatex">\(T_3(x)=4x^3-3x\)</span> 零点为 <span class="arithmatex">\(\pm\frac{\sqrt{3}}{2}, 0\)</span>，CC98 高频选择题！）
-2. <strong>极值点</strong>：<span class="arithmatex">\(\bar{x}_k = \cos(k\pi/n)\)</span>，<span class="arithmatex">\(T_n(\bar{x}_k) = (-1)^k\)</span>。
-3. <strong>最小最大偏差定理（Minimax Property）</strong>：首一切比雪夫多项式 <span class="arithmatex">\(\tilde{T}_n(x) = 2^{1-n} T_n(x)\)</span> 在所有 <span class="arithmatex">\(n\)</span> 次首一多项式中具有最小一致范数：</p>
+<p>（如 <span class="arithmatex">\(T_3(x)=4x^3-3x\)</span> 零点为 <span class="arithmatex">\(\pm\frac{\sqrt{3}}{2}, 0\)</span>，CC98 高频选择题！）</p>
+<ol>
+<li><strong>极值点</strong>：<span class="arithmatex">\(\bar{x}_k = \cos(k\pi/n)\)</span>，<span class="arithmatex">\(T_n(\bar{x}_k) = (-1)^k\)</span>。</li>
+<li><strong>最小最大偏差定理（Minimax Property）</strong>：首一切比雪夫多项式 <span class="arithmatex">\(\tilde{T}_n(x) = 2^{1-n} T_n(x)\)</span> 在所有 <span class="arithmatex">\(n\)</span> 次首一多项式中具有最小一致范数：</li>
+</ol>
 <div class="arithmatex">\[
 \max_{x\in[-1,1]} \lvert \tilde{T}_n(x)\rvert = \frac{1}{2^{n-1}}
 \]</div>
@@ -3044,10 +3050,12 @@ x_k = \cos\left(\frac{2k - 1}{2n}\pi\right), \qquad k = 1, 2, \dots, n
 </tr>
 </tbody>
 </table>
-<p><strong>解题思路</strong>：
-- 多项式模型直接列正规方程组 <span class="arithmatex">\(A^TA\vec{c} = A^T\vec{y}\)</span>；
-- <strong>指数模型</strong> <span class="arithmatex">\(y = be^{ax}\)</span> 先两边取自然对数化线性：<span class="arithmatex">\(\ln y = \ln b + a x\)</span>（拟合完记得把截距做 <span class="arithmatex">\(e^{\text{截距}}\)</span> 还原出 <span class="arithmatex">\(b\)</span>！）；
-- <strong>幂函数模型</strong> <span class="arithmatex">\(y = bx^a\)</span> 两边取对数化线性：<span class="arithmatex">\(\ln y = \ln b + a \ln x\)</span>。</p>
+<p><strong>解题思路</strong>：</p>
+<ul>
+<li>多项式模型直接列正规方程组 <span class="arithmatex">\(A^TA\vec{c} = A^T\vec{y}\)</span>；</li>
+<li><strong>指数模型</strong> <span class="arithmatex">\(y = be^{ax}\)</span> 先两边取自然对数化线性：<span class="arithmatex">\(\ln y = \ln b + a x\)</span>（拟合完记得把截距做 <span class="arithmatex">\(e^{\text{截距}}\)</span> 还原出 <span class="arithmatex">\(b\)</span>！）；</li>
+<li><strong>幂函数模型</strong> <span class="arithmatex">\(y = bx^a\)</span> 两边取对数化线性：<span class="arithmatex">\(\ln y = \ln b + a \ln x\)</span>。</li>
+</ul>
 <p><strong>详细解答</strong>：</p>
 <table>
 <thead>
@@ -3091,9 +3099,11 @@ x_k = \cos\left(\frac{2k - 1}{2n}\pi\right), \qquad k = 1, 2, \dots, n
 </details>
 <details>
 <summary>§8.2 #3（作业）　区间 $[-1, 1]$ 上的线性连续最小二乘逼近（全部 6 小题）</summary>
-<p><strong>题目</strong>：在区间 <span class="arithmatex">\([-1, 1]\)</span>（权函数 <span class="arithmatex">\(w(x)\equiv 1\)</span>）上，分别求出下列函数的<strong>线性</strong>最小二乘逼近多项式 <span class="arithmatex">\(P_1(x) = a_0 + a_1 x\)</span>：
-- (a) <span class="arithmatex">\(f(x) = x^2 - 2x + 3\)</span>　(b) <span class="arithmatex">\(f(x) = x^3\)</span>　(c) <span class="arithmatex">\(f(x) = \dfrac{1}{x+2}\)</span>
-- (d) <span class="arithmatex">\(f(x) = e^x\)</span>　(e) <span class="arithmatex">\(f(x) = \frac{1}{2}\cos x + \frac{1}{3}\sin 2x\)</span>　(f) <span class="arithmatex">\(f(x) = \ln(x+2)\)</span></p>
+<p><strong>题目</strong>：在区间 <span class="arithmatex">\([-1, 1]\)</span>（权函数 <span class="arithmatex">\(w(x)\equiv 1\)</span>）上，分别求出下列函数的<strong>线性</strong>最小二乘逼近多项式 <span class="arithmatex">\(P_1(x) = a_0 + a_1 x\)</span>：</p>
+<ul>
+<li>(a) <span class="arithmatex">\(f(x) = x^2 - 2x + 3\)</span>　(b) <span class="arithmatex">\(f(x) = x^3\)</span>　(c) <span class="arithmatex">\(f(x) = \dfrac{1}{x+2}\)</span></li>
+<li>(d) <span class="arithmatex">\(f(x) = e^x\)</span>　(e) <span class="arithmatex">\(f(x) = \frac{1}{2}\cos x + \frac{1}{3}\sin 2x\)</span>　(f) <span class="arithmatex">\(f(x) = \ln(x+2)\)</span></li>
+</ul>
 <p><strong>解题思路</strong>：在 <span class="arithmatex">\([-1, 1]\)</span> 上 <span class="arithmatex">\(\{1, x\}\)</span> <strong>天然正交</strong>（<span class="arithmatex">\(\int_{-1}^1 x\,dx = 0\)</span>），完全不必解方程组！两个系数直接独立求出：</p>
 <div class="arithmatex">\[
 a_0 = \frac{\int_{-1}^1 f(x)\,dx}{\int_{-1}^1 1\,dx} = \frac{1}{2}\int_{-1}^1 f(x)\,dx, \qquad a_1 = \frac{\int_{-1}^1 x f(x)\,dx}{\int_{-1}^1 x^2\,dx} = \frac{3}{2}\int_{-1}^1 x f(x)\,dx
@@ -3152,19 +3162,23 @@ L_k(x) = (x - B_k)L_{k-1}(x) - C_k L_{k-2}(x), \qquad B_k = \frac{\langle x L_{k
 </details>
 <details>
 <summary>§8.3 #3（作业）　用 $\tilde{T}_4$ 零点构造 4 个函数的 3 次切比雪夫插值多项式</summary>
-<p><strong>题目</strong>：在 <span class="arithmatex">\([-1, 1]\)</span> 上，使用四次切比雪夫多项式 <span class="arithmatex">\(\tilde{T}_4\)</span> 的零点为下列函数构造 3 次插值多项式：
-- (a) <span class="arithmatex">\(f(x) = e^x\)</span>　(b) <span class="arithmatex">\(f(x) = \sin x\)</span>　(c) <span class="arithmatex">\(f(x) = \ln(x+2)\)</span>　(d) <span class="arithmatex">\(f(x) = x^4\)</span></p>
+<p><strong>题目</strong>：在 <span class="arithmatex">\([-1, 1]\)</span> 上，使用四次切比雪夫多项式 <span class="arithmatex">\(\tilde{T}_4\)</span> 的零点为下列函数构造 3 次插值多项式：</p>
+<ul>
+<li>(a) <span class="arithmatex">\(f(x) = e^x\)</span>　(b) <span class="arithmatex">\(f(x) = \sin x\)</span>　(c) <span class="arithmatex">\(f(x) = \ln(x+2)\)</span>　(d) <span class="arithmatex">\(f(x) = x^4\)</span></li>
+</ul>
 <p><strong>解题思路</strong>：切比雪夫节点 <span class="arithmatex">\(x_k = \cos\dfrac{(2k-1)\pi}{2n}\)</span>（此处 <span class="arithmatex">\(n=4\)</span>）能使插值余项因子 <span class="arithmatex">\(\prod(x-x_k)\)</span> 的最大绝对值达到<strong>最小</strong>，从而压低全局一致误差。</p>
 <p><strong>详细解答</strong>：
 先算出 <span class="arithmatex">\(\tilde{T}_4(x) = x^4 - x^2 + \frac{1}{8}\)</span> 的 4 个零点：</p>
 <div class="arithmatex">\[
 x_1 = \cos\frac{\pi}{8} \approx 0.923880,\quad x_2 = \cos\frac{3\pi}{8} \approx 0.382683,\quad x_3 = -0.382683,\quad x_4 = -0.923880
 \]</div>
-<p>在这 4 个节点处求值并作 Lagrange/Newton 3 次插值，得：
-- <strong>(a) <span class="arithmatex">\(e^x\)</span></strong>：<span class="arithmatex">\(P_3(x) \approx \mathbf{0.175176\,x^3 + 0.542901\,x^2 + 0.998933\,x + 0.994615}\)</span>
-- <strong>(b) <span class="arithmatex">\(\sin x\)</span></strong>：<span class="arithmatex">\(P_3(x) \approx \mathbf{-0.158505\,x^3 + 0.998983\,x}\)</span>（奇函数，偶次项自动为 0！）
-- <strong>(c) <span class="arithmatex">\(\ln(x+2)\)</span></strong>：<span class="arithmatex">\(P_3(x) \approx \mathbf{0.049091\,x^3 - 0.143346\,x^2 + 0.499050\,x + 0.695490}\)</span>
-- <strong>(d) <span class="arithmatex">\(x^4\)</span></strong>（<strong>秒杀题！</strong>）：由于这 4 个点都满足 <span class="arithmatex">\(\tilde{T}_4(x_k) = x_k^4 - x_k^2 + \frac{1}{8} = 0\)</span>，即在这 4 个点上恒有 <span class="arithmatex">\(x_k^4 = x_k^2 - \frac{1}{8}\)</span>！由插值多项式唯一性，无需任何计算直接得出：</p>
+<p>在这 4 个节点处求值并作 Lagrange/Newton 3 次插值，得：</p>
+<ul>
+<li><strong>(a) <span class="arithmatex">\(e^x\)</span></strong>：<span class="arithmatex">\(P_3(x) \approx \mathbf{0.175176\,x^3 + 0.542901\,x^2 + 0.998933\,x + 0.994615}\)</span></li>
+<li><strong>(b) <span class="arithmatex">\(\sin x\)</span></strong>：<span class="arithmatex">\(P_3(x) \approx \mathbf{-0.158505\,x^3 + 0.998983\,x}\)</span>（奇函数，偶次项自动为 0！）</li>
+<li><strong>(c) <span class="arithmatex">\(\ln(x+2)\)</span></strong>：<span class="arithmatex">\(P_3(x) \approx \mathbf{0.049091\,x^3 - 0.143346\,x^2 + 0.499050\,x + 0.695490}\)</span></li>
+<li><strong>(d) <span class="arithmatex">\(x^4\)</span></strong>（<strong>秒杀题！</strong>）：由于这 4 个点都满足 <span class="arithmatex">\(\tilde{T}_4(x_k) = x_k^4 - x_k^2 + \frac{1}{8} = 0\)</span>，即在这 4 个点上恒有 <span class="arithmatex">\(x_k^4 = x_k^2 - \frac{1}{8}\)</span>！由插值多项式唯一性，无需任何计算直接得出：</li>
+</ul>
 <div class="arithmatex">\[
 P_3(x) = \mathbf{x^2 - \frac{1}{8}}
 \]</div>
@@ -3172,25 +3186,33 @@ P_3(x) = \mathbf{x^2 - \frac{1}{8}}
 </details>
 <details>
 <summary>§8.3 #7 &amp; #9（作业）　切比雪夫缩减降次与 $T_n$ 正交归一化证明</summary>
-<p><strong>题目</strong>：
-- <strong>#7</strong>：写出 <span class="arithmatex">\(\sin x\)</span> 在 <span class="arithmatex">\([-1,1]\)</span> 上的 6 次麦克劳林多项式，并用切比雪夫缩减（Chebyshev Economization）在保持误差 <span class="arithmatex">\(&lt; 0.01\)</span> 的前提下降低其次数。
-- <strong>#9</strong>：证明对任意正整数 <span class="arithmatex">\(n \ge 1\)</span>，切比雪夫多项式满足 <span class="arithmatex">\(\int_{-1}^{1}\dfrac{[T_n(x)]^2}{\sqrt{1-x^2}}\,dx = \dfrac{\pi}{2}\)</span>。</p>
+<p><strong>题目</strong>：</p>
+<ul>
+<li><strong>#7</strong>：写出 <span class="arithmatex">\(\sin x\)</span> 在 <span class="arithmatex">\([-1,1]\)</span> 上的 6 次麦克劳林多项式，并用切比雪夫缩减（Chebyshev Economization）在保持误差 <span class="arithmatex">\(&lt; 0.01\)</span> 的前提下降低其次数。</li>
+<li><strong>#9</strong>：证明对任意正整数 <span class="arithmatex">\(n \ge 1\)</span>，切比雪夫多项式满足 <span class="arithmatex">\(\int_{-1}^{1}\dfrac{[T_n(x)]^2}{\sqrt{1-x^2}}\,dx = \dfrac{\pi}{2}\)</span>。</li>
+</ul>
 <p><strong>详细解答</strong>：</p>
-<p><strong>#7 详细步骤</strong>：
-1. <span class="arithmatex">\(\sin x\)</span> 的 6 次麦克劳林多项式（因 <span class="arithmatex">\(x^6\)</span> 项系数为 0，最高项为 <span class="arithmatex">\(x^5\)</span>）：</p>
+<p><strong>#7 详细步骤</strong>：</p>
+<ol>
+<li><span class="arithmatex">\(\sin x\)</span> 的 6 次麦克劳林多项式（因 <span class="arithmatex">\(x^6\)</span> 项系数为 0，最高项为 <span class="arithmatex">\(x^5\)</span>）：</li>
+</ol>
 <div class="arithmatex">\[
 P_5(x) = x - \frac{1}{6}x^3 + \frac{1}{120}x^5
 \]</div>
-<p>原截断误差在 <span class="arithmatex">\([-1, 1]\)</span> 上满足 <span class="arithmatex">\(\lvert \sin x - P_5(x)\rvert \le \dfrac{\max|\cos\xi|}{7!} = \dfrac{1}{5040} \approx \mathbf{0.000198}\)</span>。
-2. 利用 <span class="arithmatex">\(T_1 = x,\; T_3 = 4x^3 - 3x,\; T_5 = 16x^5 - 20x^3 + 5x\)</span>，反解出 <span class="arithmatex">\(x^5 = \dfrac{1}{16}(T_5 + 5T_3 + 10T_1)\)</span>，代回并<strong>丢弃 <span class="arithmatex">\(\frac{1}{120}\cdot\frac{1}{16}T_5 = \frac{1}{1920}T_5\)</span></strong>：
-   - 新增误差界：<span class="arithmatex">\(\left\lvert\dfrac{1}{1920}T_5(x)\right\rvert \le \dfrac{1}{1920} \approx 0.000521\)</span>；
-   - 总误差界：<span class="arithmatex">\(0.000198 + 0.000521 = 0.000719 \ll 0.01\)</span>（安全！）。
-   - 化简得 3 次逼近式：</p>
+<p>原截断误差在 <span class="arithmatex">\([-1, 1]\)</span> 上满足 <span class="arithmatex">\(\lvert \sin x - P_5(x)\rvert \le \dfrac{\max|\cos\xi|}{7!} = \dfrac{1}{5040} \approx \mathbf{0.000198}\)</span>。</p>
+<ol>
+<li>利用 <span class="arithmatex">\(T_1 = x,\; T_3 = 4x^3 - 3x,\; T_5 = 16x^5 - 20x^3 + 5x\)</span>，反解出 <span class="arithmatex">\(x^5 = \dfrac{1}{16}(T_5 + 5T_3 + 10T_1)\)</span>，代回并<strong>丢弃 <span class="arithmatex">\(\frac{1}{120}\cdot\frac{1}{16}T_5 = \frac{1}{1920}T_5\)</span></strong>：</li>
+<li>新增误差界：<span class="arithmatex">\(\left\lvert\dfrac{1}{1920}T_5(x)\right\rvert \le \dfrac{1}{1920} \approx 0.000521\)</span>；</li>
+<li>总误差界：<span class="arithmatex">\(0.000198 + 0.000521 = 0.000719 \ll 0.01\)</span>（安全！）。</li>
+<li>化简得 3 次逼近式：</li>
+</ol>
 <div class="arithmatex">\[
 P_3(x) = x - \frac{1}{6}x^3 + \frac{5(4x^3 - 3x) + 10x}{1920} = \left(1 - \frac{5}{1920}\right)x + \left(-\frac{1}{6} + \frac{20}{1920}\right)x^3 = \mathbf{\frac{383}{384}x - \frac{5}{32}x^3}
 \]</div>
-<p>（即 <span class="arithmatex">\(P_3(x) \approx 0.997396\,x - 0.156250\,x^3\)</span>。）
-3. <strong>检查能否再降到 1 次</strong>：因 <span class="arithmatex">\(x^3 = \frac{1}{4}(T_3 + 3T_1)\)</span>，若丢弃 <span class="arithmatex">\(-\frac{5}{32}\cdot\frac{1}{4}T_3 = -\frac{5}{128}T_3\)</span>，新增误差界为 <span class="arithmatex">\(\frac{5}{128} \approx \mathbf{0.0391} &gt; 0.01\)</span>，超标！故<strong>最低只能降到 3 次</strong> <span class="arithmatex">\(P_3(x)\)</span>。</p>
+<p>（即 <span class="arithmatex">\(P_3(x) \approx 0.997396\,x - 0.156250\,x^3\)</span>。）</p>
+<ol>
+<li><strong>检查能否再降到 1 次</strong>：因 <span class="arithmatex">\(x^3 = \frac{1}{4}(T_3 + 3T_1)\)</span>，若丢弃 <span class="arithmatex">\(-\frac{5}{32}\cdot\frac{1}{4}T_3 = -\frac{5}{128}T_3\)</span>，新增误差界为 <span class="arithmatex">\(\frac{5}{128} \approx \mathbf{0.0391} &gt; 0.01\)</span>，超标！故<strong>最低只能降到 3 次</strong> <span class="arithmatex">\(P_3(x)\)</span>。</li>
+</ol>
 <p><strong>#9 证明</strong>：
 利用定义 <span class="arithmatex">\(T_n(x) = \cos(n\arccos x)\)</span>，作三角代换 <span class="arithmatex">\(x = \cos\theta\)</span>（<span class="arithmatex">\(\theta\)</span> 从 <span class="arithmatex">\(\pi\)</span> 变到 <span class="arithmatex">\(0\)</span>，<span class="arithmatex">\(dx = -\sin\theta\,d\theta\)</span>，<span class="arithmatex">\(\sqrt{1-x^2} = \sin\theta \ge 0\)</span>）：</p>
 <div class="arithmatex">\[

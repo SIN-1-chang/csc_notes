@@ -3048,9 +3048,11 @@ k_3 &amp;= h f(t_i + \tfrac{h}{2}, w_i + \tfrac{1}{2}k_2), &amp; k_4 &amp;= h f(
 </blockquote>
 <details>
 <summary>§5.2 #5(a)(b)（作业）　显式欧拉法手算两步与真解误差对比</summary>
-<p><strong>题目</strong>：使用显式欧拉法（<span class="arithmatex">\(w_{i+1} = w_i + h f(t_i, w_i)\)</span>）与步长 <span class="arithmatex">\(h = 0.5\)</span> 求解下列初值问题，并与给出的精确解比较：
-- (a) <span class="arithmatex">\(y' = te^{3t} - 2y,\quad 0 \le t \le 1,\quad y(0) = 0\)</span>（精确解 <span class="arithmatex">\(y(t) = \frac{1}{5}te^{3t} - \frac{1}{25}e^{3t} + \frac{1}{25}e^{-2t}\)</span>）；
-- (b) <span class="arithmatex">\(y' = 1 + (t - y)^2,\quad 2 \le t \le 3,\quad y(2) = 1\)</span>（精确解 <span class="arithmatex">\(y(t) = t + \frac{1}{1-t}\)</span>）。</p>
+<p><strong>题目</strong>：使用显式欧拉法（<span class="arithmatex">\(w_{i+1} = w_i + h f(t_i, w_i)\)</span>）与步长 <span class="arithmatex">\(h = 0.5\)</span> 求解下列初值问题，并与给出的精确解比较：</p>
+<ul>
+<li>(a) <span class="arithmatex">\(y' = te^{3t} - 2y,\quad 0 \le t \le 1,\quad y(0) = 0\)</span>（精确解 <span class="arithmatex">\(y(t) = \frac{1}{5}te^{3t} - \frac{1}{25}e^{3t} + \frac{1}{25}e^{-2t}\)</span>）；</li>
+<li>(b) <span class="arithmatex">\(y' = 1 + (t - y)^2,\quad 2 \le t \le 3,\quad y(2) = 1\)</span>（精确解 <span class="arithmatex">\(y(t) = t + \frac{1}{1-t}\)</span>）。</li>
+</ul>
 <p><strong>详细解答</strong>：</p>
 <ul>
 <li><strong>(a)</strong> 从 <span class="arithmatex">\(t_0 = 0,\; w_0 = 0\)</span> 出发：</li>
@@ -3074,8 +3076,10 @@ w_{i+1} = w_i + h\big[a f(t_i, w_i) + b f(t_{i-1}, w_{i-1}) + c f(t_{i-2}, w_{i-
 \]</div>
 <p>具有尽可能高的局部截断误差阶（即 3 阶精度，局部截断误差为 <span class="arithmatex">\(O(h^3)\)</span>）。</p>
 <p><strong>解题思路</strong>：把真解 <span class="arithmatex">\(y(t_{i+1})\)</span> 与导数 <span class="arithmatex">\(f_{i-k} = y'(t_i - kh)\)</span> 全部在基准点 <span class="arithmatex">\(t_i\)</span> 处作泰勒展开，对比 <span class="arithmatex">\(h, h^2, h^3\)</span> 项系数解 3×3 方程组。</p>
-<p><strong>详细推导</strong>：
-1. <strong>左端展开</strong>：</p>
+<p><strong>详细推导</strong>：</p>
+<ol>
+<li><strong>左端展开</strong>：</li>
+</ol>
 <div class="arithmatex">\[
 y(t_{i+1}) = y(t_i) + h y'(t_i) + \frac{h^2}{2}y''(t_i) + \frac{h^3}{6}y'''(t_i) + O(h^4)
 \]</div>

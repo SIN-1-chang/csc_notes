@@ -3156,8 +3156,10 @@ K(A) = \lVert A\rVert \cdot \lVert A^{-1}\rVert \ge 1
 <div class="arithmatex">\[
 \frac{\lVert \vec{x} - \tilde{\vec{x}}\rVert}{\lVert \vec{x}\rVert} \le K(A)\frac{\lVert \vec{r}\rVert}{\lVert \vec{b}\rVert}
 \]</div>
-<p><span class="arithmatex">\(K(A)\)</span> 很大时（<strong>病态矩阵 ill-conditioned</strong>），即使残差 <span class="arithmatex">\(\lVert\vec{r}\rVert\)</span> 很小，解的相对误差仍可能巨大！若 <span class="arithmatex">\(K(A) \approx 10^t\)</span>，双精度下大约损失 <span class="arithmatex">\(t\)</span> 位有效数字。
-* <strong>迭代改进（Iterative Refinement）</strong>：计算高精度残差 <span class="arithmatex">\(\vec{r} = \vec{b} - A\tilde{\vec{x}}\)</span>，用已有 <span class="arithmatex">\(LU\)</span> 分解解 <span class="arithmatex">\(A\vec{y} = \vec{r}\)</span>，更新 <span class="arithmatex">\(\tilde{\vec{x}} \leftarrow \tilde{\vec{x}} + \vec{y}\)</span>。</p>
+<p><span class="arithmatex">\(K(A)\)</span> 很大时（<strong>病态矩阵 ill-conditioned</strong>），即使残差 <span class="arithmatex">\(\lVert\vec{r}\rVert\)</span> 很小，解的相对误差仍可能巨大！若 <span class="arithmatex">\(K(A) \approx 10^t\)</span>，双精度下大约损失 <span class="arithmatex">\(t\)</span> 位有效数字。</p>
+<ul>
+<li><strong>迭代改进（Iterative Refinement）</strong>：计算高精度残差 <span class="arithmatex">\(\vec{r} = \vec{b} - A\tilde{\vec{x}}\)</span>，用已有 <span class="arithmatex">\(LU\)</span> 分解解 <span class="arithmatex">\(A\vec{y} = \vec{r}\)</span>，更新 <span class="arithmatex">\(\tilde{\vec{x}} \leftarrow \tilde{\vec{x}} + \vec{y}\)</span>。</li>
+</ul>
 <h2 id="4-burden-faires-7">4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）<a class="headerlink" href="#4-burden-faires-7" title="Permanent link">&para;</a></h2>
 <blockquote>
 <p>对应课件作业：<code>Thm 7.7 (p.423)</code>；<code>p.429–430 #5(a), 7, 13</code>；<code>p.436 #3</code>；<code>p.453 #13</code>；<code>p.462–464 #1, 9</code>。</p>
@@ -3173,13 +3175,17 @@ K(A) = \lVert A\rVert \cdot \lVert A^{-1}\rVert \ge 1
 \]</div>
 <p>计算真实误差 <span class="arithmatex">\(\lVert \vec{x} - \tilde{\vec{x}}\rVert_\infty\)</span> 与残差 <span class="arithmatex">\(\lVert A\tilde{\vec{x}} - \vec{b}\rVert_\infty\)</span>，并结合条件数说明现象。</p>
 <p><strong>解题思路</strong>：直接逐分量做减法求无穷范数（最大绝对分量），重点体会病态矩阵下“残差 <span class="arithmatex">\(\vec{r}\)</span> 看似很小，真实误差 <span class="arithmatex">\(\vec{e}\)</span> 却大好几倍”。</p>
-<p><strong>详细解答</strong>：
-1. <strong>真实误差 <span class="arithmatex">\(\lVert \vec{x} - \tilde{\vec{x}}\rVert_\infty\)</span></strong>：
-   - <span class="arithmatex">\(x_1 - \tilde{x}_1 = \frac{1}{7} - 0.142 = 0.1428571 - 0.142 = +0.0008571\)</span>；
-   - <span class="arithmatex">\(x_2 - \tilde{x}_2 = -\frac{1}{6} - (-0.166) = -0.1666667 + 0.166 = -0.0006667\)</span>。
-   - 取最大绝对值：<strong><span class="arithmatex">\(\lVert \vec{x} - \tilde{\vec{x}}\rVert_\infty = \mathbf{8.571 \times 10^{-4}}\)</span></strong>。</p>
+<p><strong>详细解答</strong>：</p>
 <ol>
-<li><strong>残差 <span class="arithmatex">\(\lVert A\tilde{\vec{x}} - \vec{b}\rVert_\infty\)</span></strong>：</li>
+<li><strong>真实误差 <span class="arithmatex">\(\lVert \vec{x} - \tilde{\vec{x}}\rVert_\infty\)</span></strong>：</li>
+<li><span class="arithmatex">\(x_1 - \tilde{x}_1 = \frac{1}{7} - 0.142 = 0.1428571 - 0.142 = +0.0008571\)</span>；</li>
+<li><span class="arithmatex">\(x_2 - \tilde{x}_2 = -\frac{1}{6} - (-0.166) = -0.1666667 + 0.166 = -0.0006667\)</span>。</li>
+<li>
+<p>取最大绝对值：<strong><span class="arithmatex">\(\lVert \vec{x} - \tilde{\vec{x}}\rVert_\infty = \mathbf{8.571 \times 10^{-4}}\)</span></strong>。</p>
+</li>
+<li>
+<p><strong>残差 <span class="arithmatex">\(\lVert A\tilde{\vec{x}} - \vec{b}\rVert_\infty\)</span></strong>：</p>
+</li>
 <li>第 1 行：<span class="arithmatex">\(\frac{1}{2}(0.142) + \frac{1}{3}(-0.166) - \frac{1}{63} = 0.071 - 0.0553333 - 0.0158730 = -0.0002063\)</span>；</li>
 <li>第 2 行：<span class="arithmatex">\(\frac{1}{3}(0.142) + \frac{1}{4}(-0.166) - \frac{1}{168} = 0.0473333 - 0.0415 - 0.0059524 = -0.0001190\)</span>。</li>
 <li>
@@ -3213,9 +3219,11 @@ A = B = \begin{pmatrix} 1 &amp; 1 \\ 1 &amp; 1 \end{pmatrix} \implies AB = \begi
 \]</div>
 <p>确实定义了一个矩阵范数（同时满足正定性、齐次性、三角不等式与次可乘性）。</p>
 <p><strong>解题思路</strong>：逐一验证 4 条公理，核心武器是向量范数的对应性质以及 <span class="arithmatex">\(\lVert A\vec{x}\rVert \le \lVert A\rVert\lVert\vec{x}\rVert\)</span>（对任意 <span class="arithmatex">\(\vec{x}\in\mathbb{R}^n\)</span> 成立）。</p>
-<p><strong>详细证明</strong>：
-1. <strong>非负性与正定性</strong>：显然 <span class="arithmatex">\(\lVert A\rVert \ge 0\)</span>。若 <span class="arithmatex">\(\lVert A\rVert = 0\)</span>，则对任意 <span class="arithmatex">\(\vec{x}\neq\vec{0}\)</span>，有 <span class="arithmatex">\(\lVert A(\vec{x}/\lVert\vec{x}\rVert)\rVert = 0 \implies A\vec{x}=\vec{0}\)</span>，依次取标准基向量 <span class="arithmatex">\(\vec{e}_j\)</span> 得每一列全零，即 <span class="arithmatex">\(A = O\)</span>；反之 <span class="arithmatex">\(A=O \implies \lVert A\rVert=0\)</span>。
-2. <strong>齐次性</strong>：对任意实数 <span class="arithmatex">\(\alpha\)</span>：</p>
+<p><strong>详细证明</strong>：</p>
+<ol>
+<li><strong>非负性与正定性</strong>：显然 <span class="arithmatex">\(\lVert A\rVert \ge 0\)</span>。若 <span class="arithmatex">\(\lVert A\rVert = 0\)</span>，则对任意 <span class="arithmatex">\(\vec{x}\neq\vec{0}\)</span>，有 <span class="arithmatex">\(\lVert A(\vec{x}/\lVert\vec{x}\rVert)\rVert = 0 \implies A\vec{x}=\vec{0}\)</span>，依次取标准基向量 <span class="arithmatex">\(\vec{e}_j\)</span> 得每一列全零，即 <span class="arithmatex">\(A = O\)</span>；反之 <span class="arithmatex">\(A=O \implies \lVert A\rVert=0\)</span>。</li>
+<li><strong>齐次性</strong>：对任意实数 <span class="arithmatex">\(\alpha\)</span>：</li>
+</ol>
 <div class="arithmatex">\[
 \lVert \alpha A\rVert = \max_{\lVert x\rVert=1}\lVert \alpha Ax\rVert = \max_{\lVert x\rVert=1}\lvert\alpha\rvert\lVert Ax\rVert = \lvert\alpha\rvert \lVert A\rVert
 \]</div>
@@ -3230,9 +3238,11 @@ A = B = \begin{pmatrix} 1 &amp; 1 \\ 1 &amp; 1 \end{pmatrix} \implies AB = \begi
 </details>
 <details>
 <summary>§7.2 #3（作业）　判断 8 个矩阵是否满足 $\lim_{k\to\infty} A^k = O$（谱半径检验）</summary>
-<p><strong>题目</strong>：判断下列 8 个矩阵是否为<strong>收敛矩阵</strong>（即是否满足 <span class="arithmatex">\(\lim_{k\to\infty} A^k = O\)</span>）：
-- (a) <span class="arithmatex">\(\begin{pmatrix}2&amp;-1\\-1&amp;2\end{pmatrix}\)</span>　(b) <span class="arithmatex">\(\begin{pmatrix}0&amp;1\\1&amp;1\end{pmatrix}\)</span>　(c) <span class="arithmatex">\(\begin{pmatrix}0&amp;1/2\\1/2&amp;0\end{pmatrix}\)</span>　(d) <span class="arithmatex">\(\begin{pmatrix}1&amp;1\\-2&amp;-2\end{pmatrix}\)</span>
-- (e) <span class="arithmatex">\(\begin{pmatrix}2&amp;1&amp;0\\1&amp;2&amp;0\\0&amp;0&amp;3\end{pmatrix}\)</span>　(f) <span class="arithmatex">\(\begin{pmatrix}-1&amp;2&amp;0\\0&amp;3&amp;4\\0&amp;0&amp;7\end{pmatrix}\)</span>　(g) <span class="arithmatex">\(\begin{pmatrix}2&amp;1&amp;1\\2&amp;3&amp;2\\1&amp;1&amp;2\end{pmatrix}\)</span>　(h) <span class="arithmatex">\(\begin{pmatrix}3&amp;2&amp;-1\\1&amp;-2&amp;3\\2&amp;0&amp;4\end{pmatrix}\)</span></p>
+<p><strong>题目</strong>：判断下列 8 个矩阵是否为<strong>收敛矩阵</strong>（即是否满足 <span class="arithmatex">\(\lim_{k\to\infty} A^k = O\)</span>）：</p>
+<ul>
+<li>(a) <span class="arithmatex">\(\begin{pmatrix}2&amp;-1\\-1&amp;2\end{pmatrix}\)</span>　(b) <span class="arithmatex">\(\begin{pmatrix}0&amp;1\\1&amp;1\end{pmatrix}\)</span>　(c) <span class="arithmatex">\(\begin{pmatrix}0&amp;1/2\\1/2&amp;0\end{pmatrix}\)</span>　(d) <span class="arithmatex">\(\begin{pmatrix}1&amp;1\\-2&amp;-2\end{pmatrix}\)</span></li>
+<li>(e) <span class="arithmatex">\(\begin{pmatrix}2&amp;1&amp;0\\1&amp;2&amp;0\\0&amp;0&amp;3\end{pmatrix}\)</span>　(f) <span class="arithmatex">\(\begin{pmatrix}-1&amp;2&amp;0\\0&amp;3&amp;4\\0&amp;0&amp;7\end{pmatrix}\)</span>　(g) <span class="arithmatex">\(\begin{pmatrix}2&amp;1&amp;1\\2&amp;3&amp;2\\1&amp;1&amp;2\end{pmatrix}\)</span>　(h) <span class="arithmatex">\(\begin{pmatrix}3&amp;2&amp;-1\\1&amp;-2&amp;3\\2&amp;0&amp;4\end{pmatrix}\)</span></li>
+</ul>
 <p><strong>解题思路</strong>：由核心定理，<strong><span class="arithmatex">\(A\)</span> 收敛 <span class="arithmatex">\(\iff \rho(A) = \max_i\lvert\lambda_i\rvert &lt; 1\)</span></strong>（注意必须是<strong>严格</strong>小于 1！）。</p>
 <p><strong>详细解答</strong>：逐个求特征值（例如 (e) 为分块对角阵，(f) 为上三角阵可直接读对角元，(g)(h) 计算 <span class="arithmatex">\(\det(A-\lambda I)=0\)</span>）：</p>
 <table>
@@ -3306,9 +3316,11 @@ T_\omega = (D - \omega L)^{-1}\big[(1-\omega)D + \omega U\big]
 <p>必满足 <span class="arithmatex">\(\rho(T_\omega) \ge \lvert\omega - 1\rvert\)</span>，从而说明 <strong>SOR 仅当 <span class="arithmatex">\(0 &lt; \omega &lt; 2\)</span> 时才可能收敛</strong>。</p>
 <p><strong>解题思路</strong>：利用“<strong>特征值之积 = 行列式</strong>”与“三角阵行列式 = 对角元之积”两句基本结论，三行即可秒杀。</p>
 <p><strong>详细证明</strong>：
-注意到在矩阵分解 <span class="arithmatex">\(A = D - L - U\)</span> 中，<span class="arithmatex">\(L\)</span> 为严格下三角阵，<span class="arithmatex">\(U\)</span> 为严格上三角阵。因此：
-- <span class="arithmatex">\(D - \omega L\)</span> 是下三角阵，主对角元为 <span class="arithmatex">\(a_{11}, \dots, a_{nn}\)</span>，故 <span class="arithmatex">\(\det(D - \omega L) = \prod_{i=1}^n a_{ii} \neq 0\)</span>；
-- <span class="arithmatex">\((1-\omega)D + \omega U\)</span> 是上三角阵，主对角元为 <span class="arithmatex">\((1-\omega)a_{11}, \dots, (1-\omega)a_{nn}\)</span>，故 <span class="arithmatex">\(\det[(1-\omega)D + \omega U] = (1-\omega)^n \prod_{i=1}^n a_{ii}\)</span>。</p>
+注意到在矩阵分解 <span class="arithmatex">\(A = D - L - U\)</span> 中，<span class="arithmatex">\(L\)</span> 为严格下三角阵，<span class="arithmatex">\(U\)</span> 为严格上三角阵。因此：</p>
+<ul>
+<li><span class="arithmatex">\(D - \omega L\)</span> 是下三角阵，主对角元为 <span class="arithmatex">\(a_{11}, \dots, a_{nn}\)</span>，故 <span class="arithmatex">\(\det(D - \omega L) = \prod_{i=1}^n a_{ii} \neq 0\)</span>；</li>
+<li><span class="arithmatex">\((1-\omega)D + \omega U\)</span> 是上三角阵，主对角元为 <span class="arithmatex">\((1-\omega)a_{11}, \dots, (1-\omega)a_{nn}\)</span>，故 <span class="arithmatex">\(\det[(1-\omega)D + \omega U] = (1-\omega)^n \prod_{i=1}^n a_{ii}\)</span>。</li>
+</ul>
 <p>由此计算 <span class="arithmatex">\(T_\omega\)</span> 的行列式（即全体特征值之积）：</p>
 <div class="arithmatex">\[
 \prod_{i=1}^{n} \lambda_i = \det(T_\omega) = \frac{\det[(1-\omega)D + \omega U]}{\det(D - \omega L)} = \frac{(1-\omega)^n \prod_{i=1}^n a_{ii}}{\prod_{i=1}^n a_{ii}} = (1 - \omega)^n

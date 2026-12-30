@@ -2996,9 +2996,11 @@ R_i = \left\{ z \in \mathbb{C} : \lvert z - a_{ii}\rvert \le \sum_{j=1,\,j\neq i
 <div class="arithmatex">\[
 p = \frac{\lambda_2 + \lambda_n}{2}
 \]</div>
-<p>可将最慢的次主导比值压到最小！
-2. <strong>求模第二大特征值 <span class="arithmatex">\(\lambda_2\)</span>（降阶 / 正交化 / Deflation）</strong>：
-   - 若已知主特征值 <span class="arithmatex">\(\lambda_1\)</span> 与主特征向量 <span class="arithmatex">\(\vec{v}_1\)</span>，可通过构造<strong>降阶矩阵（Wielandt deflation）</strong>消除 <span class="arithmatex">\(\lambda_1\)</span>，或每次在幂法迭代中将当前向量<strong>正交投影到 <span class="arithmatex">\(\vec{v}_1^\perp\)</span></strong>（对称阵直接 <span class="arithmatex">\(\vec{y} \leftarrow \vec{y} - \frac{\vec{v}_1^T\vec{y}}{\vec{v}_1^T\vec{v}_1}\vec{v}_1\)</span>），再运行幂法即可收敛到 <span class="arithmatex">\(\lambda_2\)</span>！</p>
+<p>可将最慢的次主导比值压到最小！</p>
+<ol>
+<li><strong>求模第二大特征值 <span class="arithmatex">\(\lambda_2\)</span>（降阶 / 正交化 / Deflation）</strong>：</li>
+<li>若已知主特征值 <span class="arithmatex">\(\lambda_1\)</span> 与主特征向量 <span class="arithmatex">\(\vec{v}_1\)</span>，可通过构造<strong>降阶矩阵（Wielandt deflation）</strong>消除 <span class="arithmatex">\(\lambda_1\)</span>，或每次在幂法迭代中将当前向量<strong>正交投影到 <span class="arithmatex">\(\vec{v}_1^\perp\)</span></strong>（对称阵直接 <span class="arithmatex">\(\vec{y} \leftarrow \vec{y} - \frac{\vec{v}_1^T\vec{y}}{\vec{v}_1^T\vec{v}_1}\vec{v}_1\)</span>），再运行幂法即可收敛到 <span class="arithmatex">\(\lambda_2\)</span>！</li>
+</ol>
 <details>
 <summary>手算全流程示例：正交投影降阶法求对称阵第二大特征值 $\lambda_2$</summary>
 <p><strong>问题</strong>：已知对称矩阵</p>
@@ -3085,9 +3087,11 @@ A = \begin{bmatrix} 4 &amp; -1 &amp; 1 \\ -1 &amp; 3 &amp; -2 \\ 1 &amp; -2 &amp
 <div class="arithmatex">\[
 A = \begin{pmatrix} 4 &amp; -1 &amp; 1 \\ -1 &amp; 3 &amp; -2 \\ 1 &amp; -2 &amp; 3 \end{pmatrix}
 \]</div>
-<p>取初值 <span class="arithmatex">\(\vec{x}^{(0)} = (1, 0, 0)^T\)</span>。（真实特征值为 <span class="arithmatex">\(\lambda_1 = 6,\; \lambda_2 = 3,\; \lambda_3 = 1\)</span>。）
-- (1) 用归一化幂法手算 4 步，估计主特征值 <span class="arithmatex">\(\lambda_1\)</span>；
-- (2) 取位移 <span class="arithmatex">\(q = 2\)</span>，用带位移反幂法手算 3 步，狙击最靠近 <span class="arithmatex">\(2\)</span> 的特征值 <span class="arithmatex">\(\lambda_2 = 3\)</span>。</p>
+<p>取初值 <span class="arithmatex">\(\vec{x}^{(0)} = (1, 0, 0)^T\)</span>。（真实特征值为 <span class="arithmatex">\(\lambda_1 = 6,\; \lambda_2 = 3,\; \lambda_3 = 1\)</span>。）</p>
+<ul>
+<li>(1) 用归一化幂法手算 4 步，估计主特征值 <span class="arithmatex">\(\lambda_1\)</span>；</li>
+<li>(2) 取位移 <span class="arithmatex">\(q = 2\)</span>，用带位移反幂法手算 3 步，狙击最靠近 <span class="arithmatex">\(2\)</span> 的特征值 <span class="arithmatex">\(\lambda_2 = 3\)</span>。</li>
+</ul>
 <p><strong>解题思路</strong>：普通幂法只收敛到模最大特征值 <span class="arithmatex">\(\lambda_1\)</span>；反幂法先做一次 <span class="arithmatex">\((A - qI)\)</span> 的 <span class="arithmatex">\(LU\)</span> 分解（或求逆），迭代 <span class="arithmatex">\((A-qI)\vec{y}^{(k)} = \vec{x}^{(k-1)}\)</span>，再通过 <span class="arithmatex">\(\lambda \approx q + 1/\mu^{(k)}\)</span> 反解出<strong>最靠近 <span class="arithmatex">\(q\)</span> 的特征值</strong>。</p>
 <p><strong>详细解答</strong>：</p>
 <p><strong>1. 归一化幂法求主特征值 <span class="arithmatex">\(\lambda_1\)</span></strong>：每步算 <span class="arithmatex">\(\vec{y}^{(k)} = A\vec{x}^{(k-1)}\)</span>，取绝对值最大分量为 <span class="arithmatex">\(\mu^{(k)}\)</span>，再令 <span class="arithmatex">\(\vec{x}^{(k)} = \vec{y}^{(k)}/\mu^{(k)}\)</span>：</p>

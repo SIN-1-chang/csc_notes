@@ -3229,8 +3229,10 @@ R_{4,1} = \tfrac{1}{2}R_{3,1} + \tfrac{\pi}{8}\left(2\sin\tfrac{\pi}{8} + 2\sin\
 </tbody>
 </table>
 <p><strong>解题思路</strong>：<span class="arithmatex">\(x = 3\)</span> 恰好在正中央，左右对称各有 2 个点，可以同时套用<strong>三点中点</strong>和<strong>五点中点</strong>公式——别只凭“阶数高就一定好”拍脑袋，务必把 <span class="arithmatex">\(M_3\)</span> 与 <span class="arithmatex">\(M_5\)</span> 代入各自误差界比大小！</p>
-<p><strong>详细解答</strong>：
-1. <strong>三点中点公式</strong>（<span class="arithmatex">\(h = 1\)</span>）：</p>
+<p><strong>详细解答</strong>：</p>
+<ol>
+<li><strong>三点中点公式</strong>（<span class="arithmatex">\(h = 1\)</span>）：</li>
+</ol>
 <div class="arithmatex">\[
 f'(3) \approx \frac{f(4) - f(2)}{2h} = \frac{3.0976 - 2.6734}{2} = \mathbf{0.212100}
 \]</div>
@@ -3253,11 +3255,13 @@ f'(3) \approx \frac{f(1) - 8f(2) + 8f(4) - f(5)}{12h} = \frac{2.4142 - 8(2.6734)
 f''(x_0) = \frac{f(x_0 - h) - 2f(x_0) + f(x_0 + h)}{h^2} - \frac{h^2}{12}f^{(4)}(\xi)
 \]</div>
 <p>及 <span class="arithmatex">\(x = 0.25,\; 0.5,\; 0.75\)</span> 处的函数值近似 <span class="arithmatex">\(f''(0.5)\)</span>，与精确值比较，解释为何结果格外准确，并给出误差界。</p>
-<p><strong>详细解答</strong>：
-1. <strong>代入计算</strong>（<span class="arithmatex">\(x_0 = 0.5,\; h = 0.25\)</span>）：
-   - <span class="arithmatex">\(f(0.25) = \cos\frac{\pi}{4} = \frac{\sqrt{2}}{2}\)</span>；
-   - <span class="arithmatex">\(f(0.5) = \cos\frac{\pi}{2} = 0\)</span>；
-   - <span class="arithmatex">\(f(0.75) = \cos\frac{3\pi}{4} = -\frac{\sqrt{2}}{2}\)</span>。</p>
+<p><strong>详细解答</strong>：</p>
+<ol>
+<li><strong>代入计算</strong>（<span class="arithmatex">\(x_0 = 0.5,\; h = 0.25\)</span>）：</li>
+<li><span class="arithmatex">\(f(0.25) = \cos\frac{\pi}{4} = \frac{\sqrt{2}}{2}\)</span>；</li>
+<li><span class="arithmatex">\(f(0.5) = \cos\frac{\pi}{2} = 0\)</span>；</li>
+<li><span class="arithmatex">\(f(0.75) = \cos\frac{3\pi}{4} = -\frac{\sqrt{2}}{2}\)</span>。</li>
+</ol>
 <div class="arithmatex">\[
 f''(0.5) \approx \frac{\frac{\sqrt{2}}{2} - 2(0) + \left(-\frac{\sqrt{2}}{2}\right)}{0.25^2} = \mathbf{0}
 \]</div>
@@ -3323,13 +3327,17 @@ c_0 + c_1 = 1, \qquad c_1 x_1 = \frac{1}{2}, \qquad c_1 x_1^2 = \frac{1}{3}
 <summary>§4.4 #7(a)(b)（作业）　保证复化梯形/辛普森误差 $\le 10^{-4}$ 的最小等分数 $n$</summary>
 <p><strong>题目</strong>：确定用 (a) 复化梯形公式、(b) 复化辛普森公式计算 <span class="arithmatex">\(\int_0^2 e^{2x}\sin(3x)\,dx\)</span> 时，保证截断误差界不超过 <span class="arithmatex">\(10^{-4}\)</span> 所需的最小等分数 <span class="arithmatex">\(n\)</span> 与对应步长 <span class="arithmatex">\(h = 2/n\)</span>。</p>
 <p><strong>解题思路</strong>：用复数技巧 <span class="arithmatex">\(e^{2x}\sin(3x) = \operatorname{Im}\!\big(e^{(2+3i)x}\big)\)</span> 一秒算出高阶导数，避免展开 4 次乘法法则出错！</p>
-<p><strong>详细解答</strong>：
-- <span class="arithmatex">\((2+3i)^2 = -5 + 12i \implies f''(x) = e^{2x}\big(12\cos 3x - 5\sin 3x\big)\)</span>；
-- <span class="arithmatex">\((2+3i)^4 = (-5+12i)^2 = -119 - 120i \implies f^{(4)}(x) = e^{2x}\big(-120\cos 3x - 119\sin 3x\big)\)</span>。</p>
-<ol>
-<li><strong>(a) 复化梯形公式</strong>：误差界为 <span class="arithmatex">\(\dfrac{b-a}{12}h^2 M_2 = \dfrac{2}{12}\left(\dfrac{2}{n}\right)^2 M_2\)</span>。
-   在 <span class="arithmatex">\([0, 2]\)</span> 上精确最大值 <span class="arithmatex">\(M_2 = \max|f''(x)| \approx 705.36\)</span>（若用柯西-施瓦茨粗上界 <span class="arithmatex">\(\sqrt{12^2+5^2}\,e^4 = 13e^4 \approx 709.78\)</span> 结果相近）：</li>
-</ol>
+<p><strong>详细解答</strong>：</p>
+<ul>
+<li><span class="arithmatex">\((2+3i)^2 = -5 + 12i \implies f''(x) = e^{2x}\big(12\cos 3x - 5\sin 3x\big)\)</span>；</li>
+<li>
+<p><span class="arithmatex">\((2+3i)^4 = (-5+12i)^2 = -119 - 120i \implies f^{(4)}(x) = e^{2x}\big(-120\cos 3x - 119\sin 3x\big)\)</span>。</p>
+</li>
+<li>
+<p><strong>(a) 复化梯形公式</strong>：误差界为 <span class="arithmatex">\(\dfrac{b-a}{12}h^2 M_2 = \dfrac{2}{12}\left(\dfrac{2}{n}\right)^2 M_2\)</span>。
+   在 <span class="arithmatex">\([0, 2]\)</span> 上精确最大值 <span class="arithmatex">\(M_2 = \max|f''(x)| \approx 705.36\)</span>（若用柯西-施瓦茨粗上界 <span class="arithmatex">\(\sqrt{12^2+5^2}\,e^4 = 13e^4 \approx 709.78\)</span> 结果相近）：</p>
+</li>
+</ul>
 <div class="arithmatex">\[
 \frac{2}{12}\cdot\frac{4}{n^2}\cdot 705.36 \le 10^{-4} \implies n^2 \ge 4.7024 \times 10^6 \implies n \ge 2168.5 \implies \mathbf{n = 2169}
 \]</div>
@@ -3348,9 +3356,11 @@ c_0 + c_1 = 1, \qquad c_1 x_1 = \frac{1}{2}, \qquad c_1 x_1^2 = \frac{1}{3}
 </details>
 <details>
 <summary>§4.7 #1(a)(b) &amp; #5（作业）　2 点 Gauss–Legendre 换元与带导数 Hermite 求积</summary>
-<p><strong>题目</strong>：
-- <strong>#1</strong>：用 <span class="arithmatex">\(n=2\)</span> 的 Gauss–Legendre 公式（节点 <span class="arithmatex">\(t_{1,2} = \pm\frac{1}{\sqrt{3}}\)</span>，权重 <span class="arithmatex">\(c_1=c_2=1\)</span>）近似：(a) <span class="arithmatex">\(\int_1^{1.5} x^2\ln x\,dx\)</span>；(b) <span class="arithmatex">\(\int_0^1 x^2 e^{-x}\,dx\)</span>。
-- <strong>#5</strong>：求常数 <span class="arithmatex">\(a, b, c, d\)</span> 使 <span class="arithmatex">\(\int_{-1}^1 f(x)\,dx \approx a f(-1) + b f(1) + c f'(-1) + d f'(1)\)</span> 具有代数精度 3。</p>
+<p><strong>题目</strong>：</p>
+<ul>
+<li><strong>#1</strong>：用 <span class="arithmatex">\(n=2\)</span> 的 Gauss–Legendre 公式（节点 <span class="arithmatex">\(t_{1,2} = \pm\frac{1}{\sqrt{3}}\)</span>，权重 <span class="arithmatex">\(c_1=c_2=1\)</span>）近似：(a) <span class="arithmatex">\(\int_1^{1.5} x^2\ln x\,dx\)</span>；(b) <span class="arithmatex">\(\int_0^1 x^2 e^{-x}\,dx\)</span>。</li>
+<li><strong>#5</strong>：求常数 <span class="arithmatex">\(a, b, c, d\)</span> 使 <span class="arithmatex">\(\int_{-1}^1 f(x)\,dx \approx a f(-1) + b f(1) + c f'(-1) + d f'(1)\)</span> 具有代数精度 3。</li>
+</ul>
 <p><strong>详细解答</strong>：</p>
 <p><strong>#1 换元标准公式</strong>：将 <span class="arithmatex">\([A, B]\)</span> 映射到 <span class="arithmatex">\([-1, 1]\)</span>：</p>
 <div class="arithmatex">\[
