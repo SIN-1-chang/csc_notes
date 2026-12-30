@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2152,7 +2152,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../numerical_errors.md" class="md-nav__link">
+      <a href="../01_numerical_errors/" class="md-nav__link">
         
   
   
@@ -2434,6 +2434,17 @@
       目录
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章研究的基本问题
+      
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#1-eulertaylor-rungekutta" class="md-nav__link">
@@ -2747,6 +2758,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章研究的基本问题
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-eulertaylor-rungekutta" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2879,6 +2901,13 @@
 <p>Numerical Analysis | 第五章课堂整合笔记</p>
 <p>参考：<code>NA12_Ch5_B.ppt</code>、<code>NA14_Ch5_B(3).ppt</code>、<code>NA15_Ch5_B.pptx</code>、Burden &amp; Faires Ch 5。</p>
 </div>
+<h2 id="0">0 本章研究的基本问题<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>基本问题</strong>：已知微分方程 <span class="arithmatex">\(y'(t) = f(t, y)\)</span> 与初值 <span class="arithmatex">\(y(a) = \alpha\)</span>，在无法求出解析通解时，如何在离散时间网格 <span class="arithmatex">\(t_0 &lt; t_1 &lt; \dots &lt; t_N\)</span> 上一步步推算出近似解 <span class="arithmatex">\(w_i \approx y(t_i)\)</span>？</li>
+<li><strong>核心矛盾</strong>：<strong>单步精度、计算量（<span class="arithmatex">\(f\)</span> 求值次数）与数值稳定性</strong>三角权衡——高阶显式方法看似很准，但在<strong>刚性方程</strong>面前只要步长稍大，误差就会指数爆炸。</li>
+<li><strong>本章路线</strong>：Lipschitz 适定性（确认问题本身值得算） → 欧拉/高阶 Taylor/Runge–Kutta（单步内采样多点斜率提精度） → Adams 多步法与预测-校正（复用历史斜率省计算量） → 绝对稳定域分析（用隐式方法驯服刚性方程）。</li>
+</ul>
+<hr />
 <h2 id="1-eulertaylor-rungekutta">1 适定性与单步法：Euler、Taylor 与 Runge–Kutta<a class="headerlink" href="#1-eulertaylor-rungekutta" title="Permanent link">&para;</a></h2>
 <p>考虑初值问题 <span class="arithmatex">\(y'(t) = f(t, y), \; a \le t \le b, \; y(a) = \alpha\)</span>。若 <span class="arithmatex">\(f\)</span> 对 <span class="arithmatex">\(y\)</span> 满足 <strong>Lipschitz 条件</strong> <span class="arithmatex">\(\lvert f(t,y_1) - f(t,y_2)\rvert \le L\lvert y_1 - y_2\rvert\)</span>，则解存在、唯一且对初值稳定（<strong>适定 well-posed</strong>）。</p>
 <p><img alt="欧拉法与 RK 多斜率加权示意" src="../assets/09/euler_vs_rk.svg" /></p>
@@ -3016,10 +3045,10 @@ k_3 &amp;= h f(t_i + \tfrac{h}{2}, w_i + \tfrac{1}{2}k_2), &amp; k_4 &amp;= h f(
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       

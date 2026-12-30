@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2152,7 +2152,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../numerical_errors.md" class="md-nav__link">
+      <a href="../01_numerical_errors/" class="md-nav__link">
         
   
   
@@ -2350,6 +2350,17 @@
       目录
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章研究的基本问题
+      
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#1-lagrange-polynomial" class="md-nav__link">
@@ -2786,6 +2797,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章研究的基本问题
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-lagrange-polynomial" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2957,6 +2979,13 @@
 <p>Numerical Analysis | 第三章课堂整合笔记</p>
 <p>参考：<code>NA06_Ch3_B.ppt</code>、<code>NA07_Ch3_AB.ppt</code>、<code>NA08_Ch3_B.ppt</code>、Burden &amp; Faires Ch 3。</p>
 </div>
+<h2 id="0">0 本章研究的基本问题<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>基本问题</strong>：已知函数在一组离散点 <span class="arithmatex">\((x_i, f(x_i))\)</span> 上的取值（甚至导数值），如何构造一个<strong>严格穿过所有给定点</strong>的简单函数（多项式），用以估计中间点的值或作为后续微积分推导的替代？</li>
+<li><strong>核心矛盾</strong>：全局高次插值多项式虽然唯一，但在等距节点上次数一高就会产生剧烈边缘振荡（<strong>龙格现象</strong>），且新增数据点时计算代价不能太大。</li>
+<li><strong>本章路线</strong>：拉格朗日插值（直观写通式） → Neville 与牛顿均差（解决单点递推与增量添点） → Hermite 插值（连一阶导数也对齐） → 分段三次样条（放弃“单一高次”，换取全局 <span class="arithmatex">\(C^2\)</span> 光滑且无振荡）。</li>
+</ul>
+<hr />
 <h2 id="1-lagrange-polynomial">1 拉格朗日插值 (Lagrange Polynomial) 与余项<a class="headerlink" href="#1-lagrange-polynomial" title="Permanent link">&para;</a></h2>
 <p>给定 <span class="arithmatex">\(n+1\)</span> 个互异节点 <span class="arithmatex">\(x_0, x_1, \dots, x_n\)</span> 及函数值 <span class="arithmatex">\(f(x_k)\)</span>，存在<strong>唯一</strong>不超过 <span class="arithmatex">\(n\)</span> 次的多项式 <span class="arithmatex">\(P_n(x)\)</span> 满足 <span class="arithmatex">\(P_n(x_k) = f(x_k)\)</span>：</p>
 <div class="arithmatex">\[
@@ -3086,10 +3115,10 @@ h_{j-1}c_{j-1} + 2(h_{j-1}+h_j)c_j + h_j c_{j+1} = \frac{3}{h_j}(a_{j+1}-a_j) - 
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
       
         <script src="../../../javascripts/mathjax.js"></script>
       
