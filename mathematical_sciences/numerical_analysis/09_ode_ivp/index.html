@@ -2959,6 +2959,64 @@ k_3 &amp;= h f(t_i + \tfrac{h}{2}, w_i + \tfrac{1}{2}k_2), &amp; k_4 &amp;= h f(
 <li><strong>高阶 Taylor 法</strong>：需手动对 <span class="arithmatex">\(f(t, y)\)</span> 求全导数 <span class="arithmatex">\(f', f'', \dots\)</span>；RK 法通过多点函数求值匹配泰勒展开，<strong>免求偏导</strong>即可达同阶精度。</li>
 <li><strong>高阶 ODE 与方程组</strong>：通过引入 <span class="arithmatex">\(u_1 = y, \; u_2 = y', \dots, u_m = y^{(m-1)}\)</span> 降阶为一阶矢量系统 <span class="arithmatex">\(\vec{u}' = \vec{F}(t, \vec{u})\)</span> 直接套用上述方法。</li>
 </ul>
+<details>
+<summary>手算全流程示例：经典四阶 Runge–Kutta（RK4）两步完整手算表</summary>
+<p><strong>问题</strong>：用 RK4（步长 <span class="arithmatex">\(h = 0.2\)</span>）求解经典初值问题 <span class="arithmatex">\(y' = y - t^2 + 1, \; y(0) = 0.5\)</span> 在 <span class="arithmatex">\(t = 0.2, 0.4\)</span> 处的近似解（精确解 <span class="arithmatex">\(y(t) = (t+1)^2 - 0.5e^t\)</span>）。</p>
+<p><strong>易错警示（有两种等价记号！）</strong>：本笔记与 Burden &amp; Faires 教材一样，把步长 <span class="arithmatex">\(h\)</span> <strong>乘进 <span class="arithmatex">\(k_1, k_2, k_3, k_4\)</span> 内部</strong>（即 <span class="arithmatex">\(k_i\)</span> 代表<strong>增量</strong>，不是斜率！）：</p>
+<ul>
+<li><span class="arithmatex">\(k_1 = h f(t_i, w_i)\)</span></li>
+<li><span class="arithmatex">\(k_2 = h f(t_i + \frac{h}{2}, \; w_i + \frac{1}{2}k_1)\)</span></li>
+<li><span class="arithmatex">\(k_3 = h f(t_i + \frac{h}{2}, \; w_i + \frac{1}{2}k_2)\)</span></li>
+<li><span class="arithmatex">\(k_4 = h f(t_i + h, \; w_i + k_3)\)</span></li>
+<li><span class="arithmatex">\(w_{i+1} = w_i + \frac{1}{6}(k_1 + 2k_2 + 2k_3 + k_4)\)</span></li>
+</ul>
+<p><strong>第一步展开示范（从 <span class="arithmatex">\(t_0 = 0, w_0 = 0.5\)</span> 出发）</strong>：</p>
+<ul>
+<li><span class="arithmatex">\(k_1 = 0.2 \cdot (0.5 - 0^2 + 1) = 0.2 \times 1.5 = \mathbf{0.300000}\)</span></li>
+<li><span class="arithmatex">\(k_2 = 0.2 \cdot \big((0.5 + 0.15) - 0.1^2 + 1\big) = 0.2 \times 1.64 = \mathbf{0.328000}\)</span></li>
+<li><span class="arithmatex">\(k_3 = 0.2 \cdot \big((0.5 + 0.164) - 0.1^2 + 1\big) = 0.2 \times 1.654 = \mathbf{0.330800}\)</span></li>
+<li><span class="arithmatex">\(k_4 = 0.2 \cdot \big((0.5 + 0.3308) - 0.2^2 + 1\big) = 0.2 \times 1.7908 = \mathbf{0.358160}\)</span></li>
+<li><span class="arithmatex">\(w_1 = 0.5 + \dfrac{0.3 + 2(0.328) + 2(0.3308) + 0.35816}{6} = \mathbf{0.829293}\)</span></li>
+</ul>
+<p><strong>完整两步结果表</strong>：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">节点</th>
+<th style="text-align: center;"><span class="arithmatex">\(k_1\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(k_2\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(k_3\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(k_4\)</span></th>
+<th style="text-align: center;">RK4 近似 <span class="arithmatex">\(w_i\)</span></th>
+<th style="text-align: center;">精确解 <span class="arithmatex">\(y(t_i)\)</span></th>
+<th style="text-align: center;">绝对误差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(t_1=0.2\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0.300000\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0.328000\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0.330800\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0.358160\)</span></td>
+<td style="text-align: center;"><code>$0.829293</code></td>
+<td style="text-align: center;"><code>$0.829299</code></td>
+<td style="text-align: center;"><code>$0.000005</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(t_2=0.4\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0.357859\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0.383645\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0.386223\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0.411103\)</span></td>
+<td style="text-align: center;"><code>$1.214076</code></td>
+<td style="text-align: center;"><code>$1.214088</code></td>
+<td style="text-align: center;"><code>$0.000011</code></td>
+</tr>
+</tbody>
+</table>
+<p><em>(观察：每步步长高达 <span class="arithmatex">\(h=0.2\)</span>，RK4 误差却在 <span class="arithmatex">\(10^{-5}\)</span> 量级，远超 Euler 法同精度所需的数十步！做题时若使用不含 <span class="arithmatex">\(h\)</span> 的斜率版记号，务必确认最后一步公式外面多乘了 <span class="arithmatex">\(h\)</span>，切忌重复乘 <span class="arithmatex">\(h\)</span> 或漏乘 <span class="arithmatex">\(h\)</span>。)</em></p>
+</details>
 <hr />
 <h2 id="2-adams-multistep-methods">2 多步法与计算量对比 (Adams Multistep Methods)<a class="headerlink" href="#2-adams-multistep-methods" title="Permanent link">&para;</a></h2>
 <ul>
@@ -2989,51 +3047,130 @@ k_3 &amp;= h f(t_i + \tfrac{h}{2}, w_i + \tfrac{1}{2}k_2), &amp; k_4 &amp;= h f(
 <p>对应课件作业：<code>p.271 #5(a)(b)</code>；<code>p.301 #10</code>；<code>p.323 #5</code>；<code>p.334 #7</code>。</p>
 </blockquote>
 <details>
-<summary>§5.2 #5(a)(b)（作业）　显式欧拉法手算迭代与真解误差对比</summary>
+<summary>§5.2 #5(a)(b)（作业）　显式欧拉法手算两步与真解误差对比</summary>
+<p><strong>题目</strong>：使用显式欧拉法（<span class="arithmatex">\(w_{i+1} = w_i + h f(t_i, w_i)\)</span>）与步长 <span class="arithmatex">\(h = 0.5\)</span> 求解下列初值问题，并与给出的精确解比较：
+- (a) <span class="arithmatex">\(y' = te^{3t} - 2y,\quad 0 \le t \le 1,\quad y(0) = 0\)</span>（精确解 <span class="arithmatex">\(y(t) = \frac{1}{5}te^{3t} - \frac{1}{25}e^{3t} + \frac{1}{25}e^{-2t}\)</span>）；
+- (b) <span class="arithmatex">\(y' = 1 + (t - y)^2,\quad 2 \le t \le 3,\quad y(2) = 1\)</span>（精确解 <span class="arithmatex">\(y(t) = t + \frac{1}{1-t}\)</span>）。</p>
+<p><strong>详细解答</strong>：</p>
 <ul>
-<li><strong>(a)</strong> <span class="arithmatex">\(y' = te^{3t} - 2y,\; 0\le t\le 1,\; y(0)=0,\; h=0.5\)</span>：</li>
-<li><span class="arithmatex">\(t_0 = 0,\; w_0 = 0\)</span>；</li>
-<li><span class="arithmatex">\(t_1 = 0.5,\; w_1 = 0 + 0.5(0 - 0) = \mathbf{0}\)</span>；</li>
-<li><span class="arithmatex">\(t_2 = 1.0,\; w_2 = 0 + 0.5(0.5 e^{1.5} - 0) \approx \mathbf{1.120422}\)</span>（真解 <span class="arithmatex">\(y(1) = \frac{1}{5}e^3 - \frac{1}{25}e^3 + \frac{1}{25}e^{-2} \approx \mathbf{3.219099}\)</span>，误差大因 <span class="arithmatex">\(h=0.5\)</span> 太粗！）。</li>
-<li><strong>(b)</strong> <span class="arithmatex">\(y' = 1 + (t - y)^2,\; 2\le t\le 3,\; y(2)=1,\; h=0.5\)</span>：</li>
-<li><span class="arithmatex">\(t_1 = 2.5,\; w_1 = 1 + 0.5[1 + (2-1)^2] = \mathbf{2.000000}\)</span>；</li>
-<li><span class="arithmatex">\(t_2 = 3.0,\; w_2 = 2 + 0.5[1 + (2.5-2)^2] = \mathbf{2.625000}\)</span>（真解 <span class="arithmatex">\(y(t)=t+\frac{1}{1-t} \implies y(3) = \mathbf{2.500000}\)</span>，误差 <span class="arithmatex">\(0.125\)</span>）。</li>
+<li><strong>(a)</strong> 从 <span class="arithmatex">\(t_0 = 0,\; w_0 = 0\)</span> 出发：</li>
+<li><span class="arithmatex">\(t_1 = 0.5\)</span>：<span class="arithmatex">\(w_1 = 0 + 0.5\big(0\cdot e^0 - 2\cdot 0\big) = \mathbf{0.000000}\)</span>（真解 <span class="arithmatex">\(y(0.5) \approx 0.283617\)</span>，误差 <span class="arithmatex">\(0.2836\)</span>）；</li>
+<li>
+<p><span class="arithmatex">\(t_2 = 1.0\)</span>：<span class="arithmatex">\(w_2 = 0 + 0.5\big(0.5\,e^{1.5} - 2\cdot 0\big) = 0.25\,e^{1.5} \approx \mathbf{1.120422}\)</span>（真解 <span class="arithmatex">\(y(1) = \frac{4}{25}e^3 + \frac{1}{25}e^{-2} \approx 3.219099\)</span>，误差高达 <strong><span class="arithmatex">\(2.0987\)</span></strong>！）。
+  <em>(原因：<span class="arithmatex">\(e^{3t}\)</span> 在区间内暴涨，欧拉法只看左端点斜率且 <span class="arithmatex">\(h=0.5\)</span> 极大，严重滞后。)</em></p>
+</li>
+<li>
+<p><strong>(b)</strong> 从 <span class="arithmatex">\(t_0 = 2,\; w_0 = 1\)</span> 出发：</p>
+</li>
+<li><span class="arithmatex">\(t_1 = 2.5\)</span>：<span class="arithmatex">\(w_1 = 1 + 0.5\big[1 + (2 - 1)^2\big] = 1 + 0.5\times 2 = \mathbf{2.000000}\)</span>（真解 <span class="arithmatex">\(y(2.5) = 2.5 - \frac{2}{3} \approx 1.833333\)</span>，误差 <span class="arithmatex">\(0.1667\)</span>）；</li>
+<li><span class="arithmatex">\(t_2 = 3.0\)</span>：<span class="arithmatex">\(w_2 = 2 + 0.5\big[1 + (2.5 - 2)^2\big] = 2 + 0.5\times 1.25 = \mathbf{2.625000}\)</span>（真解 <span class="arithmatex">\(y(3) = 3 - \frac{1}{2} = \mathbf{2.500000}\)</span>，误差 <strong><span class="arithmatex">\(0.1250\)</span></strong>）。</li>
 </ul>
 </details>
 <details>
 <summary>§5.6 #10（作业）　待定系数泰勒展开推导 3 步 Adams–Bashforth 公式（期末母题！）</summary>
-<p><strong>题目</strong>：确定常数 <span class="arithmatex">\(a, b, c\)</span> 使三步显式公式 <span class="arithmatex">\(y(t_{i+1}) = y(t_i) + h[a f_i + b f_{i-1} + c f_{i-2}]\)</span> 达到最高阶局部截断误差（即 3 阶精度）。</p>
-<p><strong>推导</strong>：将 <span class="arithmatex">\(y(t_{i+1})\)</span> 与 <span class="arithmatex">\(f_{i-k} = y'(t_i - kh)\)</span> 全部在 <span class="arithmatex">\(t_i\)</span> 处作泰勒展开：
-- 左端：<span class="arithmatex">\(y(t_i) + h y' + \frac{h^2}{2}y'' + \frac{h^3}{6}y''' + O(h^4)\)</span>；
-- 右端：<span class="arithmatex">\(y(t_i) + h(a+b+c)y' + h^2(-b-2c)y'' + h^3(\frac{b}{2}+2c)y''' + O(h^4)\)</span>。</p>
-<p>对比 <span class="arithmatex">\(h, h^2, h^3\)</span> 系数得线性方程组：</p>
+<p><strong>题目</strong>：确定常数 <span class="arithmatex">\(a, b, c\)</span>，使得三步显式多步公式</p>
 <div class="arithmatex">\[
-a + b + c = 1, \qquad -b - 2c = \frac{1}{2}, \qquad \frac{b}{2} + 2c = \frac{1}{6}
+w_{i+1} = w_i + h\big[a f(t_i, w_i) + b f(t_{i-1}, w_{i-1}) + c f(t_{i-2}, w_{i-2})\big]
 \]</div>
-<p>解得 <strong><span class="arithmatex">\(\mathbf{c = \frac{5}{12},\; b = -\frac{4}{3} = -\frac{16}{12},\; a = \frac{23}{12}}\)</span></strong>，即经典 3 步 AB 公式：</p>
+<p>具有尽可能高的局部截断误差阶（即 3 阶精度，局部截断误差为 <span class="arithmatex">\(O(h^3)\)</span>）。</p>
+<p><strong>解题思路</strong>：把真解 <span class="arithmatex">\(y(t_{i+1})\)</span> 与导数 <span class="arithmatex">\(f_{i-k} = y'(t_i - kh)\)</span> 全部在基准点 <span class="arithmatex">\(t_i\)</span> 处作泰勒展开，对比 <span class="arithmatex">\(h, h^2, h^3\)</span> 项系数解 3×3 方程组。</p>
+<p><strong>详细推导</strong>：
+1. <strong>左端展开</strong>：</p>
+<div class="arithmatex">\[
+y(t_{i+1}) = y(t_i) + h y'(t_i) + \frac{h^2}{2}y''(t_i) + \frac{h^3}{6}y'''(t_i) + O(h^4)
+\]</div>
+<ol>
+<li><strong>右端展开</strong>（注意 <span class="arithmatex">\(f_{i-1}=y'(t_i-h)\)</span>，<span class="arithmatex">\(f_{i-2}=y'(t_i-2h)\)</span>）：</li>
+<li><span class="arithmatex">\(f_i = y'\)</span></li>
+<li><span class="arithmatex">\(f_{i-1} = y' - h y'' + \frac{h^2}{2}y''' + O(h^3)\)</span></li>
+<li><span class="arithmatex">\(f_{i-2} = y' - 2h y'' + 2h^2 y''' + O(h^3)\)</span></li>
+</ol>
+<p>代入右端合并同类项：</p>
+<div class="arithmatex">\[
+y(t_i) + h(a + b + c)y' + h^2(-b - 2c)y'' + h^3\left(\frac{b}{2} + 2c\right)y''' + O(h^4)
+\]</div>
+<ol>
+<li><strong>对比 <span class="arithmatex">\(h, h^2, h^3\)</span> 系数</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+\begin{cases}
+a + b + c = 1 \\
+-b - 2c = \frac{1}{2} \\
+\frac{b}{2} + 2c = \frac{1}{6}
+\end{cases}
+\]</div>
+<p>后两式相加直接消去 <span class="arithmatex">\(c\)</span>：<span class="arithmatex">\(-\frac{b}{2} = \frac{2}{3} \implies \mathbf{b = -\dfrac{4}{3} = -\dfrac{16}{12}}\)</span>；
+   代回第 2 式：<span class="arithmatex">\(-2c = \frac{1}{2} - \frac{4}{3} = -\frac{5}{6} \implies \mathbf{c = \dfrac{5}{12}}\)</span>；
+   代回第 1 式：<span class="arithmatex">\(a = 1 + \frac{16}{12} - \frac{5}{12} = \mathbf{\dfrac{23}{12}}\)</span>。</p>
+<ol>
+<li><strong>最终结果</strong>：</li>
+</ol>
 <div class="arithmatex">\[
 w_{i+1} = w_i + \frac{h}{12}\big(23f_i - 16f_{i-1} + 5f_{i-2}\big)
 \]</div>
+<p><em>(验算：<span class="arithmatex">\(\frac{23 - 16 + 5}{12} = 1\)</span>；对于任何二次多项式 <span class="arithmatex">\(y(t)\)</span> 都精确成立！)</em></p>
 </details>
 <details>
-<summary>§5.9 #5（作业）　二阶常微分方程与耦合系统降阶为一阶矢量系统</summary>
-<p><strong>一般方法（期末必会套路！）</strong>：对 <span class="arithmatex">\(n\)</span> 阶 ODE 或耦合方程组，按每个未知函数的 <span class="arithmatex">\(0, 1, \dots, m-1\)</span> 阶导数依次引入新状态变量 <span class="arithmatex">\(u_k\)</span>：
-- 示例：二阶 ODE <span class="arithmatex">\(y'' + p(t)y' + q(t)y = g(t)\)</span> 令 <span class="arithmatex">\(u_1 = y, \; u_2 = y'\)</span>，化为一阶系统：</p>
+<summary>§5.9 #5（作业）　二阶 ODE 降阶为一阶矢量系统并用 RK4 起步示范</summary>
+<p><strong>题目</strong>（教材 <code>§5.9 #5</code> 要求用四阶 Adams 预测-校正法重做 <code>§5.9 #2</code>；这里以 <code>§5.9 #2(a)</code> 为具体实例演示<strong>降阶标准动作 + RK4 第一步起步</strong>）：</p>
 <div class="arithmatex">\[
-u_1' = u_2, \qquad u_2' = g(t) - q(t)u_1 - p(t)u_2
+y'' - 2y' + y = t e^t - t, \qquad 0 \le t \le 1, \qquad y(0) = 0,\quad y'(0) = 0, \qquad h = 0.1
 \]</div>
-<ul>
-<li>降阶后即可直接对矢量 <span class="arithmatex">\(\vec{u} = (u_1, u_2)^T\)</span> 套用 RK4（每步计算向量 <span class="arithmatex">\(\vec{k}_1, \vec{k}_2, \vec{k}_3, \vec{k}_4\)</span>），务必注意<strong>所有分量须同步更新中间斜率</strong>，不能算完 <span class="arithmatex">\(u_1\)</span> 再混用新值算 <span class="arithmatex">\(u_2\)</span>！</li>
-</ul>
+<p><em>(精确解：<span class="arithmatex">\(y(t) = \frac{1}{6}t^3 e^t - te^t + 2e^t - t - 2\)</span>。)</em></p>
+<p><strong>解题思路</strong>：高阶 ODE 不能直接套用 RK4 / Adams，必须引入状态向量 <span class="arithmatex">\(\vec{u} = (u_1, u_2)^T = (y, y')^T\)</span> 化为一阶系统 <span class="arithmatex">\(\vec{u}' = \vec{F}(t, \vec{u})\)</span>，随后<strong>所有分量同步推进</strong>！</p>
+<p><strong>详细解答</strong>：</p>
+<ol>
+<li><strong>降阶为一阶矢量方程组</strong>：令 <span class="arithmatex">\(u_1 = y,\; u_2 = y'\)</span>：</li>
+</ol>
+<div class="arithmatex">\[
+\vec{u}' = \begin{pmatrix} u_1' \\ u_2' \end{pmatrix} = \vec{F}(t, \vec{u}) = \begin{pmatrix} u_2 \\ t e^t - t + 2u_2 - u_1 \end{pmatrix}, \qquad \vec{u}(0) = \begin{pmatrix} 0 \\ 0 \end{pmatrix}
+\]</div>
+<ol>
+<li><strong>用矢量版 RK4 计算起步点 <span class="arithmatex">\(t_1 = 0.1\)</span></strong>（<span class="arithmatex">\(h = 0.1\)</span>，每个 <span class="arithmatex">\(\vec{k}_j\)</span> 都是二维列向量！）：</li>
+<li><span class="arithmatex">\(\vec{k}_1 = 0.1\,\vec{F}(0,\; [0, 0]^T) = [0,\; 0]^T\)</span>；</li>
+<li><span class="arithmatex">\(\vec{k}_2 = 0.1\,\vec{F}(0.05,\; [0, 0]^T) = 0.1\,[0,\; 0.05e^{0.05}-0.05]^T \approx [0,\; 0.000256]^T\)</span>；</li>
+<li><span class="arithmatex">\(\vec{k}_3 = 0.1\,\vec{F}(0.05,\; [0, 0.000128]^T) \approx [0.000013,\; 0.000282]^T\)</span>；</li>
+<li><span class="arithmatex">\(\vec{k}_4 = 0.1\,\vec{F}(0.1,\; [0.000013, 0.000282]^T) \approx [0.000028,\; 0.001107]^T\)</span>；</li>
+<li>合成：</li>
+</ol>
+<div class="arithmatex">\[
+\vec{u}_1 = \vec{u}_0 + \frac{1}{6}(\vec{k}_1 + 2\vec{k}_2 + 2\vec{k}_3 + \vec{k}_4) \approx \begin{pmatrix} \mathbf{0.0000090} \\ \mathbf{0.0003639} \end{pmatrix}
+\]</div>
+<p><em>(与精确解 <span class="arithmatex">\(y(0.1) \approx 0.0000089\)</span> 吻合到 <span class="arithmatex">\(10^{-7}\)</span>！)</em></p>
+<ol>
+<li><strong>后续启动 Adams 预测-校正</strong>：再重复 RK4 算出 <span class="arithmatex">\(\vec{u}_2, \vec{u}_3\)</span>（共凑齐 4 个起步点），从 <span class="arithmatex">\(t_4 = 0.4\)</span> 起即可切换到 4 步 AB–AM 矢量预测-校正，每步只需评估 2 次 <span class="arithmatex">\(\vec{F}\)</span> 而非 RK4 的 4 次！</li>
+</ol>
 </details>
 <details>
 <summary>§5.10 #7（作业）　多步差分格式零稳定性（Root Condition）判定</summary>
-<p><strong>题目</strong>：判断两步方法 <span class="arithmatex">\(w_{i+1} = -4w_i + 5w_{i-1} + 2h[f(t_i,w_i) + 2f(t_{i-1},w_{i-1})]\)</span> 的稳定性。</p>
-<p><strong>解答</strong>：写出特征多项式（令 <span class="arithmatex">\(h \to 0\)</span> 得差分递推 <span class="arithmatex">\(w_{i+1} + 4w_i - 5w_{i-1} = 0\)</span>）：</p>
+<p><strong>题目</strong>：给定两步显式多步方法：</p>
 <div class="arithmatex">\[
-P(\lambda) = \lambda^2 + 4\lambda - 5 = (\lambda - 1)(\lambda + 5) = 0 \implies \lambda_1 = 1,\quad \lambda_2 = -5
+w_{i+1} = -4w_i + 5w_{i-1} + 2h\big[f(t_i, w_i) + 2f(t_{i-1}, w_{i-1})\big]
 \]</div>
-<p>因存在根 <strong><span class="arithmatex">\(\lvert\lambda_2\rvert = 5 &gt; 1\)</span></strong>，不满足<strong>根条件（Root Condition：所有根 <span class="arithmatex">\(\lvert\lambda_i\rvert \le 1\)</span>，且模为 1 的根必为单根）</strong>，故该方法<strong>强不稳定（Unstable）</strong>！即使它是一致的（相容的），误差也会按 <span class="arithmatex">\((-5)^i\)</span> 指数爆炸。</p>
+<ul>
+<li>(a) 检查该方法是否满足<strong>相容性（Consistency）</strong>；</li>
+<li>(b) 使用<strong>根条件（Root Condition）</strong>判断该方法是否零稳定，并说明由此得出的收敛性结论。</li>
+</ul>
+<p><strong>解题思路</strong>：相容性检查 <span class="arithmatex">\(\sum a_k = 1\)</span> 与 <span class="arithmatex">\(\sum b_k\)</span> 匹配一阶导；零稳定性只看<strong>令 <span class="arithmatex">\(h\to 0\)</span> 后齐次差分方程的特征根</strong>是否全满足 <span class="arithmatex">\(\lvert\lambda\rvert \le 1\)</span>（且模 1 的根必为单根）。</p>
+<p><strong>详细解答</strong>：</p>
+<ol>
+<li><strong>(a) 相容性检查</strong>（将 <span class="arithmatex">\(w_{i+1}, w_{i-1}, f_i, f_{i-1}\)</span> 对 <span class="arithmatex">\(t_i\)</span> 作泰勒展开）：</li>
+<li><span class="arithmatex">\(y(t_{i+1}) + 4y(t_i) - 5y(t_{i-1}) = (y + hy' + \frac{h^2}{2}y'') + 4y - 5(y - hy' + \frac{h^2}{2}y'') + O(h^3) = 6hy' - 2h^2 y'' + O(h^3)\)</span>；</li>
+<li><span class="arithmatex">\(2h[y'(t_i) + 2y'(t_{i-1})] = 2h[y' + 2(y' - hy'')] + O(h^3) = 6hy' - 4h^2 y'' + O(h^3)\)</span>；</li>
+<li>
+<p>两者相减得局部截断误差 <span class="arithmatex">\(\tau = \dfrac{2h^2 y'' + O(h^3)}{h} = 2hy'' + O(h^2) \xrightarrow{h\to 0} 0\)</span>！因此该方法<strong>满足一阶相容性</strong>（<span class="arithmatex">\(h^0\)</span> 与 <span class="arithmatex">\(h^1\)</span> 项完全抵消）。</p>
+</li>
+<li>
+<p><strong>(b) 零稳定性检验（特征多项式）</strong>：移项并令 <span class="arithmatex">\(h = 0\)</span>，得 <span class="arithmatex">\(w_{i+1} + 4w_i - 5w_{i-1} = 0\)</span>，特征多项式为：</p>
+</li>
+</ol>
+<div class="arithmatex">\[
+P(\lambda) = \lambda^2 + 4\lambda - 5 = (\lambda - 1)(\lambda + 5) = 0 \implies \lambda_1 = 1,\quad \lambda_2 = \mathbf{-5}
+\]</div>
+<p>因存在特征根 <strong><span class="arithmatex">\(\lvert\lambda_2\rvert = 5 &gt; 1\)</span></strong>，严重违反<strong>根条件</strong>（Root Condition），故该方法<strong>强不稳定（Unstable）</strong>！</p>
+<blockquote>
+<p><strong>核心结论（Dahlquist 等价定理）</strong>：即使该方法是相容的，因为不满足零稳定性，<strong>它依然不收敛</strong>——计算机里哪怕 <span class="arithmatex">\(10^{-16}\)</span> 的舍入误差，每步都会被放大 <span class="arithmatex">\((-5)\)</span> 倍，不到 25 步误差就突破 <span class="arithmatex">\(O(1)\)</span> 彻底爆炸！</p>
+</blockquote>
 </details>
 
 

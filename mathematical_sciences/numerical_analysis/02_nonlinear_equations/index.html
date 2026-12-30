@@ -3075,71 +3075,379 @@ p_{n+1} = p_n - \frac{f(p_n)f'(p_n)}{[f'(p_n)]^2 - f(p_n)f''(p_n)}
 \hat{p}_n = p_n - \frac{(p_{n+1} - p_n)^2}{p_{n+2} - 2p_{n+1} + p_n}
 \]</div>
 <p>将其套入不动点迭代中，每步计算 <span class="arithmatex">\(p_0^{(k)}, \; p_1^{(k)} = g(p_0^{(k)}), \; p_2^{(k)} = g(p_1^{(k)})\)</span>，再用 Aitken 公式生成下一轮起点 <span class="arithmatex">\(p_0^{(k+1)}\)</span>，即为 <strong>Steffensen 方法</strong>——<strong>无需导数即可实现二阶收敛</strong>！</p>
+<details>
+<summary>手算全流程示例：Steffensen 加速 vs. 普通不动点迭代</summary>
+<p><strong>问题</strong>：求方程 <span class="arithmatex">\(x^3 + 4x^2 - 10 = 0\)</span> 在 <span class="arithmatex">\([1, 2]\)</span> 内的根（精确值 <span class="arithmatex">\(p \approx 1.36523001\)</span>），选取收敛不动点格式 <span class="arithmatex">\(g(x) = \sqrt{\dfrac{10}{x + 4}}\)</span>，初值 <span class="arithmatex">\(p_0 = 1.5\)</span>。对比普通不动点迭代 4 步与 Steffensen 方法 2 轮。</p>
+<p><strong>1. 普通不动点迭代（线性收敛，4 次 <span class="arithmatex">\(g\)</span> 求值）</strong>：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="arithmatex">\(n\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(p_n\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\lvert p_n - p \rvert\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: center;"><code>1.50000000</code></td>
+<td style="text-align: center;"><code>0.13476999</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+<td style="text-align: center;"><code>1.34839972</code></td>
+<td style="text-align: center;"><code>0.01683029</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(2\)</span></td>
+<td style="text-align: center;"><code>1.36737637</code></td>
+<td style="text-align: center;"><code>0.00214636</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(3\)</span></td>
+<td style="text-align: center;"><code>1.36495702</code></td>
+<td style="text-align: center;"><code>0.00027300</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(4\)</span></td>
+<td style="text-align: center;"><code>1.36526475</code></td>
+<td style="text-align: center;"><code>0.00003473</code></td>
+</tr>
+</tbody>
+</table>
+<p>4 次求值后仅精确到约 <strong>4 位</strong>小数（误差仍在 <span class="arithmatex">\(3\times 10^{-5}\)</span> 量级）。</p>
+<p><strong>2. Steffensen 方法（二阶收敛，每轮只需 2 次 <span class="arithmatex">\(g\)</span> 求值 + 1 次 Aitken 外推）</strong>：</p>
+<ul>
+<li><strong>第 <span class="arithmatex">\(k = 0\)</span> 轮</strong>（从 <span class="arithmatex">\(p_0^{(0)} = 1.50000000\)</span> 出发）：</li>
+<li><span class="arithmatex">\(p_1^{(0)} = g(p_0^{(0)}) = \text{1.34839972}\)</span></li>
+<li><span class="arithmatex">\(p_2^{(0)} = g(p_1^{(0)}) = \text{1.36737637}\)</span></li>
+<li>计算前向差分：<span class="arithmatex">\(\Delta p_0 = p_1^{(0)} - p_0^{(0)} = \text{-0.15160028}\)</span>，<span class="arithmatex">\(\Delta^2 p_0 = p_2^{(0)} - 2p_1^{(0)} + p_0^{(0)} = \text{0.17057692}\)</span></li>
+<li>套 Aitken 公式：</li>
+</ul>
+<div class="arithmatex">\[
+p_0^{(1)} = p_0^{(0)} - \frac{(\Delta p_0)^2}{\Delta^2 p_0} = 1.5 - \frac{(-0.15160028)^2}{0.17057692} = \mathbf{1.36526522}
+\]</div>
+<p>（<strong>仅 1 轮 2 次 <span class="arithmatex">\(g\)</span> 求值，已超过普通迭代 4 步的精度！</strong>）</p>
+<ul>
+<li><strong>第 <span class="arithmatex">\(k = 1\)</span> 轮</strong>（从 <span class="arithmatex">\(p_0^{(1)} = \text{1.36526522}\)</span> 出发）：</li>
+<li><span class="arithmatex">\(p_1^{(1)} = g(p_0^{(1)}) = \text{1.36522553}\)</span></li>
+<li><span class="arithmatex">\(p_2^{(1)} = g(p_1^{(1)}) = \text{1.36523058}\)</span></li>
+<li>套 Aitken 公式得：</li>
+</ul>
+<div class="arithmatex">\[
+p_0^{(2)} = p_0^{(1)} - \frac{(p_1^{(1)} - p_0^{(1)})^2}{p_2^{(1)} - 2p_1^{(1)} + p_0^{(1)}} = \mathbf{1.36523001}
+\]</div>
+<p>误差骤降到 <strong><code>2.49e-12</code></strong>——同样只花了 <strong>4 次 <span class="arithmatex">\(g\)</span> 求值</strong>，有效数字直接从 4 位翻倍到 <strong>8 位以上</strong>！</p>
+<blockquote>
+<p><strong>书写要点</strong>：计算器上建议用完整精度保存 <span class="arithmatex">\(p_0^{(k)}, p_1^{(k)}, p_2^{(k)}\)</span>，因为分母 <span class="arithmatex">\(p_2 - 2p_1 + p_0\)</span> 会发生相近数相减，中间四舍五入太狠容易把加速效果“吃掉”。</p>
+</blockquote>
+</details>
 <h2 id="5-burden-faires-7">5 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）<a class="headerlink" href="#5-burden-faires-7" title="Permanent link">&para;</a></h2>
 <blockquote>
 <p>对应课件作业：<code>p.54 #13, 15</code>；<code>p.64 #3</code>；<code>p.65 #19</code>；<code>p.86 #11</code>（另附体现重根二阶收敛证明思路的 <code>§2.4 #8</code>）。</p>
 </blockquote>
 <details>
 <summary>§2.1 #13（作业）　二分法精度步数上界与求解 $x^3 - x - 1 = 0$</summary>
-<p><strong>题目</strong>：用定理 2.1 求在 <span class="arithmatex">\([1,2]\)</span> 上用二分法将 <span class="arithmatex">\(x^3 - x - 1 = 0\)</span> 逼近至精度 <span class="arithmatex">\(10^{-4}\)</span> 所需的迭代步数上界，并求出该近似根。</p>
-<p><strong>解答</strong>：
-1. 端点检验：<span class="arithmatex">\(f(1) = -1 &lt; 0\)</span>，<span class="arithmatex">\(f(2) = 5 &gt; 0\)</span>，且 <span class="arithmatex">\(f\)</span> 连续，故区间内有根。
-2. 由误差界 <span class="arithmatex">\(\dfrac{b-a}{2^n} = \dfrac{1}{2^n} &lt; 10^{-4} \implies 2^n &gt; 10^4 \implies n &gt; 4\log_2 10 \approx 13.2877\)</span>，故至少需要 <strong><span class="arithmatex">\(n = 14\)</span> 步</strong>。
-3. 执行 14 步二分（<span class="arithmatex">\(p_1 = 1.5, \; p_2 = 1.25, \; p_3 = 1.375, \dots\)</span>），得 <strong><span class="arithmatex">\(p_{14} \approx 1.32477\)</span></strong>（真根 <span class="arithmatex">\(p^* \approx 1.324718\)</span>，误差 <span class="arithmatex">\(\approx 5\times 10^{-5} &lt; 10^{-4}\)</span>）。</p>
+<p><strong>题目</strong>：用定理 2.1（二分法误差上界）求出在 <span class="arithmatex">\([1, 2]\)</span> 上将方程 <span class="arithmatex">\(x^3 - x - 1 = 0\)</span> 的根逼近至绝对误差 <span class="arithmatex">\(&lt; 10^{-4}\)</span> 所需的迭代步数上界，并求出该近似根。</p>
+<p><strong>解题思路</strong>：二分法区间长度每步减半，因此<strong>无需迭代即可预先算出步数上界</strong> <span class="arithmatex">\(\dfrac{b-a}{2^n} &lt; \varepsilon\)</span>。</p>
+<p><strong>详细解答</strong>：</p>
+<ol>
+<li><strong>存在性检验</strong>：<span class="arithmatex">\(f(x) = x^3 - x - 1\)</span> 在 <span class="arithmatex">\([1, 2]\)</span> 连续，且 <span class="arithmatex">\(f(1) = -1 &lt; 0\)</span>，<span class="arithmatex">\(f(2) = 5 &gt; 0\)</span>，由介值定理知 <span class="arithmatex">\((1, 2)\)</span> 内至少有一实根。</li>
+<li><strong>求步数上界</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+\lvert p_n - p\rvert \le \frac{b - a}{2^n} = \frac{1}{2^n} &lt; 10^{-4} \iff 2^n &gt; 10^4 \iff n &gt; \frac{\ln 10^4}{\ln 2} = 4\log_2 10 \approx 13.2877
+\]</div>
+<p>向上取整得至少需要 <strong><span class="arithmatex">\(n = 14\)</span> 步</strong>。
+3. <strong>关键迭代步数表</strong>（每次取中点 <span class="arithmatex">\(p_n = \frac{a_n+b_n}{2}\)</span>，保留与 <span class="arithmatex">\(f(p_n)\)</span> 异号的半区间）：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="arithmatex">\(n\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(a_n\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(b_n\)</span></th>
+<th style="text-align: center;">中点 <span class="arithmatex">\(p_n\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(f(p_n)\)</span></th>
+<th style="text-align: center;">符号</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+<td style="text-align: center;"><code>1.000000</code></td>
+<td style="text-align: center;"><code>2.000000</code></td>
+<td style="text-align: center;"><code>1.500000</code></td>
+<td style="text-align: center;"><code>+0.875000</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(+\)</span>（缩右端）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(2\)</span></td>
+<td style="text-align: center;"><code>1.000000</code></td>
+<td style="text-align: center;"><code>1.500000</code></td>
+<td style="text-align: center;"><code>1.250000</code></td>
+<td style="text-align: center;"><code>-0.296875</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(-\)</span>（缩左端）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(3\)</span></td>
+<td style="text-align: center;"><code>1.250000</code></td>
+<td style="text-align: center;"><code>1.500000</code></td>
+<td style="text-align: center;"><code>1.375000</code></td>
+<td style="text-align: center;"><code>+0.224609</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(+\)</span>（缩右端）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(4\)</span></td>
+<td style="text-align: center;"><code>1.250000</code></td>
+<td style="text-align: center;"><code>1.375000</code></td>
+<td style="text-align: center;"><code>1.312500</code></td>
+<td style="text-align: center;"><code>-0.051514</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(-\)</span>（缩左端）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(5\)</span></td>
+<td style="text-align: center;"><code>1.312500</code></td>
+<td style="text-align: center;"><code>1.375000</code></td>
+<td style="text-align: center;"><code>1.343750</code></td>
+<td style="text-align: center;"><code>+0.082611</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(+\)</span>（缩右端）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\vdots\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\vdots\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\vdots\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\vdots\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\vdots\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\vdots\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(12\)</span></td>
+<td style="text-align: center;"><code>1.324707</code></td>
+<td style="text-align: center;"><code>1.325195</code></td>
+<td style="text-align: center;"><code>1.324951</code></td>
+<td style="text-align: center;"><code>+0.000995</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(+\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(13\)</span></td>
+<td style="text-align: center;"><code>1.324707</code></td>
+<td style="text-align: center;"><code>1.324951</code></td>
+<td style="text-align: center;"><code>1.324829</code></td>
+<td style="text-align: center;"><code>+0.000474</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(+\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong><span class="arithmatex">\(14\)</span></strong></td>
+<td style="text-align: center;"><code>1.324707</code></td>
+<td style="text-align: center;"><code>1.324829</code></td>
+<td style="text-align: center;"><strong><code>1.324768</code></strong></td>
+<td style="text-align: center;"><code>+0.000214</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(+\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>最终近似根 <strong><span class="arithmatex">\(p_{14} \approx 1.324768\)</span></strong>（精确根 <span class="arithmatex">\(p^* \approx 1.324718\)</span>，实际误差 <span class="arithmatex">\(\approx 5.0\times 10^{-5} &lt; 10^{-4}\)</span>）。</p>
 </details>
 <details>
 <summary>§2.1 #15（作业）　反例：$\lvert p_n - p_{n-1}\rvert \to 0$ 不能保证序列收敛</summary>
-<p><strong>题目</strong>：设 <span class="arithmatex">\(p_n = \sum_{k=1}^n \dfrac{1}{k}\)</span>。证明 <span class="arithmatex">\(\{p_n\}\)</span> 发散，尽管 <span class="arithmatex">\(\lim_{n\to\infty}(p_n - p_{n-1}) = 0\)</span>。</p>
-<p><strong>解答</strong>：相邻项差 <span class="arithmatex">\(p_n - p_{n-1} = \dfrac{1}{n} \to 0\)</span>；但按柯西分组（调和级数）：</p>
+<p><strong>题目</strong>：设 <span class="arithmatex">\(\{p_n\}\)</span> 定义为调和级数部分和 <span class="arithmatex">\(p_n = \sum_{k=1}^n \dfrac{1}{k}\)</span>。证明虽然 <span class="arithmatex">\(\lim_{n\to\infty}(p_n - p_{n-1}) = 0\)</span>，但序列 <span class="arithmatex">\(\{p_n\}\)</span> 并不收敛。</p>
+<p><strong>解题思路</strong>：用经典的“二倍分组法”构造下界发散到 <span class="arithmatex">\(+\infty\)</span>。</p>
+<p><strong>详细解答</strong>：
+1. 相邻两项之差确实趋于零：</p>
 <div class="arithmatex">\[
-p_{2^m} = 1 + \frac{1}{2} + \left(\frac{1}{3}+\frac{1}{4}\right) + \dots + \sum_{k=2^{m-1}+1}^{2^m}\frac{1}{k} &gt; 1 + \frac{m}{2} \xrightarrow{m\to\infty} +\infty
+p_n - p_{n-1} = \frac{1}{n} \xrightarrow{n\to\infty} 0
 \]</div>
-<p>故 <span class="arithmatex">\(\{p_n\}\)</span> 发散。<em>启示</em>：数值停机准则仅看 <span class="arithmatex">\(\lvert p_n - p_{n-1}\rvert &lt; \varepsilon\)</span> 有潜在风险，最好同时检查 <span class="arithmatex">\(\lvert f(p_n)\rvert\)</span> 或限制最大迭代步数。</p>
+<ol>
+<li>但考察子序列 <span class="arithmatex">\(p_{2^m}\)</span>，将第 <span class="arithmatex">\(2^{j-1}+1\)</span> 项到第 <span class="arithmatex">\(2^j\)</span> 项（共 <span class="arithmatex">\(2^{j-1}\)</span> 项）分为一组，每项都不小于该组最小项 <span class="arithmatex">\(\dfrac{1}{2^j}\)</span>：</li>
+</ol>
+<div class="arithmatex">\[
+\begin{aligned}
+p_{2^m} &amp;= 1 + \frac{1}{2} + \underbrace{\left(\frac{1}{3}+\frac{1}{4}\right)}_{\ge 2\cdot\frac{1}{4}=\frac{1}{2}} + \underbrace{\left(\frac{1}{5}+\cdots+\frac{1}{8}\right)}_{\ge 4\cdot\frac{1}{8}=\frac{1}{2}} + \cdots + \underbrace{\sum_{k=2^{m-1}+1}^{2^m}\frac{1}{k}}_{\ge 2^{m-1}\cdot\frac{1}{2^m}=\frac{1}{2}} \\
+&amp;\ge 1 + \frac{m}{2} \xrightarrow{m\to\infty} +\infty
+\end{aligned}
+\]</div>
+<p>故 <span class="arithmatex">\(\{p_n\}\)</span> 发散至 <span class="arithmatex">\(+\infty\)</span>。</p>
+<blockquote>
+<p><strong>工程启示</strong>：写求根程序的停机准则时，<strong>绝不能只依赖</strong> <span class="arithmatex">\(\lvert p_n - p_{n-1}\rvert &lt; \varepsilon\)</span>，必须配合 <span class="arithmatex">\(\lvert f(p_n)\rvert &lt; \varepsilon\)</span> 与最大迭代步数限制 <code>N0</code>。</p>
+</blockquote>
 </details>
 <details>
 <summary>§2.2 #3（作业）　求 $21^{1/3}$ 的四种不动点格式收敛速度排序</summary>
-<p><strong>题目</strong>：从 <span class="arithmatex">\(p_0 = 1\)</span> 出发求 <span class="arithmatex">\(21^{1/3} \approx 2.7589\)</span>，比较四种不动点格式：(a) <span class="arithmatex">\(g_a(x)=\frac{20x+21/x^2}{21}\)</span>；(b) <span class="arithmatex">\(g_b(x)=x-\frac{x^3-21}{3x^2}\)</span>；(c) <span class="arithmatex">\(g_c(x)=x-\frac{x^4-21x}{x^2-21}\)</span>；(d) <span class="arithmatex">\(g_d(x)=(21/x)^{1/2}\)</span>。</p>
-<p><strong>解答</strong>（在不动点 <span class="arithmatex">\(p = 21^{1/3}\)</span> 处比较导数 <span class="arithmatex">\(\lvert g'(p)\rvert\)</span>——越小收敛越快，<span class="arithmatex">\(0\)</span> 为二阶以上！）：
-- <strong>(a)</strong> <span class="arithmatex">\(g_a'(x) = \frac{20}{21} - \frac{2}{x^3} \implies g_a'(p) = \frac{20}{21} - \frac{2}{21} = \frac{18}{21} \approx \mathbf{0.857}\)</span>（线性收敛，慢）；
-- <strong>(b)</strong> 牛顿法：<span class="arithmatex">\(g_b'(p) = \mathbf{0}\)</span>（<strong>二阶收敛，最快！</strong>）；
-- <strong>(c)</strong> <span class="arithmatex">\(g_c(p)=p\)</span> 但 <span class="arithmatex">\(g_c'(p) = 1 - \frac{3p^3}{p^2-21} \approx \mathbf{5.71}\)</span>（<span class="arithmatex">\(\lvert g_c'(p)\rvert &gt; 1\)</span>，<strong>发散！</strong>）；
-- <strong>(d)</strong> <span class="arithmatex">\(g_d'(x) = -\frac{1}{2}\sqrt{21}x^{-3/2} \implies g_d'(p) = \mathbf{-0.5}\)</span>（振荡线性收敛，比 (a) 快）。</p>
-<p><strong>收敛排序</strong>：<strong>(b) &gt; (d) &gt; (a)</strong>，而 <strong>(c) 不收敛</strong>。</p>
+<p><strong>题目</strong>：以下四个不动点迭代格式都以 <span class="arithmatex">\(p = 21^{1/3} \approx 2.758924\)</span> 为不动点：
+- (a) <span class="arithmatex">\(p_n = g_a(p_{n-1}) = \dfrac{20p_{n-1} + 21/p_{n-1}^2}{21}\)</span>
+- (b) <span class="arithmatex">\(p_n = g_b(p_{n-1}) = p_{n-1} - \dfrac{p_{n-1}^3 - 21}{3p_{n-1}^2}\)</span>
+- (c) <span class="arithmatex">\(p_n = g_c(p_{n-1}) = p_{n-1} - \dfrac{p_{n-1}^4 - 21p_{n-1}}{p_{n-1}^2 - 21}\)</span>
+- (d) <span class="arithmatex">\(p_n = g_d(p_{n-1}) = \left(\dfrac{21}{p_{n-1}}\right)^{1/2}\)</span></p>
+<p>若从初值 <span class="arithmatex">\(p_0 = 1\)</span> 出发，请根据收敛性理论将它们按<strong>预期收敛速度从快到慢</strong>排序。</p>
+<p><strong>解题思路</strong>：由不动点收敛定理，局部收敛速度由 <span class="arithmatex">\(\lvert g'(p)\rvert\)</span> 决定：<span class="arithmatex">\(\lvert g'(p)\rvert = 0\)</span> 为<strong>二阶以上</strong>（最快），<span class="arithmatex">\(0 &lt; \lvert g'(p)\rvert &lt; 1\)</span> 为<strong>线性收敛</strong>（越小越快），<span class="arithmatex">\(\lvert g'(p)\rvert &gt; 1\)</span> 则<strong>不收敛</strong>。</p>
+<p><strong>详细解答</strong>：先求出各格式在 <span class="arithmatex">\(p = 21^{1/3}\)</span>（即 <span class="arithmatex">\(p^3 = 21\)</span>）处的导数：</p>
+<ul>
+<li><strong>(a)</strong> <span class="arithmatex">\(g_a'(x) = \dfrac{20}{21} - \dfrac{2}{x^3} \implies g_a'(p) = \dfrac{20}{21} - \dfrac{2}{21} = \dfrac{18}{21} = \mathbf{\dfrac{6}{7} \approx 0.857}\)</span>（单调线性收敛，偏慢）。</li>
+<li><strong>(b)</strong> <span class="arithmatex">\(g_b(x) = x - \dfrac{f(x)}{f'(x)}\)</span> 正是 <span class="arithmatex">\(f(x) = x^3 - 21\)</span> 的<strong>牛顿法</strong>：<span class="arithmatex">\(g_b'(x) = \dfrac{f(x)f''(x)}{[f'(x)]^2} \implies g_b'(p) = \mathbf{0}\)</span>（<strong>二阶收敛，最快！</strong>）。</li>
+<li><strong>(c)</strong> 求导并代入 <span class="arithmatex">\(p^3 = 21\)</span>（分子 <span class="arithmatex">\(p^4 - 21p = 0\)</span>）：</li>
+</ul>
+<div class="arithmatex">\[
+g_c'(p) = 1 - \frac{4p^3 - 21}{p^2 - 21} = 1 - \frac{63}{21^{2/3} - 21} \approx \mathbf{+5.706}
+\]</div>
+<p>因 <span class="arithmatex">\(\lvert g_c'(p)\rvert &gt; 1\)</span>，局部发散！（且若取初值 <span class="arithmatex">\(p_0 = 1\)</span>，算出 <span class="arithmatex">\(p_1 = 1 - \frac{1-21}{1-21} = 0\)</span>，随后 <span class="arithmatex">\(p_2 = p_3 = \dots = 0\)</span>，直接掉进平凡根 <span class="arithmatex">\(0\)</span> 而不是 <span class="arithmatex">\(21^{1/3}\)</span>！）
+- <strong>(d)</strong> <span class="arithmatex">\(g_d'(x) = -\dfrac{1}{2}\sqrt{21}\,x^{-3/2} \implies g_d'(p) = -\dfrac{1}{2}\dfrac{\sqrt{21}}{\sqrt{p^3}} = \mathbf{-0.5}\)</span>（振荡线性收敛，比 (a) 快很多）。</p>
+<p><strong>数值验证（<span class="arithmatex">\(p_0 = 1\)</span> 前 4 步）</strong>：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">格式</th>
+<th style="text-align: center;"><span class="arithmatex">\(p_0\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(p_1\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(p_2\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(p_3\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(p_4\)</span></th>
+<th style="text-align: left;">结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>(b)</strong></td>
+<td style="text-align: center;"><code>1.00000</code></td>
+<td style="text-align: center;"><code>7.66667</code></td>
+<td style="text-align: center;"><code>5.23020</code></td>
+<td style="text-align: center;"><code>3.74270</code></td>
+<td style="text-align: center;"><code>2.99485</code></td>
+<td style="text-align: left;"><strong>最快（二阶）</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>(d)</strong></td>
+<td style="text-align: center;"><code>1.00000</code></td>
+<td style="text-align: center;"><code>4.58258</code></td>
+<td style="text-align: center;"><code>2.14070</code></td>
+<td style="text-align: center;"><code>3.13208</code></td>
+<td style="text-align: center;"><code>2.58937</code></td>
+<td style="text-align: left;">次快（<span class="arithmatex">\(\lvert g'\rvert=0.5\)</span>）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>(a)</strong></td>
+<td style="text-align: center;"><code>1.00000</code></td>
+<td style="text-align: center;"><code>1.95238</code></td>
+<td style="text-align: center;"><code>2.12175</code></td>
+<td style="text-align: center;"><code>2.24285</code></td>
+<td style="text-align: center;"><code>2.33484</code></td>
+<td style="text-align: left;">较慢（<span class="arithmatex">\(\lvert g'\rvert=0.857\)</span>）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>(c)</strong></td>
+<td style="text-align: center;"><code>1.00000</code></td>
+<td style="text-align: center;"><code>0.00000</code></td>
+<td style="text-align: center;"><code>0.00000</code></td>
+<td style="text-align: center;"><code>0.00000</code></td>
+<td style="text-align: center;"><code>0.00000</code></td>
+<td style="text-align: left;"><strong>不收敛到 <span class="arithmatex">\(21^{1/3}\)</span></strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>最终排序</strong>：<strong>(b) &gt; (d) &gt; (a)</strong>，<strong>(c) 不收敛</strong>。</p>
 </details>
 <details>
 <summary>§2.2 #19（作业）　证明巴比伦开方迭代对任意 $x_0 &gt; 0$ 收敛到 $\sqrt{2}$</summary>
-<p><strong>题目</strong>：用不动点定理（Theorem 2.3）分析 <span class="arithmatex">\(g(x) = \dfrac{1}{2}x + \dfrac{1}{x}\)</span>，说明对任意 <span class="arithmatex">\(x_0 &gt; 0\)</span> 序列均收敛至 <span class="arithmatex">\(\sqrt{2}\)</span>。</p>
-<p><strong>解答</strong>：
-1. 对任意 <span class="arithmatex">\(x_0 &gt; 0\)</span>，由均值不等式得 <span class="arithmatex">\(x_1 = \frac{x_0}{2} + \frac{1}{x_0} \ge 2\sqrt{\frac{1}{2}} = \sqrt{2}\)</span>。
-2. 考察区间 <span class="arithmatex">\(I = [\sqrt{2}, b]\)</span>（取任意 <span class="arithmatex">\(b \ge x_1\)</span>）：
-   - <strong>自映射</strong>：当 <span class="arithmatex">\(x \ge \sqrt{2}\)</span> 时，<span class="arithmatex">\(g'(x) = \frac{1}{2} - \frac{1}{x^2} \ge 0\)</span>（单调递增），故 <span class="arithmatex">\(\sqrt{2} = g(\sqrt{2}) \le g(x) \le g(b) = \frac{b}{2} + \frac{1}{b} \le b\)</span>（因 <span class="arithmatex">\(b \ge \sqrt{2} \iff b/2 \ge 1/b\)</span>）！
-   - <strong>压缩映射</strong>：在 <span class="arithmatex">\(I\)</span> 上 <span class="arithmatex">\(0 \le g'(x) = \frac{1}{2} - \frac{1}{x^2} &lt; \frac{1}{2} &lt; 1\)</span>（取 <span class="arithmatex">\(k = \frac{1}{2}\)</span>）！
-3. 由 Theorem 2.3，<span class="arithmatex">\(x_n \to \sqrt{2}\)</span> 必对<strong>所有 <span class="arithmatex">\(x_0 &gt; 0\)</span></strong> 成立（且 <span class="arithmatex">\(g'(\sqrt{2}) = 0\)</span>，实为牛顿法二阶收敛）。</p>
+<p><strong>题目</strong>：给定迭代格式 <span class="arithmatex">\(x_n = g(x_{n-1}) = \dfrac{1}{2}x_{n-1} + \dfrac{1}{x_{n-1}}\)</span>（<span class="arithmatex">\(n \ge 1\)</span>），用不动点定理（Theorem 2.3）证明：<strong>对任意正初值 <span class="arithmatex">\(x_0 &gt; 0\)</span></strong>，序列 <span class="arithmatex">\(\{x_n\}\)</span> 均收敛到 <span class="arithmatex">\(\sqrt{2}\)</span>。</p>
+<p><strong>解题思路</strong>：初值 <span class="arithmatex">\(x_0\)</span> 可以任意小或任意大，直接选固定区间不容易包住 <span class="arithmatex">\(x_0\)</span>。技巧是<strong>先看第 1 步 <span class="arithmatex">\(x_1\)</span></strong>：它一定落进 <span class="arithmatex">\([\sqrt{2}, +\infty)\)</span>，然后再构造紧区间 <span class="arithmatex">\(I = [\sqrt{2}, b]\)</span> 验证自映射与压缩性！</p>
+<p><strong>详细解答</strong>：
+1. <strong>第一步落入 <span class="arithmatex">\([\sqrt{2}, +\infty)\)</span></strong>：对任意 <span class="arithmatex">\(x_0 &gt; 0\)</span>，由 AM–GM 均值不等式：</p>
+<div class="arithmatex">\[
+x_1 = \frac{x_0}{2} + \frac{1}{x_0} \ge 2\sqrt{\frac{x_0}{2}\cdot\frac{1}{x_0}} = \sqrt{2}
+\]</div>
+<ol>
+<li><strong>选取紧区间 <span class="arithmatex">\(I = [\sqrt{2}, b]\)</span></strong>，其中 <span class="arithmatex">\(b = \max(x_1, 2)\)</span>（保证 <span class="arithmatex">\(x_1 \in I\)</span> 且区间非退化）。</li>
+<li><strong>验证自映射 <span class="arithmatex">\(g(I) \subseteq I\)</span></strong>：
+   对任意 <span class="arithmatex">\(x \in I\)</span>（即 <span class="arithmatex">\(x \ge \sqrt{2}\)</span>），有 <span class="arithmatex">\(g'(x) = \dfrac{1}{2} - \dfrac{1}{x^2} \ge \dfrac{1}{2} - \dfrac{1}{2} = 0\)</span>，故 <span class="arithmatex">\(g\)</span> 在 <span class="arithmatex">\(I\)</span> 上单调递增。因此：</li>
+</ol>
+<div class="arithmatex">\[
+\sqrt{2} = g(\sqrt{2}) \le g(x) \le g(b) = \frac{b}{2} + \frac{1}{b} \le \frac{b}{2} + \frac{b}{2} = b
+\]</div>
+<p><em>(最后一步利用了 <span class="arithmatex">\(b \ge \sqrt{2} \implies b^2 \ge 2 \implies \dfrac{1}{b} \le \dfrac{b}{2}\)</span>。)</em>
+4. <strong>验证压缩映射条件</strong>：对任意 <span class="arithmatex">\(x \in [\sqrt{2}, b]\)</span>，</p>
+<div class="arithmatex">\[
+0 \le g'(x) = \frac{1}{2} - \frac{1}{x^2} &lt; \frac{1}{2} &lt; 1
+\]</div>
+<p>取 Lipschitz 常数 <span class="arithmatex">\(k = \dfrac{1}{2} &lt; 1\)</span>。
+5. <strong>套用 Theorem 2.3</strong>：从 <span class="arithmatex">\(x_1 \in I\)</span> 出发生成的序列 <span class="arithmatex">\(\{x_n\}_{n=1}^\infty\)</span> 必收敛到 <span class="arithmatex">\(I\)</span> 内唯一的不动点 <span class="arithmatex">\(p = g(p) = \dfrac{p}{2} + \dfrac{1}{p} \implies p^2 = 2 \implies p = \mathbf{\sqrt{2}}\)</span>。</p>
+<blockquote>
+<p><strong>补充</strong>：由于 <span class="arithmatex">\(g'(\sqrt{2}) = \frac{1}{2} - \frac{1}{2} = 0\)</span>，实际上从 <span class="arithmatex">\(x_1\)</span> 之后收敛速度是<strong>二阶</strong>的（本质上是 <span class="arithmatex">\(f(x)=x^2-2\)</span> 的牛顿法）。</p>
+</blockquote>
 </details>
 <details>
 <summary>§2.4 #11（作业）　三阶收敛不动点格式证明（$g'(p) = g''(p) = 0$）</summary>
-<p><strong>题目</strong>：证明若 <span class="arithmatex">\(f(p)=0, \; f'(p)\neq 0\)</span>，迭代格式</p>
+<p><strong>题目</strong>：设 <span class="arithmatex">\(f(p) = 0\)</span> 且 <span class="arithmatex">\(f'(p) \neq 0\)</span>，函数 <span class="arithmatex">\(f \in C^3\)</span>。证明迭代格式</p>
 <div class="arithmatex">\[
 g(x) = x - \frac{f(x)}{f'(x)} - \frac{f''(x)}{2f'(x)}\left[\frac{f(x)}{f'(x)}\right]^2
 \]</div>
-<p>满足 <span class="arithmatex">\(g'(p) = g''(p) = 0\)</span>，从而具有三阶收敛（<span class="arithmatex">\(\alpha = 3\)</span>）。</p>
-<p><strong>证明</strong>：令 <span class="arithmatex">\(u(x) = \dfrac{f(x)}{f'(x)}\)</span>，则 <span class="arithmatex">\(g(x) = x - u(x) - \dfrac{f''(x)}{2f'(x)}u(x)^2\)</span>。注意在根 <span class="arithmatex">\(p\)</span> 处 <span class="arithmatex">\(u(p) = 0\)</span>，且：</p>
+<p>在单根 <span class="arithmatex">\(p\)</span> 处满足 <span class="arithmatex">\(g'(p) = g''(p) = 0\)</span>，从而具有<strong>三阶收敛性</strong>（<span class="arithmatex">\(\alpha = 3\)</span>）。</p>
+<p><strong>解题思路</strong>：直接对原式硬求两阶导很容易写乱；引入辅助函数 <span class="arithmatex">\(u(x) = \dfrac{f(x)}{f'(x)}\)</span>，利用 <strong><span class="arithmatex">\(u(p) = 0\)</span></strong> 会让大量乘积项在代入 <span class="arithmatex">\(x=p\)</span> 时瞬间归零！</p>
+<p><strong>详细解答</strong>：
+令 <span class="arithmatex">\(u(x) = \dfrac{f(x)}{f'(x)}\)</span>，并记 <span class="arithmatex">\(v(x) = \dfrac{f''(x)}{2f'(x)}\)</span>，则 <span class="arithmatex">\(g(x) = x - u(x) - v(x)[u(x)]^2\)</span>。</p>
+<ol>
+<li><strong>计算 <span class="arithmatex">\(u\)</span> 在 <span class="arithmatex">\(p\)</span> 处的各阶导数</strong>（利用 <span class="arithmatex">\(f(p)=0\)</span>）：</li>
+</ol>
 <div class="arithmatex">\[
-u'(x) = 1 - \frac{f(x)f''(x)}{[f'(x)]^2} \implies u'(p) = 1, \qquad u''(p) = -\frac{f'(p)f''(p)}{[f'(p)]^2} = -\frac{f''(p)}{f'(p)}
+u(p) = 0
 \]</div>
-<p>对 <span class="arithmatex">\(g(x)\)</span> 求一阶、二阶导并代入 <span class="arithmatex">\(x = p\)</span>（所有含 <span class="arithmatex">\(u(p)\)</span> 的项全归零！）：
-- <span class="arithmatex">\(g'(p) = 1 - u'(p) - 0 = 1 - 1 = \mathbf{0}\)</span>；
-- <span class="arithmatex">\(g''(p) = -u''(p) - \dfrac{f''(p)}{f'(p)}[u'(p)]^2 = -\left(-\dfrac{f''(p)}{f'(p)}\right) - \dfrac{f''(p)}{f'(p)} = \mathbf{0}\)</span>。</p>
-<p>由泰勒展开 <span class="arithmatex">\(p_{n+1} - p = g(p_n) - g(p) = \dfrac{g'''(\xi_n)}{6}(p_n - p)^3\)</span>，故为<strong>三阶收敛</strong>。</p>
+<div class="arithmatex">\[
+u'(x) = \frac{[f'(x)]^2 - f(x)f''(x)}{[f'(x)]^2} = 1 - \frac{f(x)f''(x)}{[f'(x)]^2} \implies u'(p) = \mathbf{1}
+\]</div>
+<p>再对 <span class="arithmatex">\(u'(x)\)</span> 求导：</p>
+<div class="arithmatex">\[
+u''(x) = -\frac{[f'(x)f''(x) + f(x)f'''(x)][f'(x)]^2 - f(x)f''(x)\cdot 2f'(x)f''(x)}{[f'(x)]^4}
+\]</div>
+<p>代入 <span class="arithmatex">\(x=p\)</span>（所有带 <span class="arithmatex">\(f(p)\)</span> 的项全消失！）：</p>
+<div class="arithmatex">\[
+u''(p) = -\frac{f'(p)f''(p)}{[f'(p)]^2} = \mathbf{-\frac{f''(p)}{f'(p)}}
+\]</div>
+<ol>
+<li><strong>计算 <span class="arithmatex">\(g'(p)\)</span></strong>：</li>
+</ol>
+<div class="arithmatex">\[
+g'(x) = 1 - u'(x) - v'(x)[u(x)]^2 - 2v(x)u(x)u'(x)
+\]</div>
+<p>代入 <span class="arithmatex">\(x = p\)</span>（因 <span class="arithmatex">\(u(p) = 0, u'(p) = 1\)</span>）：</p>
+<div class="arithmatex">\[
+g'(p) = 1 - 1 - 0 - 0 = \mathbf{0}
+\]</div>
+<ol>
+<li><strong>计算 <span class="arithmatex">\(g''(p)\)</span></strong>：</li>
+</ol>
+<div class="arithmatex">\[
+g''(x) = -u''(x) - v''(x)[u(x)]^2 - 4v'(x)u(x)u'(x) - 2v(x)\big([u'(x)]^2 + u(x)u''(x)\big)
+\]</div>
+<p>代入 <span class="arithmatex">\(x = p\)</span>（所有含 <span class="arithmatex">\(u(p)\)</span> 的项再次归零！）：</p>
+<div class="arithmatex">\[
+g''(p) = -u''(p) - 2v(p)[u'(p)]^2 = -\left(-\frac{f''(p)}{f'(p)}\right) - 2\cdot\frac{f''(p)}{2f'(p)}\cdot 1^2 = \mathbf{0}
+\]</div>
+<ol>
+<li><strong>结论</strong>：对 <span class="arithmatex">\(g(p_n)\)</span> 在 <span class="arithmatex">\(p\)</span> 处作三阶泰勒展开（因 <span class="arithmatex">\(g(p)=p,\; g'(p)=g''(p)=0\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+p_{n+1} - p = g(p_n) - g(p) = \frac{g'''(\xi_n)}{6}(p_n - p)^3
+\]</div>
+<p>故局部收敛阶至少为 <strong>3（三阶收敛）</strong>。</p>
 </details>
 <details>
 <summary>拓展练习 §2.4 #8（未布置但极典型）　已知重数 $m$ 的修正牛顿法二阶收敛证明</summary>
-<p><strong>题目</strong>：若 <span class="arithmatex">\(p\)</span> 是 <span class="arithmatex">\(f\)</span> 的 <span class="arithmatex">\(m\)</span> 重根，证明 <span class="arithmatex">\(g(x) = x - m\dfrac{f(x)}{f'(x)}\)</span> 满足 <span class="arithmatex">\(g'(p) = 0\)</span>。</p>
-<p><strong>证明</strong>：写 <span class="arithmatex">\(f(x) = (x - p)^m q(x)\)</span>（其中 <span class="arithmatex">\(q(p) \neq 0\)</span>），则 <span class="arithmatex">\(f'(x) = m(x-p)^{m-1}q(x) + (x-p)^m q'(x)\)</span>。代入化简：</p>
+<p><strong>题目</strong>：若 <span class="arithmatex">\(p\)</span> 是 <span class="arithmatex">\(f(x) = 0\)</span> 的 <span class="arithmatex">\(m\)</span> 重根（即 <span class="arithmatex">\(f(x) = (x-p)^m q(x)\)</span>，其中 <span class="arithmatex">\(q(p) \neq 0\)</span>），证明修正牛顿迭代格式</p>
 <div class="arithmatex">\[
-g(x) = x - \frac{m(x-p)q(x)}{mq(x) + (x-p)q'(x)} \implies g'(p) = 1 - \frac{mq(p)}{mq(p)} = \mathbf{0}
+g(x) = x - m\frac{f(x)}{f'(x)}
 \]</div>
-<p>故在 <span class="arithmatex">\(m\)</span> 重根附近恢复<strong>二阶收敛</strong>。</p>
+<p>在 <span class="arithmatex">\(p\)</span> 处满足 <span class="arithmatex">\(g'(p) = 0\)</span>（从而恢复二阶收敛）。</p>
+<p><strong>解题思路</strong>：不要直接对 <span class="arithmatex">\(\frac{f}{f'}\)</span> 套商法则（分母 <span class="arithmatex">\(f'(p)=0\)</span> 会出现 <span class="arithmatex">\(0/0\)</span>！）；务必<strong>先把因子 <span class="arithmatex">\((x-p)^{m-1}\)</span> 约掉</strong>再求导！</p>
+<p><strong>详细解答</strong>：
+1. 求导得 <span class="arithmatex">\(f'(x) = m(x-p)^{m-1}q(x) + (x-p)^m q'(x) = (x-p)^{m-1}\big[mq(x) + (x-p)q'(x)\big]\)</span>。
+2. 代入 <span class="arithmatex">\(g(x)\)</span> 并约去公因子 <span class="arithmatex">\((x-p)^{m-1}\)</span>：</p>
+<div class="arithmatex">\[
+g(x) = x - \frac{m(x-p)q(x)}{mq(x) + (x-p)q'(x)}
+\]</div>
+<p>此时分母在 <span class="arithmatex">\(x = p\)</span> 处为 <span class="arithmatex">\(mq(p) \neq 0\)</span>，不再是未定式！
+3. 直接用商法则求导并代入 <span class="arithmatex">\(x = p\)</span>（所有带 <span class="arithmatex">\((x-p)\)</span> 的分子项全归零）：</p>
+<div class="arithmatex">\[
+g'(p) = 1 - \frac{m q(p) \cdot [mq(p)] - 0}{[mq(p)]^2} = 1 - 1 = \mathbf{0}
+\]</div>
+<p>故修正牛顿法在 <span class="arithmatex">\(m\)</span> 重根附近重新恢复<strong>二阶收敛</strong>。<em>(注：若重数 <span class="arithmatex">\(m\)</span> 未知，则改用 <span class="arithmatex">\(u(x) = f(x)/f'(x)\)</span> 做普通牛顿法，同样是二阶收敛。)</em></p>
 </details>
 
 

@@ -2399,7 +2399,7 @@
   <a href="#4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4 典型例题精解（体现幂法与带位移反幂法一般思路）
+        4 典型例题精解（幂法与带位移反幂法完整手算示范）
       
     </span>
   </a>
@@ -2861,7 +2861,7 @@
   <a href="#4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4 典型例题精解（体现幂法与带位移反幂法一般思路）
+        4 典型例题精解（幂法与带位移反幂法完整手算示范）
       
     </span>
   </a>
@@ -2999,6 +2999,72 @@ p = \frac{\lambda_2 + \lambda_n}{2}
 <p>可将最慢的次主导比值压到最小！
 2. <strong>求模第二大特征值 <span class="arithmatex">\(\lambda_2\)</span>（降阶 / 正交化 / Deflation）</strong>：
    - 若已知主特征值 <span class="arithmatex">\(\lambda_1\)</span> 与主特征向量 <span class="arithmatex">\(\vec{v}_1\)</span>，可通过构造<strong>降阶矩阵（Wielandt deflation）</strong>消除 <span class="arithmatex">\(\lambda_1\)</span>，或每次在幂法迭代中将当前向量<strong>正交投影到 <span class="arithmatex">\(\vec{v}_1^\perp\)</span></strong>（对称阵直接 <span class="arithmatex">\(\vec{y} \leftarrow \vec{y} - \frac{\vec{v}_1^T\vec{y}}{\vec{v}_1^T\vec{v}_1}\vec{v}_1\)</span>），再运行幂法即可收敛到 <span class="arithmatex">\(\lambda_2\)</span>！</p>
+<details>
+<summary>手算全流程示例：正交投影降阶法求对称阵第二大特征值 $\lambda_2$</summary>
+<p><strong>问题</strong>：已知对称矩阵</p>
+<div class="arithmatex">\[
+A = \begin{bmatrix} 4 &amp; -1 &amp; 1 \\ -1 &amp; 3 &amp; -2 \\ 1 &amp; -2 &amp; 3 \end{bmatrix}
+\]</div>
+<p>的主特征值 <span class="arithmatex">\(\lambda_1 = 6\)</span> 及对应特征向量 <span class="arithmatex">\(\vec{v}_1 = (1, -1, 1)^T\)</span>（精确谱为 <span class="arithmatex">\(6, 3, 1\)</span>，对应特征向量方向为 <span class="arithmatex">\((1,-1,1)^T,\; (2,1,-1)^T,\; (0,1,1)^T\)</span>）。试用<strong>正交投影幂法</strong>求第二大特征值 <span class="arithmatex">\(\lambda_2\)</span>。</p>
+<p><strong>核心动作</strong>：对称矩阵不同特征值对应的特征向量正交。每次算完 <span class="arithmatex">\(\vec{y} = A\vec{x}\)</span> 后，减去它在 <span class="arithmatex">\(\vec{v}_1\)</span> 上的投影（这里 <span class="arithmatex">\(\vec{v}_1^T\vec{v}_1 = 3\)</span>）：</p>
+<div class="arithmatex">\[
+\vec{y}_\perp = \vec{y} - \frac{\vec{v}_1^T \vec{y}}{3}\,\vec{v}_1
+\]</div>
+<p><strong>第 0 步（先把含 <span class="arithmatex">\(\vec{v}_1\)</span> 分量的初值投影干净）</strong>：取初值 <span class="arithmatex">\(\vec{u}^{(0)} = (2, 1, 1)^T\)</span>（它同时含有 <span class="arithmatex">\(\vec{v}_1, \vec{v}_2, \vec{v}_3\)</span> 三个分量）：</p>
+<div class="arithmatex">\[
+\vec{v}_1^T \vec{u}^{(0)} = 2 - 1 + 1 = 2 \implies \vec{u}_\perp^{(0)} = (2,1,1)^T - \tfrac{2}{3}(1,-1,1)^T = \left(\tfrac{4}{3},\; \tfrac{5}{3},\; \tfrac{1}{3}\right)^T
+\]</div>
+<p>按无穷范数归一化（除以 <span class="arithmatex">\(\frac{5}{3}\)</span>）得初值 <span class="arithmatex">\(\vec{x}^{(0)} = (0.8,\; 1.0,\; 0.2)^T\)</span>。</p>
+<p><strong>迭代过程（连续 4 步）</strong>：同时记录分量比估计 <span class="arithmatex">\(\mu_{\infty} = (\vec{y}_\perp)_i / x_i\)</span>（取 <span class="arithmatex">\(|x_i|\)</span> 最大分量）与对称阵更精准的 Rayleigh 商 <span class="arithmatex">\(\mu_R = \dfrac{\vec{x}^T \vec{y}_\perp}{\vec{x}^T\vec{x}}\)</span>：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="arithmatex">\(k\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\vec{y} = A\vec{x}^{(k-1)}\)</span></th>
+<th style="text-align: center;">正交投影 <span class="arithmatex">\(\vec{y}_\perp\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\mu_\infty\)</span></th>
+<th style="text-align: center;">Rayleigh 商 <span class="arithmatex">\(\mu_R\)</span></th>
+<th style="text-align: center;">归一化 <span class="arithmatex">\(\vec{x}^{(k)}\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((2.4000,\; 1.8000,\; -0.6000)^T\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((2.4000,\; 1.8000,\; -0.6000)^T\)</span></td>
+<td style="text-align: center;"><code>1.8000</code></td>
+<td style="text-align: center;"><code>2.1429</code></td>
+<td style="text-align: center;"><span class="arithmatex">\((1.0000,\; 0.7500,\; -0.2500)^T\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(2\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((3.0000,\; 1.7500,\; -1.2500)^T\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((3.0000,\; 1.7500,\; -1.2500)^T\)</span></td>
+<td style="text-align: center;"><code>3.0000</code></td>
+<td style="text-align: center;"><code>2.8462</code></td>
+<td style="text-align: center;"><span class="arithmatex">\((1.0000,\; 0.5833,\; -0.4167)^T\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(3\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((3.0000,\; 1.5833,\; -1.4167)^T\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((3.0000,\; 1.5833,\; -1.4167)^T\)</span></td>
+<td style="text-align: center;"><code>3.0000</code></td>
+<td style="text-align: center;"><code>2.9817</code></td>
+<td style="text-align: center;"><span class="arithmatex">\((1.0000,\; 0.5278,\; -0.4722)^T\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(4\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((3.0000,\; 1.5278,\; -1.4722)^T\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((3.0000,\; 1.5278,\; -1.4722)^T\)</span></td>
+<td style="text-align: center;"><code>3.0000</code></td>
+<td style="text-align: center;"><code>2.9979</code></td>
+<td style="text-align: center;"><span class="arithmatex">\((1.0000,\; 0.5093,\; -0.4907)^T\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><em>(注：因为 <span class="arithmatex">\(A\)</span> 对称且 <span class="arithmatex">\(\vec{x}^{(0)}\)</span> 已正交于 <span class="arithmatex">\(\vec{v}_1\)</span>，精确计算时 <span class="arithmatex">\(\vec{v}_1^T \vec{y} = 0\)</span>；实际手算保留小数或遇到舍入误差时会慢慢渗入 <span class="arithmatex">\(\vec{v}_1\)</span> 分量，<strong>所以每步仍必须做一次 <span class="arithmatex">\(\vec{y}_\perp\)</span> 投影</strong>，否则迭代几步后就会被最大的 <span class="arithmatex">\(\lambda_1 = 6\)</span> 重新拉偏！)</em></p>
+<p><strong>直观规律与验算</strong>：<span class="arithmatex">\(\vec{x}^{(0)}\)</span> 中 <span class="arithmatex">\(\vec{v}_3\)</span>（对应 <span class="arithmatex">\(\lambda_3=1\)</span>）的分量每步按 <span class="arithmatex">\((\lambda_3/\lambda_2)^k = (1/3)^k\)</span> 衰减，因此 Rayleigh 商迅速从 <code>2.1429</code> 逼近 <strong><code>2.9979</code></strong>，向量趋向 <span class="arithmatex">\((1, 0.5, -0.5)^T \parallel (2, 1, -1)^T\)</span>。验算：<span class="arithmatex">\(A(2,1,-1)^T = (6,3,-3)^T = 3(2,1,-1)^T\)</span>，且 <span class="arithmatex">\((2,1,-1)\cdot(1,-1,1) = 0\)</span>，精确正交！</p>
+</details>
 <hr />
 <h2 id="3-inverse-power-method">3 反幂法 (Inverse Power Method)<a class="headerlink" href="#3-inverse-power-method" title="Permanent link">&para;</a></h2>
 <p>若已知某个特征值 <span class="arithmatex">\(\lambda_i\)</span> 最靠近指定常数 <span class="arithmatex">\(q\)</span>（即 <span class="arithmatex">\(\lvert\lambda_i - q\rvert \ll \lvert\lambda_j - q\rvert\)</span>，<span class="arithmatex">\(j\neq i\)</span>），则 <span class="arithmatex">\((A - qI)^{-1}\)</span> 的主特征值恰为 <span class="arithmatex">\(\dfrac{1}{\lambda_i - q}\)</span>。</p>
@@ -3009,23 +3075,106 @@ p = \frac{\lambda_2 + \lambda_n}{2}
 <ul>
 <li>取 <span class="arithmatex">\(q = 0\)</span> 即求<strong>模最小特征值</strong>；若 <span class="arithmatex">\(q\)</span> 每步更新为当前 Rayleigh 商，即得<strong>三次收敛的 Rayleigh 商迭代</strong>。</li>
 </ul>
-<h2 id="4">4 典型例题精解（体现幂法与带位移反幂法一般思路）<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
+<h2 id="4">4 典型例题精解（幂法与带位移反幂法完整手算示范）<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
 <blockquote>
-<p>注：<code>NA06_Ch9_B.ppt</code> 未单独布置书面作业题号，但 CC98 历年回忆卷显示<strong>幂法/降阶与带位移反幂法</strong>是高频计算题，故补充一道对称 3×3 矩阵完整手算范例。</p>
+<p>注：<code>NA06_Ch9_B.ppt</code> 未单独布置书面作业题号，但 CC98 历年回忆卷显示<strong>幂法/降阶与带位移反幂法</strong>是高频手算题。下面给出同一对称 <span class="arithmatex">\(3\times 3\)</span> 矩阵的完整展开过程。</p>
 </blockquote>
 <details>
 <summary>经典范例　幂法与带位移反幂法（$q = 2$）求解 3×3 对称矩阵特征值</summary>
-<p><strong>题目</strong>：给定对称矩阵 <span class="arithmatex">\(A = \begin{pmatrix} 4 &amp; -1 &amp; 1 \\ -1 &amp; 3 &amp; -2 \\ 1 &amp; -2 &amp; 3 \end{pmatrix}\)</span>，初始向量 <span class="arithmatex">\(\vec{x}^{(0)} = (1, 0, 0)^T\)</span>。（真实特征值为 <span class="arithmatex">\(\lambda_1 = 6,\; \lambda_2 = 3,\; \lambda_3 = 1\)</span>。）</p>
-<p><strong>1. 归一化幂法求主特征值 <span class="arithmatex">\(\lambda_1 = 6\)</span></strong>：
-- <span class="arithmatex">\(k=1\)</span>：<span class="arithmatex">\(\vec{y}^{(1)} = A\vec{x}^{(0)} = (4, -1, 1)^T \implies \mu^{(1)} = 4\)</span>，<span class="arithmatex">\(\vec{x}^{(1)} = (1, -0.25, 0.25)^T\)</span>；
-- <span class="arithmatex">\(k=2\)</span>：<span class="arithmatex">\(\vec{y}^{(2)} = (4.5, -2.25, 2.25)^T \implies \mu^{(2)} = 4.5\)</span>，<span class="arithmatex">\(\vec{x}^{(2)} = (1, -0.5, 0.5)^T\)</span>；
-- <span class="arithmatex">\(k=3\)</span>：<span class="arithmatex">\(\vec{y}^{(3)} = (5.0, -3.5, 3.5)^T \implies \mu^{(3)} = 5.0\)</span>，<span class="arithmatex">\(\vec{x}^{(3)} = (1, -0.7, 0.7)^T\)</span>；
-- <span class="arithmatex">\(k=4\)</span>：<span class="arithmatex">\(\vec{y}^{(4)} = (5.4, -4.5, 4.5)^T \implies \mu^{(4)} = \mathbf{5.40}\)</span>（持续向主特征值 <span class="arithmatex">\(\mathbf{6}\)</span> 及主特征向量 <span class="arithmatex">\((1,-1,1)^T\)</span> 收敛）。</p>
-<p><strong>2. 带位移反幂法（取 <span class="arithmatex">\(q = 2\)</span>，直接狙击中间特征值 <span class="arithmatex">\(\lambda_2 = 3\)</span>）</strong>：
-求解 <span class="arithmatex">\((A - 2I)\vec{y}^{(k)} = \vec{x}^{(k-1)}\)</span> 并按 <span class="arithmatex">\(\lambda \approx 2 + 1/\mu^{(k)}\)</span> 反解：
-- <span class="arithmatex">\(k=1\)</span>：<span class="arithmatex">\(\lambda \approx \mathbf{3.333333}\)</span>，<span class="arithmatex">\(\vec{x}^{(1)} = (1, 0.3333, -0.3333)^T\)</span>；
-- <span class="arithmatex">\(k=2\)</span>：<span class="arithmatex">\(\lambda \approx \mathbf{3.090909}\)</span>，<span class="arithmatex">\(\vec{x}^{(2)} = (1, 0.4545, -0.4545)^T\)</span>；
-- <span class="arithmatex">\(k=3\)</span>：<span class="arithmatex">\(\lambda \approx \mathbf{3.023256}\)</span>，<span class="arithmatex">\(\vec{x}^{(3)} = (1, 0.4884, -0.4884)^T\)</span>（快速逼近 <strong><span class="arithmatex">\(\lambda_2 = 3\)</span></strong>！）。</p>
+<p><strong>题目</strong>：给定对称矩阵</p>
+<div class="arithmatex">\[
+A = \begin{pmatrix} 4 &amp; -1 &amp; 1 \\ -1 &amp; 3 &amp; -2 \\ 1 &amp; -2 &amp; 3 \end{pmatrix}
+\]</div>
+<p>取初值 <span class="arithmatex">\(\vec{x}^{(0)} = (1, 0, 0)^T\)</span>。（真实特征值为 <span class="arithmatex">\(\lambda_1 = 6,\; \lambda_2 = 3,\; \lambda_3 = 1\)</span>。）
+- (1) 用归一化幂法手算 4 步，估计主特征值 <span class="arithmatex">\(\lambda_1\)</span>；
+- (2) 取位移 <span class="arithmatex">\(q = 2\)</span>，用带位移反幂法手算 3 步，狙击最靠近 <span class="arithmatex">\(2\)</span> 的特征值 <span class="arithmatex">\(\lambda_2 = 3\)</span>。</p>
+<p><strong>解题思路</strong>：普通幂法只收敛到模最大特征值 <span class="arithmatex">\(\lambda_1\)</span>；反幂法先做一次 <span class="arithmatex">\((A - qI)\)</span> 的 <span class="arithmatex">\(LU\)</span> 分解（或求逆），迭代 <span class="arithmatex">\((A-qI)\vec{y}^{(k)} = \vec{x}^{(k-1)}\)</span>，再通过 <span class="arithmatex">\(\lambda \approx q + 1/\mu^{(k)}\)</span> 反解出<strong>最靠近 <span class="arithmatex">\(q\)</span> 的特征值</strong>。</p>
+<p><strong>详细解答</strong>：</p>
+<p><strong>1. 归一化幂法求主特征值 <span class="arithmatex">\(\lambda_1\)</span></strong>：每步算 <span class="arithmatex">\(\vec{y}^{(k)} = A\vec{x}^{(k-1)}\)</span>，取绝对值最大分量为 <span class="arithmatex">\(\mu^{(k)}\)</span>，再令 <span class="arithmatex">\(\vec{x}^{(k)} = \vec{y}^{(k)}/\mu^{(k)}\)</span>：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="arithmatex">\(k\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\vec{x}^{(k-1)}\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\vec{y}^{(k)} = A\vec{x}^{(k-1)}\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\mu^{(k)}\)</span></th>
+<th style="text-align: center;">归一化 <span class="arithmatex">\(\vec{x}^{(k)}\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((1,\; 0,\; 0)^T\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((4.0,\; -1.0,\; 1.0)^T\)</span></td>
+<td style="text-align: center;"><strong><code>4.0000</code></strong></td>
+<td style="text-align: center;"><span class="arithmatex">\((1,\; -0.25,\; 0.25)^T\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(2\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((1,\; -0.25,\; 0.25)^T\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((4.5,\; -2.25,\; 2.25)^T\)</span></td>
+<td style="text-align: center;"><strong><code>4.5000</code></strong></td>
+<td style="text-align: center;"><span class="arithmatex">\((1,\; -0.50,\; 0.50)^T\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(3\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((1,\; -0.50,\; 0.50)^T\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((5.0,\; -3.50,\; 3.50)^T\)</span></td>
+<td style="text-align: center;"><strong><code>5.0000</code></strong></td>
+<td style="text-align: center;"><span class="arithmatex">\((1,\; -0.70,\; 0.70)^T\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(4\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((1,\; -0.70,\; 0.70)^T\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((5.4,\; -4.50,\; 4.50)^T\)</span></td>
+<td style="text-align: center;"><strong><code>5.4000</code></strong></td>
+<td style="text-align: center;"><span class="arithmatex">\((1,\; -0.8333,\; 0.8333)^T\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>向量稳定趋向 <span class="arithmatex">\((1, -1, 1)^T\)</span>，特征值估计稳定逼近 <span class="arithmatex">\(\lambda_1 = 6\)</span>（因 <span class="arithmatex">\(\lambda_2/\lambda_1 = 0.5\)</span>，收敛偏稳步）。</p>
+<p><strong>2. 带位移反幂法（<span class="arithmatex">\(q = 2\)</span>，狙击 <span class="arithmatex">\(\lambda_2 = 3\)</span>）</strong>：
+先构造位移矩阵及其逆（考试大题更推荐做 <span class="arithmatex">\(LU\)</span> 分解而非显式求逆，这里同时给出逆矩阵方便核对）：</p>
+<div class="arithmatex">\[
+A - 2I = \begin{pmatrix} 2 &amp; -1 &amp; 1 \\ -1 &amp; 1 &amp; -2 \\ 1 &amp; -2 &amp; 1 \end{pmatrix}, \qquad (A - 2I)^{-1} = \begin{pmatrix} 0.75 &amp; 0.25 &amp; -0.25 \\ 0.25 &amp; -0.25 &amp; -0.75 \\ -0.25 &amp; -0.75 &amp; -0.25 \end{pmatrix}
+\]</div>
+<p><em>(三个特征值为 <span class="arithmatex">\(\frac{1}{3-2}=1,\; \frac{1}{1-2}=-1,\; \frac{1}{6-2}=0.25\)</span>；由于这里 <span class="arithmatex">\(\lambda_2\)</span> 与 <span class="arithmatex">\(\lambda_3\)</span> 到 <span class="arithmatex">\(q=2\)</span> 等距为 1，按比例收敛依然能看到向量如何逼近 <span class="arithmatex">\((2,1,-1)^T\)</span>。)</em></p>
+<p>从 <span class="arithmatex">\(\vec{x}^{(0)} = (1, 0, 0)^T\)</span> 出发，每步解 <span class="arithmatex">\((A-2I)\vec{y}^{(k)} = \vec{x}^{(k-1)}\)</span>，取上一步 <span class="arithmatex">\(\lvert x_p^{(k-1)}\rvert = 1\)</span> 所在位置 <span class="arithmatex">\(p=1\)</span> 的分量 <span class="arithmatex">\(\mu^{(k)} = y_1^{(k)}\)</span>，并按 <span class="arithmatex">\(\lambda^{(k)} = 2 + \dfrac{1}{\mu^{(k)}}\)</span> 反解：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="arithmatex">\(k\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\vec{y}^{(k)} = (A-2I)^{-1}\vec{x}^{(k-1)}\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\mu^{(k)} = y_1^{(k)}\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\lambda^{(k)} = 2 + 1/\mu^{(k)}\)</span></th>
+<th style="text-align: center;">归一化 <span class="arithmatex">\(\vec{x}^{(k)}\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((0.7500,\; 0.2500,\; -0.2500)^T\)</span></td>
+<td style="text-align: center;"><code>0.75000</code></td>
+<td style="text-align: center;"><strong><code>3.333333</code></strong></td>
+<td style="text-align: center;"><span class="arithmatex">\((1,\; 0.3333,\; -0.3333)^T\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(2\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((0.9167,\; 0.4167,\; -0.4167)^T\)</span></td>
+<td style="text-align: center;"><code>0.91667</code></td>
+<td style="text-align: center;"><strong><code>3.090909</code></strong></td>
+<td style="text-align: center;"><span class="arithmatex">\((1,\; 0.4545,\; -0.4545)^T\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(3\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((0.9773,\; 0.4773,\; -0.4773)^T\)</span></td>
+<td style="text-align: center;"><code>0.97727</code></td>
+<td style="text-align: center;"><strong><code>3.023256</code></strong></td>
+<td style="text-align: center;"><span class="arithmatex">\((1,\; 0.4884,\; -0.4884)^T\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>仅 3 步就从 <code>3.3333</code> 飞快逼近到 <strong><code>3.0233</code></strong>，特征向量迅速逼近 <span class="arithmatex">\((1, 0.5, -0.5)^T \parallel (2, 1, -1)^T\)</span>！（之所以没有被 <span class="arithmatex">\(\lambda_3=1\)</span> 拉偏，是因为初值 <span class="arithmatex">\((1,0,0)^T\)</span> 恰好与 <span class="arithmatex">\(\vec{v}_3=(0,1,1)^T\)</span> 正交！若在实际题目中位移选得<strong>略偏向目标</strong>如 <span class="arithmatex">\(q=2.8\)</span>，收敛会呈十倍级加速。）</p>
 </details>
 
 

@@ -3006,6 +3006,94 @@ x_2 = \frac{-2c}{b + \sqrt{b^2 - 4ac}}
 P(x) = (\dots((a_n x + a_{n-1})x + a_{n-2})\dots)x + a_0
 \]</div>
 <p>只需 <strong><span class="arithmatex">\(n\)</span> 次乘法 + <span class="arithmatex">\(n\)</span> 次加法</strong>（远少于朴素法 <span class="arithmatex">\(\frac{n(n+1)}{2}\)</span> 次乘法），且数值误差更小。</p>
+<details>
+<summary>手算全流程示例：Horner（秦九韶）算法同时求 $P(-2)$ 与 $P'(-2)$</summary>
+<p><strong>问题</strong>：用 Horner 法计算 <span class="arithmatex">\(P(x) = 2x^4 - 3x^3 + 3x - 4\)</span> 在 <span class="arithmatex">\(x_0 = -2\)</span> 处的函数值 <span class="arithmatex">\(P(-2)\)</span> 与导数值 <span class="arithmatex">\(P'(-2)\)</span>。</p>
+<p><strong>核心原理</strong>：若写 <span class="arithmatex">\(P(x) = (x - x_0)Q(x) + b_0\)</span>，则 <span class="arithmatex">\(P(x_0) = b_0\)</span> 且 <span class="arithmatex">\(P'(x_0) = Q(x_0)\)</span>！因此只需<strong>连续做两次综合除法</strong>即可同时得到函数值与一阶导数。</p>
+<p><strong>第 1 步（易错陷阱！）</strong>：按降幂排齐系数，<strong>缺项 <span class="arithmatex">\(x^2\)</span> 必须补 <span class="arithmatex">\(0\)</span></strong>：</p>
+<div class="arithmatex">\[
+a_4 = 2,\quad a_3 = -3,\quad a_2 = 0,\quad a_1 = 3,\quad a_0 = -4
+\]</div>
+<p><strong>第 2 步（第一次综合除法求 <span class="arithmatex">\(b_k\)</span> → 得到 <span class="arithmatex">\(P(-2)\)</span>）</strong>：递推式 <span class="arithmatex">\(b_4 = a_4\)</span>，<span class="arithmatex">\(b_k = b_{k+1} x_0 + a_k\)</span>：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">项</th>
+<th style="text-align: center;"><span class="arithmatex">\(x^4\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(x^3\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(x^2\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(x^1\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(x^0\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">原系数 <span class="arithmatex">\(a_k\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(2\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(-3\)</span></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(0\)</span></strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(3\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(-4\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">乘 <span class="arithmatex">\(x_0 = -2\)</span></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><span class="arithmatex">\(-4\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(14\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(-28\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(50\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>商与余数 <span class="arithmatex">\(b_k\)</span></strong></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(2\)</span></strong></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(-7\)</span></strong></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(14\)</span></strong></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(-25\)</span></strong></td>
+<td style="text-align: center;"><strong><code>46</code></strong> <span class="arithmatex">\(= P(-2)\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>由此立刻读出商多项式 <span class="arithmatex">\(Q(x) = 2x^3 - 7x^2 + 14x - 25\)</span>。</p>
+<p><strong>第 3 步（第二次综合除法求 <span class="arithmatex">\(c_k\)</span> → 得到 <span class="arithmatex">\(P'(-2) = Q(-2)\)</span>）</strong>：仅对 <span class="arithmatex">\(b_4, b_3, b_2, b_1\)</span> 继续递推（<strong>不要把余数 <span class="arithmatex">\(b_0=46\)</span> 算进去！</strong>）：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">项</th>
+<th style="text-align: center;"><span class="arithmatex">\(x^3\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(x^2\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(x^1\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(x^0\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">商系数 <span class="arithmatex">\(b_k\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(2\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(-7\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(14\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(-25\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">乘 <span class="arithmatex">\(x_0 = -2\)</span></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><span class="arithmatex">\(-4\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(22\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(-72\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>结果 <span class="arithmatex">\(c_k\)</span></strong></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(2\)</span></strong></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(-11\)</span></strong></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(36\)</span></strong></td>
+<td style="text-align: center;"><strong><code>-97</code></strong> <span class="arithmatex">\(= P'(-2)\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>验算</strong>：<span class="arithmatex">\(P(-2) = 2(16) - 3(-8) + 3(-2) - 4 = 32 + 24 - 6 - 4 = 46\)</span>；<span class="arithmatex">\(P'(x) = 8x^3 - 9x^2 + 3 \implies P'(-2) = -64 - 36 + 3 = -97\)</span>。完全一致！</p>
+<blockquote>
+<p><strong>考场技巧</strong>：在牛顿法求解多项式方程 <span class="arithmatex">\(P(x)=0\)</span> 时，每一步迭代同时需要 <span class="arithmatex">\(P(x_n)\)</span> 和 <span class="arithmatex">\(P'(x_n)\)</span>，直接列这个双层表即可大幅降低手算出错率。</p>
+</blockquote>
+</details>
 <hr />
 <h2 id="4">4 算法稳定性、误差增长与收敛阶<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
 <ul>
@@ -3030,87 +3118,280 @@ f(x) = \sum_{k=0}^{n} \frac{f^{(k)}(x_0)}{k!}(x - x_0)^k + \frac{f^{(n+1)}(\xi(x
 </details>
 <h2 id="5-burden-faires-7">5 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）<a class="headerlink" href="#5-burden-faires-7" title="Permanent link">&para;</a></h2>
 <blockquote>
-<p>对应课件作业：<code>p.27–28 #3, 11, 17(b)</code>；<code>p.38 #7</code>（另附体现 IEEE 754 与抵消误差一般思路的 <code>#15(a)</code>、<code>#18</code>）。</p>
+<p>对应课件作业：<code>p.27–28 #3, 11, 17(b)</code>；<code>p.38 #7</code>（另附体现 IEEE 754 编码与抵消误差一般思路的 <code>#15(a)</code>、<code>#18</code>）。每题均已补齐原题干与完整中间步骤，点击标题展开阅读。</p>
 </blockquote>
 <details>
 <summary>§1.2 #3（作业）　已知相对误差限 $10^{-3}$，反求 $p^*$ 的最大允许区间</summary>
-<p><strong>题目</strong>：要求近似值 <span class="arithmatex">\(p^*\)</span> 逼近精确值 <span class="arithmatex">\(p\)</span> 的相对误差不超过 <span class="arithmatex">\(10^{-3}\)</span>。分别求 (a) <span class="arithmatex">\(p=150\)</span>、(b) <span class="arithmatex">\(p=900\)</span>、(c) <span class="arithmatex">\(p=1500\)</span>、(d) <span class="arithmatex">\(p=90\)</span> 时 <span class="arithmatex">\(p^*\)</span> 的最大区间。</p>
-<p><strong>解答</strong>：由 <span class="arithmatex">\(\dfrac{\lvert p - p^*\rvert}{\lvert p\rvert} \le 10^{-3} \iff p(1 - 10^{-3}) \le p^* \le p(1 + 10^{-3})\)</span>：</p>
+<p><strong>题目</strong>：假设近似值 <span class="arithmatex">\(p^*\)</span> 逼近精确值 <span class="arithmatex">\(p\)</span> 时的相对误差不超过 <span class="arithmatex">\(10^{-3}\)</span>。分别求出当 (a) <span class="arithmatex">\(p=150\)</span>、(b) <span class="arithmatex">\(p=900\)</span>、(c) <span class="arithmatex">\(p=1500\)</span>、(d) <span class="arithmatex">\(p=90\)</span> 时，<span class="arithmatex">\(p^*\)</span> 所在的最大允许区间。</p>
+<p><strong>解题思路</strong>：相对误差定义与精确值大小 <span class="arithmatex">\(p\)</span> 成正比，把绝对值不等式展开即可直接得到上下界。</p>
+<p><strong>详细解答</strong>：
+由相对误差条件：</p>
+<div class="arithmatex">\[
+\frac{\lvert p - p^*\rvert}{\lvert p\rvert} \le 10^{-3} \iff \lvert p - p^*\rvert \le 10^{-3}\lvert p\rvert \iff p(1 - 10^{-3}) \le p^* \le p(1 + 10^{-3})
+\]</div>
+<p>因为题目中 <span class="arithmatex">\(p &gt; 0\)</span>，直接逐项算出绝对误差限 <span class="arithmatex">\(\Delta = 10^{-3}p\)</span> 与闭区间 <span class="arithmatex">\([p - \Delta,\; p + \Delta]\)</span>：</p>
 <table>
 <thead>
 <tr>
-<th style="text-align: left;">小题</th>
+<th style="text-align: center;">小题</th>
 <th style="text-align: center;">精确值 <span class="arithmatex">\(p\)</span></th>
-<th style="text-align: center;">绝对误差限 <span class="arithmatex">\(10^{-3}p\)</span></th>
-<th style="text-align: center;"><span class="arithmatex">\(p^*\)</span> 允许区间</th>
+<th style="text-align: center;">绝对误差限 <span class="arithmatex">\(\Delta = 10^{-3}p\)</span></th>
+<th style="text-align: center;">下界 <span class="arithmatex">\(p - \Delta\)</span></th>
+<th style="text-align: center;">上界 <span class="arithmatex">\(p + \Delta\)</span></th>
+<th style="text-align: center;">最大允许区间</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">(a)</td>
+<td style="text-align: center;">(a)</td>
 <td style="text-align: center;"><span class="arithmatex">\(150\)</span></td>
 <td style="text-align: center;"><span class="arithmatex">\(0.15\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(149.85\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(150.15\)</span></td>
 <td style="text-align: center;"><strong><span class="arithmatex">\([149.85,\; 150.15]\)</span></strong></td>
 </tr>
 <tr>
-<td style="text-align: left;">(b)</td>
+<td style="text-align: center;">(b)</td>
 <td style="text-align: center;"><span class="arithmatex">\(900\)</span></td>
 <td style="text-align: center;"><span class="arithmatex">\(0.90\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(899.10\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(900.90\)</span></td>
 <td style="text-align: center;"><strong><span class="arithmatex">\([899.1,\; 900.9]\)</span></strong></td>
 </tr>
 <tr>
-<td style="text-align: left;">(c)</td>
+<td style="text-align: center;">(c)</td>
 <td style="text-align: center;"><span class="arithmatex">\(1500\)</span></td>
 <td style="text-align: center;"><span class="arithmatex">\(1.50\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(1498.50\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(1501.50\)</span></td>
 <td style="text-align: center;"><strong><span class="arithmatex">\([1498.5,\; 1501.5]\)</span></strong></td>
 </tr>
 <tr>
-<td style="text-align: left;">(d)</td>
+<td style="text-align: center;">(d)</td>
 <td style="text-align: center;"><span class="arithmatex">\(90\)</span></td>
 <td style="text-align: center;"><span class="arithmatex">\(0.09\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(89.91\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(90.09\)</span></td>
 <td style="text-align: center;"><strong><span class="arithmatex">\([89.91,\; 90.09]\)</span></strong></td>
 </tr>
 </tbody>
 </table>
+<blockquote>
+<p><strong>小结</strong>：同样的相对误差限 <span class="arithmatex">\(10^{-3}\)</span>，数值放大 10 倍，允许的绝对误差区间也放大 10 倍；但有效数字位数保持不变（约 3~4 位）。</p>
+</blockquote>
 </details>
 <details>
 <summary>§1.2 #11（作业）　相近数相减与 4 位四舍五入误差（含泰勒替代）</summary>
-<p><strong>题目</strong>：设 <span class="arithmatex">\(f(x) = \dfrac{x\cos x - \sin x}{x - \sin x}\)</span>。(a) 求 <span class="arithmatex">\(\lim_{x\to 0}f(x)\)</span>；(b) 用 4 位 rounding 计算 <span class="arithmatex">\(f(0.1)\)</span>；(c) 将 <span class="arithmatex">\(\cos x, \sin x\)</span> 替换为各自 3 次麦克劳林多项式再算；(d) 已知真值 <span class="arithmatex">\(f(0.1) = -1.99899998\)</span>，求 (b)(c) 的相对误差。</p>
-<p><strong>解答</strong>：
-1. <strong>(a)</strong> 分子分母用泰勒展开：<span class="arithmatex">\(x\cos x - \sin x = x(1 - \frac{x^2}{2}+\dots) - (x - \frac{x^3}{6}+\dots) = -\frac{x^3}{3} + O(x^5)\)</span>；<span class="arithmatex">\(x - \sin x = \frac{x^3}{6} + O(x^5)\)</span>。故 <span class="arithmatex">\(\lim_{x\to 0}f(x) = \dfrac{-1/3}{1/6} = \mathbf{-2}\)</span>。
-2. <strong>(b)</strong> 4 位 rounding：<span class="arithmatex">\(\cos 0.1 \approx 0.9950\)</span>，<span class="arithmatex">\(\sin 0.1 \approx 0.09983\)</span>；<span class="arithmatex">\(0.1\cos 0.1 = 0.09950\)</span>；分子 <span class="arithmatex">\(= 0.09950 - 0.09983 = -0.00033\)</span>；分母 <span class="arithmatex">\(= 0.1 - 0.09983 = 0.00017\)</span>；故 <span class="arithmatex">\(f(0.1) \approx \dfrac{-0.00033}{0.00017} = \mathbf{-1.941}\)</span>。
-3. <strong>(c)</strong> 替换 3 次麦克劳林多项式 <span class="arithmatex">\(\cos x \approx 1 - x^2/2 = 0.9950\)</span>、<span class="arithmatex">\(\sin x \approx x - x^3/6 = 0.09983\)</span>（4 位 rounding 下与 (b) 完全相同），结果仍为 <strong><span class="arithmatex">\(-1.941\)</span></strong>。
-4. <strong>(d)</strong> 相对误差：<span class="arithmatex">\(\dfrac{\lvert -1.99899998 - (-1.941)\rvert}{\lvert -1.99899998\rvert} \approx \mathbf{2.90\%}\)</span>。
-   <em>启示</em>：损失有效数字的根源是<strong>相近数相减</strong>（分子与分母均从 4 位有效数字骤降到 2 位），仅靠替换三角函数无法消除；只有<strong>先解析约去 <span class="arithmatex">\(x^3\)</span></strong>（化为 <span class="arithmatex">\(\frac{-1/3 + x^2/30}{1/6 - x^2/120}\)</span>）才能保精度！</p>
+<p><strong>题目</strong>：设 <span class="arithmatex">\(f(x) = \dfrac{x\cos x - \sin x}{x - \sin x}\)</span>。
+- (a) 求极限 <span class="arithmatex">\(\lim_{x\to 0} f(x)\)</span>；
+- (b) 使用 4 位十进制四舍五入算术（4-digit rounding）计算 <span class="arithmatex">\(f(0.1)\)</span>；
+- (c) 将 <span class="arithmatex">\(\cos x\)</span> 与 <span class="arithmatex">\(\sin x\)</span> 分别替换为各自的三次麦克劳林多项式，再用 4 位四舍五入计算 <span class="arithmatex">\(f(0.1)\)</span>；
+- (d) 已知真值 <span class="arithmatex">\(f(0.1) = -1.99899998\)</span>，求 (b) 和 (c) 的相对误差并分析原因。</p>
+<p><strong>解题思路</strong>：(a) 用泰勒展开消去 <span class="arithmatex">\(0/0\)</span> 未定式；(b)(c) 严格在<strong>每一步算术运算后</strong>执行 4 位有效数字四舍五入，直观观察“相近数相减”如何吞掉有效数字。</p>
+<p><strong>详细解答</strong>：</p>
+<ol>
+<li><strong>(a) 求极限</strong>：在 <span class="arithmatex">\(x = 0\)</span> 处展开至 <span class="arithmatex">\(x^3\)</span> 项：</li>
+</ol>
+<div class="arithmatex">\[
+\cos x = 1 - \frac{x^2}{2} + \frac{x^4}{24} - \cdots, \qquad \sin x = x - \frac{x^3}{6} + \frac{x^5}{120} - \cdots
+\]</div>
+<p>代入分子与分母：</p>
+<div class="arithmatex">\[
+x\cos x - \sin x = \left(x - \frac{x^3}{2}\right) - \left(x - \frac{x^3}{6}\right) + O(x^5) = -\frac{x^3}{3} + O(x^5)
+\]</div>
+<div class="arithmatex">\[
+x - \sin x = x - \left(x - \frac{x^3}{6}\right) + O(x^5) = \frac{x^3}{6} + O(x^5)
+\]</div>
+<p>因此 <span class="arithmatex">\(\lim_{x\to 0} f(x) = \dfrac{-1/3}{1/6} = \mathbf{-2}\)</span>。</p>
+<ol>
+<li><strong>(b) 4 位四舍五入直接计算 <span class="arithmatex">\(f(0.1)\)</span></strong>：</li>
+<li>真值舍入：<span class="arithmatex">\(\cos(0.1) = 0.99500417\ldots \to \mathbf{0.9950}\)</span>，<span class="arithmatex">\(\sin(0.1) = 0.09983342\ldots \to \mathbf{0.09983}\)</span>；</li>
+<li><span class="arithmatex">\(0.1\cos(0.1) \to 0.1 \times 0.9950 = \mathbf{0.09950}\)</span>；</li>
+<li>分子：<span class="arithmatex">\(0.09950 - 0.09983 = \mathbf{-0.00033}\)</span>（有效数字从 4 位骤降至 <strong>2 位</strong>！）；</li>
+<li>分母：<span class="arithmatex">\(0.1000 - 0.09983 = \mathbf{0.00017}\)</span>（同样骤降至 <strong>2 位</strong>！）；</li>
+<li>
+<p>商：<span class="arithmatex">\(\dfrac{-0.00033}{0.00017} = -1.941176\ldots \to \mathbf{-1.941}\)</span>。</p>
+</li>
+<li>
+<p><strong>(c) 替换三次麦克劳林多项式后再算</strong>：</p>
+</li>
+<li><span class="arithmatex">\(\cos(0.1) \approx 1 - \dfrac{0.1^2}{2} = 1 - 0.005 = 0.9950\)</span>；</li>
+<li>
+<p><span class="arithmatex">\(\sin(0.1) \approx 0.1 - \dfrac{0.1^3}{6} = 0.1 - 0.0001667 = 0.0998333 \to 0.09983\)</span>。
+   在 4 位四舍五入下，分子分母的取值与 (b) <strong>完全相同</strong>，结果仍为 <strong><span class="arithmatex">\(-1.941\)</span></strong>。</p>
+</li>
+<li>
+<p><strong>(d) 相对误差与启示</strong>：</p>
+</li>
+</ol>
+<div class="arithmatex">\[
+\varepsilon_r = \frac{\lvert -1.99899998 - (-1.941)\rvert}{\lvert -1.99899998\rvert} = \frac{0.05799998}{1.99899998} \approx \mathbf{2.90\%}
+\]</div>
+<p><strong>为什么替换泰勒多项式没有改善？</strong> 因为截断误差只在 <span class="arithmatex">\(10^{-6}\)</span> 量级，真正造成 <span class="arithmatex">\(2.90\%\)</span> 灾难性误差的是<strong>分子、分母中相近数直接相减</strong>。正确改法是<strong>先解析约去 <span class="arithmatex">\(x^3\)</span> 公共因子</strong>：</p>
+<div class="arithmatex">\[
+f(x) = \frac{-\frac{1}{3} + \frac{x^2}{30} - \cdots}{\frac{1}{6} - \frac{x^2}{120} + \cdots} \implies f(0.1) \approx \frac{-0.3333 + 0.0003333}{0.1667 - 0.00008333} \approx -1.999
+\]</div>
+<p>此时彻底消除了相近数相减，精度立刻恢复到 4 位！</p>
 </details>
 <details>
 <summary>§1.2 #17(b)（作业）　直线截距两种等价公式的数值稳定性对比</summary>
-<p><strong>题目</strong>：过 <span class="arithmatex">\((x_0, y_0) = (1.31, 3.24)\)</span> 与 <span class="arithmatex">\((x_1, y_1) = (1.93, 4.76)\)</span> 的直线求 <span class="arithmatex">\(x\)</span> 轴截距（3 位 rounding），比较：
-公式① <span class="arithmatex">\(x = \dfrac{x_0 y_1 - x_1 y_0}{y_1 - y_0}\)</span> 与公式② <span class="arithmatex">\(x = x_0 - \dfrac{(x_1 - x_0)y_0}{y_1 - y_0}\)</span>。</p>
-<p><strong>解答</strong>（真值 <span class="arithmatex">\(x = -0.011579\dots\)</span>）：
-- <strong>公式①</strong>：<span class="arithmatex">\(x_0 y_1 = 6.2364 \to 6.24\)</span>；<span class="arithmatex">\(x_1 y_0 = 6.2532 \to 6.25\)</span>；分子 <span class="arithmatex">\(= -0.01\)</span>；分母 <span class="arithmatex">\(= 4.76 - 3.24 = 1.52\)</span>；结果 <span class="arithmatex">\(x_1^* = -0.01/1.52 \approx \mathbf{-0.00658}\)</span>（<strong>相对误差 43%！</strong>）。
-- <strong>公式②</strong>：<span class="arithmatex">\(x_1 - x_0 = 0.62\)</span>；<span class="arithmatex">\(0.62 \times 3.24 = 2.0088 \to 2.01\)</span>；<span class="arithmatex">\(2.01/1.52 = 1.322 \to 1.32\)</span>；结果 <span class="arithmatex">\(x_2^* = 1.31 - 1.32 = \mathbf{-0.0100}\)</span>（<strong>相对误差 13.6%，明显优于①！</strong>）。
-- <strong>原因</strong>：公式①在分子中直接将两个极接近的大数 <span class="arithmatex">\(6.24 - 6.25\)</span> 相减，发生严重抵消。</p>
+<p><strong>题目</strong>：给定平面两点 <span class="arithmatex">\((x_0, y_0) = (1.31, 3.24)\)</span> 与 <span class="arithmatex">\((x_1, y_1) = (1.93, 4.76)\)</span>，用 <strong>3 位十进制四舍五入算术</strong>计算该直线在 <span class="arithmatex">\(x\)</span> 轴上的截距，对比以下两个代数等价公式：
+- 公式①：<span class="arithmatex">\(x = \dfrac{x_0 y_1 - x_1 y_0}{y_1 - y_0}\)</span>
+- 公式②：<span class="arithmatex">\(x = x_0 - \dfrac{(x_1 - x_0) y_0}{y_1 - y_0}\)</span></p>
+<p><strong>解题思路</strong>：代数完全等价的公式，在有限精度下误差可能天差地别——关键看哪一步发生了两个大且相近的数相减。</p>
+<p><strong>详细解答</strong>：
+先算精确参考值：<span class="arithmatex">\(x = \dfrac{1.31\times 4.76 - 1.93\times 3.24}{4.76 - 3.24} = \dfrac{6.2356 - 6.2532}{1.52} = \dfrac{-0.0176}{1.52} \approx \mathbf{-0.011579}\)</span>。</p>
+<ol>
+<li><strong>公式①（3 位四舍五入）</strong>：</li>
+<li><span class="arithmatex">\(x_0 y_1 = 1.31 \times 4.76 = 6.2356 \to \mathbf{6.24}\)</span>；</li>
+<li><span class="arithmatex">\(x_1 y_0 = 1.93 \times 3.24 = 6.2532 \to \mathbf{6.25}\)</span>；</li>
+<li>分子：<span class="arithmatex">\(6.24 - 6.25 = \mathbf{-0.0100}\)</span>（只剩 <strong>1 位有效数字</strong>！）；</li>
+<li>分母：<span class="arithmatex">\(4.76 - 3.24 = \mathbf{1.52}\)</span>；</li>
+<li>结果：<span class="arithmatex">\(x_1^* = \dfrac{-0.01}{1.52} = -0.0065789\ldots \to \mathbf{-0.00658}\)</span>；</li>
+<li>
+<p>相对误差：<span class="arithmatex">\(\dfrac{\lvert -0.011579 - (-0.00658)\rvert}{0.011579} \approx \mathbf{43.2\%}\)</span>！</p>
+</li>
+<li>
+<p><strong>公式②（3 位四舍五入）</strong>：</p>
+</li>
+<li><span class="arithmatex">\(x_1 - x_0 = 1.93 - 1.31 = \mathbf{0.620}\)</span>；</li>
+<li><span class="arithmatex">\((x_1 - x_0)y_0 = 0.620 \times 3.24 = 2.0088 \to \mathbf{2.01}\)</span>；</li>
+<li>分母：<span class="arithmatex">\(y_1 - y_0 = 4.76 - 3.24 = \mathbf{1.52}\)</span>；</li>
+<li>商：<span class="arithmatex">\(\dfrac{2.01}{1.52} = 1.32237\ldots \to \mathbf{1.32}\)</span>；</li>
+<li>结果：<span class="arithmatex">\(x_2^* = 1.31 - 1.32 = \mathbf{-0.0100}\)</span>；</li>
+<li>相对误差：<span class="arithmatex">\(\dfrac{\lvert -0.011579 - (-0.0100)\rvert}{0.011579} \approx \mathbf{13.6\%}\)</span>。</li>
+</ol>
+<blockquote>
+<p><strong>结论</strong>：公式①误差高达 43%，公式②误差 13.6%（相对精度提升 3 倍以上）。原因在于公式①分子直接计算 <span class="arithmatex">\(x_0 y_1 - x_1 y_0 \approx 6.24 - 6.25\)</span> 提前损失了两位有效数字；而公式②把截距写成“起点 <span class="arithmatex">\(x_0\)</span> 加修正项”的形式，延迟并缓解了抵消。</p>
+</blockquote>
 </details>
 <details>
-<summary>§1.3 #7（作业）　函数极限的收敛阶 $O(h^p)$</summary>
-<p><strong>题目</strong>：求 <span class="arithmatex">\(h \to 0\)</span> 时各极限的收敛阶：(a) <span class="arithmatex">\(\frac{\sin h}{h}\to 1\)</span>；(b) <span class="arithmatex">\(\frac{1-\cos h}{h}\to 0\)</span>；(c) <span class="arithmatex">\(\frac{\sin h - h\cos h}{h}\to 0\)</span>；(d) <span class="arithmatex">\(\frac{1-e^h}{h}\to -1\)</span>。</p>
-<p><strong>解答</strong>（泰勒展开看首项幂次）：
-- <strong>(a)</strong> <span class="arithmatex">\(\dfrac{\sin h}{h} - 1 = -\dfrac{h^2}{6} + \dots \implies \mathbf{O(h^2)}\)</span>；
-- <strong>(b)</strong> <span class="arithmatex">\(\dfrac{1-\cos h}{h} - 0 = \dfrac{h}{2} - \dots \implies \mathbf{O(h)}\)</span>；
-- <strong>(c)</strong> <span class="arithmatex">\(\dfrac{\sin h - h\cos h}{h} - 0 = \dfrac{(h - h^3/6) - h(1 - h^2/2)}{h} = \dfrac{h^2}{3} + \dots \implies \mathbf{O(h^2)}\)</span>；
-- <strong>(d)</strong> <span class="arithmatex">\(\dfrac{1 - e^h}{h} - (-1) = -\dfrac{h}{2} - \dots \implies \mathbf{O(h)}\)</span>。</p>
-</details>
-<details>
-<summary>拓展练习 §1.2 #15(a) &amp; #18（未布置但极典型）　IEEE 754 还原与 $e^{-5}$ 避免正负抵消</summary>
+<summary>§1.3 #7（作业）　四个经典极限的收敛阶 $O(h^p)$</summary>
+<p><strong>题目</strong>：确定当 <span class="arithmatex">\(h \to 0\)</span> 时下列各极限的收敛阶 <span class="arithmatex">\(O(h^p)\)</span>：
+- (a) <span class="arithmatex">\(\lim_{h\to 0}\dfrac{\sin h}{h} = 1\)</span>
+- (b) <span class="arithmatex">\(\lim_{h\to 0}\dfrac{1-\cos h}{h} = 0\)</span>
+- (c) <span class="arithmatex">\(\lim_{h\to 0}\dfrac{\sin h - h\cos h}{h} = 0\)</span>
+- (d) <span class="arithmatex">\(\lim_{h\to 0}\dfrac{1-e^h}{h} = -1\)</span></p>
+<p><strong>解题思路</strong>：收敛阶定义为满足 <span class="arithmatex">\(\lvert F(h) - L \rvert \le K \lvert h \rvert^p\)</span> 的最大正数 <span class="arithmatex">\(p\)</span>。做法是把 <span class="arithmatex">\(F(h) - L\)</span> 作泰勒展开，<strong>找到第一个非零项的幂次</strong>即可。</p>
+<p><strong>详细解答</strong>：</p>
 <ul>
-<li><strong>#15(a)</strong>：64 位双精度 <code>0 10000001010 10010011000...0</code>：</li>
-<li><span class="arithmatex">\(S = 0\)</span>（正数）；</li>
-<li><span class="arithmatex">\(E = (10000001010)_2 = 1024 + 8 + 2 = 1034 \implies\)</span> 阶码 <span class="arithmatex">\(e = 1034 - 1023 = 11\)</span>；</li>
-<li><span class="arithmatex">\(1 + F = 1 + 2^{-1} + 2^{-4} + 2^{-7} + 2^{-8} = 1 + \frac{147}{256} = \frac{403}{256}\)</span>；</li>
-<li>数值 <span class="arithmatex">\(= \dfrac{403}{256} \times 2^{11} = 403 \times 8 = \mathbf{3224}\)</span>。</li>
-<li><strong>#18（计算 <span class="arithmatex">\(e^{-5}\)</span> 的两种方法）</strong>：直接用 <span class="arithmatex">\(\sum_{i=0}^{9} \frac{(-5)^i}{i!}\)</span> 会出现正负大数抵消（甚至算成负数！）；改为先算全正项之和的倒数 <span class="arithmatex">\(\dfrac{1}{\sum_{i=0}^{9} 5^i / i!}\)</span> 即可彻底避免抵消。</li>
+<li><strong>(a)</strong> <span class="arithmatex">\(\dfrac{\sin h}{h} - 1 = \dfrac{(h - \frac{h^3}{6} + \frac{h^5}{120} - \cdots)}{h} - 1 = -\dfrac{h^2}{6} + O(h^4) \implies\)</span> 首项幂次为 <span class="arithmatex">\(2\)</span>，故收敛阶为 <strong><span class="arithmatex">\(\mathbf{O(h^2)}\)</span></strong>。</li>
+<li><strong>(b)</strong> <span class="arithmatex">\(\dfrac{1 - \cos h}{h} - 0 = \dfrac{1 - (1 - \frac{h^2}{2} + \frac{h^4}{24} - \cdots)}{h} = \dfrac{h}{2} - \dfrac{h^3}{24} + \cdots \implies\)</span> 首项幂次为 <span class="arithmatex">\(1\)</span>，故收敛阶为 <strong><span class="arithmatex">\(\mathbf{O(h)}\)</span></strong>。</li>
+<li><strong>(c)</strong> 分别展开分子两项：</li>
 </ul>
+<div class="arithmatex">\[
+\sin h - h\cos h = \left(h - \frac{h^3}{6} + O(h^5)\right) - h\left(1 - \frac{h^2}{2} + O(h^4)\right) = \left(-\frac{1}{6} + \frac{1}{2}\right)h^3 + O(h^5) = \frac{h^3}{3} + O(h^5)
+\]</div>
+<p>除以 <span class="arithmatex">\(h\)</span> 得 <span class="arithmatex">\(\dfrac{h^2}{3} + O(h^4)\)</span>，故收敛阶为 <strong><span class="arithmatex">\(\mathbf{O(h^2)}\)</span></strong>。
+- <strong>(d)</strong> 展开 <span class="arithmatex">\(e^h = 1 + h + \frac{h^2}{2} + \cdots\)</span>：</p>
+<div class="arithmatex">\[
+\frac{1 - e^h}{h} - (-1) = \frac{-h - \frac{h^2}{2} - \cdots}{h} + 1 = -\frac{h}{2} + O(h^2)
+\]</div>
+<p>故收敛阶为 <strong><span class="arithmatex">\(\mathbf{O(h)}\)</span></strong>。</p>
+</details>
+<details>
+<summary>拓展练习 §1.2 #15(a)（未布置但极典型）　IEEE 754 64 位双精度浮点数还原</summary>
+<p><strong>题目</strong>：将下列 64 位 IEEE 754 双精度机器数还原为十进制实数：
+<code>0 10000001010 1001001100000000...0</code>（后 44 位尾数全为 <code>0</code>）。</p>
+<p><strong>解题思路</strong>：套用双精度公式 <span class="arithmatex">\((-1)^s \cdot 2^{c - 1023} \cdot (1 + f)\)</span>，注意符号位 1 位、阶码 11 位（偏置 1023）、尾数 52 位（隐含前导 <code>1.</code>）。</p>
+<p><strong>详细解答</strong>：
+1. <strong>符号位 <span class="arithmatex">\(s\)</span></strong>：<code>0</code> <span class="arithmatex">\(\implies (-1)^0 = +1\)</span>（正数）。
+2. <strong>阶码 <span class="arithmatex">\(c\)</span></strong>（二进制转十进制）：</p>
+<div class="arithmatex">\[
+c = (10000001010)_2 = 2^{10} + 2^3 + 2^1 = 1024 + 8 + 2 = 1034
+\]</div>
+<p>真实指数 <span class="arithmatex">\(e = c - 1023 = 1034 - 1023 = \mathbf{11}\)</span>。
+3. <strong>尾数小数部分 <span class="arithmatex">\(f\)</span></strong>（检查前 8 位 <code>10010011</code> 中为 <code>1</code> 的位置：第 1, 4, 7, 8 位）：</p>
+<div class="arithmatex">\[
+f = 2^{-1} + 2^{-4} + 2^{-7} + 2^{-8} = \frac{128 + 16 + 2 + 1}{256} = \frac{147}{256}
+\]</div>
+<p>因此 <span class="arithmatex">\(1 + f = 1 + \dfrac{147}{256} = \dfrac{403}{256}\)</span>。
+4. <strong>合成十进制数值</strong>：</p>
+<div class="arithmatex">\[
+x = (+1) \times \frac{403}{256} \times 2^{11} = 403 \times 2^{11 - 8} = 403 \times 8 = \mathbf{3224}
+\]</div>
+</details>
+<details>
+<summary>拓展练习 §1.2 #18（未布置但极典型）　计算 $e^{-5}$ 避免正负大数抵消</summary>
+<p><strong>题目</strong>：用泰勒级数前 10 项（<span class="arithmatex">\(i = 0, \dots, 9\)</span>）分别用两种方法近似 <span class="arithmatex">\(e^{-5} \approx 6.737947\times 10^{-3}\)</span>：
+- 方法一：直接累加交错级数 <span class="arithmatex">\(\sum_{i=0}^{9} \dfrac{(-5)^i}{i!}\)</span>；
+- 方法二：先累加全正项级数再取倒数 <span class="arithmatex">\(\dfrac{1}{\sum_{i=0}^{9} 5^i / i!}\)</span>。</p>
+<p><strong>详细解答</strong>：逐项对照两种累加过程，就能直观看到“正负大数相消”有多恐怖：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="arithmatex">\(i\)</span></th>
+<th style="text-align: center;">当前项 <span class="arithmatex">\((-5)^i / i!\)</span></th>
+<th style="text-align: center;">方法一：直接累加和</th>
+<th style="text-align: center;">方法二：<span class="arithmatex">\(1 / \sum_{k=0}^i (5^k/k!)\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: center;"><code>+1.00000</code></td>
+<td style="text-align: center;"><code>+1.000000</code></td>
+<td style="text-align: center;"><code>1.000000</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+<td style="text-align: center;"><code>-5.00000</code></td>
+<td style="text-align: center;"><code>-4.000000</code></td>
+<td style="text-align: center;"><code>0.166667</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(2\)</span></td>
+<td style="text-align: center;"><code>+12.50000</code></td>
+<td style="text-align: center;"><code>+8.500000</code></td>
+<td style="text-align: center;"><code>0.054054</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(3\)</span></td>
+<td style="text-align: center;"><code>-20.83333</code></td>
+<td style="text-align: center;"><code>-12.333333</code></td>
+<td style="text-align: center;"><code>0.025424</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(4\)</span></td>
+<td style="text-align: center;"><code>+26.04167</code></td>
+<td style="text-align: center;"><code>+13.708333</code></td>
+<td style="text-align: center;"><code>0.015296</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(5\)</span></td>
+<td style="text-align: center;"><code>-26.04167</code></td>
+<td style="text-align: center;"><code>-12.333333</code></td>
+<td style="text-align: center;"><code>0.010939</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(6\)</span></td>
+<td style="text-align: center;"><code>+21.70139</code></td>
+<td style="text-align: center;"><code>+9.368056</code></td>
+<td style="text-align: center;"><code>0.008840</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(7\)</span></td>
+<td style="text-align: center;"><code>-15.50099</code></td>
+<td style="text-align: center;"><code>-6.132937</code></td>
+<td style="text-align: center;"><code>0.007775</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(8\)</span></td>
+<td style="text-align: center;"><code>+9.68812</code></td>
+<td style="text-align: center;"><code>+3.555184</code></td>
+<td style="text-align: center;"><code>0.007230</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(9\)</span></td>
+<td style="text-align: center;"><code>-5.38229</code></td>
+<td style="text-align: center;"><strong><code>-1.827105</code>（连符号都错了！）</strong></td>
+<td style="text-align: center;"><strong><code>0.006959</code>（误差仅 3.3%！）</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>启示</strong>：方法一中间项高达 <span class="arithmatex">\(\pm 26.04\)</span>，比最终答案 <span class="arithmatex">\(0.006738\)</span> 大 <strong>近 4000 倍</strong>，在有限精度下不仅截断慢，还会因为正负相抵直接把答案算崩；方法二全程都是正数相加，<strong>完全不存在抵消误差</strong>，单调稳定逼近真值。</p>
+</blockquote>
 </details>
 
 

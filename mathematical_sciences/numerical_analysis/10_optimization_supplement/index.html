@@ -2896,6 +2896,23 @@
 \]</div>
 <p>其中 <span class="arithmatex">\(H_f\)</span> 为 <strong>Hessian 矩阵</strong>（<span class="arithmatex">\([H_f]_{ij} = \frac{\partial^2 f}{\partial x_i\partial x_j}\)</span>）。局部二阶收敛，但每次计算并求逆 <span class="arithmatex">\(H_f\)</span> 开销为 <span class="arithmatex">\(O(n^3)\)</span>，且 <span class="arithmatex">\(H_f\)</span> 非正定时可能走向鞍点或极大值。
 2. <strong>拟牛顿法（Quasi-Newton / BFGS）</strong>：用正定矩阵 <span class="arithmatex">\(B_k \approx H_k\)</span>（或其逆 <span class="arithmatex">\(D_k \approx H_k^{-1}\)</span>）通过<strong>割线条件</strong> <span class="arithmatex">\(B_{k+1}\vec{s}_k = \vec{y}_k\)</span>（<span class="arithmatex">\(\vec{s}_k = \vec{x}_{k+1}-\vec{x}_k, \; \vec{y}_k = \nabla f_{k+1} - \nabla f_k\)</span>）做<strong>低秩更新（rank-2 update）</strong>，无需显式计算二阶导即可达到超线性收敛。</p>
+<p>记 <span class="arithmatex">\(\vec{s}_k = \vec{x}_{k+1}-\vec{x}_k\)</span>，<span class="arithmatex">\(\vec{y}_k = \nabla f_{k+1} - \nabla f_k\)</span>，并记 <span class="arithmatex">\(\rho_k = \dfrac{1}{\vec{y}_k^T\vec{s}_k}\)</span>（要求线搜索满足 <strong>Wolfe 条件</strong> 以保证曲率条件 <span class="arithmatex">\(\vec{s}_k^T\vec{y}_k &gt; 0\)</span>，从而维持正定性）。许威威课件 <code>Newton_BFGS_v2(3).pptx</code> S13–S17 给出了完整的秩-2 更新公式：
+   - <strong>DFP 更新</strong>（先在 Hessian 近似 <span class="arithmatex">\(B_k\)</span> 上极小化加权 Frobenius 范数，再由 Sherman–Morrison–Woodbury 求逆得到 <span class="arithmatex">\(H_k = B_k^{-1}\)</span>）：</p>
+<div class="arithmatex">\[
+H_{k+1}^{\text{DFP}} = H_k - \frac{H_k\vec{y}_k\vec{y}_k^T H_k}{\vec{y}_k^T H_k \vec{y}_k} + \frac{\vec{s}_k\vec{s}_k^T}{\vec{y}_k^T \vec{s}_k}
+\]</div>
+<ul>
+<li><strong>BFGS 逆 Hessian 更新</strong>（直接对 <span class="arithmatex">\(H_k \approx H_f^{-1}\)</span> 施加割线条件 <span class="arithmatex">\(H_{k+1}\vec{y}_k = \vec{s}_k\)</span>）：</li>
+</ul>
+<div class="arithmatex">\[
+H_{k+1}^{\text{BFGS}} = \left(I - \rho_k \vec{s}_k\vec{y}_k^T\right) H_k \left(I - \rho_k \vec{y}_k\vec{s}_k^T\right) + \rho_k \vec{s}_k\vec{s}_k^T
+\]</div>
+<ul>
+<li><strong>Sherman–Morrison–Woodbury（低秩求逆引理）</strong>：当可逆矩阵 <span class="arithmatex">\(A\)</span> 经秩-1 或秩-<span class="arithmatex">\(p\)</span> 更新为 <span class="arithmatex">\(\tilde{A} = A + UV^T\)</span>（<span class="arithmatex">\(U, V \in \mathbb{R}^{n\times p}\)</span>）时：</li>
+</ul>
+<div class="arithmatex">\[
+(A + \vec{a}\vec{b}^T)^{-1} = A^{-1} - \frac{A^{-1}\vec{a}\vec{b}^T A^{-1}}{1 + \vec{b}^T A^{-1}\vec{a}}, \qquad (A + UV^T)^{-1} = A^{-1} - A^{-1}U\big(I + V^T A^{-1}U\big)^{-1}V^T A^{-1}
+\]</div>
 <hr />
 <h2 id="2-kkt">2 约束优化理论与 KKT 条件<a class="headerlink" href="#2-kkt" title="Permanent link">&para;</a></h2>
 <p>标准问题：</p>
