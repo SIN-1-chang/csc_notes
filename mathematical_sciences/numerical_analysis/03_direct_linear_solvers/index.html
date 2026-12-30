@@ -2354,7 +2354,7 @@
   <a href="#4-burden-faires-7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）
+        4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）
       
     </span>
   </a>
@@ -2883,7 +2883,7 @@
   <a href="#4-burden-faires-7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）
+        4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）
       
     </span>
   </a>
@@ -3048,11 +3048,63 @@ l_{ii} = \sqrt{a_{ii} - \sum_{k=1}^{i-1} l_{ik}^2}, \qquad l_{ji} = \frac{1}{l_{
 <p><em>(亦有避免开方的 <span class="arithmatex">\(LDL^T\)</span> 分解，<span class="arithmatex">\(D\)</span> 为对角阵、<span class="arithmatex">\(L\)</span> 为单位下三角。)</em></p>
 <h3 id="33-thomas">3.3 三对角矩阵（Thomas 追赶法）<a class="headerlink" href="#33-thomas" title="Permanent link">&para;</a></h3>
 <p>仅主对角与上下次对角非零的三对角方程组（如三次样条与有限差分！），可利用 Crout 分解在 <strong><span class="arithmatex">\(O(n)\)</span></strong> 时间内求解（只需 <span class="arithmatex">\(5n-4\)</span> 次乘除），无需存储零元素。</p>
-<h2 id="4-burden-faires-7">4 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）<a class="headerlink" href="#4-burden-faires-7" title="Permanent link">&para;</a></h2>
+<h2 id="4-burden-faires-7">4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）<a class="headerlink" href="#4-burden-faires-7" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>对应课件作业：<code>p.357–358 #8, 11</code>；<code>p.397 #7</code>；<code>p.401–402</code> 证明；<code>p.412 #17</code>（另附 Cholesky/SPD 判定思路与 <code>#16</code> 对比）。</p>
+</blockquote>
+<details>
+<summary>§6.1 #8 &amp; #11（作业）　Gauss–Jordan 消去法与精确运算量对比</summary>
+<p><strong>题目</strong>：
+- <strong>#8</strong>：用 Gauss–Jordan 法（把主元上方和下方元素<strong>同时</strong>消成 0，最后每行直接除以主元）求解给定线性方程组，并对比高斯消去法。
+- <strong>#11</strong>：证明 Gauss–Jordan 法求解 <span class="arithmatex">\(n\times n\)</span> 方程组需要 <strong><span class="arithmatex">\(\dfrac{n^3}{2} + n^2 - \dfrac{n}{2}\)</span></strong> 次乘除和 <strong><span class="arithmatex">\(\dfrac{n^3}{2} - \dfrac{n}{2}\)</span></strong> 次加减（约为高斯消去法 <span class="arithmatex">\(\approx \frac{1}{3}n^3\)</span> 的 <strong>1.5 倍</strong>！）。</p>
+<p><strong>#11 证明核心</strong>：第 <span class="arithmatex">\(i\)</span> 步（<span class="arithmatex">\(i = 1, \dots, n\)</span>）需消去<strong>其余 <span class="arithmatex">\(n-1\)</span> 行</strong>的第 <span class="arithmatex">\(i\)</span> 列元素，每行从第 <span class="arithmatex">\(i+1\)</span> 列到第 <span class="arithmatex">\(n+1\)</span> 列共 <span class="arithmatex">\((n + 1 - i)\)</span> 个位置（另加 <span class="arithmatex">\(n-1\)</span> 次求乘子）：
+- 乘除总次数（含最后 <span class="arithmatex">\(n\)</span> 次除以对角主元）：</p>
+<div class="arithmatex">\[
+\sum_{i=1}^{n} (n-1)\big[1 + (n+1-i)\big] + n = (n-1)\sum_{i=1}^{n}(n+2-i) + n = (n-1)\frac{n(n+3)}{2} + n = \frac{n^3}{2} + n^2 - \frac{n}{2}
+\]</div>
 <ul>
-<li><code>NA03_Ch6_AB(1).ppt</code>：p.357 <code>#8</code>；p.358 <code>#11</code></li>
-<li><code>NA04_Ch6_B.ppt</code>：p.397 <code>#7</code>；阅读证明 p.401–402；p.412 <code>#17</code></li>
+<li>加减总次数：</li>
 </ul>
+<div class="arithmatex">\[
+\sum_{i=1}^{n}(n-1)(n+1-i) = (n-1)\frac{n(n+1)}{2} = \frac{n^3}{2} - \frac{n}{2}
+\]</div>
+<p><em>启示</em>：实际解方程组<strong>优先用高斯消去 / <span class="arithmatex">\(LU\)</span> 分解</strong>，Gauss–Jordan 仅适合同时求逆矩阵 <span class="arithmatex">\([A \mid I] \to [I \mid A^{-1}]\)</span>。</p>
+</details>
+<details>
+<summary>§6.5 #7（作业）　$LU$ 分解与前代 $L\vec{y} = \vec{b}$ 浮点运算量证明</summary>
+<p><strong>题目</strong>：证明在 Doolittle <span class="arithmatex">\(LU\)</span> 分解中（设 <span class="arithmatex">\(l_{ii} = 1\)</span>），分解阶段需 <span class="arithmatex">\(\frac{1}{3}n^3 - \frac{1}{3}n\)</span> 次乘除与 <span class="arithmatex">\(\frac{1}{3}n^3 - \frac{1}{2}n^2 + \frac{1}{6}n\)</span> 次加减；求解 <span class="arithmatex">\(L\vec{y} = \vec{b}\)</span> 需 <span class="arithmatex">\(\frac{1}{2}n^2 - \frac{1}{2}n\)</span> 次乘除与加减。</p>
+<p><strong>证明</strong>：
+1. <strong>分解阶段</strong>（第 <span class="arithmatex">\(i\)</span> 步，<span class="arithmatex">\(i = 1,\dots,n-1\)</span>，对 <span class="arithmatex">\(j = i+1,\dots,n\)</span> 消元，只更新系数矩阵 <span class="arithmatex">\(A\)</span>，不更新 <span class="arithmatex">\(\vec{b}\)</span>）：
+   - 计算乘子 <span class="arithmatex">\(m_{ji} = a_{ji}/a_{ii}\)</span>：<span class="arithmatex">\((n-i)\)</span> 次除法；
+   - 更新第 <span class="arithmatex">\(j\)</span> 行 <span class="arithmatex">\(k = i+1,\dots,n\)</span>：<span class="arithmatex">\((n-i)\)</span> 次乘法与 <span class="arithmatex">\((n-i)\)</span> 次减法；
+   - 合计乘除：<span class="arithmatex">\(\sum_{i=1}^{n-1}\big[(n-i) + (n-i)^2\big] = \frac{(n-1)n}{2} + \frac{(n-1)n(2n-1)}{6} = \mathbf{\dfrac{1}{3}n^3 - \dfrac{1}{3}n}\)</span>；
+   - 合计加减：<span class="arithmatex">\(\sum_{i=1}^{n-1}(n-i)^2 = \mathbf{\dfrac{1}{3}n^3 - \dfrac{1}{2}n^2 + \dfrac{1}{6}n}\)</span>。
+2. <strong>前代阶段</strong>（<span class="arithmatex">\(y_i = b_i - \sum_{j=1}^{i-1} l_{ij}y_j\)</span>，因 <span class="arithmatex">\(l_{ii} = 1\)</span> 无需除法）：
+   - 对每个 <span class="arithmatex">\(i = 2,\dots,n\)</span> 需 <span class="arithmatex">\((i-1)\)</span> 次乘法和 <span class="arithmatex">\((i-1)\)</span> 次减法；
+   - 合计各 <span class="arithmatex">\(\sum_{i=2}^{n}(i-1) = \mathbf{\dfrac{1}{2}n^2 - \dfrac{1}{2}n}\)</span>。</p>
+</details>
+<details>
+<summary>§6.6 #17（作业）　含参矩阵奇异、严格对角占优、对称与正定参数判定</summary>
+<p><strong>题目</strong>：给定矩阵</p>
+<div class="arithmatex">\[
+A = \begin{pmatrix} \alpha &amp; 1 &amp; 0 \\ \beta &amp; 2 &amp; 1 \\ 0 &amp; 1 &amp; 2 \end{pmatrix}
+\]</div>
+<p>求使 <span class="arithmatex">\(A\)</span> 满足以下性质的 <span class="arithmatex">\(\alpha, \beta\)</span>：(a) 奇异；(b) 严格对角占优；(c) 对称；(d) 对称正定。</p>
+<p><strong>解答</strong>：
+- <strong>(a) 奇异（<span class="arithmatex">\(\det A = 0\)</span>）</strong>：按第一行展开 <span class="arithmatex">\(\det A = \alpha(4 - 1) - 1(2\beta - 0) = 3\alpha - 2\beta = 0 \implies \mathbf{\beta = \dfrac{3}{2}\alpha}\)</span>（即 <span class="arithmatex">\(3\alpha = 2\beta\)</span>）。
+- <strong>(b) 严格对角占优</strong>：逐行检验：
+  - 第 1 行：<span class="arithmatex">\(\lvert\alpha\rvert &gt; \lvert 1\rvert + 0 \implies \lvert\alpha\rvert &gt; 1\)</span>；
+  - 第 2 行：<span class="arithmatex">\(\lvert 2\rvert &gt; \lvert\beta\rvert + \lvert 1\rvert \implies \lvert\beta\rvert &lt; 1\)</span>；
+  - 第 3 行：<span class="arithmatex">\(\lvert 2\rvert &gt; 0 + \lvert 1\rvert = 1\)</span>（恒成立）。
+  - 故条件为 <strong><span class="arithmatex">\(\lvert\alpha\rvert &gt; 1\)</span> 且 <span class="arithmatex">\(\lvert\beta\rvert &lt; 1\)</span></strong>。
+- <strong>(c) 对称（<span class="arithmatex">\(A = A^T\)</span>）</strong>：唯一非对称对为 <span class="arithmatex">\((1,2)\)</span> 与 <span class="arithmatex">\((2,1)\)</span>，故 <strong><span class="arithmatex">\(\beta = 1\)</span></strong>（<span class="arithmatex">\(\alpha\)</span> 任意）。
+- <strong>(d) 正定（对称 + 顺序主子式全 <span class="arithmatex">\(&gt; 0\)</span>）</strong>：
+  - 由对称性必有 <strong><span class="arithmatex">\(\beta = 1\)</span></strong>；
+  - 1 阶主子式：<span class="arithmatex">\(\Delta_1 = \alpha &gt; 0\)</span>；
+  - 2 阶主子式：<span class="arithmatex">\(\Delta_2 = 2\alpha - 1 &gt; 0 \implies \alpha &gt; \frac{1}{2}\)</span>；
+  - 3 阶主子式：<span class="arithmatex">\(\Delta_3 = 3\alpha - 2 &gt; 0 \implies \alpha &gt; \frac{2}{3}\)</span>。
+  - 取交集得 <strong><span class="arithmatex">\(\beta = 1\)</span> 且 <span class="arithmatex">\(\alpha &gt; \dfrac{2}{3}\)</span></strong>。</p>
+</details>
 
 
 

@@ -2483,7 +2483,7 @@
   <a href="#4-burden-faires-7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）
+        4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）
       
     </span>
   </a>
@@ -2861,7 +2861,7 @@
   <a href="#4-burden-faires-7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）
+        4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）
       
     </span>
   </a>
@@ -3076,12 +3076,60 @@ R_{k,j} = R_{k,j-1} + \frac{R_{k,j-1} - R_{k-1,j-1}}{4^{j-1} - 1}
 <div class="arithmatex">\[
 \int_{-1}^{1} \frac{f(x)}{\sqrt{1-x^2}}\,dx \approx \frac{\pi}{n+1} \sum_{k=0}^{n} f\!\left(\cos\frac{(2k+1)\pi}{2n+2}\right)
 \]</div>
-<h2 id="4-burden-faires-7">4 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）<a class="headerlink" href="#4-burden-faires-7" title="Permanent link">&para;</a></h2>
+<h2 id="4-burden-faires-7">4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）<a class="headerlink" href="#4-burden-faires-7" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>对应课件作业：<code>p.176–177 #7, 13</code>；<code>p.195 #7, 9, 11, 13</code>；<code>p.204 #7(a)(b)</code>；<code>p.226 #1, 5</code>。</p>
+</blockquote>
+<details>
+<summary>§4.1 #7 &amp; #13（作业）　三点 vs. 五点求导误差界与二阶导公式推导</summary>
 <ul>
-<li><code>NA10_Ch4_B.ppt</code>：p.176–177 <code>#7, 13</code>；p.195 <code>#7, 9, 11, 13</code></li>
-<li><code>NA11_Ch4_B.ppt</code>：p.204 <code>#7(a)(b)</code></li>
-<li><code>NA12_Ch4_B.ppt</code>：p.226 <code>#1, 5</code></li>
+<li><strong>#7（比较三点中点与五点中点误差界）</strong>：三点中点误差界为 <span class="arithmatex">\(\dfrac{h^2}{6}\max\lvert f'''(\xi)\rvert\)</span>，五点中点为 <span class="arithmatex">\(\dfrac{h^4}{30}\max\lvert f^{(5)}(\xi)\rvert\)</span>。将已知高阶导数上界与步长 <span class="arithmatex">\(h\)</span> 代入对比即可判定更优公式（<em>一般规律</em>：只有当 <span class="arithmatex">\(f^{(5)}\)</span> 增长极快以致压倒 <span class="arithmatex">\(h^2/5\)</span> 时，五点公式才可能不如三点公式）。</li>
+<li><strong>#13（二阶导三点中点公式推导与误差）</strong>：将 <span class="arithmatex">\(f(x_0 \pm h)\)</span> 泰勒展开至 4 阶并相加，奇数阶自动抵消：</li>
 </ul>
+<div class="arithmatex">\[
+f(x_0+h) + f(x_0-h) = 2f(x_0) + h^2 f''(x_0) + \frac{h^4}{12}f^{(4)}(\xi)
+\]</div>
+<p>移项即得 <span class="arithmatex">\(f''(x_0) = \dfrac{f(x_0-h) - 2f(x_0) + f(x_0+h)}{h^2} - \dfrac{h^2}{12}f^{(4)}(\xi)\)</span>（截断误差 <strong><span class="arithmatex">\(O(h^2)\)</span></strong>）。</p>
+</details>
+<details>
+<summary>§4.3 #7, #9, #11 &amp; #13（作业）　求积公式代数精度与待定系数母题</summary>
+<ul>
+<li><strong>#7</strong>：<span class="arithmatex">\([0,2]\)</span> 上梯形公式给出 <span class="arithmatex">\(\frac{2}{2}[f(0)+f(2)] = 4 \implies f(0)+f(2)=4\)</span>；辛普森公式给出 <span class="arithmatex">\(\frac{1}{3}[f(0)+4f(1)+f(2)] = 2 \implies 4 + 4f(1)=6 \implies \mathbf{f(1) = 0.5}\)</span>。</li>
+<li><strong>#9</strong>：验证 <span class="arithmatex">\(\int_{-1}^1 f(x)dx \approx f(-\frac{\sqrt{3}}{3}) + f(\frac{\sqrt{3}}{3})\)</span> 的代数精度：代入 <span class="arithmatex">\(f = 1, x, x^2, x^3\)</span> 全部精确成立（如 <span class="arithmatex">\(x^2\)</span>: 精确 <span class="arithmatex">\(\frac{2}{3}\)</span>，近似 <span class="arithmatex">\(\frac{1}{3}+\frac{1}{3}=\frac{2}{3}\)</span>）；代入 <span class="arithmatex">\(x^4\)</span>: 精确 <span class="arithmatex">\(\frac{2}{5}\)</span>，近似 <span class="arithmatex">\(\frac{1}{9}+\frac{1}{9}=\frac{2}{9} \neq \frac{2}{5}\)</span>。故代数精度为 <strong>3</strong>（正是 2 点 Gauss–Legendre 公式！）。</li>
+<li><strong>#11</strong>：<span class="arithmatex">\(\int_{-1}^1 f(x)dx = c_0 f(-1) + c_1 f(0) + c_2 f(1)\)</span> 对 <span class="arithmatex">\(1, x, x^2\)</span> 精确：</li>
+</ul>
+<div class="arithmatex">\[
+c_0+c_1+c_2=2,\quad -c_0+c_2=0,\quad c_0+c_2=\frac{2}{3} \implies \mathbf{c_0=\frac{1}{3},\; c_1=\frac{4}{3},\; c_2=\frac{1}{3}}
+\]</div>
+<ul>
+<li><strong>#13（Radau 型 2 点求积，固定左端点 <span class="arithmatex">\(x_0 = 0\)</span>）</strong>：令 <span class="arithmatex">\(\int_0^1 f(x)dx = c_0 f(0) + c_1 f(x_1)\)</span> 对 <span class="arithmatex">\(1, x, x^2\)</span> 精确：</li>
+</ul>
+<div class="arithmatex">\[
+c_0 + c_1 = 1,\quad c_1 x_1 = \frac{1}{2},\quad c_1 x_1^2 = \frac{1}{3} \implies \mathbf{x_1 = \frac{2}{3},\; c_1 = \frac{3}{4},\; c_0 = \frac{1}{4}}
+\]</div>
+<p>（代数精度为 <strong>2</strong>。）</p>
+</details>
+<details>
+<summary>§4.4 #7(a)(b)（作业）　保证复化梯形/辛普森误差 $\le 10^{-4}$ 的最小等分数 $n$</summary>
+<p><strong>题目</strong>：估算用 (a) 复化梯形、(b) 复化辛普森计算 <span class="arithmatex">\(\int_0^2 e^{2x}\sin(3x)\,dx\)</span> 误差不超过 <span class="arithmatex">\(10^{-4}\)</span> 所需的最小 <span class="arithmatex">\(n\)</span> 与步长 <span class="arithmatex">\(h\)</span>。</p>
+<p><strong>解答</strong>（利用复数求导 <span class="arithmatex">\((2+3i)^2 = -5+12i\)</span>、<span class="arithmatex">\((2+3i)^4 = -119-120i\)</span>）：
+- <strong>(a) 复化梯形</strong>：<span class="arithmatex">\([0,2]\)</span> 上 <span class="arithmatex">\(M_2 = \max\lvert f''(x)\rvert \approx 705.36\)</span>（解析上界 <span class="arithmatex">\(13e^4 \approx 709.78\)</span>）。由 <span class="arithmatex">\(\dfrac{2}{12}\left(\dfrac{2}{n}\right)^2 M_2 \le 10^{-4}\)</span> 得 <strong><span class="arithmatex">\(n \ge 2169\)</span></strong>（<span class="arithmatex">\(h \approx 0.00092\)</span>）。
+- <strong>(b) 复化辛普森</strong>：<span class="arithmatex">\([0,2]\)</span> 上 <span class="arithmatex">\(M_4 = \max\lvert f^{(4)}(x)\rvert \approx 4475.41\)</span>（若粗用解析上界 <span class="arithmatex">\(169e^4 \approx 9227\)</span> 则更保守，取 <span class="arithmatex">\(n\)</span> 为偶数约 64）。按 <span class="arithmatex">\(M_4 \approx 4475.41\)</span> 解 <span class="arithmatex">\(\dfrac{2}{180}\left(\dfrac{2}{n}\right)^4 M_4 \le 10^{-4}\)</span> 得 <strong><span class="arithmatex">\(n \ge 54\)</span></strong>（偶数，<span class="arithmatex">\(h \approx 0.0370\)</span>）——<strong>高阶方法计算量碾压低阶！</strong></p>
+</details>
+<details>
+<summary>§4.7 #1(a)(b) &amp; #5（作业）　2 点 Gauss–Legendre 换元与带导数 Hermite 求积</summary>
+<ul>
+<li><strong>#1 示例（<span class="arithmatex">\(n=2\)</span> Gauss–Legendre 节点 <span class="arithmatex">\(t_{1,2} = \pm\frac{1}{\sqrt{3}}\)</span>，权重 <span class="arithmatex">\(c_1=c_2=1\)</span>）</strong>：</li>
+<li><strong>(a)</strong> <span class="arithmatex">\(\int_1^{1.5} x^2\ln x\,dx\)</span>：换元 <span class="arithmatex">\(x = 0.25t + 1.25\)</span>，得 <strong><span class="arithmatex">\(\text{GL}_2 \approx 0.192269\)</span></strong>（精确值 <strong><span class="arithmatex">\(0.192259\)</span></strong>，误差仅 <span class="arithmatex">\(9.3\times 10^{-6}\)</span>！）；</li>
+<li><strong>(b)</strong> <span class="arithmatex">\(\int_0^1 x^2 e^{-x}\,dx\)</span>：换元 <span class="arithmatex">\(x = 0.5t + 0.5\)</span>，得 <strong><span class="arithmatex">\(\text{GL}_2 \approx 0.159410\)</span></strong>（精确值 <strong><span class="arithmatex">\(0.160603\)</span></strong>，误差 <span class="arithmatex">\(1.2\times 10^{-3}\)</span>）。</li>
+<li><strong>#5（求 <span class="arithmatex">\(a,b,c,d\)</span> 使 <span class="arithmatex">\(\int_{-1}^1 f(x)dx = af(-1)+bf(1)+cf'(-1)+df'(1)\)</span> 代数精度为 3）</strong>：
+  代入 <span class="arithmatex">\(1, x, x^2, x^3\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+a+b=2,\quad -a+b+c+d=0,\quad a+b-2c+2d=\frac{2}{3},\quad -a+b+3c+3d=0
+\]</div>
+<p>由 (4)−(2) 得 <span class="arithmatex">\(c+d=0\)</span>；代回 (2) 得 <span class="arithmatex">\(a=b=1\)</span>；再代 (3) 得 <span class="arithmatex">\(2+4d=\frac{2}{3} \implies \mathbf{d = -\frac{1}{3},\; c = \frac{1}{3}}\)</span>。</p>
+</details>
 
 
 

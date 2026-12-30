@@ -2427,7 +2427,7 @@
   <a href="#4-burden-faires-7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）
+        4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）
       
     </span>
   </a>
@@ -2805,7 +2805,7 @@
   <a href="#4-burden-faires-7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）
+        4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）
       
     </span>
   </a>
@@ -2964,12 +2964,87 @@ x_k = \cos\left(\frac{2k - 1}{2n}\pi\right), \qquad k = 1, 2, \dots, n
 <ol>
 <li><strong>幂级数缩减（Economization of Power Series）</strong>：用 <span class="arithmatex">\(x^n = \tilde{T}_n(x) + (\text{低次项})\)</span> 替换泰勒展开最高次项，并丢弃 <span class="arithmatex">\(\tilde{T}_n(x)\)</span>，可在几乎不牺牲最大误差（仅增加 <span class="arithmatex">\(\le 2^{1-n}\)</span>）的前提下降低多项式次数！</li>
 </ol>
-<h2 id="4-burden-faires-7">4 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）<a class="headerlink" href="#4-burden-faires-7" title="Permanent link">&para;</a></h2>
+<h2 id="4-burden-faires-7">4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）<a class="headerlink" href="#4-burden-faires-7" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>对应课件作业：<code>p.494 #5</code>；<code>p.506 #3, 11</code>；<code>p.517 #3, 7, 9</code>。</p>
+</blockquote>
+<details>
+<summary>§8.1 #5（作业）　10 点数据的多项式与指数/幂函数最小二乘对比</summary>
+<p><strong>题目</strong>：给定 10 组 <span class="arithmatex">\((x_i, y_i)\)</span>（<span class="arithmatex">\(x\)</span> 从 <span class="arithmatex">\(4.0\)</span> 到 <span class="arithmatex">\(7.1\)</span>，<span class="arithmatex">\(y\)</span> 从 <span class="arithmatex">\(102.56\)</span> 到 <span class="arithmatex">\(326.72\)</span>），分别拟合一次、二次、三次多项式及 <span class="arithmatex">\(be^{ax}\)</span>、<span class="arithmatex">\(bx^a\)</span> 并计算总误差 <span class="arithmatex">\(E = \sum(y_i - \hat{y}_i)^2\)</span>。</p>
+<p><strong>解答</strong>（Python / 计算器最小二乘验证）：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">模型</th>
+<th style="text-align: left;">拟合结果</th>
+<th style="text-align: center;">残差平方和 <span class="arithmatex">\(E\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">(a) 一次 <span class="arithmatex">\(a_1x + a_0\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(72.0845x - 194.1382\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(329.0132\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">(b) 二次 <span class="arithmatex">\(a_2x^2+a_1x+a_0\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(6.6182x^2 - 1.1435x + 1.2356\)</span></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(0.0014\)</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">(c) 三次多项式</td>
+<td style="text-align: left;"><span class="arithmatex">\(-0.0137x^3 + 6.8456x^2 - 2.3792x + 3.4291\)</span></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(0.0005\)</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">(d) 指数 <span class="arithmatex">\(be^{ax}\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(24.2588\,e^{0.3724x}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(417.6910\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">(e) 幂函数 <span class="arithmatex">\(bx^a\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(6.2390\,x^{2.0195}\)</span></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(0.0070\)</span></strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>结论</em>：数据本质呈二次/幂次关系（<span class="arithmatex">\(a \approx 2\)</span>），因此二次、三次和幂函数拟合误差极小，而线性与指数模型失真明显。</p>
+</details>
+<details>
+<summary>§8.2 #3 &amp; #11（作业）　正交多项式逼近与 Laguerre 多项式 Gram–Schmidt 构造</summary>
 <ul>
-<li><code>NA08_Ch8_B.ppt</code>：p.494 <code>#5</code></li>
-<li><code>NA09_Ch8_B.ppt</code>：p.506 <code>#3, 11</code></li>
-<li><code>NA10_Ch8_B.ppt</code>：p.517 <code>#3, 7, 9</code></li>
+<li><strong>#3（<span class="arithmatex">\([0,1]\)</span> 上 <span class="arithmatex">\(w(x)\equiv 1\)</span> 的二次正交多项式）</strong>：首一基为 <span class="arithmatex">\(\phi_0 = 1,\; \phi_1 = x - \frac{1}{2},\; \phi_2 = x^2 - x + \frac{1}{6}\)</span>。以 <span class="arithmatex">\(f(x) = x^3\)</span> 为例，直接由 <span class="arithmatex">\(a_k = \langle f, \phi_k\rangle / \langle\phi_k, \phi_k\rangle\)</span> 解耦得：</li>
 </ul>
+<div class="arithmatex">\[
+P_2(x) = \frac{1}{4}\phi_0 + \frac{9}{5}\phi_1 + \frac{3}{2}\phi_2 = \frac{3}{2}x^2 - \frac{3}{5}x + \frac{1}{20}
+\]</div>
+<ul>
+<li><strong>#11（构造 <span class="arithmatex">\((0,\infty)\)</span> 上权 <span class="arithmatex">\(w(x)=e^{-x}\)</span> 的 Laguerre 多项式 <span class="arithmatex">\(L_0, L_1, L_2, L_3\)</span>）</strong>：
+  利用伽马积分 <span class="arithmatex">\(\int_0^\infty x^k e^{-x}dx = k!\)</span> 与三项递推 <span class="arithmatex">\(\phi_k = (x-B_k)\phi_{k-1} - C_k\phi_{k-2}\)</span>：</li>
+<li><span class="arithmatex">\(L_0(x) = \mathbf{1}\)</span>；</li>
+<li><span class="arithmatex">\(B_1 = \frac{1!}{0!} = 1 \implies L_1(x) = \mathbf{x - 1}\)</span>；</li>
+<li><span class="arithmatex">\(B_2 = 3, \; C_2 = 1 \implies L_2(x) = \mathbf{x^2 - 4x + 2}\)</span>；</li>
+<li><span class="arithmatex">\(B_3 = 5, \; C_3 = 4 \implies L_3(x) = \mathbf{x^3 - 9x^2 + 18x - 6}\)</span>。</li>
+</ul>
+</details>
+<details>
+<summary>§8.3 #3, #7 &amp; #9（作业）　切比雪夫零点、$\sin x$ 幂级数缩减与正交归一化证明</summary>
+<ul>
+<li><strong>#3（<span class="arithmatex">\(\tilde{T}_4\)</span> 零点）</strong>：<span class="arithmatex">\(n=4\)</span> 的切比雪夫节点为 <span class="arithmatex">\(x_k = \cos\dfrac{(2k-1)\pi}{8}\)</span>（<span class="arithmatex">\(k=1,2,3,4\)</span>），即 <span class="arithmatex">\(\pm\cos(\pi/8) \approx \pm 0.9239\)</span> 与 <span class="arithmatex">\(\pm\cos(3\pi/8) \approx \pm 0.3827\)</span>，用以在 <span class="arithmatex">\([-1,1]\)</span> 上构造 3 次插值可显著压低一致误差。</li>
+<li><strong>#7（用切比雪夫缩减将 <span class="arithmatex">\(\sin x\)</span> 的 6 次麦克劳林式降次，保持误差 <span class="arithmatex">\(&lt; 0.01\)</span>）</strong>：
+  <span class="arithmatex">\(\sin x \approx x - \frac{1}{6}x^3 + \frac{1}{120}x^5\)</span>（在 <span class="arithmatex">\([-1,1]\)</span> 上原截断误差 <span class="arithmatex">\(\le \frac{1}{7!} \approx 2\times 10^{-4}\)</span>）。
+  代入恒等式 <span class="arithmatex">\(x^5 = \dfrac{1}{16}(T_5 + 5T_3 + 10T_1)\)</span> 并丢弃 <span class="arithmatex">\(\frac{1}{1920}T_5\)</span>（附加误差 <span class="arithmatex">\(\le \frac{1}{1920} \approx 5.2\times 10^{-4} \ll 0.01\)</span>）：</li>
+</ul>
+<div class="arithmatex">\[
+P_3(x) = x - \frac{1}{6}x^3 + \frac{5(4x^3 - 3x) + 10x}{1920} = \frac{383}{384}x - \frac{15}{96}x^3 \approx \mathbf{0.997396\,x - 0.156250\,x^3}
+\]</div>
+<p><em>(若继续丢弃 <span class="arithmatex">\(T_3\)</span>，附加误差 <span class="arithmatex">\(\approx \frac{15}{96}\cdot\frac{1}{4} \approx 0.039 &gt; 0.01\)</span>，故止步于 3 次！)</em>
+- <strong>#9（证明 <span class="arithmatex">\(\int_{-1}^{1}\dfrac{[T_n(x)]^2}{\sqrt{1-x^2}}dx = \dfrac{\pi}{2}\)</span>，<span class="arithmatex">\(n\ge 1\)</span>）</strong>：
+  令 <span class="arithmatex">\(x = \cos\theta\)</span>（<span class="arithmatex">\(\theta \in [0, \pi]\)</span>，<span class="arithmatex">\(dx = -\sin\theta\,d\theta\)</span>，<span class="arithmatex">\(\sqrt{1-x^2}=\sin\theta\)</span>），积分瞬间化为：</p>
+<div class="arithmatex">\[
+\int_0^\pi \cos^2(n\theta)\,d\theta = \int_0^\pi \frac{1 + \cos(2n\theta)}{2}\,d\theta = \mathbf{\frac{\pi}{2}}
+\]</div>
+</details>
 
 
 

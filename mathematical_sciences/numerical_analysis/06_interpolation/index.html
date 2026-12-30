@@ -2438,7 +2438,7 @@
   <a href="#5-burden-faires-7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）
+        5 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）
       
     </span>
   </a>
@@ -2883,7 +2883,7 @@
   <a href="#5-burden-faires-7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）
+        5 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）
       
     </span>
   </a>
@@ -3055,11 +3055,65 @@ P_n(x) = f[x_0] + \sum_{k=1}^{n} f[x_0, \dots, x_k]\prod_{i=0}^{k-1}(x - x_i)
 h_{j-1}c_{j-1} + 2(h_{j-1}+h_j)c_j + h_j c_{j+1} = \frac{3}{h_j}(a_{j+1}-a_j) - \frac{3}{h_{j-1}}(a_j - a_{j-1})
 \]</div>
 <p>（自然边界下直接取 <span class="arithmatex">\(c_0 = c_n = 0\)</span>！）</p>
-<h2 id="5-burden-faires-7">5 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）<a class="headerlink" href="#5-burden-faires-7" title="Permanent link">&para;</a></h2>
+<h2 id="5-burden-faires-7">5 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）<a class="headerlink" href="#5-burden-faires-7" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>对应课件作业：<code>p.119–120 #5, 17</code>；<code>p.131–132 #5(a)(b), 13</code>；<code>p.140 #7</code>；<code>p.153–154 #9, 17</code>。</p>
+</blockquote>
+<details>
+<summary>§3.1 #5 &amp; #17（作业）　Neville 迭代插值求 $\sqrt{3}$ 与线性插值步长误差估计</summary>
 <ul>
-<li><code>NA07_Ch3_AB.ppt</code>：p.119 <code>#5</code>；p.120 <code>#17</code>；p.131 <code>#5(a)(b)</code>；p.132 <code>#13</code></li>
-<li><code>NA08_Ch3_B.ppt</code>：p.140 <code>#7</code>；p.153–154 <code>#9, 17</code></li>
+<li><strong>#5（Neville 法用 <span class="arithmatex">\(f(x)=3^x\)</span> 节点 <span class="arithmatex">\(-2,-1,0,1,2\)</span> 求 <span class="arithmatex">\(\sqrt{3}=f(0.5)\)</span>）</strong>：
+  初列 <span class="arithmatex">\(Q_{i,0} = \big[\frac{1}{9},\; \frac{1}{3},\; 1,\; 3,\; 9\big]\)</span>，按 <span class="arithmatex">\(Q_{i,j} = \frac{(x-x_{i-j})Q_{i,j-1}-(x-x_i)Q_{i-1,j-1}}{x_i-x_{i-j}}\)</span>（取 <span class="arithmatex">\(x=0.5\)</span>）逐阶递推，对角元依次为：</li>
 </ul>
+<div class="arithmatex">\[
+Q_{0,0}=0.111111,\quad Q_{1,1}=0.666667,\quad Q_{2,2}=1.500000,\quad Q_{3,3}=1.777778,\quad Q_{4,4}=\mathbf{1.708333}
+\]</div>
+<p>（真值 <span class="arithmatex">\(\sqrt{3} \approx 1.732051\)</span>；可直观看到全局插值在 <span class="arithmatex">\(x=0.5\)</span> 处的振荡偏差。）
+- <strong>#17（<span class="arithmatex">\(\log_{10}x\)</span> 在 <span class="arithmatex">\([1,10]\)</span> 线性插值精度达 <span class="arithmatex">\(10^{-6}\)</span> 的步长 <span class="arithmatex">\(h\)</span>）</strong>：
+  线性插值误差上界为 <span class="arithmatex">\(\dfrac{h^2}{8}\max_{x\in[1,10]}\lvert f''(x)\rvert\)</span>。因 <span class="arithmatex">\(f''(x) = -\dfrac{1}{x^2\ln 10}\)</span>，最大值在 <span class="arithmatex">\(x=1\)</span> 处取 <span class="arithmatex">\(\dfrac{1}{\ln 10} \approx 0.434294\)</span>。于是：</p>
+<div class="arithmatex">\[
+\frac{h^2}{8\ln 10} \le 10^{-6} \implies h \le \sqrt{8\ln 10 \times 10^{-6}} \approx \mathbf{4.29 \times 10^{-3}}
+\]</div>
+</details>
+<details>
+<summary>§3.2 #5(a)(b) &amp; #13（作业）　牛顿均差表正推与经典「反填均差表」</summary>
+<ul>
+<li><strong>#5（节点 <span class="arithmatex">\(0, 0.2, 0.4, 0.6, 0.8\)</span>，函数值 <span class="arithmatex">\(1, 1.22140, 1.49182, 1.82212, 2.22554\)</span>）</strong>：
+  前向均差首行：<span class="arithmatex">\(f[x_0]=1,\; f[x_0,x_1]=1.107,\; f[x_0,x_1,x_2]=0.61275,\; f[x_0,\dots,x_3]=0.22625,\; f[x_0,\dots,x_4]=0.06198\)</span>。
+  代入牛顿插值公式得：<strong><span class="arithmatex">\(P_4(0.05) \approx 1.051259\)</span></strong>、<strong><span class="arithmatex">\(P_4(0.65) \approx 1.915551\)</span></strong>。</li>
+<li><strong>#13（反向恢复均差表 — 期末极高频！）</strong>：
+  已知 <span class="arithmatex">\(x_0 = 0.0, x_1 = 0.4, x_2 = 0.7\)</span>，且 <span class="arithmatex">\(f[x_2] = 6,\; f[x_1, x_2] = 10,\; f[x_0, x_1, x_2] = \frac{50}{7}\)</span>。逐级反解：</li>
+<li><span class="arithmatex">\(f[x_0, x_1] = f[x_1, x_2] - f[x_0, x_1, x_2](x_2 - x_0) = 10 - \frac{50}{7}\cdot 0.7 = \mathbf{5}\)</span>；</li>
+<li><span class="arithmatex">\(f[x_1] = f[x_2] - f[x_1, x_2](x_2 - x_1) = 6 - 10\cdot 0.3 = \mathbf{3}\)</span>；</li>
+<li><span class="arithmatex">\(f[x_0] = f[x_1] - f[x_0, x_1](x_1 - x_0) = 3 - 5\cdot 0.4 = \mathbf{1}\)</span>。</li>
+</ul>
+</details>
+<details>
+<summary>§3.3 #7（作业）　汽车行驶位置与速度 Hermite 插值（超速判定）</summary>
+<p><strong>题目</strong>：给定 <span class="arithmatex">\(t = [0, 3, 5, 8, 13]\text{ s}\)</span>、位移 <span class="arithmatex">\(s = [0, 225, 383, 623, 993]\text{ ft}\)</span> 及速度 <span class="arithmatex">\(v = [75, 77, 80, 74, 72]\text{ ft/s}\)</span>。用 Hermite 插值预测 <span class="arithmatex">\(t=10\text{ s}\)</span> 的位置与速度，并判断车辆是否曾超过 <span class="arithmatex">\(55\text{ mi/h} \approx 80.67\text{ ft/s}\)</span>。</p>
+<p><strong>解答</strong>：构造 10 个重节点 <span class="arithmatex">\(z = [0,0,3,3,5,5,8,8,13,13]\)</span> 并填 9 阶均差表得 <span class="arithmatex">\(H_9(t)\)</span>（利用 <span class="arithmatex">\(f[z_{2i}, z_{2i+1}] = v_i\)</span>）：
+- <span class="arithmatex">\(t = 10\text{ s}\)</span> 时：<span class="arithmatex">\(H_9(10) \approx \mathbf{742.50\text{ ft}}\)</span>，速度 <span class="arithmatex">\(H_9'(10) \approx \mathbf{48.38\text{ ft/s}}\)</span>；
+- 在 <span class="arithmatex">\([0, 13]\)</span> 上数值求导检验：<span class="arithmatex">\(t \approx \mathbf{5.65\text{ s}}\)</span> 时首次超过 <span class="arithmatex">\(80.67\text{ ft/s}\)</span>（且在 <span class="arithmatex">\(t \approx 12.37\text{ s}\)</span> 达到振荡峰值 <span class="arithmatex">\(119.4\text{ ft/s}\)</span>，提醒高次全局 Hermite 同样存在边缘振荡）。</p>
+</details>
+<details>
+<summary>§3.4 #9 &amp; #17（作业）　自然三次样条待定系数（高频母题！）与分段线性积分</summary>
+<ul>
+<li><strong>#9（自然三次样条求 <span class="arithmatex">\(B, D, b, d\)</span>）</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+S_0(x) = 1 + B(x-1) - D(x-1)^3 \; [1,2], \qquad S_1(x) = 1 + b(x-2) - \frac{3}{4}(x-2)^2 + d(x-2)^3 \; [2,3]
+\]</div>
+<p>插值 <span class="arithmatex">\((1,1),(2,1),(3,0)\)</span>：
+  1. <span class="arithmatex">\(S_0(2) = 1 \implies 1 + B - D = 1 \implies B = D\)</span>；
+  2. <strong>二阶导连续</strong> <span class="arithmatex">\(S_0''(2) = S_1''(2) \implies -6D = -\frac{3}{2} \implies \mathbf{D = \frac{1}{4}},\; \mathbf{B = \frac{1}{4}}\)</span>；
+  3. <strong>一阶导连续</strong> <span class="arithmatex">\(S_0'(2) = S_1'(2) \implies B - 3D = b \implies \mathbf{b = -\frac{1}{2}}\)</span>；
+  4. <strong>自然边界</strong> <span class="arithmatex">\(S_1''(3) = 0 \implies -\frac{3}{2} + 6d = 0 \implies \mathbf{d = \frac{1}{4}}\)</span>；
+  5. 验算 <span class="arithmatex">\(S_1(3) = 1 - \frac{1}{2} - \frac{3}{4} + \frac{1}{4} = 0\)</span>（完美闭合！）。
+- <strong>#17（分段线性插值积分 <span class="arithmatex">\(\int_0^{0.1} e^{2x}dx\)</span>，节点 <span class="arithmatex">\(0, 0.05, 0.1\)</span>）</strong>：
+  - 精确值：<span class="arithmatex">\(\dfrac{e^{0.2} - 1}{2} \approx \mathbf{0.11070138}\)</span>；
+  - 分段线性积分（等价复化梯形）：<span class="arithmatex">\(\dfrac{0.05}{2}(1 + 2e^{0.1} + e^{0.2}) \approx \mathbf{0.11079361}\)</span>；
+  - 实际误差：<span class="arithmatex">\(\mathbf{9.22 \times 10^{-5}}\)</span>。</p>
+</details>
 
 
 

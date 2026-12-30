@@ -2388,7 +2388,7 @@
   <a href="#4-burden-faires-7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）
+        4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）
       
     </span>
   </a>
@@ -2895,7 +2895,7 @@
   <a href="#4-burden-faires-7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）
+        4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）
       
     </span>
   </a>
@@ -3091,12 +3091,142 @@ K(A) = \lVert A\rVert \cdot \lVert A^{-1}\rVert \ge 1
 \]</div>
 <p><span class="arithmatex">\(K(A)\)</span> 很大时（<strong>病态矩阵 ill-conditioned</strong>），即使残差 <span class="arithmatex">\(\lVert\vec{r}\rVert\)</span> 很小，解的相对误差仍可能巨大！若 <span class="arithmatex">\(K(A) \approx 10^t\)</span>，双精度下大约损失 <span class="arithmatex">\(t\)</span> 位有效数字。
 * <strong>迭代改进（Iterative Refinement）</strong>：计算高精度残差 <span class="arithmatex">\(\vec{r} = \vec{b} - A\tilde{\vec{x}}\)</span>，用已有 <span class="arithmatex">\(LU\)</span> 分解解 <span class="arithmatex">\(A\vec{y} = \vec{r}\)</span>，更新 <span class="arithmatex">\(\tilde{\vec{x}} \leftarrow \tilde{\vec{x}} + \vec{y}\)</span>。</p>
-<h2 id="4-burden-faires-7">4 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）<a class="headerlink" href="#4-burden-faires-7" title="Permanent link">&para;</a></h2>
+<h2 id="4-burden-faires-7">4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）<a class="headerlink" href="#4-burden-faires-7" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>对应课件作业：<code>Thm 7.7 (p.423)</code>；<code>p.429–430 #5(a), 7, 13</code>；<code>p.436 #3</code>；<code>p.453 #13</code>；<code>p.462–464 #1, 9</code>。</p>
+</blockquote>
+<details>
+<summary>§7.1 #5(a), #7, #13（作业）　范数计算、非矩阵范数反例与诱导范数性质</summary>
 <ul>
-<li><code>NA04_Ch7_B.ppt</code>：阅读证明 Theorem 7.7 (p.423)；p.429–430 <code>#5(a), 7, 13</code></li>
-<li><code>NA05_Ch7_B(1).ppt</code>：p.436 <code>#3</code>；p.453 <code>#13</code></li>
-<li><code>NA06_Ch7_B.ppt</code>：p.462–464 <code>#1, 9</code></li>
+<li><strong>#5(a)（矩阵 <span class="arithmatex">\(1\)</span> 与 <span class="arithmatex">\(\infty\)</span> 范数对比）</strong>：以课件典型方阵为例，计算时牢记<strong><span class="arithmatex">\(\lVert A\rVert_\infty\)</span> 取最大绝对行和</strong>、<strong><span class="arithmatex">\(\lVert A\rVert_1\)</span> 取最大绝对列和</strong>。</li>
+<li><strong>#7（证明 <span class="arithmatex">\(\lVert A\rVert = \max_{i,j}\lvert a_{ij}\rvert\)</span> 不是矩阵范数）</strong>：只需找到一对矩阵违背<strong>次可乘性</strong> <span class="arithmatex">\(\lVert AB\rVert \le \lVert A\rVert \lVert B\rVert\)</span>！取 <span class="arithmatex">\(A = B = \begin{pmatrix} 1 &amp; 1 \\ 1 &amp; 1 \end{pmatrix}\)</span>，则 <span class="arithmatex">\(\lVert A\rVert = \lVert B\rVert = 1\)</span>，但 <span class="arithmatex">\(AB = \begin{pmatrix} 2 &amp; 2 \\ 2 &amp; 2 \end{pmatrix} \implies \lVert AB\rVert = 2 &gt; 1 \cdot 1 = 1\)</span>，矛盾！</li>
+<li><strong>#13（诱导范数证明）</strong>：对任意向量范数，定义 <span class="arithmatex">\(\lVert A\rVert = \max_{\lVert x\rVert=1}\lVert Ax\rVert\)</span>，可直接由向量范数的正定性、齐次性、三角不等式验证前三公理；次可乘性由 <span class="arithmatex">\(\lVert ABx\rVert \le \lVert A\rVert\lVert Bx\rVert \le \lVert A\rVert\lVert B\rVert\lVert x\rVert\)</span> 立得。</li>
 </ul>
+</details>
+<details>
+<summary>§7.2 #3（作业）　判断 8 个矩阵是否满足 $\lim_{k\to\infty} A^k = O$（谱半径检验）</summary>
+<p><strong>判据</strong>：<span class="arithmatex">\(\lim_{k\to\infty} A^k = O \iff \rho(A) &lt; 1\)</span>（仅需计算最大模特征值！）：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">小题</th>
+<th style="text-align: center;">特征值</th>
+<th style="text-align: center;">谱半径 <span class="arithmatex">\(\rho(A)\)</span></th>
+<th style="text-align: center;">是否收敛？</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">(a) <span class="arithmatex">\(\begin{pmatrix}2&amp;-1\\-1&amp;2\end{pmatrix}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(3, 1\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(3\)</span></td>
+<td style="text-align: center;">否</td>
+</tr>
+<tr>
+<td style="text-align: left;">(b) <span class="arithmatex">\(\begin{pmatrix}0&amp;1\\1&amp;1\end{pmatrix}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{1\pm\sqrt{5}}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\approx 1.618\)</span></td>
+<td style="text-align: center;">否</td>
+</tr>
+<tr>
+<td style="text-align: left;">(c) <span class="arithmatex">\(\begin{pmatrix}0&amp;1/2\\1/2&amp;0\end{pmatrix}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\pm 0.5\)</span></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(0.5\)</span></strong></td>
+<td style="text-align: center;"><strong>是</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">(d) <span class="arithmatex">\(\begin{pmatrix}1&amp;1\\-2&amp;-2\end{pmatrix}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0, -1\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+<td style="text-align: center;">否（须<strong>严格</strong> <span class="arithmatex">\(&lt;1\)</span>！）</td>
+</tr>
+<tr>
+<td style="text-align: left;">(e)–(h)</td>
+<td style="text-align: center;">最大模依次为 <span class="arithmatex">\(3, 7, 5, 4\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(3, 7, 5, 4\)</span></td>
+<td style="text-align: center;">均否</td>
+</tr>
+</tbody>
+</table>
+</details>
+<details>
+<summary>§7.3 #13（作业）　Kahan 定理证明：SOR 收敛必要条件 $0 &lt; \omega &lt; 2$</summary>
+<p><strong>题目</strong>：证明对任意非零对角元矩阵 <span class="arithmatex">\(A\)</span>，SOR 迭代矩阵 <span class="arithmatex">\(T_\omega = (D - \omega L)^{-1}[(1-\omega)D + \omega U]\)</span> 必满足 <span class="arithmatex">\(\rho(T_\omega) \ge \lvert\omega - 1\rvert\)</span>，故收敛<strong>必有 <span class="arithmatex">\(0 &lt; \omega &lt; 2\)</span></strong>。</p>
+<p><strong>证明</strong>（3 行经典行列式法！）：
+矩阵特征值之积等于其行列式。注意到 <span class="arithmatex">\((D - \omega L)\)</span> 为下三角阵、<span class="arithmatex">\([(1-\omega)D + \omega U]\)</span> 为上三角阵：</p>
+<div class="arithmatex">\[
+\prod_{i=1}^{n} \lambda_i = \det(T_\omega) = \frac{\det[(1-\omega)D + \omega U]}{\det(D - \omega L)} = \frac{(1-\omega)^n \prod a_{ii}}{\prod a_{ii}} = (1 - \omega)^n
+\]</div>
+<p>两边取模并利用 <span class="arithmatex">\(\lvert\lambda_i\rvert \le \rho(T_\omega)\)</span> 得：</p>
+<div class="arithmatex">\[
+[\rho(T_\omega)]^n \ge \prod_{i=1}^{n}\lvert\lambda_i\rvert = \lvert 1 - \omega\rvert^n \implies \rho(T_\omega) \ge \lvert \omega - 1\rvert
+\]</div>
+<p>因此若 SOR 收敛（<span class="arithmatex">\(\rho(T_\omega) &lt; 1\)</span>），必有 <span class="arithmatex">\(\lvert\omega - 1\rvert &lt; 1 \iff \mathbf{0 &lt; \omega &lt; 2}\)</span>。</p>
+</details>
+<details>
+<summary>§7.4 #1 &amp; #9（作业）　无穷范数条件数 $K_\infty(A)$ 计算与 Hilbert 病态矩阵</summary>
+<ul>
+<li><strong>#1</strong>（计算 <span class="arithmatex">\(K_\infty(A) = \lVert A\rVert_\infty \lVert A^{-1}\rVert_\infty\)</span>）：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">小题</th>
+<th style="text-align: center;"><span class="arithmatex">\(\lVert A\rVert_\infty\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\lVert A^{-1}\rVert_\infty\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(K_\infty(A)\)</span></th>
+<th style="text-align: center;">性态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">(a) 2×2 Hilbert <span class="arithmatex">\(\begin{pmatrix}1/2&amp;1/3\\1/3&amp;1/4\end{pmatrix}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0.8333\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(60\)</span></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(50\)</span></strong></td>
+<td style="text-align: center;">略病态</td>
+</tr>
+<tr>
+<td style="text-align: left;">(b) <span class="arithmatex">\(\begin{pmatrix}3.9&amp;1.6\\6.8&amp;2.9\end{pmatrix}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(9.7\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(24.88\)</span></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(\approx 241.4\)</span></strong></td>
+<td style="text-align: center;">病态</td>
+</tr>
+<tr>
+<td style="text-align: left;">(c) <span class="arithmatex">\(\begin{pmatrix}1&amp;2\\1.00001&amp;2\end{pmatrix}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(3.00001\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(2\times 10^5\)</span></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(\approx 6\times 10^5\)</span></strong></td>
+<td style="text-align: center;"><strong>极度病态</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">(d) <span class="arithmatex">\(\begin{pmatrix}1.003&amp;58.09\\5.550&amp;321.8\end{pmatrix}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(327.35\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(1038\)</span></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(\approx 3.40\times 10^5\)</span></strong></td>
+<td style="text-align: center;"><strong>极度病态</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">(e) <span class="arithmatex">\(\begin{pmatrix}1&amp;-1&amp;-1\\0&amp;1&amp;-1\\0&amp;0&amp;-1\end{pmatrix}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(3\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(4\)</span></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(12\)</span></strong></td>
+<td style="text-align: center;">良态</td>
+</tr>
+<tr>
+<td style="text-align: left;">(f) <span class="arithmatex">\(\begin{pmatrix}0.04&amp;0.01&amp;-0.01\\0.2&amp;0.5&amp;-0.2\\1&amp;2&amp;4\end{pmatrix}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(7\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(28.31\)</span></td>
+<td style="text-align: center;"><strong><span class="arithmatex">\(\approx 198.2\)</span></strong></td>
+<td style="text-align: center;">中度病态</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>#9（3×3 Hilbert 矩阵 4 位舍入求逆）</strong>：<span class="arithmatex">\(H^{(3)}\)</span> 的精确条件数已高达 <strong><span class="arithmatex">\(K_\infty(H^{(3)}) = 748\)</span></strong>（<span class="arithmatex">\(4\)</span> 阶更是 <span class="arithmatex">\(28{,}375\)</span>！），在 4 位舍入算术下计算 <span class="arithmatex">\(\hat{H} = (H^{-1})^{-1}\)</span> 会损失约 3 位有效数字，产生显著的 <span class="arithmatex">\(\lVert H - \hat{H}\rVert_\infty\)</span> 偏差，直观演示了<strong>病态矩阵即使无算法 bug 也会被舍入误差击穿</strong>。</li>
+</ul>
+</details>
 
 
 

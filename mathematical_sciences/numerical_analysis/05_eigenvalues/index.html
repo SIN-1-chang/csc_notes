@@ -2399,7 +2399,7 @@
   <a href="#4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4 课后作业说明
+        4 典型例题精解（体现幂法与带位移反幂法一般思路）
       
     </span>
   </a>
@@ -2861,7 +2861,7 @@
   <a href="#4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4 课后作业说明
+        4 典型例题精解（体现幂法与带位移反幂法一般思路）
       
     </span>
   </a>
@@ -3009,10 +3009,24 @@ p = \frac{\lambda_2 + \lambda_n}{2}
 <ul>
 <li>取 <span class="arithmatex">\(q = 0\)</span> 即求<strong>模最小特征值</strong>；若 <span class="arithmatex">\(q\)</span> 每步更新为当前 Rayleigh 商，即得<strong>三次收敛的 Rayleigh 商迭代</strong>。</li>
 </ul>
-<h2 id="4">4 课后作业说明<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
-<ul>
-<li><code>NA06_Ch9_B.ppt</code> 未单独列出书面作业题号；建议重点掌握：归一化幂法手算 2–3 步、反幂法求靠近 <span class="arithmatex">\(q\)</span> 的特征值、降阶/正交化求 <span class="arithmatex">\(\lambda_2\)</span>、以及 CC98 提到的 Aitken 加速与最优位移。</li>
-</ul>
+<h2 id="4">4 典型例题精解（体现幂法与带位移反幂法一般思路）<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>注：<code>NA06_Ch9_B.ppt</code> 未单独布置书面作业题号，但 CC98 历年回忆卷显示<strong>幂法/降阶与带位移反幂法</strong>是高频计算题，故补充一道对称 3×3 矩阵完整手算范例。</p>
+</blockquote>
+<details>
+<summary>经典范例　幂法与带位移反幂法（$q = 2$）求解 3×3 对称矩阵特征值</summary>
+<p><strong>题目</strong>：给定对称矩阵 <span class="arithmatex">\(A = \begin{pmatrix} 4 &amp; -1 &amp; 1 \\ -1 &amp; 3 &amp; -2 \\ 1 &amp; -2 &amp; 3 \end{pmatrix}\)</span>，初始向量 <span class="arithmatex">\(\vec{x}^{(0)} = (1, 0, 0)^T\)</span>。（真实特征值为 <span class="arithmatex">\(\lambda_1 = 6,\; \lambda_2 = 3,\; \lambda_3 = 1\)</span>。）</p>
+<p><strong>1. 归一化幂法求主特征值 <span class="arithmatex">\(\lambda_1 = 6\)</span></strong>：
+- <span class="arithmatex">\(k=1\)</span>：<span class="arithmatex">\(\vec{y}^{(1)} = A\vec{x}^{(0)} = (4, -1, 1)^T \implies \mu^{(1)} = 4\)</span>，<span class="arithmatex">\(\vec{x}^{(1)} = (1, -0.25, 0.25)^T\)</span>；
+- <span class="arithmatex">\(k=2\)</span>：<span class="arithmatex">\(\vec{y}^{(2)} = (4.5, -2.25, 2.25)^T \implies \mu^{(2)} = 4.5\)</span>，<span class="arithmatex">\(\vec{x}^{(2)} = (1, -0.5, 0.5)^T\)</span>；
+- <span class="arithmatex">\(k=3\)</span>：<span class="arithmatex">\(\vec{y}^{(3)} = (5.0, -3.5, 3.5)^T \implies \mu^{(3)} = 5.0\)</span>，<span class="arithmatex">\(\vec{x}^{(3)} = (1, -0.7, 0.7)^T\)</span>；
+- <span class="arithmatex">\(k=4\)</span>：<span class="arithmatex">\(\vec{y}^{(4)} = (5.4, -4.5, 4.5)^T \implies \mu^{(4)} = \mathbf{5.40}\)</span>（持续向主特征值 <span class="arithmatex">\(\mathbf{6}\)</span> 及主特征向量 <span class="arithmatex">\((1,-1,1)^T\)</span> 收敛）。</p>
+<p><strong>2. 带位移反幂法（取 <span class="arithmatex">\(q = 2\)</span>，直接狙击中间特征值 <span class="arithmatex">\(\lambda_2 = 3\)</span>）</strong>：
+求解 <span class="arithmatex">\((A - 2I)\vec{y}^{(k)} = \vec{x}^{(k-1)}\)</span> 并按 <span class="arithmatex">\(\lambda \approx 2 + 1/\mu^{(k)}\)</span> 反解：
+- <span class="arithmatex">\(k=1\)</span>：<span class="arithmatex">\(\lambda \approx \mathbf{3.333333}\)</span>，<span class="arithmatex">\(\vec{x}^{(1)} = (1, 0.3333, -0.3333)^T\)</span>；
+- <span class="arithmatex">\(k=2\)</span>：<span class="arithmatex">\(\lambda \approx \mathbf{3.090909}\)</span>，<span class="arithmatex">\(\vec{x}^{(2)} = (1, 0.4545, -0.4545)^T\)</span>；
+- <span class="arithmatex">\(k=3\)</span>：<span class="arithmatex">\(\lambda \approx \mathbf{3.023256}\)</span>，<span class="arithmatex">\(\vec{x}^{(3)} = (1, 0.4884, -0.4884)^T\)</span>（快速逼近 <strong><span class="arithmatex">\(\lambda_2 = 3\)</span></strong>！）。</p>
+</details>
 
 
 

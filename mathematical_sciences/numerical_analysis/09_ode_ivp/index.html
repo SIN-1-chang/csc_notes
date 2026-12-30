@@ -2483,7 +2483,7 @@
   <a href="#4-burden-faires-7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）
+        4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）
       
     </span>
   </a>
@@ -2805,7 +2805,7 @@
   <a href="#4-burden-faires-7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）
+        4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）
       
     </span>
   </a>
@@ -2984,12 +2984,57 @@ k_3 &amp;= h f(t_i + \tfrac{h}{2}, w_i + \tfrac{1}{2}k_2), &amp; k_4 &amp;= h f(
 <li>改进欧拉：<span class="arithmatex">\(1 + H + \frac{H^2}{2} = 2.5 \implies 1, 2.5, 6.25, 15.625, \dots\)</span>（同样发散！）。</li>
 <li><strong>刚性方程（Stiff System）</strong>：特征值实部均为负且量级相差悬殊，显式方法受限于极小稳定步长，必须改用<strong>隐式方法（如隐式欧拉、BDF）</strong>。</li>
 </ul>
-<h2 id="4-burden-faires-7">4 课后作业题号（Burden &amp; Faires 第 7 版 · 待补题解）<a class="headerlink" href="#4-burden-faires-7" title="Permanent link">&para;</a></h2>
+<h2 id="4-burden-faires-7">4 课后作业与典型例题精解（Burden &amp; Faires 第 7 版）<a class="headerlink" href="#4-burden-faires-7" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>对应课件作业：<code>p.271 #5(a)(b)</code>；<code>p.301 #10</code>；<code>p.323 #5</code>；<code>p.334 #7</code>。</p>
+</blockquote>
+<details>
+<summary>§5.2 #5(a)(b)（作业）　显式欧拉法手算迭代与真解误差对比</summary>
 <ul>
-<li><code>NA12_Ch5_B.ppt</code>：p.271 <code>#5(a)(b)</code></li>
-<li><code>NA14_Ch5_B(3).ppt</code>：p.301 <code>#10</code>；p.323 <code>#5</code></li>
-<li><code>NA15_Ch5_B.pptx</code>：p.334 <code>#7</code></li>
+<li><strong>(a)</strong> <span class="arithmatex">\(y' = te^{3t} - 2y,\; 0\le t\le 1,\; y(0)=0,\; h=0.5\)</span>：</li>
+<li><span class="arithmatex">\(t_0 = 0,\; w_0 = 0\)</span>；</li>
+<li><span class="arithmatex">\(t_1 = 0.5,\; w_1 = 0 + 0.5(0 - 0) = \mathbf{0}\)</span>；</li>
+<li><span class="arithmatex">\(t_2 = 1.0,\; w_2 = 0 + 0.5(0.5 e^{1.5} - 0) \approx \mathbf{1.120422}\)</span>（真解 <span class="arithmatex">\(y(1) = \frac{1}{5}e^3 - \frac{1}{25}e^3 + \frac{1}{25}e^{-2} \approx \mathbf{3.219099}\)</span>，误差大因 <span class="arithmatex">\(h=0.5\)</span> 太粗！）。</li>
+<li><strong>(b)</strong> <span class="arithmatex">\(y' = 1 + (t - y)^2,\; 2\le t\le 3,\; y(2)=1,\; h=0.5\)</span>：</li>
+<li><span class="arithmatex">\(t_1 = 2.5,\; w_1 = 1 + 0.5[1 + (2-1)^2] = \mathbf{2.000000}\)</span>；</li>
+<li><span class="arithmatex">\(t_2 = 3.0,\; w_2 = 2 + 0.5[1 + (2.5-2)^2] = \mathbf{2.625000}\)</span>（真解 <span class="arithmatex">\(y(t)=t+\frac{1}{1-t} \implies y(3) = \mathbf{2.500000}\)</span>，误差 <span class="arithmatex">\(0.125\)</span>）。</li>
 </ul>
+</details>
+<details>
+<summary>§5.6 #10（作业）　待定系数泰勒展开推导 3 步 Adams–Bashforth 公式（期末母题！）</summary>
+<p><strong>题目</strong>：确定常数 <span class="arithmatex">\(a, b, c\)</span> 使三步显式公式 <span class="arithmatex">\(y(t_{i+1}) = y(t_i) + h[a f_i + b f_{i-1} + c f_{i-2}]\)</span> 达到最高阶局部截断误差（即 3 阶精度）。</p>
+<p><strong>推导</strong>：将 <span class="arithmatex">\(y(t_{i+1})\)</span> 与 <span class="arithmatex">\(f_{i-k} = y'(t_i - kh)\)</span> 全部在 <span class="arithmatex">\(t_i\)</span> 处作泰勒展开：
+- 左端：<span class="arithmatex">\(y(t_i) + h y' + \frac{h^2}{2}y'' + \frac{h^3}{6}y''' + O(h^4)\)</span>；
+- 右端：<span class="arithmatex">\(y(t_i) + h(a+b+c)y' + h^2(-b-2c)y'' + h^3(\frac{b}{2}+2c)y''' + O(h^4)\)</span>。</p>
+<p>对比 <span class="arithmatex">\(h, h^2, h^3\)</span> 系数得线性方程组：</p>
+<div class="arithmatex">\[
+a + b + c = 1, \qquad -b - 2c = \frac{1}{2}, \qquad \frac{b}{2} + 2c = \frac{1}{6}
+\]</div>
+<p>解得 <strong><span class="arithmatex">\(\mathbf{c = \frac{5}{12},\; b = -\frac{4}{3} = -\frac{16}{12},\; a = \frac{23}{12}}\)</span></strong>，即经典 3 步 AB 公式：</p>
+<div class="arithmatex">\[
+w_{i+1} = w_i + \frac{h}{12}\big(23f_i - 16f_{i-1} + 5f_{i-2}\big)
+\]</div>
+</details>
+<details>
+<summary>§5.9 #5（作业）　二阶常微分方程与耦合系统降阶为一阶矢量系统</summary>
+<p><strong>一般方法（期末必会套路！）</strong>：对 <span class="arithmatex">\(n\)</span> 阶 ODE 或耦合方程组，按每个未知函数的 <span class="arithmatex">\(0, 1, \dots, m-1\)</span> 阶导数依次引入新状态变量 <span class="arithmatex">\(u_k\)</span>：
+- 示例：二阶 ODE <span class="arithmatex">\(y'' + p(t)y' + q(t)y = g(t)\)</span> 令 <span class="arithmatex">\(u_1 = y, \; u_2 = y'\)</span>，化为一阶系统：</p>
+<div class="arithmatex">\[
+u_1' = u_2, \qquad u_2' = g(t) - q(t)u_1 - p(t)u_2
+\]</div>
+<ul>
+<li>降阶后即可直接对矢量 <span class="arithmatex">\(\vec{u} = (u_1, u_2)^T\)</span> 套用 RK4（每步计算向量 <span class="arithmatex">\(\vec{k}_1, \vec{k}_2, \vec{k}_3, \vec{k}_4\)</span>），务必注意<strong>所有分量须同步更新中间斜率</strong>，不能算完 <span class="arithmatex">\(u_1\)</span> 再混用新值算 <span class="arithmatex">\(u_2\)</span>！</li>
+</ul>
+</details>
+<details>
+<summary>§5.10 #7（作业）　多步差分格式零稳定性（Root Condition）判定</summary>
+<p><strong>题目</strong>：判断两步方法 <span class="arithmatex">\(w_{i+1} = -4w_i + 5w_{i-1} + 2h[f(t_i,w_i) + 2f(t_{i-1},w_{i-1})]\)</span> 的稳定性。</p>
+<p><strong>解答</strong>：写出特征多项式（令 <span class="arithmatex">\(h \to 0\)</span> 得差分递推 <span class="arithmatex">\(w_{i+1} + 4w_i - 5w_{i-1} = 0\)</span>）：</p>
+<div class="arithmatex">\[
+P(\lambda) = \lambda^2 + 4\lambda - 5 = (\lambda - 1)(\lambda + 5) = 0 \implies \lambda_1 = 1,\quad \lambda_2 = -5
+\]</div>
+<p>因存在根 <strong><span class="arithmatex">\(\lvert\lambda_2\rvert = 5 &gt; 1\)</span></strong>，不满足<strong>根条件（Root Condition：所有根 <span class="arithmatex">\(\lvert\lambda_i\rvert \le 1\)</span>，且模为 1 的根必为单根）</strong>，故该方法<strong>强不稳定（Unstable）</strong>！即使它是一致的（相容的），误差也会按 <span class="arithmatex">\((-5)^i\)</span> 指数爆炸。</p>
+</details>
 
 
 
