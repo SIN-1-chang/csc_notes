@@ -119,6 +119,7 @@ $$
 $$
 
   $K(A)$ 很大时（**病态矩阵 ill-conditioned**），即使残差 $\lVert\vec{r}\rVert$ 很小，解的相对误差仍可能巨大！若 $K(A) \approx 10^t$，双精度下大约损失 $t$ 位有效数字。
+
 * **迭代改进（Iterative Refinement）**：计算高精度残差 $\vec{r} = \vec{b} - A\tilde{\vec{x}}$，用已有 $LU$ 分解解 $A\vec{y} = \vec{r}$，更新 $\tilde{\vec{x}} \leftarrow \tilde{\vec{x}} + \vec{y}$。
 
 ## 4 课后作业与典型例题精解（Burden & Faires 第 7 版）
@@ -142,6 +143,7 @@ $$
 **解题思路**：直接逐分量做减法求无穷范数（最大绝对分量），重点体会病态矩阵下“残差 $\vec{r}$ 看似很小，真实误差 $\vec{e}$ 却大好几倍”。
 
 **详细解答**：
+
 1. **真实误差 $\lVert \vec{x} - \tilde{\vec{x}}\rVert_\infty$**：
    - $x_1 - \tilde{x}_1 = \frac{1}{7} - 0.142 = 0.1428571 - 0.142 = +0.0008571$；
    - $x_2 - \tilde{x}_2 = -\frac{1}{6} - (-0.166) = -0.1666667 + 0.166 = -0.0006667$。
@@ -194,6 +196,7 @@ $$
 **解题思路**：逐一验证 4 条公理，核心武器是向量范数的对应性质以及 $\lVert A\vec{x}\rVert \le \lVert A\rVert\lVert\vec{x}\rVert$（对任意 $\vec{x}\in\mathbb{R}^n$ 成立）。
 
 **详细证明**：
+
 1. **非负性与正定性**：显然 $\lVert A\rVert \ge 0$。若 $\lVert A\rVert = 0$，则对任意 $\vec{x}\neq\vec{0}$，有 $\lVert A(\vec{x}/\lVert\vec{x}\rVert)\rVert = 0 \implies A\vec{x}=\vec{0}$，依次取标准基向量 $\vec{e}_j$ 得每一列全零，即 $A = O$；反之 $A=O \implies \lVert A\rVert=0$。
 2. **齐次性**：对任意实数 $\alpha$：
 
@@ -216,6 +219,7 @@ $$
 <summary>§7.2 #3（作业）　判断 8 个矩阵是否满足 $\lim_{k\to\infty} A^k = O$（谱半径检验）</summary>
 
 **题目**：判断下列 8 个矩阵是否为**收敛矩阵**（即是否满足 $\lim_{k\to\infty} A^k = O$）：
+
 - (a) $\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$　(b) $\begin{pmatrix}0&1\\1&1\end{pmatrix}$　(c) $\begin{pmatrix}0&1/2\\1/2&0\end{pmatrix}$　(d) $\begin{pmatrix}1&1\\-2&-2\end{pmatrix}$
 - (e) $\begin{pmatrix}2&1&0\\1&2&0\\0&0&3\end{pmatrix}$　(f) $\begin{pmatrix}-1&2&0\\0&3&4\\0&0&7\end{pmatrix}$　(g) $\begin{pmatrix}2&1&1\\2&3&2\\1&1&2\end{pmatrix}$　(h) $\begin{pmatrix}3&2&-1\\1&-2&3\\2&0&4\end{pmatrix}$
 
@@ -253,6 +257,7 @@ $$
 
 **详细证明**：
 注意到在矩阵分解 $A = D - L - U$ 中，$L$ 为严格下三角阵，$U$ 为严格上三角阵。因此：
+
 - $D - \omega L$ 是下三角阵，主对角元为 $a_{11}, \dots, a_{nn}$，故 $\det(D - \omega L) = \prod_{i=1}^n a_{ii} \neq 0$；
 - $(1-\omega)D + \omega U$ 是上三角阵，主对角元为 $(1-\omega)a_{11}, \dots, (1-\omega)a_{nn}$，故 $\det[(1-\omega)D + \omega U] = (1-\omega)^n \prod_{i=1}^n a_{ii}$。
 
@@ -319,6 +324,7 @@ H^{-1}_4 = \begin{pmatrix} 9.177 & -36.98 & 30.94 \\ -36.98 & 197.4 & -185.2 \\ 
 $$
 
      （仅一次求逆，最大元素已从 `192` 漂移到 **`197.4`**，相对误差近 **3%**！）
+
    - 对 $H^{-1}_4$ 再做一次 4 位求逆得：
 
 $$

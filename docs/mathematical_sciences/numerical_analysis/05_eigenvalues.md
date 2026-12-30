@@ -54,6 +54,7 @@ p = \frac{\lambda_2 + \lambda_n}{2}
 $$
 
    可将最慢的次主导比值压到最小！
+
 2. **求模第二大特征值 $\lambda_2$（降阶 / 正交化 / Deflation）**：
    - 若已知主特征值 $\lambda_1$ 与主特征向量 $\vec{v}_1$，可通过构造**降阶矩阵（Wielandt deflation）**消除 $\lambda_1$，或每次在幂法迭代中将当前向量**正交投影到 $\vec{v}_1^\perp$**（对称阵直接 $\vec{y} \leftarrow \vec{y} - \frac{\vec{v}_1^T\vec{y}}{\vec{v}_1^T\vec{v}_1}\vec{v}_1$），再运行幂法即可收敛到 $\lambda_2$！
 
@@ -125,6 +126,7 @@ A = \begin{pmatrix} 4 & -1 & 1 \\ -1 & 3 & -2 \\ 1 & -2 & 3 \end{pmatrix}
 $$
 
 取初值 $\vec{x}^{(0)} = (1, 0, 0)^T$。（真实特征值为 $\lambda_1 = 6,\; \lambda_2 = 3,\; \lambda_3 = 1$。）
+
 - (1) 用归一化幂法手算 4 步，估计主特征值 $\lambda_1$；
 - (2) 取位移 $q = 2$，用带位移反幂法手算 3 步，狙击最靠近 $2$ 的特征值 $\lambda_2 = 3$。
 

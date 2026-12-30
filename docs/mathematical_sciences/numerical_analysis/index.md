@@ -3,6 +3,7 @@
 > 主讲教师：**许威威（Weiwei Xu）** · 指定教材：Burden & Faires, *Numerical Analysis*（第 7 版影印版） · 共 11 篇
 
 !!! info "课程评分与全开卷考试信息（综合 `NA00 - weiweixu.pptx` 与 CC98 经验帖）"
+
     - **总评构成**：期末考试 **40%** + PTA 实验项目（8 个 Lab）**36%** + 翻转课题（Research Topics，小组展示）**15%** + 课后作业 **5%** + 课堂测验（2 次，回答问题可补分）**4%**。
     - **考试形式**：**全开卷**（可带任意纸质教材、打印 PPT、个人笔记、作业与历年卷），**可使用计算器**（强烈推荐带能解方程/矩阵运算的 Casio 科学计算器）。
     - **备考提示**：本笔记已按许威威老师授课顺序整理，并结合了 [Jianjun Zhou's Notebook](https://zhoutimemachine.github.io/note/courses/numerical/analysis/)、[Jiepeng's Notes](https://note.jiepeng.tech/CS/NA/) 以及 CC98 历年勘误（如自然三次样条边界条件、绝对 vs. 相对误差限、PPT 每节末尾 `Discussion` / `Example` 陷阱）。

@@ -24,9 +24,11 @@ $$
 $$
 
    其中 $H_f$ 为 **Hessian 矩阵**（$[H_f]_{ij} = \frac{\partial^2 f}{\partial x_i\partial x_j}$）。局部二阶收敛，但每次计算并求逆 $H_f$ 开销为 $O(n^3)$，且 $H_f$ 非正定时可能走向鞍点或极大值。
+
 2. **拟牛顿法（Quasi-Newton / BFGS）**：用正定矩阵 $B_k \approx H_k$（或其逆 $D_k \approx H_k^{-1}$）通过**割线条件** $B_{k+1}\vec{s}_k = \vec{y}_k$（$\vec{s}_k = \vec{x}_{k+1}-\vec{x}_k, \; \vec{y}_k = \nabla f_{k+1} - \nabla f_k$）做**低秩更新（rank-2 update）**，无需显式计算二阶导即可达到超线性收敛。
 
 记 $\vec{s}_k = \vec{x}_{k+1}-\vec{x}_k$，$\vec{y}_k = \nabla f_{k+1} - \nabla f_k$，并记 $\rho_k = \dfrac{1}{\vec{y}_k^T\vec{s}_k}$（要求线搜索满足 **Wolfe 条件** 以保证曲率条件 $\vec{s}_k^T\vec{y}_k > 0$，从而维持正定性）。许威威课件 `Newton_BFGS_v2(3).pptx` S13–S17 给出了完整的秩-2 更新公式：
+
    - **DFP 更新**（先在 Hessian 近似 $B_k$ 上极小化加权 Frobenius 范数，再由 Sherman–Morrison–Woodbury 求逆得到 $H_k = B_k^{-1}$）：
 
 $$

@@ -162,6 +162,7 @@ Step 6  OUTPUT(x[1], ..., x[n]); STOP.
 <summary>§6.1 #11（作业）　Gauss–Jordan 精确运算量证明与高斯消去法数值对比表</summary>
 
 **题目**：
+
 - (a) 证明 Gauss–Jordan 法求解 $n \times n$ 线性方程组需要 $\dfrac{n^3}{2} + n^2 - \dfrac{n}{2}$ 次乘除法和 $\dfrac{n^3}{2} - \dfrac{n}{2}$ 次加减法；
 - (b) 列出 $n = 3, 10, 50, 100$ 时 Gauss–Jordan 与高斯消去法（Algorithm 6.1）的运算次数对比表，说明哪种方法计算量更少。
 
@@ -171,6 +172,7 @@ Step 6  OUTPUT(x[1], ..., x[n]); STOP.
 
 **(a) 精确计数证明**：
 在第 $i$ 步消元（$i = 1, \dots, n$）中：
+
 - 需要消去**除第 $i$ 行外的其余 $n-1$ 行**的第 $i$ 列元素；
 - 对每一行 $j \neq i$：
   - 先做 **1 次除法**计算乘子 $m_{ji} = a_{ji}/a_{ii}$；
@@ -178,6 +180,7 @@ Step 6  OUTPUT(x[1], ..., x[n]); STOP.
 - 最后 Step 5 求出 $x_i = a_{i,n+1}/a_{ii}$，共需 **$n$ 次除法**。
 
 因此：
+
 - **乘除法总数**：
 
 $$
@@ -211,6 +214,7 @@ $$
 <summary>§6.5 #7（作业）　Doolittle $LU$ 分解与前代 $L\vec{y} = \vec{b}$ 运算量证明</summary>
 
 **题目**：证明在对 $n \times n$ 矩阵做 Doolittle $LU$ 分解（约定对角元 $l_{ii} = 1$）时：
+
 - (a) 分解阶段需要 $\dfrac{1}{3}n^3 - \dfrac{1}{3}n$ 次乘除法和 $\dfrac{1}{3}n^3 - \dfrac{1}{2}n^2 + \dfrac{1}{6}n$ 次加减法；
 - (b) 前代求解 $L\vec{y} = \vec{b}$ 需要 $\dfrac{1}{2}n^2 - \dfrac{1}{2}n$ 次乘除法和同等次数的加减法。
 
@@ -251,6 +255,7 @@ A = \begin{pmatrix} \alpha & 1 & 0 \\ \beta & 2 & 1 \\ 0 & 1 & 2 \end{pmatrix}
 $$
 
 分别求使 $A$ 满足下列性质的所有实数 $\alpha, \beta$ 条件：
+
 - (a) 奇异（不可逆）；
 - (b) 严格对角占优；
 - (c) 对称；
