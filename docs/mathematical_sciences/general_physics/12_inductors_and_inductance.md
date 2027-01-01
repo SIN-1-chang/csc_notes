@@ -45,9 +45,10 @@ $$
 1. 当通以电流 $i$ 时，由安培环路定理知管内匀强磁场为 $B = \mu_0 n i$；
 2. 穿过单匝线圈横截面的磁通量为 $\Phi_B = BS = \mu_0 n S i$，总匝数为 $N = nl$，故总磁链为 $N\Phi_B = (nl)(\mu_0 n S i) = \mu_0 n^2 l S i$；
 3. 代入电感定义式，即得**长直螺线管的自感公式**及其**单位长度电感**：
-   $$
-   L = \frac{N\Phi_B}{i} = \mu_0 n^2 l S = \frac{\mu_0 N^2 S}{l}, \qquad \frac{L}{l} = \mu_0 n^2 S
-   $$
+
+$$
+L = \frac{N\Phi_B}{i} = \mu_0 n^2 l S = \frac{\mu_0 N^2 S}{l}, \qquad \frac{L}{l} = \mu_0 n^2 S
+$$
 
 与电容一样，无磁芯电感器的电感 $L$ **仅取决于线圈的几何结构（尺寸、形状、匝数）**，而与电流 $i$ 无关（因为 $N$ 既决定磁场 $B \propto N$，又决定匝链数 $N\Phi_B \propto N B$，故电感总是与匝数的平方 $N^2$ 成正比）。若在螺线管内部填满相对磁导率为 $\mu_r$ 的线性磁介质（如铁芯或铁氧体磁芯 Ferrite core），管内磁场增强为 $B = \mu_r\mu_0 n i$，电感随之增大为真空时的 $\mu_r$ 倍：$L = \mu_r\mu_0 n^2 l S$。
 
@@ -161,9 +162,10 @@ $$
 1. **左侧 $\mathcal{E}i = \mathcal{E}\frac{dq}{dt}$**：电源克服非静电力做功、向电路输出总能量的功率；
 2. **右侧第一项 $i^2 R$**：电阻上不可逆地转化为焦耳热（Thermal energy）耗散掉的功率；
 3. **右侧第二项 $Li\frac{di}{dt}$**：输入到电感器中并储存在其磁场内的**磁能增长率** $\frac{dU_B}{dt}$：
-   $$
-   \frac{dU_B}{dt} = L i \frac{di}{dt} = \frac{d}{dt}\left(\frac{1}{2}Li^2\right)
-   $$
+
+$$
+\frac{dU_B}{dt} = L i \frac{di}{dt} = \frac{d}{dt}\left(\frac{1}{2}Li^2\right)
+$$
 
 从电流为 $0$ 积分至稳态电流 $i$，即得到通有电流 $i$ 的电感器 $L$ 所储存的总**磁场能量**（Magnetic Potential Energy）：
 
@@ -237,23 +239,30 @@ $$
 1. **路径 1（先将线圈 1 从 $0$ 升至 $i_1$ 并保持 $i_2 = 0$；再保持 $i_1$ 不变，将线圈 2 从 $0$ 升至 $i_2$）**：
    - 第一阶段（$0 \to i_1, \ i_2 = 0$）：电源 1 克服自感做功 $W_1 = \frac{1}{2}L_1 i_1^2$，电源 2 做功为 $0$；
    - 第二阶段（保持 $i_1$ 恒定，$i_2' : 0 \to i_2$）：电源 2 克服自身自感做功 $W_2 = \frac{1}{2}L_2 i_2^2$。**但在此过程中**，变化的 $i_2'$ 通过互感在线圈 1 中产生互感电动势 $\mathcal{E}_{12}' = -M_{12}\frac{di_2'}{dt}$！为了维持线圈 1 中的电流 $i_1$ 恒定不变，电源 1 必须输出补偿电压 $V_1' = -\mathcal{E}_{12}' = +M_{12}\frac{di_2'}{dt}$，从而电源 1 额外做功：
-     $$
-     W_1' = \int P_1'\,dt = \int_0^t i_1 \left(M_{12}\frac{di_2'}{dt'}\right)dt' = M_{12} i_1 \int_0^{i_2} di_2' = M_{12} i_1 i_2
-     $$
+
+$$
+W_1' = \int P_1'\,dt = \int_0^t i_1 \left(M_{12}\frac{di_2'}{dt'}\right)dt' = M_{12} i_1 \int_0^{i_2} di_2' = M_{12} i_1 i_2
+$$
+
    因此，沿路径 1 两电源所做的总功为：
-   $$
-   W_{\text{Path 1}} = \frac{1}{2}L_1 i_1^2 + \frac{1}{2}L_2 i_2^2 + M_{12} i_1 i_2
-   $$
+
+$$
+W_{\text{Path 1}} = \frac{1}{2}L_1 i_1^2 + \frac{1}{2}L_2 i_2^2 + M_{12} i_1 i_2
+$$
+
 2. **路径 2（先将线圈 2 从 $0$ 升至 $i_2$ 并保持 $i_1 = 0$；再保持 $i_2$ 不变，将线圈 1 从 $0$ 升至 $i_1$）**：
    完全对称地重复上述分析，在第二阶段电源 2 为维持 $i_2$ 恒定需克服 $\mathcal{E}_{21}' = -M_{21}\frac{di_1'}{dt}$ 额外做功 $W_2' = M_{21} i_1 i_2$，故沿路径 2 的总功为：
-   $$
-   W_{\text{Path 2}} = \frac{1}{2}L_1 i_1^2 + \frac{1}{2}L_2 i_2^2 + M_{21} i_1 i_2
-   $$
+
+$$
+W_{\text{Path 2}} = \frac{1}{2}L_1 i_1^2 + \frac{1}{2}L_2 i_2^2 + M_{21} i_1 i_2
+$$
+
 3. **由状态函数唯一性得出结论**：
    由于线圈无电阻热耗散，外电源所做的功全部转化为空间磁场的能量 $U_B = \int \frac{B^2}{2\mu_0}\,dV$。而终态空间合磁场 $\vec{B} = \vec{B}_1 + \vec{B}_2$ 仅由终态电流 $(i_1, i_2)$ 唯一确定，与建立电流的历史路径无关。因此必有 $W_{\text{Path 1}} = W_{\text{Path 2}}$，消去自感能量项即证得：
-   $$
-   M_{12} i_1 i_2 = M_{21} i_1 i_2 \implies M_{12} = M_{21} = M
-   $$
+
+$$
+M_{12} i_1 i_2 = M_{21} i_1 i_2 \implies M_{12} = M_{21} = M
+$$
 
 </details>
 
@@ -278,6 +287,7 @@ $$
 <summary>Exercise 12.1, 12.2 & 12.3: Coaxial Shells, Rectangular Toroid & Wire-Loop Mutual Inductance（同轴圆筒自感、矩形螺绕环自感与直导线-矩形框互感）</summary>
 
 **Problem Statement:**
+
 - **Ex 12.1**: Consider two coaxial cylindrical conducting shells of radii $R_1$ and $R_2 \ (R_1 < R_2)$ and length $l$. A current $I$ flows down the inner shell and back along the outer one, spread uniformly round each shell. Ignore boundary effects. Calculate the self-inductance of the system.
 - **Ex 12.2**: A toroidal coil with an air core has a rectangular cross-section. The inner radius is $a$, the outer radius is $b$, and the height is $h$. The toroid has $N$ turns of wire uniformly wound around it. Find the self-inductance $L$ of the toroid.
 - **Ex 12.3**: An infinitely long straight wire carrying current $I$ lies in the same plane as a rectangular loop of dimensions $a \times b$. The near edge of the loop is at distance $c$ from the wire, and the far edge is at distance $b + c$ from the wire.
@@ -298,13 +308,16 @@ $$
 
 - **方法 1（由穿过轴向矩形截面的磁通量计算）**：
   连接内外圆筒构成单匝闭合回路（$N = 1$），穿过长为 $l$、径向从 $R_1$ 到 $R_2$ 的子午面矩形截面的磁通量为：
-  $$
-  \Phi_B = \int_{R_1}^{R_2} B(r) l\,dr = \frac{\mu_0 I l}{2\pi} \int_{R_1}^{R_2} \frac{dr}{r} = \frac{\mu_0 l I}{2\pi}\ln\left(\frac{R_2}{R_1}\right) \implies L = \frac{\Phi_B}{I} = \frac{\mu_0 l}{2\pi}\ln\left(\frac{R_2}{R_1}\right)
-  $$
+
+$$
+\Phi_B = \int_{R_1}^{R_2} B(r) l\,dr = \frac{\mu_0 I l}{2\pi} \int_{R_1}^{R_2} \frac{dr}{r} = \frac{\mu_0 l I}{2\pi}\ln\left(\frac{R_2}{R_1}\right) \implies L = \frac{\Phi_B}{I} = \frac{\mu_0 l}{2\pi}\ln\left(\frac{R_2}{R_1}\right)
+$$
+
 - **方法 2（由磁场能量密度积分计算）**：
-  $$
-  U_B = \int_{R_1}^{R_2} \frac{B^2(r)}{2\mu_0} (2\pi r l\,dr) = \frac{\mu_0 l I^2}{4\pi}\ln\left(\frac{R_2}{R_1}\right) = \frac{1}{2}LI^2 \implies L = \frac{\mu_0 l}{2\pi}\ln\left(\frac{R_2}{R_1}\right)
-  $$
+
+$$
+U_B = \int_{R_1}^{R_2} \frac{B^2(r)}{2\mu_0} (2\pi r l\,dr) = \frac{\mu_0 l I^2}{4\pi}\ln\left(\frac{R_2}{R_1}\right) = \frac{1}{2}LI^2 \implies L = \frac{\mu_0 l}{2\pi}\ln\left(\frac{R_2}{R_1}\right)
+$$
 
 ---
 
@@ -327,17 +340,23 @@ $$
 **3. 无限长直导线与共面矩形线框的互感及互感电动势（Exercise 12.3）**：
 
 - **(a)** 长直导线在距其 $r$ 处产生的磁场垂直于线框平面，大小为 $B(r) = \frac{\mu_0 I}{2\pi r}$。在矩形框内取平行于导线的窄条微元 $dS = a\,dr$（从 $r = c$ 积分至 $r = b + c$），穿过单匝矩形框（$N_2 = 1$）的磁通量为：
-  $$
-  \Phi_{21} = \int_c^{b+c} \frac{\mu_0 I}{2\pi r} a\,dr = \frac{\mu_0 a I}{2\pi}\ln\left(\frac{b + c}{c}\right) \implies M_{21} = \frac{\Phi_{21}}{I} = \frac{\mu_0 a}{2\pi}\ln\left(\frac{b + c}{c}\right)
-  $$
+
+$$
+\Phi_{21} = \int_c^{b+c} \frac{\mu_0 I}{2\pi r} a\,dr = \frac{\mu_0 a I}{2\pi}\ln\left(\frac{b + c}{c}\right) \implies M_{21} = \frac{\Phi_{21}}{I} = \frac{\mu_0 a}{2\pi}\ln\left(\frac{b + c}{c}\right)
+$$
+
 - **(b)** 代入数值 $a = 0.10\text{ m}, \ b = 0.05\text{ m}, \ c = 0.03\text{ m}$ 及 $\frac{\mu_0}{2\pi} = 2 \times 10^{-7}\text{ H/m}$：
-  $$
-  M = (2 \times 10^{-7}) \times 0.10 \times \ln\left(\frac{5 + 3}{3}\right) = 2 \times 10^{-8}\ln\left(\frac{8}{3}\right)\text{ H} \approx 1.96 \times 10^{-8}\text{ H} = 19.6\text{ nH}
-  $$
+
+$$
+M = (2 \times 10^{-7}) \times 0.10 \times \ln\left(\frac{5 + 3}{3}\right) = 2 \times 10^{-8}\ln\left(\frac{8}{3}\right)\text{ H} \approx 1.96 \times 10^{-8}\text{ H} = 19.6\text{ nH}
+$$
+
 - **(c)** 当 $\frac{dI}{dt} = 100\text{ A/s}$ 时，互感电动势大小为：
-  $$
-  |\mathcal{E}| = M\left|\frac{dI}{dt}\right| \approx 1.96 \times 10^{-8}\text{ H} \times 100\text{ A/s} \approx 1.96 \times 10^{-6}\text{ V} = 1.96\ \mu\text{V}
-  $$
+
+$$
+|\mathcal{E}| = M\left|\frac{dI}{dt}\right| \approx 1.96 \times 10^{-8}\text{ H} \times 100\text{ A/s} \approx 1.96 \times 10^{-6}\text{ V} = 1.96\ \mu\text{V}
+$$
+
   **近端边的感应电流方向**：由于直导线电流 $I$ 正在增大（$\frac{dI}{dt} > 0$），穿过矩形框的磁通量增加；根据楞次定律（或反向平行电流相互排斥以阻碍磁通增加），矩形框中靠近直导线的那条近端边上的感应电流方向必与直导线电流 $I$ 的方向**相反**（Opposite to the current $I$ in the wire）。
 
 </details>
@@ -348,9 +367,12 @@ $$
 **Problem Statement:**
 Two circular loops of radii $R_1$ and $R_2$ lie in parallel planes separated by distance $d$. Their centers are on the same axis perpendicular to both planes. Count both currents positive in the same sense about the axis.
 (a) Show that the mutual inductance of any two loops can be written in the Neumann form:
+
 $$M = \frac{\mu_0}{4\pi} \oint_{C_1} \oint_{C_2} \frac{d\vec{l}_1 \cdot d\vec{l}_2}{|\vec{r}_1 - \vec{r}_2|}$$
+
 *Hint*: write the flux through loop 2 as $\oint \vec{A}\cdot d\vec{l}_2$ with $\vec{A}(\vec{r}_2) = \frac{\mu_0 i_1}{4\pi}\oint_{C_1} \frac{d\vec{l}_1}{|\vec{r}_1 - \vec{r}_2|}$. First show that $\nabla\times\vec{A}$ equals the magnetic field of loop 1 given by the Biot-Savart law; then use Stokes' theorem.
 (b) Show that for the case of $d \gg R_1, R_2$, the mutual inductance is:
+
 $$M \approx \frac{\pi\mu_0}{2d^3} R_1^2 R_2^2$$
 
 ---
@@ -406,9 +428,11 @@ $$
 <summary>Exercise 12.5 & 12.6: Linear Current Reversal in Solenoid & Inductive Voltage Spike on Opening Switch（螺线管线性电流反向与断电瞬间的电感高压尖峰）</summary>
 
 **Problem Statement:**
+
 - **Ex 12.5**: A long air-core solenoid of length $l$, area $S$, and $n$ turns/m has negligible resistance. Current is positive when entering at terminal $A$ and leaving at $B$. An ideal current source makes $i(t) = I_0(1 - 2t/T)$ for $0 \le t \le T$ ($I_0, T > 0$). Let $L = \mu_0 n^2 l S$ be its self-inductance.
   (a) Find the self-induced emf $\mathcal{E}_L$ and potential difference $V_A - V_B$. Which terminal is at higher potential, and does this change when $i$ passes through zero?
   (b) Find the magnetic energy $U_B$ at $t = 0, T/2, T$, and the work done by the source on the solenoid during $[0, T/2]$ and $[T/2, T]$.
+
 - **Ex 12.6**: A coil of inductance $L$ and internal resistance $r$ has terminals $A$ and $B$. A resistor $R$ is connected directly between $A$ and $B$. An ideal battery $\mathcal{E}$ is connected between $A$ ($+$) and $B$ ($-$) through a switch. The switch has been closed for a long time and is opened at $t = 0$.
   (a) Just before $t = 0$, find the current through the coil, the current through $R$, and $V_A - V_B$.
   (b) For $t > 0$, find the current through the coil, and find $V_A - V_B$ just after $t = 0$. For which values of $R$ is $|V_A - V_B|$ just after $t = 0$ larger than $\mathcal{E}$?
@@ -422,15 +446,19 @@ $$
 
 - **(a)** 电流随时间的变化率为恒定负值：$\frac{di}{dt} = -\frac{2I_0}{T} < 0$。其中 $L = \mu_0 n^2 l S$。
   由自感电动势与端电压公式：
-  $$
-  \mathcal{E}_L = -L\frac{di}{dt} = +\frac{2LI_0}{T} = \frac{2\mu_0 n^2 l S I_0}{T}, \qquad V_A - V_B = L\frac{di}{dt} = -\frac{2LI_0}{T} < 0
-  $$
+
+$$
+\mathcal{E}_L = -L\frac{di}{dt} = +\frac{2LI_0}{T} = \frac{2\mu_0 n^2 l S I_0}{T}, \qquad V_A - V_B = L\frac{di}{dt} = -\frac{2LI_0}{T} < 0
+$$
+
   由于 $V_A - V_B < 0$（即 $V_B > V_A$），**端子 $B$ 始终处于高电势**！而且因为端电压取决于导数 $\frac{di}{dt}$（在整个 $[0, T]$ 内恒为 $-\frac{2I_0}{T}$）而非电流 $i$ 本身，所以**当 $t = T/2$ 电流穿过零点反号时，高电势端子并不会改变（始终是 $B$ 高于 $A$）**。
+
 - **(b)** 由 $U_B(t) = \frac{1}{2}Li^2(t)$：
   - 在 $t = 0$ 时（$i = +I_0$）：$U_B(0) = \dfrac{1}{2}LI_0^2$；
   - 在 $t = T/2$ 时（$i = 0$）：$U_B(T/2) = 0$；
   - 在 $t = T$ 时（$i = -I_0$）：$U_B(T) = \dfrac{1}{2}L(-I_0)^2 = \dfrac{1}{2}LI_0^2$。
   无阻电感不产生焦耳热，电流源对螺线管所做的功等于磁能的变化量 $W = \Delta U_B$：
+
   - 在前半段 $0 \le t \le T/2$：$W_{0 \to T/2} = U_B(T/2) - U_B(0) = -\dfrac{1}{2}LI_0^2 < 0$（此时 $i > 0$ 从 $A$ 流向 $B$，但 $V_B > V_A$，电感器把储存的磁能释放回馈给电流源，源做负功）；
   - 在后半段 $T/2 \le t \le T$：$W_{T/2 \to T} = U_B(T) - U_B(T/2) = +\dfrac{1}{2}LI_0^2 > 0$（此时电流反向从 $B$ 流向 $A$，顺着电势降方向，电流源做正功重新为电感器建立反向磁场储能）。
 
@@ -441,29 +469,39 @@ $$
 - **(a) 断开开关前瞬间（$t = 0^-$，直流稳态）**：
   理想电池直接跨接在 $A, B$ 两端，故端电压为 $V_A - V_B = \mathcal{E}$。
   电感器已达稳态（$\frac{di}{dt} = 0$），仅由其内阻 $r$ 限流，故流过线圈的稳恒电流（从 $A$ 到 $B$）和流过并联电阻 $R$ 的电流（从 $A$ 到 $B$）分别为：
-  $$
-  i_{\text{coil}}(0^-) = i_0 = \frac{\mathcal{E}}{r}, \qquad i_R(0^-) = \frac{\mathcal{E}}{R}, \qquad V_A(0^-) - V_B(0^-) = \mathcal{E}
-  $$
+
+$$
+i_{\text{coil}}(0^-) = i_0 = \frac{\mathcal{E}}{r}, \qquad i_R(0^-) = \frac{\mathcal{E}}{R}, \qquad V_A(0^-) - V_B(0^-) = \mathcal{E}
+$$
+
 - **(b) 断开开关后（$t > 0$）的衰减电流与 $t = 0^+$ 瞬间的反冲端电压**：
   断开开关后，线圈 $(L, r)$ 与外电阻 $R$ 构成串联闭合回路，总电阻为 $R + r$，时间常数为 $\tau = \frac{L}{R + r}$。
   由于电感中的电流不能突变，在 $t = 0^+$ 瞬间线圈电流保持为 $i_{\text{coil}}(0^+) = i_0 = \frac{\mathcal{E}}{r}$（方向仍在线圈内从 $A$ 流向 $B$，然后从端子 $B$ 流出、经外电阻 $R$ 从 $B$ 流向 $A$！）。因此在 $t > 0$ 时：
-  $$
-  i(t) = \frac{\mathcal{E}}{r} \exp\left(-\frac{R + r}{L}t\right)
-  $$
+
+$$
+i(t) = \frac{\mathcal{E}}{r} \exp\left(-\frac{R + r}{L}t\right)
+$$
+
   由于电流在外电阻 $R$ 中是**从 $B$ 流向 $A$** 的，因此在 $t > 0$ 时端子 $A$ 的电势低于端子 $B$：
-  $$
-  V_A(t) - V_B(t) = -i(t)R = -\frac{R}{r}\mathcal{E} \exp\left(-\frac{R + r}{L}t\right) \implies V_A(0^+) - V_B(0^+) = -\frac{R}{r}\mathcal{E}
-  $$
+
+$$
+V_A(t) - V_B(t) = -i(t)R = -\frac{R}{r}\mathcal{E} \exp\left(-\frac{R + r}{L}t\right) \implies V_A(0^+) - V_B(0^+) = -\frac{R}{r}\mathcal{E}
+$$
+
   对比 $\mathcal{E}$ 可知：只要外电阻满足 **$R > r$**，断电瞬间端电压的绝对值 $|V_A(0^+) - V_B(0^+)| = \frac{R}{r}\mathcal{E}$ 就会**大于原电源电动势 $\mathcal{E}$**！（当 $R \gg r$ 时会产生极高的感应过电压尖峰）。
+
 - **(c) 断电后在电阻 $R$ 上产生的焦耳热 $H_R$**：
   因为 $R$ 与线圈内阻 $r$ 串联流过同一个衰减电流 $i(t)$，两者消耗的焦耳热按阻值成正比分配。总耗散焦耳热为：
-  $$
-  H_{\text{tot}} = \int_0^\infty i^2(t)(R + r)\,dt = \frac{\mathcal{E}^2}{r^2}(R + r) \cdot \frac{L}{2(R + r)} = \frac{1}{2}L\left(\frac{\mathcal{E}}{r}\right)^2 = \frac{1}{2}Li_0^2 = U_B(0)
-  $$
+
+$$
+H_{\text{tot}} = \int_0^\infty i^2(t)(R + r)\,dt = \frac{\mathcal{E}^2}{r^2}(R + r) \cdot \frac{L}{2(R + r)} = \frac{1}{2}L\left(\frac{\mathcal{E}}{r}\right)^2 = \frac{1}{2}Li_0^2 = U_B(0)
+$$
+
   其中外电阻 $R$ 上分得的焦耳热为：
-  $$
-  H_R = \frac{R}{R + r} H_{\text{tot}} = \frac{R}{R + r} \cdot \frac{L\mathcal{E}^2}{2r^2}
-  $$
+
+$$
+H_R = \frac{R}{R + r} H_{\text{tot}} = \frac{R}{R + r} \cdot \frac{L\mathcal{E}^2}{2r^2}
+$$
 
 </details>
 
@@ -471,14 +509,17 @@ $$
 <summary>Exercise 12.7, 12.8 & 12.9: Internal Inductance of Solid Coax, Gapped Iron Toroid & Coupled Solenoids（实心同轴电缆内自感辨析、开气隙铁芯螺绕环与同轴双螺线管）</summary>
 
 **Problem Statement:**
+
 - **Ex 12.7**: A long coaxial cable (length $l$) consists of a *solid* inner conductor of radius $a$ (carrying uniform current $I$ along $+z$) and a thin outer shell of radius $b > a$ (carrying $I$ back).
   (a) Find $B(r)$ for $r < a$, $a < r < b$, and $r > b$, and find the magnetic energy stored inside the inner conductor ($r < a$) and between the conductors ($a < r < b$).
   (b) Using $U_B = \frac{1}{2}LI^2$, find the self-inductance $L$ of length $l$.
   (c) A student instead computes the magnetic flux through a flat rectangle of length $l$ extending from $r = 0$ to $r = b$, and divides by $I$. Find the result, and explain why it is not the self-inductance.
+
 - **Ex 12.8**: A thin toroidal iron core (mean circumference $l$, area $S$, linear relative permeability $\mu_r$) has a narrow air gap of width $g \ll \sqrt{S}$ cut across it. $N$ turns carry current $i$. Assume no flux leakage or fringing.
   (a) Explain why the magnitude $B$ is the same in the iron and in the gap, and find $B$.
   (b) Find the self-inductance $L$ of the winding.
   (c) Find the fraction of the stored energy $\frac{1}{2}Li^2$ that is in the gap, and evaluate it for $\mu_r = 5000, \ l = 0.20\text{ m}, \ g = 1.0\text{ mm}$.
+
 - **Ex 12.9**: Two fixed, long, thin-wound solenoids share the $z$ axis and have the same length $l$: inner radius $a$ ($n_1$ turns/m) and outer radius $b > a$ ($n_2$ turns/m).
   (a) Find $L_1, L_2, M_{12}, M_{21}$.
   (b) Currents are brought from $0$ to $I_1, I_2$ along two paths; find the total work done by the two sources in each case.
@@ -492,32 +533,44 @@ $$
 
 - **(a) 各区域磁场与磁能积分**：
   由第九章同轴电缆安培环路结论，磁场方向沿方位角 $+\hat{\phi}$（逆时针），各区域大小为：
-  $$
-  B(r) = \begin{cases}
-  \dfrac{\mu_0 I r}{2\pi a^2}, & r < a \quad (\text{实心内导体内部}), \\[6pt]
-  \dfrac{\mu_0 I}{2\pi r}, & a < r < b \quad (\text{内外导体之间}), \\[6pt]
-  0, & r > b \quad (\text{电缆外部}).
-  \end{cases}
-  $$
+
+$$
+B(r) = \begin{cases}
+\dfrac{\mu_0 I r}{2\pi a^2}, & r < a \quad (\text{实心内导体内部}), \\[6pt]
+\dfrac{\mu_0 I}{2\pi r}, & a < r < b \quad (\text{内外导体之间}), \\[6pt]
+0, & r > b \quad (\text{电缆外部}).
+\end{cases}
+$$
+
   利用磁能密度 $u_B = \frac{B^2}{2\mu_0}$ 在柱壳体积元 $dV = 2\pi r l\,dr$ 上分别积分：
+
   - **实心内导体内部（$0 \le r < a$）储存的磁能**：
-    $$
-    U_{\text{in}} = \int_0^a \frac{1}{2\mu_0}\left(\frac{\mu_0 I r}{2\pi a^2}\right)^2 (2\pi r l\,dr) = \frac{\mu_0 l I^2}{4\pi a^4} \int_0^a r^3\,dr = \frac{\mu_0 l I^2}{16\pi}
-    $$
+
+$$
+U_{\text{in}} = \int_0^a \frac{1}{2\mu_0}\left(\frac{\mu_0 I r}{2\pi a^2}\right)^2 (2\pi r l\,dr) = \frac{\mu_0 l I^2}{4\pi a^4} \int_0^a r^3\,dr = \frac{\mu_0 l I^2}{16\pi}
+$$
+
   - **两导体之间空腔（$a < r < b$）储存的磁能**：
-    $$
-    U_{\text{between}} = \int_a^b \frac{1}{2\mu_0}\left(\frac{\mu_0 I}{2\pi r}\right)^2 (2\pi r l\,dr) = \frac{\mu_0 l I^2}{4\pi} \int_a^b \frac{dr}{r} = \frac{\mu_0 l I^2}{4\pi}\ln\left(\frac{b}{a}\right)
-    $$
+
+$$
+U_{\text{between}} = \int_a^b \frac{1}{2\mu_0}\left(\frac{\mu_0 I}{2\pi r}\right)^2 (2\pi r l\,dr) = \frac{\mu_0 l I^2}{4\pi} \int_a^b \frac{dr}{r} = \frac{\mu_0 l I^2}{4\pi}\ln\left(\frac{b}{a}\right)
+$$
+
 - **(b) 由总磁能 $U_B = U_{\text{in}} + U_{\text{between}} = \frac{1}{2}LI^2$ 求真实总自感 $L$**：
-  $$
-  U_B = \frac{\mu_0 l I^2}{4\pi}\left[\frac{1}{4} + \ln\left(\frac{b}{a}\right)\right] = \frac{1}{2}LI^2 \implies L = \frac{\mu_0 l}{2\pi}\left[\frac{1}{4} + \ln\left(\frac{b}{a}\right)\right]
-  $$
+
+$$
+U_B = \frac{\mu_0 l I^2}{4\pi}\left[\frac{1}{4} + \ln\left(\frac{b}{a}\right)\right] = \frac{1}{2}LI^2 \implies L = \frac{\mu_0 l}{2\pi}\left[\frac{1}{4} + \ln\left(\frac{b}{a}\right)\right]
+$$
+
   （其中 $\frac{\mu_0 l}{8\pi}$ 称为实心导线的**内自感** Internal inductance，与半径 $a$ 无关！）。
+
 - **(c) 为什么直接算 $0 \le r \le b$ 矩形截面的磁通量除以 $I$ 会出错？**
   若直接将 $B(r)$ 在 $[0, b]$ 上对 $l\,dr$ 积分求磁通量：
-  $$
-  \frac{\Phi_{\text{rect}}}{I} = \frac{1}{I}\left[ \int_0^a \frac{\mu_0 I r}{2\pi a^2}l\,dr + \int_a^b \frac{\mu_0 I}{2\pi r}l\,dr \right] = \frac{\mu_0 l}{2\pi}\left[\frac{1}{2} + \ln\left(\frac{b}{a}\right)\right] \neq L
-  $$
+
+$$
+\frac{\Phi_{\text{rect}}}{I} = \frac{1}{I}\left[ \int_0^a \frac{\mu_0 I r}{2\pi a^2}l\,dr + \int_a^b \frac{\mu_0 I}{2\pi r}l\,dr \right] = \frac{\mu_0 l}{2\pi}\left[\frac{1}{2} + \ln\left(\frac{b}{a}\right)\right] \neq L
+$$
+
   可以看到，内自感项变成了 $\frac{1}{2}$ 而不是正确的 $\frac{1}{4}$（多算了一倍）！
   **物理原因**：在实心内导体内部（$0 < r < a$）的磁通微元 $d\Phi(r) = B(r)l\,dr$，**并没有与全部电流 $I$ 发生匝链（Linkage）**，它只包围了半径 $r$ 以内的那一部分电流 $I_{\text{enc}}(r) = I\frac{r^2}{a^2}$（仅占总电流的权重因子 $\frac{r^2}{a^2}$）！如果計入部分匝链权重 $\int_0^a \left(\frac{r^2}{a^2}\right) B(r)l\,dr = \frac{\mu_0 l I}{2\pi a^4}\int_0^a r^3\,dr = \frac{\mu_0 l I}{8\pi}$，结果就与能量法完全一致了。
 
@@ -529,23 +582,31 @@ $$
   跨接铁芯与气隙的交界面作扁圆柱高斯药盒，由磁场高斯定理 $\oint \vec{B}\cdot d\vec{S} = 0$（且忽略边缘漏磁 Fringing）可知，磁感应强度的法向分量跨界面连续，故**铁芯中的 $B$ 与气隙中的 $B$ 大小严格相等**。
   然而磁场强度 $H = B/\mu$ 在两介质中截然不同：在铁芯中（长度 $l - g$）$H_{\text{iron}} = \frac{B}{\mu_r\mu_0}$；在空气隙中（宽度 $g$）$H_{\text{gap}} = \frac{B}{\mu_0}$。
   沿中心圆周应用关于 $\vec{H}$ 的安培环路定理 $\oint \vec{H}\cdot d\vec{l} = N i$：
-  $$
-  H_{\text{iron}}(l - g) + H_{\text{gap}} g = \frac{B}{\mu_0}\left(\frac{l - g}{\mu_r} + g\right) = Ni \implies B = \frac{\mu_0 N i}{\dfrac{l - g}{\mu_r} + g}
-  $$
+
+$$
+H_{\text{iron}}(l - g) + H_{\text{gap}} g = \frac{B}{\mu_0}\left(\frac{l - g}{\mu_r} + g\right) = Ni \implies B = \frac{\mu_0 N i}{\dfrac{l - g}{\mu_r} + g}
+$$
+
 - **(b) 绕组的自感 $L$**：
   穿过单匝截面的磁通量为 $\Phi_B = BS$，故自感为：
-  $$
-  L = \frac{N\Phi_B}{i} = \frac{\mu_0 N^2 S}{\dfrac{l - g}{\mu_r} + g}
-  $$
+
+$$
+L = \frac{N\Phi_B}{i} = \frac{\mu_0 N^2 S}{\dfrac{l - g}{\mu_r} + g}
+$$
+
 - **(c) 储存在狭窄空气隙中的磁能占总磁能的比例**：
   在气隙中磁能密度为 $u_{\text{gap}} = \frac{B^2}{2\mu_0}$（体积 $Sg$），在铁芯中磁能密度为 $u_{\text{iron}} = \frac{1}{2}BH_{\text{iron}} = \frac{B^2}{2\mu_r\mu_0}$（体积 $S(l - g)$）。因此气隙磁能占比为：
-  $$
-  f_{\text{gap}} = \frac{U_{\text{gap}}}{U_{\text{tot}}} = \frac{\dfrac{B^2}{2\mu_0}Sg}{\dfrac{B^2}{2\mu_0}Sg + \dfrac{B^2}{2\mu_r\mu_0}S(l - g)} = \frac{g}{g + \dfrac{l - g}{\mu_r}}
-  $$
+
+$$
+f_{\text{gap}} = \frac{U_{\text{gap}}}{U_{\text{tot}}} = \frac{\dfrac{B^2}{2\mu_0}Sg}{\dfrac{B^2}{2\mu_0}Sg + \dfrac{B^2}{2\mu_r\mu_0}S(l - g)} = \frac{g}{g + \dfrac{l - g}{\mu_r}}
+$$
+
   代入 $\mu_r = 5000, \ l = 0.20\text{ m} = 200\text{ mm}, \ g = 1.0\text{ mm}$（此时 $\frac{l - g}{\mu_r} = \frac{199}{5000}\text{ mm} = 0.0398\text{ mm}$）：
-  $$
-  f_{\text{gap}} = \frac{1.0}{1.0 + 0.0398} \approx 0.962 = 96.2\%
-  $$
+
+$$
+f_{\text{gap}} = \frac{1.0}{1.0 + 0.0398} \approx 0.962 = 96.2\%
+$$
+
   **惊人结论**：尽管空气隙的宽度（$1\text{ mm}$）仅占整个铁芯周长（$200\text{ mm}$）的 $0.5\%$，但由于气隙中 $H_{\text{gap}} = \mu_r H_{\text{iron}}$ 极高，**整个电感器中超过 $96\%$ 的磁场能量实际上都集中储存在这 $1\text{ mm}$ 宽的空气隙之中**！
 
 ---
@@ -557,21 +618,26 @@ $$
   - 计算 $M_{21}$：内管通电 $i_1$ 时，磁场 $B_1 = \mu_0 n_1 i_1$ 仅存在于 $r < a$ 内，故穿过外管单匝的磁通量为 $\Phi_{21} = B_1(\pi a^2) = \mu_0 n_1 \pi a^2 i_1$，外管总匝数 $N_2 = n_2 l$，得 $M_{21} = \frac{N_2\Phi_{21}}{i_1} = \mu_0 n_1 n_2 \pi a^2 l$；
   - 计算 $M_{12}$：外管通电 $i_2$ 时，在整个 $r < b$ 内产生均匀磁场 $B_2 = \mu_0 n_2 i_2$，穿过内管单匝（面积 $\pi a^2$）的磁通量为 $\Phi_{12} = B_2(\pi a^2) = \mu_0 n_2 \pi a^2 i_2$，内管总匝数 $N_1 = n_1 l$，得 $M_{12} = \frac{N_1\Phi_{12}}{i_2} = \mu_0 n_1 n_2 \pi a^2 l = M_{21} = M$。
 - **(b)** 由 §5.2 的推导，无论先建立 $I_1$ 再建立 $I_2$，还是先建立 $I_2$ 再建立 $I_1$，计入维持恒流源克服互感电动势所做的附加功 $M I_1 I_2$ 后，两电源所做的总功完全相同：
-  $$
-  W_{\text{tot}} = \frac{1}{2}L_1 I_1^2 + \frac{1}{2}L_2 I_2^2 + M I_1 I_2 = \frac{1}{2}\mu_0 l \left[ n_1^2 \pi a^2 I_1^2 + n_2^2 \pi b^2 I_2^2 + 2n_1 n_2 \pi a^2 I_1 I_2 \right]
-  $$
+
+$$
+W_{\text{tot}} = \frac{1}{2}L_1 I_1^2 + \frac{1}{2}L_2 I_2^2 + M I_1 I_2 = \frac{1}{2}\mu_0 l \left[ n_1^2 \pi a^2 I_1^2 + n_2^2 \pi b^2 I_2^2 + 2n_1 n_2 \pi a^2 I_1 I_2 \right]
+$$
+
 - **(c) 直接对空间分区域积分磁能密度 $\frac{B^2}{2\mu_0}$**：
   当两管电流分别为 $I_1, I_2$ 时，将空间分为两个有场区域：
+
   1. **内管内部核心区（$r < a$，体积 $V_1 = \pi a^2 l$）**：两管磁场同向叠加，$B_{\text{core}} = \mu_0(n_1 I_1 + n_2 I_2)$；
   2. **两管之间的环形区（$a < r < b$，体积 $V_2 = \pi(b^2 - a^2)l$）**：内管在此区域无磁场，仅有外管磁场 $B_{\text{annulus}} = \mu_0 n_2 I_2$。
   将两区域的磁能相加并展开合并：
-  $$
-  \begin{aligned}
-  U_B &= \frac{B_{\text{core}}^2}{2\mu_0}(\pi a^2 l) + \frac{B_{\text{annulus}}^2}{2\mu_0}\pi(b^2 - a^2)l \\
-  &= \frac{1}{2}\mu_0 l \left[ \pi a^2 (n_1 I_1 + n_2 I_2)^2 + \pi(b^2 - a^2) n_2^2 I_2^2 \right] \\
-  &= \frac{1}{2}\mu_0 l \left[ n_1^2 \pi a^2 I_1^2 + 2n_1 n_2 \pi a^2 I_1 I_2 + n_2^2 \pi b^2 I_2^2 \right] = \frac{1}{2}L_1 I_1^2 + M I_1 I_2 + \frac{1}{2}L_2 I_2^2
-  \end{aligned}
-  $$
+
+$$
+\begin{aligned}
+U_B &= \frac{B_{\text{core}}^2}{2\mu_0}(\pi a^2 l) + \frac{B_{\text{annulus}}^2}{2\mu_0}\pi(b^2 - a^2)l \\
+&= \frac{1}{2}\mu_0 l \left[ \pi a^2 (n_1 I_1 + n_2 I_2)^2 + \pi(b^2 - a^2) n_2^2 I_2^2 \right] \\
+&= \frac{1}{2}\mu_0 l \left[ n_1^2 \pi a^2 I_1^2 + 2n_1 n_2 \pi a^2 I_1 I_2 + n_2^2 \pi b^2 I_2^2 \right] = \frac{1}{2}L_1 I_1^2 + M I_1 I_2 + \frac{1}{2}L_2 I_2^2
+\end{aligned}
+$$
+
   与 (b) 中电源所做的总功完全相等！可以看到，交叉互感能项 $M I_1 I_2$ 的物理起源正是内管核心区（$r < a$）内两磁场叠加平方 $(\vec{B}_1 + \vec{B}_2)^2 = B_1^2 + B_2^2 + 2\vec{B}_1\cdot\vec{B}_2$ 中的**交叉干涉项** $\int \frac{\vec{B}_1\cdot\vec{B}_2}{\mu_0}\,dV$。
 
 </details>

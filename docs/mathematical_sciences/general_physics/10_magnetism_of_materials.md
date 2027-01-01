@@ -30,9 +30,11 @@ $$
 
 - **磁力矩（Magnetic Torque）**：外磁场对偶极子施加恢复力矩 $\vec{\tau} = \vec{\mu} \times \vec{B}$，标量形式（以增大 $\theta$ 为正方向）为 $\tau = -\mu B\sin\theta = -\frac{\partial}{\partial\theta}(-\mu B\cos\theta)$，总是试图将 $\vec{\mu}$ 转向与 $\vec{B}$ 同向；
 - **磁偶极子的取向势能（Magnetic Potential Energy）**：类比于力与势能的关系 $F_x = -\frac{\partial U}{\partial x}$，由外力克服磁力矩做功 $U_B = -\int_{\pi/2}^\theta \tau\,d\theta'$（选定 $\theta = 90^\circ$ 即 $\vec{\mu} \perp \vec{B}$ 时为势能零点），定义磁偶极子在外磁场中的取向势能为：
-  $$
-  U_B = -\vec{\mu} \cdot \vec{B} = -\mu B \cos\theta
-  $$
+
+$$
+U_B = -\vec{\mu} \cdot \vec{B} = -\mu B \cos\theta
+$$
+
   - **最低能量态（稳定平衡）**：当 $\vec{\mu}$ 与 $\vec{B}$ **同向平行**（$\theta = 0^\circ$）时，$U_B = -\mu B$ 最小；
   - **最高能量态（不稳定平衡）**：当 $\vec{\mu}$ 与 $\vec{B}$ **反向平行**（$\theta = 180^\circ$）时，$U_B = +\mu B$ 最大。
 
@@ -94,9 +96,10 @@ $$
 
 - **无外场时**：由于热运动（Thermal agitation）的随机搅乱，各原子磁矩取向完全无序，宏观净磁矩为零。
 - **加外磁场 $\vec{B}_{\text{ext}}$ 时**：原子磁矩倾向于顺着外磁场方向排列（受强烈磁场吸引）。定义单位体积内的净磁偶极矩矢量为材料的**磁化强度**（Magnetization，记作 $\vec{M}$，SI 单位为 $\text{A/m}$）：
-  $$
-  \vec{M} = \frac{\sum \vec{\mu}_i}{\text{Volume } V}
-  $$
+
+$$
+\vec{M} = \frac{\sum \vec{\mu}_i}{\text{Volume } V}
+$$
 
 **1. 居里定律（Curie's Law, 1895）与饱和磁化强度**
 
@@ -131,18 +134,24 @@ $$
 
 1. **无外磁场时**：库仑引力提供向心力 $F_C = m\omega_0^2 r$。两个反向运动的电子轨道磁矩大小均为 $\mu_0^{\text{orb}} = iA = \left(\frac{e\omega_0}{2\pi}\right)(\pi r^2) = \frac{1}{2}er^2\omega_0$，方向相反（记带符号的 $\mu = -\frac{e}{2}r^2\omega$），净磁矩抵消为零。
 2. **施加垂直于轨道平面的外磁场 $\vec{B}$ 时**：电子额外受到径向洛伦兹力 $\pm e\omega r B$（向心或离心取决于绕行方向）。保持轨道半径 $r$ 不变，径向牛顿第二定律写为（将绕行方向正负号归入角速度 $\omega$ 的符号中）：
-   $$
-   m\omega^2 r = m\omega_0^2 r + e\omega r B \implies \omega^2 - \omega_0^2 = (\omega - \omega_0)(\omega + \omega_0) = \frac{eB}{m}\omega
-   $$
+
+$$
+m\omega^2 r = m\omega_0^2 r + e\omega r B \implies \omega^2 - \omega_0^2 = (\omega - \omega_0)(\omega + \omega_0) = \frac{eB}{m}\omega
+$$
+
 3. **一阶近似求解拉莫尔频移 $\Delta\omega$ 与感生磁矩 $\Delta\mu$**：
    由于原子内部库仑力远大于外磁场洛伦兹力（$|\Delta\omega| \ll |\omega_0|$），取 $\omega + \omega_0 \approx 2\omega_0 \approx 2\omega$，保留至 $B$ 的一阶项，消去 $\omega_0$ 得：
-   $$
-   \Delta\omega = \omega - \omega_0 \approx \frac{eB}{2m} \qquad (\text{对正反两种绕行方向，角速度偏移量 }\Delta\omega\text{ 符号完全相同！})
-   $$
+
+$$
+\Delta\omega = \omega - \omega_0 \approx \frac{eB}{2m} \qquad (\text{对正反两种绕行方向，角速度偏移量 }\Delta\omega\text{ 符号完全相同！})
+$$
+
    这意味着原本磁矩与 $\vec{B}$ 同向的电子被减速（$|\omega|$ 减小），而原本磁矩与 $\vec{B}$ 反向的电子被加速（$|\omega|$ 增大）。因此，无论电子原本沿哪个方向绕行，单个电子产生的**感生磁偶极矩变化量**（Induced magnetic moment）恒为：
-   $$
-   \Delta\vec{\mu} = -\frac{e}{2}r^2 \Delta\vec{\omega} = -\frac{e^2 r^2}{4m}\vec{B}
-   $$
+
+$$
+\Delta\vec{\mu} = -\frac{e}{2}r^2 \Delta\vec{\omega} = -\frac{e^2 r^2}{4m}\vec{B}
+$$
+
    负号表明**抗磁体感生出的磁偶极矩永远与外加磁场 $\vec{B}$ 方向相反**，因此抗磁体的磁化率恒为负值（$\chi < 0$），且与温度无关。
 
 ### 2.3 铁磁性 (Ferromagnetism)、磁滞回线与居里温度
@@ -156,19 +165,25 @@ $$
 
 1. **交换相互作用（Exchange Interaction）**：
    铁磁体与顺磁体的本质区别在于：铁磁体相邻原子的永久磁偶极矩之间存在强烈的量子力学**交换相互作用**，系统的总能量可由海森堡模型表示为：
-   $$
-   U = -J \sum_{\langle ij \rangle} \vec{\mu}_i \cdot \vec{\mu}_j - \sum_i \vec{\mu}_i \cdot \vec{B}
-   $$
+
+$$
+U = -J \sum_{\langle ij \rangle} \vec{\mu}_i \cdot \vec{\mu}_j - \sum_i \vec{\mu}_i \cdot \vec{B}
+$$
+
    其中 $\langle ij \rangle$ 表示对最近邻原子对求和。当交换耦合常数 **$J > 0$** 时，相邻原子磁矩平行排列可大幅降低系统能量，从而在无外磁场（$\vec{B} = \vec{0}$）时也能维持自发平行排列（Spontaneous alignment）。（若 $J < 0$，相邻磁矩倾向于反平行排列，则称为**反铁磁性 Antiferromagnetism**，如铬 $\text{Cr}$、锰 $\text{Mn}$）。
+
 2. **磁畴（Magnetic Domains）**：
    为什么一块普通的铁块在自然状态下并不表现为强磁铁？因为宏观铁磁体内部自发分裂为许多微小的区域，称为**磁畴**（Magnetic domains，见 Figure 10.3）。每个磁畴内部的所有原子磁矩均高度平行排列（已达饱和），但不同磁畴之间的磁矩取向彼此闭合抵消，使宏观净磁矩为零。施加外磁场 $\vec{B}_{\text{ext}}$ 时，磁矩顺着外场方向的磁畴通过畴壁移动而不断扩大（Domain growth），且畴内磁矩转向外场方向，从而使整块样品获得极强的宏观磁化。
+
 3. **磁滞回线（Hysteresis Loop）**：
    铁磁体的磁化曲线具有**不可逆性**，称为**磁滞**（Hysteresis，见 Figure 10.2）：
+
    - 从未磁化状态 $a$ 出发，随外场 $H$ 增大沿初始磁化曲线到达**饱和磁化强度** $M_s$（点 $b$）；
    - 当外场降回 $H = 0$ 时，磁畴无法完全恢复原状，样品保留了非零的**剩余磁化强度 / 剩磁**（Remanent magnetization，点 $c$），这就形成了永磁体（Permanent magnet）；
    - 必须施加反向磁场至**矫顽力**（Coercive field, $-H_c$），才能使宏观磁化强度降为零；继续反向加场至负向饱和点 $d$ 再正向加场经过反向剩磁点 $e$ 回到 $b$，形成闭合的**磁滞回线**（Hysteresis loop $b\text{-}c\text{-}d\text{-}e\text{-}b$）。这种磁记忆效应是硬盘等磁信息存储（Magnetic storage）的物理基础。
 4. **居里温度（Curie Temperature, $T_C$）与相变**：
    交换相互作用（特征能量 $\sim J\mu^2$，倾向于有序排列）与热运动（特征能量 $\sim k_B T$，倾向于无序搅乱）相互竞争。当温度升高到临界温度——**居里温度** $T_C$（对铁约为 $1043\text{ K}$）以上时，热运动战胜交换作用，自发磁化消失（铁磁体发生相变转化为**顺磁体**，其磁化率遵循居里-外斯定律 $\chi \propto \frac{1}{T - T_C}$）。
+
 5. **反常霍尔效应（Anomalous Hall Effect, 1880）**：
    在铁磁材料中，由于材料自身的自发磁化强度 $\vec{M}$，即使外加磁场 $B = 0$，霍尔电阻率 $R_H$ 依然非零（且随 $B$ 呈现出与磁滞回线一致的回滞环）。在特定拓扑磁性材料中，甚至可以在零外磁场下观测到霍尔电导量子化的**量子反常霍尔效应**（Quantum Anomalous Hall Effect，薛其坤团队于 2013 年首次实验发现）。
 
@@ -248,7 +263,9 @@ $$
 **Problem Statement:**
 Consider a circular ring of radius $R$ placed in the $xy$-plane and its center located at the origin. The ring carries a current $I$, flowing counterclockwise when viewed from the positive $z$ axis.
 (a) For a point $\vec{r} = (r\sin\theta, 0, r\cos\theta)$ located in the $xz$-plane, show that for $r \gg R$ the magnetic field has the following form:
+
 $$\vec{B} = -\frac{\mu_0 \vec{\mu}}{4\pi r^3} + \frac{3\mu_0(\vec{\mu}\cdot\vec{r})\vec{r}}{4\pi r^5}$$
+
 where the magnetic dipole moment is $\vec{\mu} = I\pi R^2\hat{z}$.
 (b) What is the potential energy of a magnetic dipole $\vec{\mu}'$ if it is placed at $\vec{r} \ (r \gg R)$?
 
@@ -288,14 +305,17 @@ $$
 注意到在 $[0, 2\pi]$ 上积分时，凡是含单次 $\cos\phi$ 或 $\sin\phi$ 的项积分均为 $0$（$\int_0^{2\pi}\cos\phi\,d\phi = \int_0^{2\pi}\sin\phi\,d\phi = \int_0^{2\pi}\sin\phi\cos\phi\,d\phi = 0$），只有常数项（积分为 $2\pi$）和含 $\cos^2\phi$ 的项（$\int_0^{2\pi}\cos^2\phi\,d\phi = \pi$）非零！保留至领头阶 $\mathcal{O}(R^2/r^3)$：
 
 - **$x$ 分量**：来自 $(r\cos\theta\cos\phi)$ 与修正项 $\left(\frac{3R\sin\theta\cos\phi}{r}\right)$ 的乘积：
-  $$
-  B_x = \frac{\mu_0 I R}{4\pi r^3} \int_0^{2\pi} \frac{3R\sin\theta\cos\theta\cos^2\phi}{r} r\,d\phi = \frac{\mu_0 (I\pi R^2)}{4\pi r^3} (3\sin\theta\cos\theta) = \frac{3\mu_0 \mu \sin\theta\cos\theta}{4\pi r^3}
-  $$
+
+$$
+B_x = \frac{\mu_0 I R}{4\pi r^3} \int_0^{2\pi} \frac{3R\sin\theta\cos\theta\cos^2\phi}{r} r\,d\phi = \frac{\mu_0 (I\pi R^2)}{4\pi r^3} (3\sin\theta\cos\theta) = \frac{3\mu_0 \mu \sin\theta\cos\theta}{4\pi r^3}
+$$
+
 - **$y$ 分量**：因被积函数含 $\sin\phi$ 或 $\sin\phi\cos\phi$，积分精确为零：$B_y = 0$；
 - **$z$ 分量**：来自常数项 $R$（乘以 $1$）与 $(-r\sin\theta\cos\phi)$ 乘以修正项 $\left(\frac{3R\sin\theta\cos\phi}{r}\right)$ 的组合：
-  $$
-  B_z = \frac{\mu_0 I R}{4\pi r^3} \int_0^{2\pi} \left(R - 3R\sin^2\theta\cos^2\phi\right) d\phi = \frac{\mu_0 (I\pi R^2)}{4\pi r^3}\left(2 - 3\sin^2\theta\right) = \frac{\mu_0 \mu}{4\pi r^3}\left(3\cos^2\theta - 1\right)
-  $$
+
+$$
+B_z = \frac{\mu_0 I R}{4\pi r^3} \int_0^{2\pi} \left(R - 3R\sin^2\theta\cos^2\phi\right) d\phi = \frac{\mu_0 (I\pi R^2)}{4\pi r^3}\left(2 - 3\sin^2\theta\right) = \frac{\mu_0 \mu}{4\pi r^3}\left(3\cos^2\theta - 1\right)
+$$
 
 另一方面，注意到 $\vec{\mu} = \mu\hat{z}$，$\vec{r} = r(\sin\theta\,\hat{x} + \cos\theta\,\hat{z})$，故 $\vec{\mu}\cdot\vec{r} = \mu r\cos\theta$。将上面求出的分量合并为矢量形式：
 
@@ -330,24 +350,32 @@ A long solenoid with $n$ turns per unit length carries a free current $i$, and i
 
 1. **求磁场强度 $\vec{H}$**：
    在无限长螺线管外部，$\vec{H} = \vec{0}$。跨接螺线管管壁作矩形安培环路（管内平行于轴线的边长为 $l$），直接应用关于 $\vec{H}$ 的安培环路定理 $\oint_C \vec{H}\cdot d\vec{l} = i_{\text{free, enc}}$：
-   $$
-   Hl = (nl)i \implies \vec{H} = ni\,\hat{z} \qquad (\text{大小为 } H = ni)
-   $$
+
+$$
+Hl = (nl)i \implies \vec{H} = ni\,\hat{z} \qquad (\text{大小为 } H = ni)
+$$
+
 2. **求磁感应强度 $\vec{B}$**：
    由线性磁介质本构关系 $\vec{B} = \mu\vec{H} = \mu_r\mu_0\vec{H}$：
-   $$
-   \vec{B} = \mu_r \mu_0 n i\,\hat{z} \qquad (\text{大小为 } B = \mu_r \mu_0 n i)
-   $$
+
+$$
+\vec{B} = \mu_r \mu_0 n i\,\hat{z} \qquad (\text{大小为 } B = \mu_r \mu_0 n i)
+$$
+
 3. **求磁化强度 $\vec{M}$**：
    由 $\vec{M} = \chi\vec{H} = (\mu_r - 1)\vec{H}$（或 $\vec{M} = \frac{\vec{B}}{\mu_0} - \vec{H}$）：
-   $$
-   \vec{M} = (\mu_r - 1)n i\,\hat{z} \qquad (\text{大小为 } M = (\mu_r - 1)n i)
-   $$
+
+$$
+\vec{M} = (\mu_r - 1)n i\,\hat{z} \qquad (\text{大小为 } M = (\mu_r - 1)n i)
+$$
+
 4. **求磁介质圆柱外表面的束缚面电流密度 $\vec{K}_b$**：
    在圆柱形磁介质外表面上，外法向单位矢量为径向 $\hat{n} = \hat{r}$。由束缚面电流公式 $\vec{K}_b = \vec{M} \times \hat{n}$ 及柱坐标基矢叉乘关系 $\hat{z}\times\hat{r} = \hat{\phi}$：
-   $$
-   \vec{K}_b = \vec{M} \times \hat{r} = (\mu_r - 1)n i\,(\hat{z} \times \hat{r}) = (\mu_r - 1)n i\,\hat{\phi} \qquad (\text{大小为 } K_b = (\mu_r - 1)n i)
-   $$
+
+$$
+\vec{K}_b = \vec{M} \times \hat{r} = (\mu_r - 1)n i\,(\hat{z} \times \hat{r}) = (\mu_r - 1)n i\,\hat{\phi} \qquad (\text{大小为 } K_b = (\mu_r - 1)n i)
+$$
+
    （物理意义：当 $\mu_r > 1$ 时，磁介质表面的束缚面电流 $K_b$ 与螺线管自由面电流 $ni$ 的环绕方向相同，两者叠加的总面电流密度恰好为 $J_{s,\text{tot}} = ni + (\mu_r - 1)ni = \mu_r ni$，从而将管内磁场放大为 $\mu_r\mu_0 ni$！）。
 
 </details>
@@ -379,14 +407,18 @@ M = \mu n_+ - \mu n_- = n\mu \left( \frac{e^{\mu B/k_B T} - e^{-\mu B/k_B T}}{e^
 $$
 
 - **饱和磁化强度 $M_{\max}$**：当 $\frac{\mu B}{k_B T} \to \infty$ 时，$\tanh\left(\frac{\mu B}{k_B T}\right) \to 1$，所有偶极子完全对齐，故：
-  $$
-  M_{\max} = n\mu
-  $$
+
+$$
+M_{\max} = n\mu
+$$
+
 - **弱场高温极限（$\mu B \ll k_B T$）与居里常数 $C$**：
   当无量纲小量 $x = \frac{\mu B}{k_B T} \ll 1$ 时，利用一阶泰勒展开 $e^{\pm x} \approx 1 \pm x$（故 $\tanh x = \frac{(1+x)-(1-x)}{(1+x)+(1-x)} \approx x$）：
-  $$
-  M \approx n\mu \left(\frac{\mu B}{k_B T}\right) = \left(\frac{n\mu^2}{k_B}\right)\frac{B}{T} = C\frac{B}{T}
-  $$
+
+$$
+M \approx n\mu \left(\frac{\mu B}{k_B T}\right) = \left(\frac{n\mu^2}{k_B}\right)\frac{B}{T} = C\frac{B}{T}
+$$
+
   这正是居里定律，其中居里常数为 **$C = \dfrac{n\mu^2}{k_B}$**。
 
 ---
@@ -424,22 +456,29 @@ In a classical model of diamagnetism, an electron of charge $-e$ (with $e > 0$) 
 
 1. **情形 I：电子沿右手螺旋正方向（绕 $\hat{n}$ 逆时针 Counterclockwise）运动**：
    此时速度方向为 $+\hat{\phi}$，$\vec{v}\times\vec{B} = (\omega r\hat{\phi})\times(B\hat{n}) = +\omega r B\,\hat{r}$（指向圆外），由于电子带负电（$-e$），洛伦兹力 $\vec{F}_B = -e\omega r B\,\hat{r}$ **指向圆心**（与库仑引力同向，共同提供向心力）：
-   $$
-   m\omega^2 r = F_E + e\omega r B = m\omega_0^2 r + e\omega r B \implies \omega^2 - \omega_0^2 = \frac{eB}{m}\omega
-   $$
+
+$$
+m\omega^2 r = F_E + e\omega r B = m\omega_0^2 r + e\omega r B \implies \omega^2 - \omega_0^2 = \frac{eB}{m}\omega
+$$
+
    设 $\omega = \omega_0 + \Delta\omega_1$，保留至 $B$ 的一阶小量（$\omega^2 - \omega_0^2 \approx 2\omega_0 \Delta\omega_1$，右侧 $\omega \approx \omega_0$）：
-   $$
-   2\omega_0 \Delta\omega_1 \approx \frac{eB}{m}\omega_0 \implies \Delta\omega_1 = +\frac{eB}{2m}, \qquad \omega_{\text{CCW}} = \omega_0 + \frac{eB}{2m}
-   $$
+
+$$
+2\omega_0 \Delta\omega_1 \approx \frac{eB}{m}\omega_0 \implies \Delta\omega_1 = +\frac{eB}{2m}, \qquad \omega_{\text{CCW}} = \omega_0 + \frac{eB}{2m}
+$$
+
 2. **情形 II：电子沿右手螺旋反方向（绕 $\hat{n}$ 顺时针 Clockwise）运动**：
    此时速度方向为 $-\hat{\phi}$，洛伦兹力 $\vec{F}_B = +e\omega r B\,\hat{r}$ **背离圆心向外**（抵消一部分库仑向心力）：
-   $$
-   m\omega^2 r = F_E - e\omega r B = m\omega_0^2 r - e\omega r B \implies \omega^2 - \omega_0^2 = -\frac{eB}{m}\omega
-   $$
+
+$$
+m\omega^2 r = F_E - e\omega r B = m\omega_0^2 r - e\omega r B \implies \omega^2 - \omega_0^2 = -\frac{eB}{m}\omega
+$$
+
    设 $\omega = \omega_0 + \Delta\omega_2$，同样保留至 $B$ 的一阶项：
-   $$
-   2\omega_0 \Delta\omega_2 \approx -\frac{eB}{m}\omega_0 \implies \Delta\omega_2 = -\frac{eB}{2m}, \qquad \omega_{\text{CW}} = \omega_0 - \frac{eB}{2m}
-   $$
+
+$$
+2\omega_0 \Delta\omega_2 \approx -\frac{eB}{m}\omega_0 \implies \Delta\omega_2 = -\frac{eB}{2m}, \qquad \omega_{\text{CW}} = \omega_0 - \frac{eB}{2m}
+$$
 
 ---
 
@@ -449,15 +488,18 @@ In a classical model of diamagnetism, an electron of charge $-e$ (with $e > 0$) 
 1. **情形 I（电子逆时针运动）**：
    电流顺时针流动，由右手定则知初始磁矩方向沿 **$-\hat{n}$**（与 $\vec{B}$ 反向）：$\vec{\mu}_{\text{CCW}} = -\frac{1}{2}er^2\omega_{\text{CCW}}\,\hat{n}$。
    由于 $\Delta\omega_1 = +\frac{eB}{2m} > 0$（角速率增大，反向磁矩的模长变大），磁矩矢量的变化量为：
-   $$
-   \Delta\vec{\mu}_{\text{CCW}} = -\frac{1}{2}er^2 \Delta\omega_1\,\hat{n} = -\frac{e^2 r^2}{4m}B\hat{n} = -\frac{e^2 r^2}{4m}\vec{B}
-   $$
+
+$$
+\Delta\vec{\mu}_{\text{CCW}} = -\frac{1}{2}er^2 \Delta\omega_1\,\hat{n} = -\frac{e^2 r^2}{4m}B\hat{n} = -\frac{e^2 r^2}{4m}\vec{B}
+$$
+
 2. **情形 II（电子顺时针运动）**：
    电流逆时针流动，由右手定则知初始磁矩方向沿 **$+\hat{n}$**（与 $\vec{B}$ 同向）：$\vec{\mu}_{\text{CW}} = +\frac{1}{2}er^2\omega_{\text{CW}}\,\hat{n}$。
    由于 $\Delta\omega_2 = -\frac{eB}{2m} < 0$（角速率减小，同向磁矩的模长变小），磁矩矢量的变化量为：
-   $$
-   \Delta\vec{\mu}_{\text{CW}} = +\frac{1}{2}er^2 \Delta\omega_2\,\hat{n} = -\frac{e^2 r^2}{4m}B\hat{n} = -\frac{e^2 r^2}{4m}\vec{B}
-   $$
+
+$$
+\Delta\vec{\mu}_{\text{CW}} = +\frac{1}{2}er^2 \Delta\omega_2\,\hat{n} = -\frac{e^2 r^2}{4m}B\hat{n} = -\frac{e^2 r^2}{4m}\vec{B}
+$$
 
 **结论**：无论电子原本沿哪个方向绕核旋转，外磁场诱导出的轨道磁偶极矩变化量恒为 **$\Delta\vec{\mu} = -\dfrac{e^2 r^2}{4m}\vec{B}$**，永远与外加磁场 $\vec{B}$ 方向相反！
 

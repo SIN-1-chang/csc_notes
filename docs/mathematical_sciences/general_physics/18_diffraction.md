@@ -55,17 +55,23 @@ $$
 设平面波（波长 $\lambda$）垂直入射宽为 $a$ 的长狭缝，远场条件下（$D \gg a$）各条光线以近似相同的角度 $\theta$ 射向屏幕：
 
 1. **第一级暗纹（$m = 1$）**：将狭缝平分为上下两个宽为 $a/2$ 的子带。取上子带顶端光线 $r_1$ 与下子带顶端光线 $r_2$，若它们到达屏幕时程差为 $\lambda/2$，则两子带内任意对应位置的光线均成对相消：
-   $$
-   \frac{a}{2}\sin\theta = \frac{\lambda}{2} \implies \sin\theta = \frac{\lambda}{a}
-   $$
+
+$$
+\frac{a}{2}\sin\theta = \frac{\lambda}{2} \implies \sin\theta = \frac{\lambda}{a}
+$$
+
 2. **第二级暗纹（$m = 2$）**：将狭缝平分为四个宽为 $a/4$ 的子带，令相邻两子带对应光线程差为 $\lambda/2$（两两成对抵消）：
-   $$
-   \frac{a}{4}\sin\theta = \frac{\lambda}{2} \implies a\sin\theta = 2\lambda
-   $$
+
+$$
+\frac{a}{4}\sin\theta = \frac{\lambda}{2} \implies a\sin\theta = 2\lambda
+$$
+
 3. **一般暗纹条件**（上下对称分布）：
-   $$
-   a\sin\theta = m\lambda, \qquad m = \pm 1, \pm 2, \pm 3, \dots
-   $$
+
+$$
+a\sin\theta = m\lambda, \qquad m = \pm 1, \pm 2, \pm 3, \dots
+$$
+
    *(注：$m = 0$ 对应中央亮纹中心，不是暗纹。)*
 
 * **临界情形 $a = \lambda$**：第一级暗纹出现在 $\sin\theta = 1 \implies \theta = \pm 90^\circ$，此时**中央亮纹铺满整个观察屏**；若 $a < \lambda$，则屏幕上不再出现衍射暗纹（退化为近似均匀扩散的球面/柱面波）。
@@ -115,13 +121,16 @@ $$
 
 1. 由弧长公式得圆弧半径：$E_m = R\phi \implies R = \dfrac{E_m}{\phi}$。
 2. 合振幅 $E_\theta$ 即为该圆弧所对的弦长（由等腰三角形余弦定理 $E_\theta^2 = 2R^2 - 2R^2\cos\phi = 4R^2\sin^2(\phi/2)$）：
-   $$
-   E_\theta = 2R\sin\frac{\phi}{2} = \frac{2E_m}{\phi}\sin\frac{\phi}{2} = E_m\frac{\sin\alpha}{\alpha}
-   $$
+
+$$
+E_\theta = 2R\sin\frac{\phi}{2} = \frac{2E_m}{\phi}\sin\frac{\phi}{2} = E_m\frac{\sin\alpha}{\alpha}
+$$
+
 3. 平方即得相对光强：
-   $$
-   \frac{I(\theta)}{I_{\max}} = \frac{E_\theta^2}{E_m^2} = \left(\frac{\sin\alpha}{\alpha}\right)^2
-   $$
+
+$$
+\frac{I(\theta)}{I_{\max}} = \frac{E_\theta^2}{E_m^2} = \left(\frac{\sin\alpha}{\alpha}\right)^2
+$$
 
 **关键相量状态速查（对应课件 Fig. 3 / 讲义 Fig. 4.8）**：
 
@@ -196,17 +205,22 @@ $$
 当光通过直径为 $a$（或记作 $d$）的圆孔（如透镜光圈、望远镜口径、人眼瞳孔）时，远场图样是圆盘二维傅里叶变换（含一阶贝塞尔函数 $J_1$）形成的**艾里斑（Airy Pattern）**——中央亮圆盘外围环绕若干渐暗同心亮环。
 
 * **圆孔第一级暗环条件**（对比单缝 $\sin\theta = \lambda/a$，多出几何因子 **1.22**）：
-  $$
-  \sin\theta = 1.22\frac{\lambda}{a}
-  $$
+
+$$
+\sin\theta = 1.22\frac{\lambda}{a}
+$$
+
 * **瑞利判据（Rayleigh's Criterion）**：两个遥远点光源发出的衍射图样，当**一个光源的中央主极大中心刚好落在另一个光源的第一级暗环上**时，两者刚好可被分辨，对应最小分辨角：
-  $$
-  \theta_R = \arcsin\!\left(\frac{1.22\lambda}{a}\right) \approx 1.22\frac{\lambda}{a}
-  $$
+
+$$
+\theta_R = \arcsin\!\left(\frac{1.22\lambda}{a}\right) \approx 1.22\frac{\lambda}{a}
+$$
+
 * **空间最小可分辨间距**：若两物体距光学孔径距离为 $D$、间距为 $L$（张角 $\theta \approx L/D$），可分辨条件为 $\theta > \theta_R$，即：
-  $$
-  L > 1.22\frac{\lambda D}{a}
-  $$
+
+$$
+L > 1.22\frac{\lambda D}{a}
+$$
 
 ### 3.2 典型应用：人眼分辨极限与芯片光刻
 
@@ -217,52 +231,46 @@ $$
 
 ## 4 课后作业重点精解 (Homework 09: P9-4)
 
-!!! tip "题面核对说明"
-    当前上下文仅保留 `homework09_25.pdf` 中 **P9-4** 的考点说明（单缝衍射次极大满足 $\tan\alpha = \alpha$ 及数值精确求解）。以下给出完整解析推导、前三级次极大的精确数值解（含牛顿迭代流程）与相对光强对比表；若原题另有指定参数小问，贴出题面即可补算。
-
 <details markdown="1">
-<summary>P9-4: 单缝衍射次极大条件 $\tan\alpha = \alpha$ 的推导与精确求解</summary>
+<summary>P9-4: 单缝衍射次极大条件 $\tan\alpha = \alpha$ 的推导与前三级精确求解 `(a)–(g)`</summary>
 
-#### 1. 极值条件推导
+**题目（原题直译）**：单缝夫琅禾费衍射光强为 $I(\theta) = I_m\left(\dfrac{\sin\alpha}{\alpha}\right)^2$。
 
-单缝夫琅禾费衍射光强为 $I(\alpha) = I_{\max}\left(\dfrac{\sin\alpha}{\alpha}\right)^2$，其中 $\alpha = \dfrac{\pi a}{\lambda}\sin\theta$。对 $\alpha$ 求导并令其为零：
+- **(a)** 证明对 $\alpha$ 求导并令结果为零，可精确得到次极大位置满足超越方程 $\tan\alpha = \alpha$；
+- 再结合 $\alpha = \left(m + \frac{1}{2}\right)\pi$（注意这些 $m$ **不是整数**，因为次极大并不严格位于两暗纹正中点），分别求：
+  - **(b)(c)** 最小正根 $\alpha_1$ 及对应 $m_1$；
+  - **(d)(e)** 第二小正根 $\alpha_2$ 及对应 $m_2$；
+  - **(f)(g)** 第三小正根 $\alpha_3$ 及对应 $m_3$。
 
-$$
-\frac{dI}{d\alpha} = 2 I_{\max}\frac{\sin\alpha}{\alpha}\cdot\frac{\alpha\cos\alpha - \sin\alpha}{\alpha^2} = 0
-$$
+**解题思路**：对 $\frac{\sin\alpha}{\alpha}$ 用商法则求导 → 舍去暗纹 $\sin\alpha = 0$ 得到 $\tan\alpha = \alpha$ → 用牛顿迭代法在略小于 $(k + \frac{1}{2})\pi$ 处求解。
 
-* **极小值（暗纹）**：$\sin\alpha = 0$ 且 $\alpha \neq 0$，即 $\alpha = \pm m\pi \ (m = 1, 2, 3, \dots)$，给出 $I = 0$。
-* **中央主极大**：$\lim_{\alpha \to 0}\dfrac{\alpha\cos\alpha - \sin\alpha}{\alpha^3} = -\dfrac{1}{3}$，同时 $\sin\alpha/\alpha \to 1$，确为极大值 $I(0) = I_{\max}$。
-* **次极大（Secondary maxima）**：由 $\alpha\cos\alpha - \sin\alpha = 0$（且 $\cos\alpha \neq 0$）得超越方程：
-  $$
-  \tan\alpha = \alpha
-  $$
+**详细解答**：
 
-#### 2. 精确光强化简恒等式
-
-在满足 $\tan\alpha_m = \alpha_m$ 的次极大点处，利用 $\sin^2\alpha_m = \dfrac{\tan^2\alpha_m}{1 + \tan^2\alpha_m} = \dfrac{\alpha_m^2}{1 + \alpha_m^2}$，可直接消去三角函数得到次极大的**精确相对光强**：
+**(a) 极值条件推导**：
 
 $$
-\frac{I(\alpha_m)}{I_{\max}} = \left(\frac{\sin\alpha_m}{\alpha_m}\right)^2 = \frac{1}{1 + \alpha_m^2}
+\frac{dI}{d\alpha} = 2I_m\frac{\sin\alpha}{\alpha}\cdot\frac{\alpha\cos\alpha - \sin\alpha}{\alpha^2} = 0
 $$
 
-#### 3. 数值求解（牛顿迭代法）
-
-该超越方程无法用初等函数显式解出，可通过**图解法**（寻找 $y = \tan\alpha$ 与直线 $y = \alpha$ 的交点）确定初值 $\alpha^{(0)} = \left(m + \frac{1}{2}\right)\pi$ 略向左偏的位置，再令 $f(\alpha) = \tan\alpha - \alpha$、$f'(\alpha) = \sec^2\alpha - 1 = \tan^2\alpha$，使用牛顿法（或变体 $g(\alpha) = \sin\alpha - \alpha\cos\alpha$，避免渐近线附近发散）迭代：
+- **暗纹（极小）**：$\sin\alpha = 0$（$\alpha \neq 0$），即 $\alpha = \pm k\pi$（$k=1,2,\dots$），此时 $I=0$。
+- **中央主极大**：$\alpha \to 0$ 时 $\sin\alpha/\alpha \to 1$，取全局极大 $I(0) = I_m$。
+- **次极大**：由 $\alpha\cos\alpha - \sin\alpha = 0$（且 $\cos\alpha\neq 0$）得：
 
 $$
-\alpha^{(k+1)} = \alpha^{(k)} - \frac{\sin\alpha^{(k)} - \alpha^{(k)}\cos\alpha^{(k)}}{\alpha^{(k)}\sin\alpha^{(k)}}
+\tan\alpha = \alpha
 $$
 
-*(注：前几项渐近展开为 $\alpha_m \approx \beta - \dfrac{1}{\beta} - \dfrac{2}{3\beta^3} - \cdots$，其中 $\beta = \left(m + \frac{1}{2}\right)\pi$；由此可见随着 $m$ 增大，精确次极大位置越来越逼近两暗纹正中点 $\left(m + \frac{1}{2}\right)\pi$，但总是**略微偏向中央主极大一侧**。)*
+*(实用恒等式：在根 $\alpha_k$ 处利用 $\sin^2\alpha_k = \dfrac{\tan^2\alpha_k}{1+\tan^2\alpha_k} = \dfrac{\alpha_k^2}{1+\alpha_k^2}$，立得精确相对光强 $\dfrac{I(\alpha_k)}{I_m} = \dfrac{1}{1+\alpha_k^2}$！)*
 
-#### 4. 前三级次极大精确值 vs. 中点近似对比表
+**(b)–(g) 数值求解（牛顿迭代）**：
+令 $f(\alpha) = \tan\alpha - \alpha$，$f'(\alpha) = \sec^2\alpha - 1 = \tan^2\alpha$（或更稳健的 $g(\alpha) = \sin\alpha - \alpha\cos\alpha$，避免渐近线附近发散）。以 $\alpha^{(0)} = \left(k + \frac{1}{2}\right)\pi - 0.1$ 为初值迭代，再由 $m = \dfrac{\alpha}{\pi} - \dfrac{1}{2}$ 反解 $m$：
 
-| 次极大级次 $m$ | 精确解 $\alpha_m$ (rad) | $\alpha_m / \pi$ | 精确光强 $I_m/I_{\max} = \dfrac{1}{1+\alpha_m^2}$ | 中点近似 $(m+\frac{1}{2})\pi$ | 近似光强 $\dfrac{4}{(2m+1)^2\pi^2}$ |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| $0$（中央主极大） | $0$ | $0$ | $100\%$ | $0$ | $100\%$ |
-| **$1$** | **$4.4934$** | $1.4303$ | **$4.72\%$** | $4.7124$ ($1.5\pi$) | $4.50\%$ |
-| **$2$** | **$7.7253$** | $2.4590$ | **$1.65\%$** | $7.8540$ ($2.5\pi$) | $1.62\%$ |
-| **$3$** | **$10.9041$** | $3.4709$ | **$0.834\%$** | $10.9956$ ($3.5\pi$) | $0.827\%$ |
+| 次极大 | 对应小问 | 精确根 $\alpha$ (rad) | $\alpha$ (度) | $m = \frac{\alpha}{\pi} - \frac{1}{2}$ | 精确光强 $I/I_m = \frac{1}{1+\alpha^2}$ | 中点近似 $(k+\frac{1}{2})\pi$ |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 第 1 级 | **(b)(c)** | **`4.49341`** | `257.45°` | **`0.9303`** | **`4.72%`** | `4.7124` ($m=1$) |
+| 第 2 级 | **(d)(e)** | **`7.72525`** | `442.62°` | **`1.9590`** | **`1.65%`** | `7.8540` ($m=2$) |
+| 第 3 级 | **(f)(g)** | **`10.90412`** | `624.76°` | **`2.9709`** | **`0.834%`** | `10.9956` ($m=3$) |
+
+> **物理洞察**：三级次极大的 $m$ 依次为 **`0.930`、`1.959`、`2.971`**，都略小于整数 $1, 2, 3$——说明次极大**总是略微偏向中央主极大一侧**，且级次越高越接近暗纹中点。
 
 </details>

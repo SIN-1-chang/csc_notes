@@ -66,29 +66,37 @@ $$
 
 * **数学空间推广**：第 17 章的干涉叠加位于二维实空间 $\mathbb{R}^2$（等价于 $\mathbb{C}^1$）；引入偏振自由度后，态空间推广为由 $\lvert H\rangle, \lvert V\rangle$ 张成的**二维复矢量空间 $\mathbb{C}^2$**（即直和 $\mathbb{C}^1 \oplus \mathbb{C}^1$；*注：原课件/讲义中误印为张量积 $\mathbb{C}^1 \otimes \mathbb{C}^1$*）。
 * **复内积与正交性**：定义 $\langle A \vert B \rangle \equiv \tilde{A}^* \cdot \tilde{B}$。三组典型基底均满足正交归一关系：
-  $$
-  \langle H \vert V \rangle = \langle D \vert A \rangle = \langle L \vert R \rangle = 0
-  $$
+
+$$
+\langle H \vert V \rangle = \langle D \vert A \rangle = \langle L \vert R \rangle = 0
+$$
+
   任意偏振态均可表示为任一组正交基的复线性组合——这一数学结构直接预告了量子力学中的态矢量与叠加原理。
 
 <details markdown="1">
 <summary>展开推导：用对角基 $\lvert D\rangle, \lvert A\rangle$ 表示右旋圆偏振光 $\lvert R\rangle$（讲义 §6.1.1）</summary>
 
 1. 先反解 $\lvert H\rangle, \lvert V\rangle$：
-   $$
-   \lvert H\rangle = \frac{1}{\sqrt{2}}(\lvert D\rangle + \lvert A\rangle), \qquad \lvert V\rangle = \frac{1}{\sqrt{2}}(\lvert D\rangle - \lvert A\rangle)
-   $$
+
+$$
+\lvert H\rangle = \frac{1}{\sqrt{2}}(\lvert D\rangle + \lvert A\rangle), \qquad \lvert V\rangle = \frac{1}{\sqrt{2}}(\lvert D\rangle - \lvert A\rangle)
+$$
+
 2. 代入 $\lvert R\rangle = \dfrac{1}{\sqrt{2}}(\lvert H\rangle - i\lvert V\rangle)$：
-   $$
-   \lvert R\rangle = \frac{1}{2}\big[(1 - i)\lvert D\rangle + (1 + i)\lvert A\rangle\big] = \frac{1}{\sqrt{2}}\left(e^{-i\pi/4}\lvert D\rangle + e^{i\pi/4}\lvert A\rangle\right)
-   $$
+
+$$
+\lvert R\rangle = \frac{1}{2}\big[(1 - i)\lvert D\rangle + (1 + i)\lvert A\rangle\big] = \frac{1}{\sqrt{2}}\left(e^{-i\pi/4}\lvert D\rangle + e^{i\pi/4}\lvert A\rangle\right)
+$$
+
 3. 展开为实电场检验（可见单独的整体相位常被忽略，但两分量之间的**相对相位**叠加时至关重要）：
-   $$
-   \begin{aligned}
-   \vec{E}_D &= \frac{E_0}{\sqrt{2}}(\hat{i} + \hat{j})\cos\!\left(kz - \omega t - \frac{\pi}{4}\right), \\
-   \vec{E}_A &= \frac{E_0}{\sqrt{2}}(\hat{i} - \hat{j})\cos\!\left(kz - \omega t + \frac{\pi}{4}\right).
-   \end{aligned}
-   $$
+
+$$
+\begin{aligned}
+\vec{E}_D &= \frac{E_0}{\sqrt{2}}(\hat{i} + \hat{j})\cos\!\left(kz - \omega t - \frac{\pi}{4}\right), \\
+\vec{E}_A &= \frac{E_0}{\sqrt{2}}(\hat{i} - \hat{j})\cos\!\left(kz - \omega t + \frac{\pi}{4}\right).
+\end{aligned}
+$$
+
    利用和差化积相加即得 $\vec{E}_D + \vec{E}_A = E_0\big[\hat{i}\cos(kz - \omega t) + \hat{j}\sin(kz - \omega t)\big]$，确为右旋圆偏振光。
 
 </details>
@@ -100,9 +108,11 @@ $$
 ### 2.1 准单色波列与理想单色光
 
 * **非激光光源（准单色波列，Quasimonochromatic light trains）**：真实光源发射的是一系列相位随机衔接的有限长波列，其频谱振幅（或光强）大致呈钟形高斯分布（谱宽 $\Delta\omega = 2\pi\Delta\nu$）。单段波列的平均持续时间称为**相干时间（Coherence time）**：
-  $$
-  \Delta t_c = \frac{1}{\Delta\nu}
-  $$
+
+$$
+\Delta t_c = \frac{1}{\Delta\nu}
+$$
+
 * **理想单色平面波**：对应无限长波列，分解为任意两个正交分量后必然同频且保持恒定相位差 $\epsilon$，因此**理想单色平面波必定是完全偏振光**。
 * **激光实例**：在严格控温与减振条件下，连续波 He-Ne 气体激光器（$\lambda_0 = 1153$ nm）曾实现约 $8 \times 10^{-14}$ 的短期频率稳定度（Jaseja et al., *PRL* **10**, 165, 1963），对应极窄线宽约 $\Delta\nu \approx 20$ Hz。
 
@@ -123,13 +133,17 @@ $$
 偏振片（Polaroid sheet，由 Edwin Land 于 1932 年在本科期间发明）通过在塑料基底中嵌入定向排列的长链分子，**透射平行于偏振化方向（透光轴）的电场分量，吸收垂直分量**。
 
 1. **自然光通过单个偏振片**：因任意正交分解下两分量平均光强相等，出射光变为沿透光轴的线偏振光，光强减半：
-   $$
-   I = \frac{I_0}{2}
-   $$
+
+$$
+I = \frac{I_0}{2}
+$$
+
 2. **线偏振光通过检偏器（马吕斯定律）**：设入射偏振光偏振方向与透光轴夹角为 $\theta$，仅分量 $E_\parallel = E_0\cos\theta$ 透过，故出射光强为：
-   $$
-   I = I_0\cos^2\theta
-   $$
+
+$$
+I = I_0\cos^2\theta
+$$
+
 3. **起偏器 $P_1$ 与检偏器 $P_2$ 组合**：
    * 透光轴**平行**（$\theta = 0^\circ$）：透过 $P_1$ 的光全部透过 $P_2$（$I_2 = I_1 = I_0/2$）；
    * 透光轴**正交（Crossed，$\theta = 90^\circ$）**：理想情况下无光透过（$I_2 = 0$）。
@@ -176,18 +190,24 @@ $\Delta\theta$ 越小，透过光强比越大（$\Delta\theta = 0^\circ$ 最大�
 **题意**：自然光（光强 $I_0$）依次穿过三片偏振片：$P_1$ 透光轴平行 $y$ 轴；$P_2$ 透光轴相对 $y$ 轴逆时针转过 60°；$P_3$ 透光轴平行 $x$ 轴。求出射光强占比 $I_3 / I_0$。
 
 **解答**：
+
 1. 穿过 $P_1$（自然光起偏）：
-   $$
-   I_1 = \frac{1}{2}I_0
-   $$
+
+$$
+I_1 = \frac{1}{2}I_0
+$$
+
 2. 穿过 $P_2$（与 $P_1$ 夹角 $\theta_1 = 60^\circ$）：
-   $$
-   I_2 = I_1\cos^2 60^\circ = \frac{1}{2}I_0 \cdot \left(\frac{1}{2}\right)^2 = \frac{1}{8}I_0
-   $$
+
+$$
+I_2 = I_1\cos^2 60^\circ = \frac{1}{2}I_0 \cdot \left(\frac{1}{2}\right)^2 = \frac{1}{8}I_0
+$$
+
 3. 穿过 $P_3$（与 $P_2$ 夹角 $\theta_2 = 90^\circ - 60^\circ = 30^\circ$）：
-   $$
-   I_3 = I_2\cos^2 30^\circ = \frac{1}{8}I_0 \cdot \left(\frac{\sqrt{3}}{2}\right)^2 = \frac{3}{32}I_0 \approx 0.0938\,I_0
-   $$
+
+$$
+I_3 = I_2\cos^2 30^\circ = \frac{1}{8}I_0 \cdot \left(\frac{\sqrt{3}}{2}\right)^2 = \frac{3}{32}I_0 \approx 0.0938\,I_0
+$$
 
 *(物理趣点：原本 $P_1 \perp P_3$ 会完全挡光，但夹入斜置的 $P_2$ 后透光率变为 3/32 ≈ 9.38%，这是因为 $P_2$ 对偏振态作了投影旋转。)*
 
@@ -233,6 +253,7 @@ $\Delta\theta$ 越小，透过光强比越大（$\Delta\theta = 0^\circ$ 最大�
 ### 4.3 尼科耳棱镜 (Nicol Prism)
 
 将两块按特定角度切割的方解石晶体用加拿大树胶粘合而成（双折射 + 全反射起偏）：
+
 * **折射率参数**：加拿大树胶 $n = 1.55$；方解石 $n_o = 1.658$，$n_e = 1.486$。
 * **工作原理**：对 o 光而言是从光密射向光疏介质，临界角 $\theta_c = \arcsin(1.55 / 1.658) \approx 69.2^\circ$。设计切角使 o 光以约 76°（大于临界角）射向树胶层而发生**全内反射**被旁路吸收；e 光（有效折射率低于树胶）直接透射而出，获得高质量的线偏振光。
 
@@ -291,17 +312,23 @@ $$
 圆偏振光要求 $\alpha = \pi/4$（即 $A_{o1} = A_{e1} = \frac{\sqrt{2}}{2}A$），且 $\Delta\varphi = k\pi + \pi/2$，故 $\cos(\Delta\varphi + \pi) = \cos(\Delta\varphi) = 0$。
 
 1. **$P_1 \perp P_2$ 时**：$A_{e2} = A_{o2} = A\sin\alpha\cos\alpha = \frac{1}{2}A$，由余弦叠加公式：
-   $$
-   A_2 = \sqrt{A_{e2}^2 + A_{o2}^2 + 2A_{e2}A_{o2}\cos(\Delta\varphi + \pi)} = \sqrt{2}A\sin\alpha\cos\alpha = \frac{\sqrt{2}}{2}A
-   $$
+
+$$
+A_2 = \sqrt{A_{e2}^2 + A_{o2}^2 + 2A_{e2}A_{o2}\cos(\Delta\varphi + \pi)} = \sqrt{2}A\sin\alpha\cos\alpha = \frac{\sqrt{2}}{2}A
+$$
+
 2. **$P_1$ 与 $P_2$ 不正交时**（设 $P_2$ 与波晶片光轴夹角为任意 $\beta$）：
-   $$
-   A_{e2} = A_{e1}\cos\beta = \frac{\sqrt{2}}{2}A\cos\beta, \qquad A_{o2} = A_{o1}\sin\beta = \frac{\sqrt{2}}{2}A\sin\beta
-   $$
+
+$$
+A_{e2} = A_{e1}\cos\beta = \frac{\sqrt{2}}{2}A\cos\beta, \qquad A_{o2} = A_{o1}\sin\beta = \frac{\sqrt{2}}{2}A\sin\beta
+$$
+
    仍因 $\cos(\Delta\varphi + \pi) = 0$，交叉干涉项为零：
-   $$
-   A_2 = \sqrt{A_{e2}^2 + A_{o2}^2} = \sqrt{\frac{A^2}{2}(\cos^2\beta + \sin^2\beta)} = \frac{\sqrt{2}}{2}A
-   $$
+
+$$
+A_2 = \sqrt{A_{e2}^2 + A_{o2}^2} = \sqrt{\frac{A^2}{2}(\cos^2\beta + \sin^2\beta)} = \frac{\sqrt{2}}{2}A
+$$
+
    **结论**：圆偏振光通过旋转的检偏器 $P_2$ 时，透射振幅与光强保持恒定（$I_2 = I_1/2$），与 $\beta$ 无关。
 
 </details>
@@ -324,6 +351,7 @@ $$
 $$
 
 其中 $a$ 为旋光率（部分教材记作 $\alpha$），$d$ 为介质厚度。
+
 * **色散特征**：沿光轴方向，1 mm 厚石英片对红光、黄光、紫光的旋光角分别约为 **15°**、**21.7°**、**51°**。
 * **溶液浓度测定**：对糖溶液等旋光溶液，旋转角还与溶液浓度成正比（可用于旋光仪测糖度）。
 
@@ -331,46 +359,101 @@ $$
 
 ## 6 课后作业重点精解 (Homework 10: P10-1 ～ P10-3)
 
-!!! tip "题面核对说明"
-    当前上下文未附带 `homework10_25.pdf` 原件，仅保留此前记录的题型范围（P10-1、P10-3：偏振太阳镜与部分偏振光分量；P10-2：三偏振片马吕斯定律曲线读图）。下方提供通用解题框架，贴出原题数据或图像即可补算精确结果。
-
 <details markdown="1">
-<summary>P10-1 & P10-3: 部分偏振光分量分解与偏振太阳镜原理（通用公式）</summary>
+<summary>P10-1: 海滩部分偏振光与偏振太阳镜 `(a)` 站立 / `(b)` 侧躺</summary>
 
-将入射部分偏振光（总光强 $I_0$）分解为**非偏振（自然光）分量 $I_u$** 与**线偏振分量 $I_p$**，满足 $I_0 = I_u + I_p$。
+**题目（原题直译）**：海滩上由于沙子和海面反射，光通常是部分偏振的。某日傍晚，电场矢量的**水平分量振幅是竖直分量振幅的 $2.3$ 倍**（$E_h = 2.3 E_v$）。一位站立的游客戴上能**完全消除水平分量**的偏振太阳镜（即透光轴竖直）。求：
 
-1. **透过偏振片的光强随角度 $\theta$（相对 $I_p$ 振动方向）的变化**：
-   $$
-   I(\theta) = \frac{1}{2}I_u + I_p\cos^2\theta
-   $$
-2. **由极大/极小透射光强反解两分量与偏振度**：
-   * 最大透射光强（$\theta = 0^\circ$）：$I_{\max} = \dfrac{1}{2}I_u + I_p$；
-   * 最小透射光强（$\theta = 90^\circ$）：$I_{\min} = \dfrac{1}{2}I_u$；
-   * 反解得：$I_u = 2I_{\min}$，$I_p = I_{\max} - I_{\min}$，总光强 $I_0 = I_{\max} + I_{\min}$；
-   * **偏振度**：$P = \dfrac{I_p}{I_u + I_p} = \dfrac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}}$。
-3. **偏振太阳镜减弱眩光**：太阳光经水平路面/水面掠射反射后主要变为**水平线偏振光**（近布儒斯特角时几乎完全水平偏振）；因此偏振太阳镜的透光轴应设为**竖直方向**，以最大程度阻挡水平眩光反射分量，同时透过约 50% 的环境自然光。
+- **(a)** 戴上太阳镜后进入眼睛的光强占原来的几分之几？
+- **(b)** 若游客仍戴着这副眼镜**侧躺**下来，进入眼睛的光强占原来的几分之几？
+
+**解题思路**：光强正比于电场振幅的平方（$I \propto E^2$），切忌误用振幅比 $1 : 2.3$ 直接当光强比！
+
+**详细解答**：
+设竖直分量振幅为 $E_v$，则水平分量振幅 $E_h = 2.3 E_v$。未戴太阳镜时总光强为：
+
+$$
+I_0 \propto E_v^2 + E_h^2 = E_v^2 + (2.3 E_v)^2 = (1 + 5.29)E_v^2 = 6.29\,E_v^2
+$$
+
+- **(a) 站立（太阳镜透光轴竖直，仅透过 $E_v$）**：
+
+$$
+\frac{I_a}{I_0} = \frac{E_v^2}{E_v^2 + E_h^2} = \frac{1}{1 + 2.3^2} = \frac{1}{6.29} \approx \mathbf{0.159 \;(15.9\%)}
+$$
+
+- **(b) 侧躺（太阳镜随之旋转 $90^\circ$，透光轴变水平，仅透过 $E_h$）**：
+
+$$
+\frac{I_b}{I_0} = \frac{E_h^2}{E_v^2 + E_h^2} = \frac{5.29}{6.29} \approx \mathbf{0.841 \;(84.1\%)}
+$$
+
+> **物理洞察**：歪头看水面反光时偏振太阳镜反而会“失效”放进 84.1% 的强眩光，正是因为透光轴跟着头部转成水平方向了！（两结果之和恰好 $15.9\% + 84.1\% = 100\%$，可快速验算。）
 
 </details>
 
 <details markdown="1">
-<summary>P10-2: 三偏振片马吕斯定律曲线读图（通用模板）</summary>
+<summary>P10-2: 三偏振片马吕斯定律曲线读图（$\theta_2 = 90^\circ$ 透射比例）</summary>
 
-典型设置：自然光（光强 $I_0$）依次经过 $P_1, P_2, P_3$ 三片偏振片，通常固定 $P_1, P_3$ 夹角（如正交 $90^\circ$ 或已知角 $\phi$），连续旋转中间片 $P_2$（设 $P_2$ 与 $P_1$ 夹角为 $\theta$），读取透射光强曲线 $I_3(\theta)$：
+**题目（原题直译，据 `homework10_25.pdf` p. 3 原图读取）**：自然光（初始光强 $I_0$）依次穿过三片偏振片 $P_1, P_2, P_3$，它们的透光轴相对 $+y$ 轴逆时针转角为 $\theta_1, \theta_2, \theta_3$。其中 $\theta_1, \theta_3$ 固定，$\theta_2$ 可变。右图给出出射光强 $I$ 随 $\theta_2$（$0^\circ \sim 180^\circ$，每格 $20^\circ$）的变化曲线：曲线在 **$\theta_2 = 60^\circ$** 与 **$\theta_2 = 140^\circ$** 两处降为零，较大峰位于约 $10^\circ$ 处、较小峰位于约 $100^\circ$ 处（峰高比约 $2:1$）。求当 **$\theta_2 = 90^\circ$** 时，透射光强占初始光强 $I_0$ 的百分比。
 
-1. **透射光强函数**：
-   $$
-   I_3(\theta) = \frac{1}{2}I_0\cos^2\theta\cos^2(\phi - \theta)
-   $$
-   * 若 $P_1 \perp P_3$（$\phi = 90^\circ$），化简为：
-     $$
-     I_3(\theta) = \frac{1}{2}I_0\cos^2\theta\sin^2\theta = \frac{1}{8}I_0\sin^2(2\theta)
-     $$
-     最大值出现在 $\theta = 45^\circ, 135^\circ, \dots$，为 **$I_{3,\max} = \dfrac{1}{8}I_0$**（12.5%）；零点出现在 $\theta = 0^\circ, 90^\circ, 180^\circ$。
-   * 若 $P_1, P_3$ 夹角为一般值 $\phi$，利用积化和差：
-     $$
-     \cos\theta\cos(\phi - \theta) = \frac{1}{2}\big[\cos\phi + \cos(2\theta - \phi)\big]
-     $$
-     最大值在 $2\theta = \phi$（即 $P_2$ 平分 $P_1, P_3$ 夹角）处取得：$I_{3,\max} = \dfrac{1}{2}I_0\cos^4(\phi/2)$；零点在 $\theta = 90^\circ$ 和 $\theta = \phi - 90^\circ$ 处。
-2. **读图步骤**：从横轴零点读出 $\theta_1$（与 $P_1$ 垂直）和 $\theta_3$（与 $P_3$ 垂直）确定两偏振片相对角 $\phi$；再从纵轴峰值 $I_{3,\max}$ 与对应角度反解入射光强 $I_0$ 或待定夹角。
+**解题思路**：连续两次应用马吕斯定律得 $I(\theta_2) = \frac{1}{2}I_0\cos^2(\theta_2 - \theta_1)\cos^2(\theta_3 - \theta_2)$；**两个零点恰好对应 $\theta_2$ 分别垂直于 $P_1$ 与 $P_3$**，立刻反解出 $\theta_1$ 与 $\theta_3$！
+
+**详细解答**：
+
+1. **由零点反解固定角度 $\theta_1, \theta_3$**：
+   曲线在 $\theta_2 = 60^\circ$ 和 $\theta_2 = 140^\circ$ 处为零，因此两固定透光轴（取模 $180^\circ$）必与它们各差 $90^\circ$：
+
+$$
+60^\circ + 90^\circ = \mathbf{150^\circ}, \qquad 140^\circ - 90^\circ = \mathbf{50^\circ}
+$$
+
+   *(注意：对称性使 $(\theta_1, \theta_3) = (50^\circ, 150^\circ)$ 与 $(150^\circ, 50^\circ)$ 给出完全相同的透射光强函数！)*
+
+2. **用双峰比值校验读图无误**：
+   - 较小峰 $\theta_2 = 100^\circ$（平分 $50^\circ$ 与 $150^\circ$）：$\frac{1}{2}\cos^2(50^\circ)\cos^2(50^\circ) = 0.5\cos^4(50^\circ) \approx 8.54\%$；
+   - 较大峰 $\theta_2 = 10^\circ$（平分 $50^\circ$ 与 $-30^\circ$）：$\frac{1}{2}\cos^2(-40^\circ)\cos^2(140^\circ) = 0.5\cos^4(40^\circ) \approx 17.22\%$；
+   - 两峰高度比 $17.22 / 8.54 \approx \mathbf{2.02}$，与原图比例（约 $2.7 : 1.35$）完全一致！
+
+3. **代入 $\theta_2 = 90^\circ$ 计算透射百分比**：
+
+$$
+\frac{I(90^\circ)}{I_0} = \frac{1}{2}\cos^2(90^\circ - 50^\circ)\cos^2(150^\circ - 90^\circ) = \frac{1}{2}\cos^2(40^\circ)\cos^2(60^\circ)
+$$
+
+$$
+= 0.5 \times (0.76604)^2 \times (0.5000)^2 = 0.5 \times 0.58682 \times 0.2500 \approx \mathbf{0.0734 = 7.34\%}
+$$
+
+</details>
+
+<details markdown="1">
+<summary>P10-3: 部分偏振光经旋转偏振片光强变化 5 倍，求偏振光占比</summary>
+
+**题目（原题直译）**：一束部分偏振光可视为**线偏振光（光强 $I_p$）与非偏振光（光强 $I_u$）的混合**。将其垂直射入偏振片并绕光束旋转 $360^\circ$，若透射光强在旋转过程中**变化了 $5.0$ 倍**（即 $I_{\max} / I_{\min} = 5.0$），求原光束中**偏振光分量**占总光强的比例。
+
+**解题思路**：自然光过偏振片恒透一半（$\frac{1}{2}I_u$），线偏振光按 $\cos^2\theta$ 变化（最大 $I_p$、最小 $0$）。
+
+**详细解答**：
+
+1. 写极值表达式：
+
+$$
+I_{\max} = \frac{1}{2}I_u + I_p, \qquad I_{\min} = \frac{1}{2}I_u
+$$
+
+2. 代入比值条件 $I_{\max} / I_{\min} = 5.0$：
+
+$$
+\frac{\frac{1}{2}I_u + I_p}{\frac{1}{2}I_u} = 1 + \frac{2I_p}{I_u} = 5.0 \implies \frac{2I_p}{I_u} = 4.0 \implies I_p = 2I_u
+$$
+
+3. 计算偏振光分量占总光强 $I_{\text{total}} = I_p + I_u$ 的比例（即**偏振度 $P$**）：
+
+$$
+\frac{I_p}{I_p + I_u} = \frac{2I_u}{2I_u + I_u} = \mathbf{\frac{2}{3} \approx 66.7\%}
+$$
+
+*(快捷记忆公式：偏振度 $P = \dfrac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}} = \dfrac{5 - 1}{5 + 1} = \dfrac{4}{6} = \dfrac{2}{3}$！)*
 
 </details>

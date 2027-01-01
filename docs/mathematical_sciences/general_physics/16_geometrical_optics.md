@@ -16,9 +16,11 @@
 当点光源 $O$ 置于平面镜前垂直距离 $p$ 处时，发出的光线经平面镜遵循反射定律（$\theta_r = \theta_i$）反射。将反射光线向镜后反向延长，交于镜后垂直距离 $\lvert i \rvert = p$ 的像点 $I$。
 
 * **成像公式与符号**：按约定物距 $p > 0$，虚像像距为负，故平面镜满足：
-  $$
-  i = -p, \qquad m = -\frac{i}{p} = +1
-  $$
+
+$$
+i = -p, \qquad m = -\frac{i}{p} = +1
+$$
+
 * **扩展物体**：可视为表面无数点光源的集合，每个点各自在镜后等距处成虚像，合成为正立、等大的虚像。
 * **实像 vs. 虚像经验判据（讲义补充）**：想象在像的交点位置放置一块纸板，看光线是否真实汇聚到该处——**实像（Real image）**会在纸板上留下亮斑，而**虚像（Virtual image）**不会。
 
@@ -31,17 +33,23 @@
 
 1. 设远方平行光线沿垂直方向入射到镜面 $M, M', M'', \dots$，反射后全部汇聚于焦点 $O$（镜面顶点到焦点 $O$ 的最短距离记为焦距 $f$）。
 2. 根据费马原理，在均匀介质中各条光线从初始波阵面直线 $L$ 出发、经镜面反射到达焦点 $O$ 的用时应当相同，即总光程相等：
-   $$
-   \overline{LM} + \overline{MO} = \overline{L'M'} + \overline{M'O} = \overline{L''M''} + \overline{M''O}
-   $$
+
+$$
+\overline{LM} + \overline{MO} = \overline{L'M'} + \overline{M'O} = \overline{L''M''} + \overline{M''O}
+$$
+
 3. 在镜面后方取一条平行于 $L$、距焦点 $O$ 为 $2f$ 的基准直线 $\bar{L}$（准线），将每条反射段 $\overline{MO}$ 向镜后“展开”为平行直线段 $M\bar{L}$。总光程相等即等价于镜面上每一点到焦点 $O$ 的距离等于它到准线 $\bar{L}$ 的垂直距离：
-   $$
-   \overline{MO} = \overline{M\bar{L}}, \qquad \overline{M'O} = \overline{M'\bar{L'}}, \qquad \overline{M''O} = \overline{M''\bar{L''}}
-   $$
+
+$$
+\overline{MO} = \overline{M\bar{L}}, \qquad \overline{M'O} = \overline{M'\bar{L'}}, \qquad \overline{M''O} = \overline{M''\bar{L''}}
+$$
+
 4. 以镜面顶点为原点、对称轴为 $y$ 轴（焦点在 $(0, f)$，准线为 $y = -f$），轨迹方程为：
-   $$
-   \sqrt{x^2 + (y - f)^2} = y + f \implies x^2 = 4fy \implies y = \frac{1}{4f}x^2
-   $$
+
+$$
+\sqrt{x^2 + (y - f)^2} = y + f \implies x^2 = 4fy \implies y = \frac{1}{4f}x^2
+$$
+
    此即以焦距 $f$ 为参数的**抛物线**（三维空间旋转成抛物面）。
 
 </details>
@@ -84,21 +92,29 @@ $$
 按 `lecture16(1).pdf` 第 13 页坐标系（顶点在原点 $O$，对称轴为 $x$ 轴向右打开，焦点 $F = (f, 0)$，球心 $C = (r, 0)$）：
 
 1. **抛物面方程**：
-   $$
-   x = \frac{1}{4f}y^2
-   $$
+
+$$
+x = \frac{1}{4f}y^2
+$$
+
 2. **球面（圆弧）方程**：
-   $$
-   (x - r)^2 + y^2 = r^2 \implies x = r - \sqrt{r^2 - y^2}
-   $$
+
+$$
+(x - r)^2 + y^2 = r^2 \implies x = r - \sqrt{r^2 - y^2}
+$$
+
 3. **小孔径 / 近轴展开（$y \ll r$）**：利用二项式展开 $\sqrt{1 - u} \approx 1 - \frac{1}{2}u$：
-   $$
-   x = r\left[1 - \left(1 - \frac{y^2}{2r^2} + \cdots\right)\right] \approx \frac{1}{2r}y^2
-   $$
+
+$$
+x = r\left[1 - \left(1 - \frac{y^2}{2r^2} + \cdots\right)\right] \approx \frac{1}{2r}y^2
+$$
+
 4. **令顶点附近两曲线重合**：比较 $y^2$ 项系数：
-   $$
-   \frac{1}{2r} = \frac{1}{4f} \implies f = \frac{r}{2}
-   $$
+
+$$
+\frac{1}{2r} = \frac{1}{4f} \implies f = \frac{r}{2}
+$$
+
    （亦可直接由平面曲线曲率半径公式 $r = \left.\frac{(1 + x'^2)^{3/2}}{\lvert x'' \rvert}\right|_{y=0} = \frac{1}{1/(2f)} = 2f$ 得到。）
 
 </details>
@@ -124,6 +140,7 @@ $$
     * $p > f$（焦点以外）：$i > 0$，成**倒立实像**（位于镜前；$f < p < 2f$ 放大，$p = 2f$ 等大，$p > 2f$ 缩小）。
 
 **四条特征作图光线（任取两条交点即可定位像点）**：
+
 1. 平行于主光轴的入射光线，反射后通过焦点 $F$（凸面镜为反向延长线过 $F$）；
 2. 经过焦点 $F$（或延长线指向 $F$）的入射光线，反射后平行于主光轴；
 3. 经过球心 $C$（或延长线指向 $C$）的入射光线，沿原路垂直反射返回；
@@ -135,22 +152,31 @@ $$
 参照 `lecture16(1).pdf` 第 16 页图 (b)（凹面镜，物体 $ab$ 位于 $C$ 之外，实像 $de$ 倒立位于 $F$ 与 $C$ 之间）：
 
 1. **证明放大率公式**：光线 4 从物顶 $b$ 射向镜面顶点 $c$ 并关于主光轴对称反射到达像顶 $e$。因此直角三角形 $\triangle abc \sim \triangle dec$，有：
-   $$
-   \frac{\lvert de \rvert}{\lvert ab \rvert} = \frac{\overline{dc}}{\overline{ac}} = \frac{i}{p}
-   $$
+
+$$
+\frac{\lvert de \rvert}{\lvert ab \rvert} = \frac{\overline{dc}}{\overline{ac}} = \frac{i}{p}
+$$
+
    因像倒立，约定 $h' = -\lvert de \rvert$、$h = \lvert ab \rvert$，故 $m = \dfrac{h'}{h} = -\dfrac{i}{p}$。
+
 2. **证明成像公式**：光线 3 从 $b$ 过球心 $C$ 原路返回，形成另一对相似三角形 $\triangle abC \sim \triangle deC$，因此：
-   $$
-   \frac{\lvert de \rvert}{\lvert ab \rvert} = \frac{\overline{dC}}{\overline{aC}} = \frac{r - i}{p - r}
-   $$
+
+$$
+\frac{\lvert de \rvert}{\lvert ab \rvert} = \frac{\overline{dC}}{\overline{aC}} = \frac{r - i}{p - r}
+$$
+
 3. **联立两式**：
-   $$
-   \frac{i}{p} = \frac{r - i}{p - r} \implies i(p - r) = p(r - i) \implies 2ip = r(p + i)
-   $$
+
+$$
+\frac{i}{p} = \frac{r - i}{p - r} \implies i(p - r) = p(r - i) \implies 2ip = r(p + i)
+$$
+
    两边同除以 $ipr$ 并代入 $f = r/2$：
-   $$
-   \frac{2}{r} = \frac{1}{p} + \frac{1}{i} \implies \frac{1}{p} + \frac{1}{i} = \frac{1}{f}
-   $$
+
+$$
+\frac{2}{r} = \frac{1}{p} + \frac{1}{i} \implies \frac{1}{p} + \frac{1}{i} = \frac{1}{f}
+$$
+
    （严格来说，若考虑顶点与球面边缘的矢高差 $\delta = \frac{h^2}{2r}$，该关系在旁轴小角近似下成立。）
 
 </details>
@@ -182,14 +208,19 @@ $$
 **透镜（Lens）**是由两个共轴折射面组成的透明光学元件，只有当透镜折射率 $n$ 与周围介质折射率 $n_{\text{medium}}$ 不同时才能使光线偏折成像。**薄透镜（Thin lens）**指透镜最大厚度远小于物距 $p$、像距 $i$ 以及两表面曲率半径 $\lvert r_1 \rvert, \lvert r_2 \rvert$。
 
 **1. 磨镜者公式（Lens Maker's Equation，推导见 §5 P8-5）**：
+
 * 置于**空气中**（$n_{\text{medium}} \approx 1$）：
-  $$
-  \frac{1}{f} = (n - 1)\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
-  $$
+
+$$
+\frac{1}{f} = (n - 1)\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
+$$
+
 * 置于**一般介质中**（折射率 $n_{\text{medium}}$，如玉米油、水）：将 $n$ 替换为相对折射率 $n / n_{\text{medium}}$：
-  $$
-  \frac{1}{f} = \left(\frac{n}{n_{\text{medium}}} - 1\right)\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
-  $$
+
+$$
+\frac{1}{f} = \left(\frac{n}{n_{\text{medium}}} - 1\right)\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
+$$
+
   其中 $r_1$ 为**靠近物体一侧**表面的曲率半径，$r_2$ 为另一侧表面的曲率半径；正负号沿用球面折射规则（面对入射光凸起为正，凹陷为负）。
 
 **2. 薄透镜成像公式与放大率（形式与球面镜完全相同）**：
@@ -203,6 +234,7 @@ $$
 * *(注：若周围介质折射率高于透镜材料 $n_{\text{medium}} > n$，因子 $(n/n_{\text{medium}} - 1) < 0$，原本双凸的会聚透镜会反转为发散透镜！)*
 
 **3. 薄透镜三条特征作图光线**（对会聚透镜直接适用；发散透镜将焦点换作反向/正向延长线过虚焦点）：
+
 1. 平行于主光轴的光线，折射后通过像方焦点 $F_2$（发散透镜为反向延长线过物侧虚焦点 $F_2$）；
 2. 经过物方焦点 $F_1$（发散透镜为延长线指向异侧虚焦点 $F_1$）的光线，折射后平行于主光轴；
 3. 指向透镜中心（光心）的光线，因两表面在该处近乎平行，折射方向**基本不变**（直线穿过）。
@@ -233,14 +265,16 @@ $$
 ### 4.2 薄透镜组合规则与虚物处理
 
 对双透镜（或透镜+反射镜、多透镜）系统，**按光线传播顺序逐个应用单透镜公式**：
+
 1. 先用透镜 1 求出第一级像 $I_1$ 的位置 $i_1$ 及放大率 $m_1 = -i_1/p_1$；
 2. 将 $I_1$ 当作透镜 2 的物体：
    * 若 $I_1$ 位于透镜 2 **左侧（入射侧）**，为正常实物，物距 $p_2 = d - i_1 > 0$（$d$ 为两透镜间距）；
    * **唯一例外——虚物**：若 $I_1$ 落在透镜 2 **右侧（出射侧）**，仍将其作为透镜 2 的物体，但**物距取负值 $p_2 = -(i_1 - d) = d - i_1 < 0$**；
 3. **系统总横向放大率**等于各元件横向放大率之积：
-   $$
-   M = m_1 m_2 \cdots m_k
-   $$
+
+$$
+M = m_1 m_2 \cdots m_k
+$$
 
 ### 4.3 复式显微镜 (Compound Microscope)
 
@@ -249,9 +283,11 @@ $$
 * **物镜**：物体放在略大于焦距处（$p_1 \gtrsim f_{\text{ob}}$），在镜筒内形成远大于物距的倒立放大实像 $I$（像距 $i_1 \approx f_{\text{ob}} + s$，其中 $s$ 为两透镜内焦点 $F_2$ 与 $F_1'$ 的间距，即镜筒光学长度）。
 * **目镜**：实像 $I$ 位于目镜焦距以内（$p_2 \le f_{\text{ey}}$，理想情况置于 $F_1'$ 上以向无穷远发出平行光线，减轻眼疲劳），充当放大镜提供约 $25\text{ cm} / f_{\text{ey}}$ 的角放大率。
 * **两镜间距与总放大率**：两镜间距为 $f_{\text{ob}} + s + f_{\text{ey}}$，总放大率为：
-  $$
-  M = m_1 m_2 \approx -\frac{f_{\text{ob}} + s}{f_{\text{ob}}} \cdot \frac{25\text{ cm}}{f_{\text{ey}}} \xrightarrow{s \gg f_{\text{ob}}} -\frac{s}{f_{\text{ob}}} \cdot \frac{25\text{ cm}}{f_{\text{ey}}}
-  $$
+
+$$
+M = m_1 m_2 \approx -\frac{f_{\text{ob}} + s}{f_{\text{ob}}} \cdot \frac{25\text{ cm}}{f_{\text{ey}}} \xrightarrow{s \gg f_{\text{ob}}} -\frac{s}{f_{\text{ob}}} \cdot \frac{25\text{ cm}}{f_{\text{ey}}}
+$$
+
   负号表示最终虚像 $I'$ 相对原物体 $O$ 是倒立的。
 
 ### 4.4 复杂透镜组与厚透镜（光线追迹）
@@ -278,6 +314,7 @@ $$
 ---
 
 **证明**：
+
 1. **外角定理建立角度关系**：设从 $O$ 发出的光线与主光轴夹角为 $\alpha$，在点 $a$ 处入射球面（入射角 $\theta_1$，折射角 $\theta_2$），法线 $aC$ 与主光轴夹角为 $\beta$，折射光线 $aI$ 与主光轴夹角为 $\gamma$。
 
 ![凸球面折射成像公式光路](assets/16/spherical_refraction.svg)
@@ -285,30 +322,42 @@ $$
 *图 16.2（复引）　球面折射外角定理与旁轴角度 α, β, γ, θ1, θ2 定义*
 
    * 在 $\triangle OaC$ 中，外角等于两不相邻内角之和：
-     $$
-     \theta_1 = \alpha + \beta
-     $$
+
+$$
+\theta_1 = \alpha + \beta
+$$
+
    * 在 $\triangle aCI$ 中，外角 $\beta = \theta_2 + \gamma$，故：
-     $$
-     \theta_2 = \beta - \gamma
-     $$
+
+$$
+\theta_2 = \beta - \gamma
+$$
+
 2. **斯涅尔定律与小角近似**：
    由斯涅尔定律 $n_1 \sin\theta_1 = n_2 \sin\theta_2$，在旁轴小角近似（$\sin\theta \approx \theta$）下化为：
-   $$
-   n_1 \theta_1 \approx n_2 \theta_2 \implies n_1(\alpha + \beta) \approx n_2(\beta - \gamma)
-   $$
+
+$$
+n_1 \theta_1 \approx n_2 \theta_2 \implies n_1(\alpha + \beta) \approx n_2(\beta - \gamma)
+$$
+
    整理得：
-   $$
-   n_1 \alpha + n_2 \gamma \approx (n_2 - n_1)\beta
-   $$
+
+$$
+n_1 \alpha + n_2 \gamma \approx (n_2 - n_1)\beta
+$$
+
 3. **几何长度替换**：从入射点 $a$ 向主光轴作垂线，设垂足距顶点 $c$ 的水平小偏移为 $\delta$、垂线高为 $h$。因角均很小，$\delta \approx h^2/(2r)$ 为高阶小量可忽略（$\tan\theta \approx \theta$）：
-   $$
-   \alpha \approx \tan\alpha = \frac{h}{p + \delta} \approx \frac{h}{p}, \qquad \beta \approx \tan\beta = \frac{h}{r - \delta} \approx \frac{h}{r}, \qquad \gamma \approx \tan\gamma = \frac{h}{i - \delta} \approx \frac{h}{i}
-   $$
+
+$$
+\alpha \approx \tan\alpha = \frac{h}{p + \delta} \approx \frac{h}{p}, \qquad \beta \approx \tan\beta = \frac{h}{r - \delta} \approx \frac{h}{r}, \qquad \gamma \approx \tan\gamma = \frac{h}{i - \delta} \approx \frac{h}{i}
+$$
+
 4. **代入消去 $h$**：
-   $$
-   n_1\frac{h}{p} + n_2\frac{h}{i} = (n_2 - n_1)\frac{h}{r} \implies \frac{n_1}{p} + \frac{n_2}{i} = \frac{n_2 - n_1}{r}
-   $$
+
+$$
+n_1\frac{h}{p} + n_2\frac{h}{i} = (n_2 - n_1)\frac{h}{r} \implies \frac{n_1}{p} + \frac{n_2}{i} = \frac{n_2 - n_1}{r}
+$$
+
    （按§3.3 的符号规则，该公式可推广到任意凹凸组合以及虚像 $i < 0$ 的情况。）
 
 </details>
@@ -329,33 +378,44 @@ $$
 
 1. **第一次折射（表面 1：由 $n_{\text{medium}}$ 进入 $n$，曲率半径 $r_1$）**：
    设实物距表面 1 为 $p$，经表面 1 折射后形成中间像 $I_1$，像距记为 $i_1$。由 P8-4 的球面折射公式：
-   $$
-   \frac{n_{\text{medium}}}{p} + \frac{n}{i_1} = \frac{n - n_{\text{medium}}}{r_1} \tag{1}
-   $$
+
+$$
+\frac{n_{\text{medium}}}{p} + \frac{n}{i_1} = \frac{n - n_{\text{medium}}}{r_1} \tag{1}
+$$
+
 2. **第二次折射（表面 2：由 $n$ 回到 $n_{\text{medium}}$，曲率半径 $r_2$）**：
    中间像 $I_1$ 作为表面 2 的物体，其相对表面 2 的物距 $p_2$ 统一满足：
-   $$
-   p_2 = t - i_1
-   $$
+
+$$
+p_2 = t - i_1
+$$
+
    * 验证：若 $i_1 > 0$ 且 $I_1$ 位于表面 2 后方（$i_1 > t$），则 $I_1$ 是表面 2 的**虚物**，物距 $p_2 = -(i_1 - t) = t - i_1 < 0$；若 $i_1 < 0$（虚像在表面 1 前方），则是表面 2 的**实物**，物距 $p_2 = t + \lvert i_1 \rvert = t - i_1 > 0$。
    * 取薄透镜近似 $t \to 0$，得 **$p_2 = -i_1$**。
    * 对表面 2 再次应用球面折射公式（注意此时光线由 $n$ 射向 $n_{\text{medium}}$，且 $r_2$ 仍沿用“面对入射光凸起为正、凹陷为负”的统一规则）：
-     $$
-     \frac{n}{p_2} + \frac{n_{\text{medium}}}{i} = \frac{n_{\text{medium}} - n}{r_2} \implies -\frac{n}{i_1} + \frac{n_{\text{medium}}}{i} = -\frac{n - n_{\text{medium}}}{r_2} \tag{2}
-     $$
+
+$$
+\frac{n}{p_2} + \frac{n_{\text{medium}}}{i} = \frac{n_{\text{medium}} - n}{r_2} \implies -\frac{n}{i_1} + \frac{n_{\text{medium}}}{i} = -\frac{n - n_{\text{medium}}}{r_2} \tag{2}
+$$
+
 3. **两式相加消去中间像距 $i_1$**：
    (1) + (2) 得：
-   $$
-   \frac{n_{\text{medium}}}{p} + \frac{n_{\text{medium}}}{i} = (n - n_{\text{medium}})\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
-   $$
+
+$$
+\frac{n_{\text{medium}}}{p} + \frac{n_{\text{medium}}}{i} = (n - n_{\text{medium}})\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
+$$
+
    两边同除以 $n_{\text{medium}}$：
-   $$
-   \frac{1}{p} + \frac{1}{i} = \left(\frac{n}{n_{\text{medium}}} - 1\right)\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
-   $$
+
+$$
+\frac{1}{p} + \frac{1}{i} = \left(\frac{n}{n_{\text{medium}}} - 1\right)\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
+$$
+
 4. **取平行光入射定义焦距**：令物距 $p \to \infty$，此时像距即为焦距 $i = f$，立即得到磨镜者公式（同时验证了薄透镜成像公式 $\frac{1}{p} + \frac{1}{i} = \frac{1}{f}$）：
-   $$
-   \frac{1}{f} = \left(\frac{n}{n_{\text{medium}}} - 1\right)\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
-   $$
+
+$$
+\frac{1}{f} = \left(\frac{n}{n_{\text{medium}}} - 1\right)\left(\frac{1}{r_1} - \frac{1}{r_2}\right)
+$$
 
    *(验算特例：双凸透镜在空气中 $r_1 > 0, \ r_2 < 0, \ n > 1$，则 $\frac{1}{r_1} - \frac{1}{r_2} > 0 \implies f > 0$，确为会聚透镜。)*
 
@@ -380,13 +440,15 @@ $$
 
 
 **证明**：
+
 1. 设两折射面内的折射角分别为 $\theta_1', \theta_2'$。由对称出射与斯涅耳定律 $\sin\theta = n\sin\theta_1' = n\sin\theta_2'$，得 $\theta_1' = \theta_2' \equiv \theta'$。
 2. 由棱镜内部三角形（两法线夹角为 $\pi - \phi$）：$\theta_1' + \theta_2' = \phi \implies \theta' = \dfrac{\phi}{2}$。
 3. 总偏向角为两界面偏折角之和：$\psi = (\theta - \theta_1') + (\theta - \theta_2') = 2\theta - \phi \implies \theta = \dfrac{\psi + \phi}{2}$。
 4. 代回斯涅耳定律 $n = \dfrac{\sin\theta}{\sin\theta'}$ 即得证：
-   $$
-   n = \frac{\sin\frac{1}{2}(\psi + \phi)}{\sin\frac{1}{2}\phi}
-   $$
+
+$$
+n = \frac{\sin\frac{1}{2}(\psi + \phi)}{\sin\frac{1}{2}\phi}
+$$
 
 </details>
 

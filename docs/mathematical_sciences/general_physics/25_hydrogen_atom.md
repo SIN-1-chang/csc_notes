@@ -39,14 +39,17 @@ $$
 
 1. 电子像行星绕太阳一样沿圆形轨道绕核运动；
 2. 电子轨道角动量的大小**量子化**为 $\hbar$ 的正整数倍：
-   $$
-   L = rmv = n\hbar, \qquad n = 1, 2, 3, \dots
-   $$
+
+$$
+L = rmv = n\hbar, \qquad n = 1, 2, 3, \dots
+$$
 
 * **物理意义（德布罗意物质波驻波）**：由 $\lambda = h/p = h/(mv)$ 可得 $\lambda / r = h / (rmv) = h/L$，即：
-  $$
-  \frac{2\pi r}{\lambda} = \frac{L}{\hbar} = n \iff 2\pi r = n\lambda
-  $$
+
+$$
+\frac{2\pi r}{\lambda} = \frac{L}{\hbar} = n \iff 2\pi r = n\lambda
+$$
+
   **$L = n\hbar$ 等价于轨道周长恰好包含整数个德布罗意波长**，使电子波函数绕核一周后相位刚好回到初值（形成闭合驻波）。
 
 ### 2.2 量子化半径、能级与常用物理常数组合
@@ -54,15 +57,21 @@ $$
 联立经典向心力方程 $\frac{e^2}{4\pi\epsilon_0 r^2} = \frac{mv^2}{r}$ 与角动量量子化 $v = \frac{n\hbar}{mr}$：
 
 * **轨道半径**：
-  $$
-  r_n = n^2 a_B, \qquad a_B = \frac{\hbar^2}{m e^2/(4\pi\epsilon_0)} = 0.529\text{ Å}
-  $$
+
+$$
+r_n = n^2 a_B, \qquad a_B = \frac{\hbar^2}{m e^2/(4\pi\epsilon_0)} = 0.529\text{ Å}
+$$
+
   其中 **$a_B$（玻尔半径，Bohr radius）**是氢原子最小可能轨道（$n = 1$）的半径。禁止取 $n = 0$，防止电子坍缩进核内。
+
 * **量子化能级**：
-  $$
-  E_n = \frac{1}{2}mv^2 - \frac{e^2}{4\pi\epsilon_0 r_n} = -\frac{E_R}{n^2}, \qquad E_R = \frac{\hbar^2}{2ma_B^2} = \frac{m\big[e^2/(4\pi\epsilon_0)\big]^2}{2\hbar^2} = 13.6\text{ eV}
-  $$
+
+$$
+E_n = \frac{1}{2}mv^2 - \frac{e^2}{4\pi\epsilon_0 r_n} = -\frac{E_R}{n^2}, \qquad E_R = \frac{\hbar^2}{2ma_B^2} = \frac{m\big[e^2/(4\pi\epsilon_0)\big]^2}{2\hbar^2} = 13.6\text{ eV}
+$$
+
   其中 **$E_R$（里德伯能量，Rydberg）**是氢原子基态结合能；每个轨道仍满足 $E = E_C/2 = -E_K$。
+
 * **常用物理常数组合速查**（微观计算极省力）：
   * $hc = 12400\text{ eV}\cdot\text{Å}$，$\hbar c = hc/(2\pi) = 1973\text{ eV}\cdot\text{Å}$
   * $e^2/(4\pi\epsilon_0) = 14.4\text{ eV}\cdot\text{Å}$
@@ -132,13 +141,17 @@ $$
 ### 4.2 基态波函数、径向概率密度与激发态
 
 * **$1s$ 基态归一化波函数**（单简并，球对称）：
-  $$
-  \psi_{100}(\vec{r}) = R_{10}(r) = \frac{1}{\sqrt{\pi}\,a_B^{3/2}} e^{-r/a_B}
-  $$
+
+$$
+\psi_{100}(\vec{r}) = R_{10}(r) = \frac{1}{\sqrt{\pi}\,a_B^{3/2}} e^{-r/a_B}
+$$
+
 * **径向概率密度 $P(r)$**：球壳体积元 $dV = 4\pi r^2 dr$，因此发现电子在半径 $r$ 到 $r + dr$ 球壳内的概率为 $P(r)dr = \lvert\psi_{100}(\vec{r})\rvert^2 dV$：
-  $$
-  P(r) = 4\pi r^2 \lvert\psi_{100}(r)\rvert^2 = \frac{1}{a_B}\left(\frac{2r}{a_B}\right)^2 e^{-2r/a_B}
-  $$
+
+$$
+P(r) = 4\pi r^2 \lvert\psi_{100}(r)\rvert^2 = \frac{1}{a_B}\left(\frac{2r}{a_B}\right)^2 e^{-2r/a_B}
+$$
+
   求导 $\frac{dP}{dr} = 0$ 可验证 **$P(r)$ 在 $r = a_B = 0.529\text{ Å}$ 处取得极大值**（但在原点 $r = 0$ 处 $P(0) = 0$，尽管 $\lvert\psi_{100}(0)\rvert^2$ 最大）。
 
 ![氢原子径向概率密度曲线](assets/25/hydrogen_radial_prob.svg)
@@ -158,14 +171,19 @@ $$
 1. **平均位置 $\bar{x}$**：因 $\lvert\psi_{100}(r)\rvert^2$ 为偶函数（球对称），$x\lvert\psi_{100}\rvert^2$ 为奇函数，故 **$\bar{x} = 0$**。
 2. **平均动量 $\bar{p}_x$**：因 $\psi_{100}$ 为实偶函数，其导数 $\partial\psi_{100}/\partial x$ 为奇函数，故 $\bar{p}_x = \int \psi_{100}(-i\hbar\frac{\partial}{\partial x}\psi_{100})\,dV = \mathbf{0}$。
 3. **位置不确定度 $\Delta x$**：由球对称性 $\overline{x^2} = \overline{y^2} = \overline{z^2} = \dfrac{1}{3}\overline{r^2}$。利用伽马积分 $\int_0^\infty u^n e^{-u}\,du = n!$（令 $u = 2r/a_B$）：
-   $$
-   \overline{r^2} = \int_0^\infty r^2 P(r)\,dr = \frac{4}{a_B^3}\int_0^\infty r^4 e^{-2r/a_B}\,dr = \frac{4}{a_B^3}\left(\frac{a_B}{2}\right)^5 \cdot 4! = 3a_B^2
-   $$
+
+$$
+\overline{r^2} = \int_0^\infty r^2 P(r)\,dr = \frac{4}{a_B^3}\int_0^\infty r^4 e^{-2r/a_B}\,dr = \frac{4}{a_B^3}\left(\frac{a_B}{2}\right)^5 \cdot 4! = 3a_B^2
+$$
+
    故 $\overline{x^2} = \dfrac{1}{3}(3a_B^2) = a_B^2 \implies \mathbf{\Delta x = \sqrt{\overline{x^2} - \bar{x}^2} = a_B}$。
+
 4. **动量不确定度 $\Delta p_x$**：利用维里关系 $\overline{E_K} = -E_1 = E_R = \dfrac{\hbar^2}{2ma_B^2}$ 及球对称性 $\overline{p_x^2} = \dfrac{1}{3}\overline{p^2} = \dfrac{2m}{3}\overline{E_K}$：
-   $$
-   \overline{p_x^2} = \frac{2m}{3}\cdot\frac{\hbar^2}{2ma_B^2} = \frac{\hbar^2}{3a_B^2} \implies \mathbf{\Delta p_x = \frac{\hbar}{\sqrt{3}\,a_B}}
-   $$
+
+$$
+\overline{p_x^2} = \frac{2m}{3}\cdot\frac{\hbar^2}{2ma_B^2} = \frac{\hbar^2}{3a_B^2} \implies \mathbf{\Delta p_x = \frac{\hbar}{\sqrt{3}\,a_B}}
+$$
+
 5. **检验海森堡不确定度**：$\Delta x \cdot \Delta p_x = a_B \cdot \dfrac{\hbar}{\sqrt{3}\,a_B} = \dfrac{\hbar}{\sqrt{3}} \approx 0.577\hbar > \dfrac{\hbar}{2}$，严格满足不确定度原理！
 
 </details>
@@ -191,18 +209,22 @@ $$
 
 1. **先确定下能级 $n$**：
    将公式改写为：
-   $$
-   \frac{1}{n^2} - \frac{1}{m^2} = \frac{hc}{E_R}\cdot\frac{1}{\lambda} = \frac{91.2\text{ nm}}{\lambda}
-   $$
+
+$$
+\frac{1}{n^2} - \frac{1}{m^2} = \frac{hc}{E_R}\cdot\frac{1}{\lambda} = \frac{91.2\text{ nm}}{\lambda}
+$$
+
    由于 $m > n$ 满足 $0 < \frac{1}{m^2} < \frac{1}{n^2}$，故对 $n$ 的取值范围作检验：
+
    * 若 $n = 1$：最短可能波长（$m \to \infty$）为 $91.2\text{ nm}$，最长波长（$m = 2$）为 $\frac{4}{3}\times 91.2 = 121.6\text{ nm}$，全落在**紫外区**；
    * 若 $n = 3$：最短可能波长（$m \to \infty$）为 $9 \times 91.2 = 820.8\text{ nm}$，全落在**红外区**；
    * 因此四条可见光（410–656 nm）的下能级**唯一确定为 $n = 2$**（巴耳末系）。
 
 2. **代入 $n = 2$ 反解上能级 $m$**：
-   $$
-   \frac{1}{m^2} = \frac{1}{4} - \frac{91.2\text{ nm}}{\lambda}
-   $$
+
+$$
+\frac{1}{m^2} = \frac{1}{4} - \frac{91.2\text{ nm}}{\lambda}
+$$
 
    | 谱线颜色 | 实验波长 $\lambda$ (nm) | $91.2 / \lambda$ | $1/m^2 = 0.25 - 91.2/\lambda$ | 解出 $m$ | 量子数对 $(n, m)$ |
    | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -223,23 +245,28 @@ $$
 **详细解答**：
 
 1. **建立能量估算式**：设粒子基态波函数的空间尺度（位置不确定度）为 $\Delta x$。按课程估算方法取 **$\Delta p \sim \hbar / \Delta x$**，则动能与势能的典型值分别为 $K \sim \frac{(\Delta p)^2}{2m} = \frac{\hbar^2}{2m(\Delta x)^2}$ 与 $V \sim \frac{1}{2}k(\Delta x)^2$：
-   $$
-   E(\Delta x) \sim \frac{\hbar^2}{2m(\Delta x)^2} + \frac{1}{2}k(\Delta x)^2
-   $$
+
+$$
+E(\Delta x) \sim \frac{\hbar^2}{2m(\Delta x)^2} + \frac{1}{2}k(\Delta x)^2
+$$
 
 2. **对 $\Delta x$ 求导求极小值**：
-   $$
-   \frac{dE}{d(\Delta x)} = -\frac{\hbar^2}{m(\Delta x)^3} + k\Delta x = 0 \implies (\Delta x)^4 = \frac{\hbar^2}{mk}
-   $$
+
+$$
+\frac{dE}{d(\Delta x)} = -\frac{\hbar^2}{m(\Delta x)^3} + k\Delta x = 0 \implies (\Delta x)^4 = \frac{\hbar^2}{mk}
+$$
+
    引入谐振子固有角频率 $\omega \equiv \sqrt{k/m}$，得到基态波函数尺度估计：
-   $$
-   \Delta x = \left(\frac{\hbar^2}{mk}\right)^{1/4} = \sqrt{\frac{\hbar}{m\omega}}
-   $$
+
+$$
+\Delta x = \left(\frac{\hbar^2}{mk}\right)^{1/4} = \sqrt{\frac{\hbar}{m\omega}}
+$$
 
 3. **代回求基态能量估计**：
-   $$
-   E_0 \sim \frac{\hbar^2}{2m}\sqrt{\frac{mk}{\hbar^2}} + \frac{1}{2}k\sqrt{\frac{\hbar^2}{mk}} = \frac{1}{2}\hbar\sqrt{\frac{k}{m}} + \frac{1}{2}\hbar\sqrt{\frac{k}{m}} = \hbar\sqrt{\frac{k}{m}} = \hbar\omega
-   $$
+
+$$
+E_0 \sim \frac{\hbar^2}{2m}\sqrt{\frac{mk}{\hbar^2}} + \frac{1}{2}k\sqrt{\frac{\hbar^2}{mk}} = \frac{1}{2}\hbar\sqrt{\frac{k}{m}} + \frac{1}{2}\hbar\sqrt{\frac{k}{m}} = \hbar\sqrt{\frac{k}{m}} = \hbar\omega
+$$
 
 *(严谨下界说明：若改用严格标准差下界 $\Delta x \cdot \Delta p \ge \hbar / 2$，即 $\Delta p \ge \dfrac{\hbar}{2\Delta x}$，代入 $E \ge \dfrac{\hbar^2}{8m(\Delta x)^2} + \dfrac{1}{2}k(\Delta x)^2$ 极小化后，可得 $\Delta x = \sqrt{\dfrac{\hbar}{2m\omega}}$ 以及精确的一维谐振子零点能 **$E_0 = \dfrac{1}{2}\hbar\omega = \dfrac{1}{2}\hbar\sqrt{\dfrac{k}{m}}$**，恰好等于高斯基态波函数的严格结果！)*
 

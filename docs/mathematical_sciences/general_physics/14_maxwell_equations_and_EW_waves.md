@@ -23,9 +23,11 @@ $$
 
 1. **检验法拉第定律**：对 $\nabla \times \vec{E} = -\frac{\partial\vec{B}}{\partial t}$ 两边取散度，得 $\nabla \cdot (\nabla \times \vec{E}) = -\frac{\partial}{\partial t}(\nabla \cdot \vec{B}) = 0$，这与磁场高斯定理 $\nabla \cdot \vec{B} = 0$ 完全自洽。
 2. **检验安培环路定理（致命矛盾 Fatal Inconsistency）**：对 $\nabla \times \vec{B} = \mu_0 \vec{j}$ 两边取散度，结合第六章的电荷守恒连续性方程 $\nabla \cdot \vec{j} = -\frac{\partial\rho}{\partial t}$ 与电场高斯定理 $\rho = \epsilon_0(\nabla \cdot \vec{E})$：
-   $$
-   \nabla \cdot (\nabla \times \vec{B}) = \mu_0(\nabla \cdot \vec{j}) = -\mu_0 \frac{\partial\rho}{\partial t} = -\mu_0 \epsilon_0 \frac{\partial}{\partial t}(\nabla \cdot \vec{E}) = -\nabla \cdot \left(\mu_0 \epsilon_0 \frac{\partial\vec{E}}{\partial t}\right)
-   $$
+
+$$
+\nabla \cdot (\nabla \times \vec{B}) = \mu_0(\nabla \cdot \vec{j}) = -\mu_0 \frac{\partial\rho}{\partial t} = -\mu_0 \epsilon_0 \frac{\partial}{\partial t}(\nabla \cdot \vec{E}) = -\nabla \cdot \left(\mu_0 \epsilon_0 \frac{\partial\vec{E}}{\partial t}\right)
+$$
+
    当电流非稳恒、空间电荷分布随时间变化（$\frac{\partial\rho}{\partial t} \neq 0$）时，上式右侧不为零，直接违背了数学恒等式 $\nabla \cdot (\nabla \times \vec{B}) \equiv 0$！
 
 **麦克斯韦的修正（Maxwell's Fix）**：
@@ -54,9 +56,11 @@ $$
 
 - **选取平坦圆盘面 $S_1$（直接切割导线）**：穿过 $S_1$ 的传导电流为 $i_{\text{enc}} = i$，而导线外无电场（$\Phi_E = 0 \implies i_d = 0$），安培环路积分给出 $\oint_C \vec{B}\cdot d\vec{l} = \mu_0 i$。
 - **选取袋状曲面 $S_2$（从两极板之间的空隙穿过，不接触任何导线）**：穿过 $S_2$ 的真实传导电流为零（$i_{\text{enc}} = 0$）！但极板间存在随时间增强的匀强电场 $E = \frac{q}{\epsilon_0 A}$，穿过 $S_2$ 的位移电流恰好为：
-  $$
-  i_d = \epsilon_0 \frac{d}{dt}(EA) = \epsilon_0 A \frac{d}{dt}\left(\frac{q}{\epsilon_0 A}\right) = \frac{dq}{dt} = i
-  $$
+
+$$
+i_d = \epsilon_0 \frac{d}{dt}(EA) = \epsilon_0 A \frac{d}{dt}\left(\frac{q}{\epsilon_0 A}\right) = \frac{dq}{dt} = i
+$$
+
   因此，在计入位移电流项后，曲面 $S_2$ 同样给出 $\oint_C \vec{B}\cdot d\vec{l} = \mu_0(0 + i_d) = \mu_0 i$！
 
 **深刻的物理对称性**：位移电流 $i_d$ 在形式上将导线中的传导电流 $i$ 连续地“接力延续”穿过了电容器极板间隙。更重要的是，在电容器两极板之间虽无任何传导电流（$j = 0$），但变化的电场 $\frac{\partial\vec{E}}{\partial t}$ 依然在极板间激发出了环绕轴线的真实磁场 $\vec{B}$。**正如法拉第定律指出“变化的磁场激发电场”，麦克斯韦位移电流揭示了其逆过程——“变化的电场激发磁场”**！
@@ -137,21 +141,29 @@ $$
 
 1. **横波性（Transverse Wave Property）**：
    计算散度得 $\nabla \cdot \vec{E} = -k(\hat{x}\cdot\vec{E}_0)\sin(kx - \omega t + \phi) = 0$，以及 $\nabla \cdot \vec{B} = -k'(\hat{x}\cdot\vec{B}_0)\sin(k'x - \omega' t + \phi') = 0$。这要求在任意时刻和位置必有：
-   $$
-   \hat{k} \cdot \vec{E} = 0, \qquad \hat{k} \cdot \vec{B} = 0 \iff E_x = B_x = 0
-   $$
+
+$$
+\hat{k} \cdot \vec{E} = 0, \qquad \hat{k} \cdot \vec{B} = 0 \iff E_x = B_x = 0
+$$
+
    即**电场矢量 $\vec{E}$ 与磁场矢量 $\vec{B}$ 均垂直于波的传播方向 $\hat{k}$，真空中的电磁波是严格的横波**！
+
 2. **同频同相性（Identical Frequency and In-Phase Oscillation）**：
    将 $\nabla \times \vec{E} = -k(\hat{x} \times \vec{E}_0)\sin(kx - \omega t + \phi)$ 与 $-\frac{\partial\vec{B}}{\partial t} = -k'c\vec{B}_0\sin(k'x - \omega' t + \phi')$ 代入法拉第定律 $\nabla \times \vec{E} = -\frac{\partial\vec{B}}{\partial t}$。要使该式在所有 $(x, t)$ 处恒成立，两正弦函数必须完全同步：
-   $$
-   k' = k \quad (\omega' = \omega), \qquad \phi' = \phi
-   $$
+
+$$
+k' = k \quad (\omega' = \omega), \qquad \phi' = \phi
+$$
+
    即**电场 $\vec{E}$ 与磁场 $\vec{B}$ 具有相同的频率和完全相同的相位**（在同一时刻、同一空间位置同时达到波峰、波谷或零点）。
+
 3. **正交右手螺旋与振幅锁定关系（Mutual Orthogonality and Amplitude Ratio）**：
    由法拉第定律的系数相等，直接得到 $\vec{E}$ 与 $\vec{B}$ 的矢量叉乘锁定关系（推广至任意传播方向 $\hat{k}$）：
-   $$
-   \vec{k} \times \vec{E}_0 = \omega \vec{B}_0 \iff \vec{B} = \frac{1}{c}\left(\hat{k} \times \vec{E}\right), \qquad E_0 = c B_0 \quad (E = cB)
-   $$
+
+$$
+\vec{k} \times \vec{E}_0 = \omega \vec{B}_0 \iff \vec{B} = \frac{1}{c}\left(\hat{k} \times \vec{E}\right), \qquad E_0 = c B_0 \quad (E = cB)
+$$
+
    这表明：**$\vec{E}$ 与 $\vec{B}$ 处处相互垂直（$\vec{E} \perp \vec{B}$）**，且 $(\vec{E}, \vec{B}, \hat{k})$ 严格构成**右手正交螺旋系**（$\vec{E} \times \vec{B}$ 指向波的传播方向 $\hat{k}$）。
 
 ---
@@ -209,6 +221,7 @@ I(r) = \frac{P_s}{4\pi r^2}
 $$
 
 !!! warning "考场易错点：真空 vs. 介质中的坡印廷矢量（CC98 勘误提示）"
+
     - 普物课件与真空电磁波公式写为 $\vec{S} = \dfrac{1}{\mu_0}\vec{E}\times\vec{B}$，这仅适用于**真空或无磁化介质（$\vec{B} = \mu_0\vec{H}$）**。
     - 在一般介质（尤其是磁介质）中，严谨的坡印廷矢量定义为 **$\vec{S} = \vec{E}\times\vec{H}$**。考试若遇介质电磁波，先看题设是否给定 $\mu_r = 1$；若给定相对磁导率 $\mu_r$，则 $\vec{H} = \vec{B}/(\mu_0\mu_r)$。
 
@@ -237,6 +250,7 @@ $$
 <summary>Exercise 14.1, 14.2 & 14.3: Capacitor Displacement Current, Plane Wave Parameters & Wire Poynting Vector（电容器位移电流、平面波参数与载流导线内坡印廷矢量）</summary>
 
 **Problem Statement:**
+
 - **Ex 14.1**: A capacitor consists of two parallel circular plates, each of radius $a$. We connect the capacitor to an AC emf such that the charge on the capacitor follows $Q = Q_0\sin\omega t$. Calculate the displacement current density $j_d$, the total displacement current $i_d$, and the magnetic field $B$ at a distance $r < a$ from the axis, assuming $\omega a \ll c$ and ignoring boundary effects.
 - **Ex 14.2**: An electromagnetic wave is traveling in vacuum, where the electric field part is given by $E_x = 0, \ E_y = 0.30\cos[\omega(t - x/c)]\text{ V/m}, \ E_z = 0$, where $\omega = 2\pi \times 10^8\text{ s}^{-1}$. Calculate: (a) The wavelength; (b) The propagation direction; (c) The magnitude and direction of the magnetic field.
 - **Ex 14.3**: A steady current $i$ is flowing through a long cylindrical lead of radius $a$ and resistivity $\rho_e$ (uniform current and electric field). (a) Calculate the magnitudes and directions of $\vec{E}, \vec{B}$ and the Poynting vector $\vec{S}$ at a distance $r < a$ from the central axis. (b) Verify the continuity equation $\nabla\cdot\vec{S} + \frac{\partial u}{\partial t} = -\rho_e J^2 = -\vec{j}\cdot\vec{E}$ inside the lead.
@@ -249,18 +263,23 @@ $$
 极板面积为 $A = \pi a^2$，极板间匀强电场大小为 $E(t) = \frac{Q(t)}{\epsilon_0 \pi a^2} = \frac{Q_0}{\epsilon_0 \pi a^2}\sin(\omega t)$。
 
 - **位移电流密度 $j_d$**：
-  $$
-  j_d = \epsilon_0 \frac{\partial E}{\partial t} = \frac{Q_0 \omega}{\pi a^2}\cos(\omega t)
-  $$
+
+$$
+j_d = \epsilon_0 \frac{\partial E}{\partial t} = \frac{Q_0 \omega}{\pi a^2}\cos(\omega t)
+$$
+
 - **总位移电流 $i_d$**：
-  $$
-  i_d = j_d (\pi a^2) = Q_0 \omega \cos(\omega t) \qquad \left(\text{恰好等于传导电流 } i = \frac{dQ}{dt}\right)
-  $$
+
+$$
+i_d = j_d (\pi a^2) = Q_0 \omega \cos(\omega t) \qquad \left(\text{恰好等于传导电流 } i = \frac{dQ}{dt}\right)
+$$
+
 - **极板间距离轴线 $r < a$ 处的磁感应强度 $B(r, t)$**：
   由轴对称性，取半径为 $r < a$ 的同心圆作为安培环路（穿过该圆面的传导电流为 $0$，位移电流为 $\pi r^2 j_d$），应用安培-麦克斯韦定律 $2\pi r B = \mu_0(\pi r^2 j_d)$：
-  $$
-  B(r, t) = \frac{1}{2}\mu_0 j_d r = \frac{\mu_0 Q_0 \omega r}{2\pi a^2}\cos(\omega t) \qquad (r < a)
-  $$
+
+$$
+B(r, t) = \frac{1}{2}\mu_0 j_d r = \frac{\mu_0 Q_0 \omega r}{2\pi a^2}\cos(\omega t) \qquad (r < a)
+$$
 
 ---
 
@@ -268,17 +287,21 @@ $$
 
 - **(a) 波长 $\lambda$**：
   由 $\omega = 2\pi f = 2\pi \times 10^8\text{ rad/s}$ 得频率 $f = 10^8\text{ Hz}$。故波长为：
-  $$
-  \lambda = \frac{c}{f} = \frac{2\pi c}{\omega} = \frac{3.00 \times 10^8\text{ m/s}}{10^8\text{ s}^{-1}} = 3.0\text{ m}
-  $$
+
+$$
+\lambda = \frac{c}{f} = \frac{2\pi c}{\omega} = \frac{3.00 \times 10^8\text{ m/s}}{10^8\text{ s}^{-1}} = 3.0\text{ m}
+$$
+
 - **(b) 传播方向**：
   相位因子为 $\omega\left(t - \frac{x}{c}\right) = \omega t - kx$，等相面满足 $x - ct = \text{const}$，故电磁波沿 **$+x$ 轴正方向**（$\hat{k} = +\hat{x}$）传播。
+
 - **(c) 磁场的方向与大小**：
   由平面波正交关系 $\vec{B} = \frac{1}{c}(\hat{k}\times\vec{E})$，因 $\hat{k} = \hat{x}$ 且 $\vec{E} = E_y\hat{y}$，故 $\vec{B}$ 沿 **$+z$ 轴方向**（$\hat{x}\times\hat{y} = \hat{z}$）。
   磁场振幅为 $B_0 = \frac{E_0}{c} = \frac{0.30\text{ V/m}}{3.00 \times 10^8\text{ m/s}} = 1.0 \times 10^{-9}\text{ T} = 1.0\text{ nT}$，完整表达式为：
-  $$
-  \vec{B}(x, t) = \left(1.0 \times 10^{-9}\text{ T}\right)\cos\left[\omega\left(t - \frac{x}{c}\right)\right]\hat{z}
-  $$
+
+$$
+\vec{B}(x, t) = \left(1.0 \times 10^{-9}\text{ T}\right)\cos\left[\omega\left(t - \frac{x}{c}\right)\right]\hat{z}
+$$
 
 ---
 
@@ -286,26 +309,36 @@ $$
 
 - **(a) 求导线内部 $r < a$ 处的 $\vec{E}, \vec{B}$ 与 $\vec{S}$**：
   设圆柱导线轴线沿 $+z$ 方向，电流 $i$ 沿 $+\hat{z}$ 均匀分布，电流密度大小为 $J = \frac{i}{\pi a^2}$：
+
   1. **电场 $\vec{E}$**：由欧姆定律 $\vec{E} = \rho_e \vec{j}$，方向**沿轴向 $+\hat{z}$（平行于电流方向）**，大小为：
-     $$
-     E = \rho_e J = \frac{\rho_e i}{\pi a^2}
-     $$
+
+$$
+E = \rho_e J = \frac{\rho_e i}{\pi a^2}
+$$
+
   2. **磁场 $\vec{B}$**：由安培环路定理 $2\pi r B = \mu_0(\pi r^2 J)$，方向**沿方位角 $+\hat{\phi}$（右手螺旋环绕轴线）**，大小为：
-     $$
-     B(r) = \frac{1}{2}\mu_0 J r = \frac{\mu_0 i r}{2\pi a^2}
-     $$
+
+$$
+B(r) = \frac{1}{2}\mu_0 J r = \frac{\mu_0 i r}{2\pi a^2}
+$$
+
   3. **坡印廷矢量 $\vec{S}$**：利用柱坐标基矢叉乘 $\hat{z}\times\hat{\phi} = -\hat{r}$：
-     $$
-     \vec{S}(r) = \frac{1}{\mu_0}\vec{E} \times \vec{B} = \frac{1}{\mu_0}(\rho_e J\hat{z}) \times \left(\frac{1}{2}\mu_0 J r\hat{\phi}\right) = -\frac{1}{2}\rho_e J^2 r\,\hat{r} = -\frac{\rho_e i^2 r}{2\pi^2 a^4}\hat{r}
-     $$
+
+$$
+\vec{S}(r) = \frac{1}{\mu_0}\vec{E} \times \vec{B} = \frac{1}{\mu_0}(\rho_e J\hat{z}) \times \left(\frac{1}{2}\mu_0 J r\hat{\phi}\right) = -\frac{1}{2}\rho_e J^2 r\,\hat{r} = -\frac{\rho_e i^2 r}{2\pi^2 a^4}\hat{r}
+$$
+
      即坡印廷矢量大小为 $S(r) = \frac{1}{2}\rho_e J^2 r = \dfrac{\rho_e i^2 r}{2\pi^2 a^4}$，方向**沿径向垂直指向导线中心轴线（$-\hat{r}$，Radially inward）**！
      *（物理图像：导线发热所需的能量并不是顺着导线内部轴向流动的，而是由周围空间的电磁场通过导线侧面沿径向源源不断地流入导线内部并转化为焦耳热的！）。*
+
 - **(b) 验证能量连续性方程**：
   由于是稳恒电流，$\vec{E}$ 与 $\vec{B}$ 不随时间变化，故能量密度的时间导数 $\frac{\partial u}{\partial t} = 0$。
   在柱坐标系下计算径向矢量场 $\vec{S} = S_r(r)\hat{r}$ 的散度（其中 $S_r(r) = -\frac{1}{2}\rho_e J^2 r$）：
-  $$
-  \nabla \cdot \vec{S} + \frac{\partial u}{\partial t} = \frac{1}{r}\frac{d}{dr}\big(r S_r(r)\big) + 0 = \frac{1}{r}\frac{d}{dr}\left(-\frac{1}{2}\rho_e J^2 r^2\right) = -\rho_e J^2 = -\vec{j} \cdot \vec{E}
-  $$
+
+$$
+\nabla \cdot \vec{S} + \frac{\partial u}{\partial t} = \frac{1}{r}\frac{d}{dr}\big(r S_r(r)\big) + 0 = \frac{1}{r}\frac{d}{dr}\left(-\frac{1}{2}\rho_e J^2 r^2\right) = -\rho_e J^2 = -\vec{j} \cdot \vec{E}
+$$
+
   方程两端严格相等，证毕。
 
 </details>
@@ -314,6 +347,7 @@ $$
 <summary>Exercise 14.4, 14.5 & 14.6: Feynman's Angular Momentum Paradox, Leaky Capacitor & Magnetic Monopoles（球形电容器电磁角动量、漏电电容器与磁单极子超导环）</summary>
 
 **Problem Statement:**
+
 - **Ex 14.4**: A spherical capacitor has inner shell radius $r_1$ (charge $+Q$) and outer shell radius $r_2$ (charge $-Q$). Initially it is at rest in a uniform field $\vec{B} = B\hat{z}$, which is later slowly removed. The two insulating shells are rigidly joined and can turn freely about the $z$ axis with moment of inertia $I$. Find the final angular velocity $\vec{\omega}$, with its sense relative to $+z$.
 - **Ex 14.5**: A circular parallel-plate capacitor (radius $a$, separation $d \ll a$) is filled with a weakly conducting material ($\sigma, \epsilon_0$). At $t = 0$ the isolated plates carry $\pm Q_0$. (a) Find $Q(t)$ for $t > 0$. (b) Find the conduction current density $\vec{j}_c$, displacement current density $\vec{j}_d$, and magnetic field $\vec{B}$ between the plates. (c) Find the total heat produced, compare with initial stored energy, and explain using $\vec{S}$ where that heat comes from.
 - **Ex 14.6**: Suppose magnetic charge existed ($\rho_m, \vec{j}_m$) with $\nabla\cdot\vec{B} = \mu_0\rho_m$ and $\nabla\cdot\vec{j}_m + \partial\rho_m/\partial t = 0$, where a point magnetic charge $q_m$ produces $\vec{B} = \frac{\mu_0 q_m \hat{r}}{4\pi r^2}$.
@@ -360,26 +394,36 @@ $$
 - **(a) 正极板电荷量 $Q(t)$ 的衰减规律**：
   设极板面积为 $A = \pi a^2$。任意时刻极板间电场为 $E(t) = \frac{Q(t)}{\epsilon_0 A}$，弱导电介质中的传导电流密度为 $j_c(t) = \sigma E(t) = \frac{\sigma}{\epsilon_0 A}Q(t)$。
   由电荷守恒，正极板电荷减少率等于流过介质的传导电流 $I_c = j_c A$：
-  $$
-  -\frac{dQ}{dt} = j_c A = \frac{\sigma}{\epsilon_0}Q(t) \implies Q(t) = Q_0 \exp\left(-\frac{\sigma}{\epsilon_0}t\right) \qquad (t > 0)
-  $$
+
+$$
+-\frac{dQ}{dt} = j_c A = \frac{\sigma}{\epsilon_0}Q(t) \implies Q(t) = Q_0 \exp\left(-\frac{\sigma}{\epsilon_0}t\right) \qquad (t > 0)
+$$
+
 - **(b) 传导电流密度 $\vec{j}_c$、位移电流密度 $\vec{j}_d$ 与极板间磁场 $\vec{B}$**：
   设从正极板指向负极板的方向为 $\hat{z}$。则电场为 $\vec{E}(t) = \frac{Q(t)}{\epsilon_0 \pi a^2}\hat{z}$：
+
   - **传导电流密度**：
-    $$
-    \vec{j}_c(t) = \sigma\vec{E}(t) = +\frac{\sigma Q_0}{\epsilon_0 \pi a^2}\exp\left(-\frac{\sigma}{\epsilon_0}t\right)\hat{z}
-    $$
+
+$$
+\vec{j}_c(t) = \sigma\vec{E}(t) = +\frac{\sigma Q_0}{\epsilon_0 \pi a^2}\exp\left(-\frac{\sigma}{\epsilon_0}t\right)\hat{z}
+$$
+
   - **位移电流密度**：
-    $$
-    \vec{j}_d(t) = \epsilon_0\frac{\partial\vec{E}}{\partial t} = \frac{1}{\pi a^2}\frac{dQ}{dt}\hat{z} = -\frac{\sigma Q_0}{\epsilon_0 \pi a^2}\exp\left(-\frac{\sigma}{\epsilon_0}t\right)\hat{z} = -\vec{j}_c(t)
-    $$
+
+$$
+\vec{j}_d(t) = \epsilon_0\frac{\partial\vec{E}}{\partial t} = \frac{1}{\pi a^2}\frac{dQ}{dt}\hat{z} = -\frac{\sigma Q_0}{\epsilon_0 \pi a^2}\exp\left(-\frac{\sigma}{\epsilon_0}t\right)\hat{z} = -\vec{j}_c(t)
+$$
+
   - **极板间磁场 $\vec{B}$**：
     由于在极板间每一点处，传导电流密度与位移电流密度都等大反向（**$\vec{j}_c + \vec{j}_d \equiv \vec{0}$**），代入安培-麦克斯韦定律 $2\pi r B_\phi = \mu_0 \int (\vec{j}_c + \vec{j}_d)\cdot d\vec{S} = 0$，结合轴对称性可知**极板间的磁场处处恒等于零（$\vec{B} = \vec{0}$）**！
+
 - **(c) 产生的总焦耳热与坡印廷矢量解释**：
   整个介质体积为 $V = A d$，耗散的总焦耳热为：
-  $$
-  H = \int_0^\infty (j_c E)(A d)\,dt = A d \sigma \int_0^\infty \frac{Q_0^2}{\epsilon_0^2 A^2}\exp\left(-\frac{2\sigma}{\epsilon_0}t\right)dt = \frac{Q_0^2 d}{2\epsilon_0 A} = \frac{Q_0^2}{2C} = U_E(0)
-  $$
+
+$$
+H = \int_0^\infty (j_c E)(A d)\,dt = A d \sigma \int_0^\infty \frac{Q_0^2}{\epsilon_0^2 A^2}\exp\left(-\frac{2\sigma}{\epsilon_0}t\right)dt = \frac{Q_0^2 d}{2\epsilon_0 A} = \frac{Q_0^2}{2C} = U_E(0)
+$$
+
   即产生的总热量精确等于初始储存在电容器中的全部静电能！
   **坡印廷矢量解释**：因为极板间磁场处处为零（$\vec{B} = \vec{0}$），所以**坡印廷矢量处处为零（$\vec{S} = \frac{1}{\mu_0}\vec{E}\times\vec{B} = \vec{0}$）**！这意味着没有任何能量需要从其他地方流入或流出，每一小块体积元内的静电能密度 $u_E = \frac{1}{2}\epsilon_0 E^2$ 直接**就地（Locally）**转化为该体积元内的焦耳热（$\frac{\partial u_E}{\partial t} = -\vec{j}_c\cdot\vec{E}$）。
 
@@ -390,28 +434,37 @@ $$
 - **(a) 修正法拉第定律**：
   若 $\nabla\cdot\vec{B} = \mu_0\rho_m \neq 0$，则原法拉第定律取散度会给出 $\nabla\cdot(\nabla\times\vec{E}) = -\frac{\partial}{\partial t}(\nabla\cdot\vec{B}) = -\mu_0\frac{\partial\rho_m}{\partial t} = +\mu_0(\nabla\cdot\vec{j}_m) \neq 0$，违背恒等式 $\nabla\cdot(\nabla\times\vec{E}) \equiv 0$。
   在法拉第定律右侧加上 $-\mu_0\vec{j}_m$ 项：
-  $$
-  \nabla \times \vec{E} = -\frac{\partial\vec{B}}{\partial t} - \mu_0 \vec{j}_m
-  $$
+
+$$
+\nabla \times \vec{E} = -\frac{\partial\vec{B}}{\partial t} - \mu_0 \vec{j}_m
+$$
+
   此时取散度得 $\nabla\cdot(\nabla\times\vec{E}) = -\mu_0\left(\frac{\partial\rho_m}{\partial t} + \nabla\cdot\vec{j}_m\right) = 0$，矛盾消除！
   应用斯托克斯定理，对固定闭合回路 $C$ 及张成曲面 $S$ 的积分形式为：
-  $$
-  \oint_C \vec{E} \cdot d\vec{l} = -\frac{d}{dt}\int_S \vec{B} \cdot d\vec{S} - \mu_0 \int_S \vec{j}_m \cdot d\vec{S}
-  $$
+
+$$
+\oint_C \vec{E} \cdot d\vec{l} = -\frac{d}{dt}\int_S \vec{B} \cdot d\vec{S} - \mu_0 \int_S \vec{j}_m \cdot d\vec{S}
+$$
+
 - **(b) 磁单极子穿过超导环激发的持久电流**：
   取固定闭合回路 $C$ 沿着超导环导线内部，张成曲面 $S$ 为环所围的平圆盘（法向沿 $+\hat{z}$，逆时针为正）。
   由于超导体电阻为零，导线内部电场恒为零（$\vec{E} = \vec{0} \implies \oint_C \vec{E}\cdot d\vec{l} = 0$）。因此修正法拉第定律给出：
-  $$
-  \frac{d\Phi_B}{dt} + \mu_0 I_{m,\text{enc}}(t) = 0
-  $$
+
+$$
+\frac{d\Phi_B}{dt} + \mu_0 I_{m,\text{enc}}(t) = 0
+$$
+
   将上式对时间从 $t = -\infty$（磁荷在极下方，环中无电流）积分至 $t = +\infty$（磁荷已远去至极上方）：
+
   1. 磁单极子 $q_m > 0$ 从下方穿过圆盘 $S$ 到上方，穿过曲面的总积分磁荷量为 $\int_{-\infty}^{+\infty} I_{m,\text{enc}}(t)\,dt = +q_m$；
   2. 因此穿过超导环的磁通量总改变量必为 $\Delta\Phi_B = \Phi_B(+\infty) - \Phi_B(-\infty) = -\mu_0 q_m$；
   3. 而在 $t = \pm\infty$ 时，磁单极子距环无穷远，其自身在环处产生的磁通为零，环的终态磁通完全由环自身的持久自感电流 $I$ 产生：$\Phi_B(+\infty) = L I$（且初态 $\Phi_B(-\infty) = 0$）。
   联立立得：
-  $$
-  L I = -\mu_0 q_m \implies I = -\frac{\mu_0 q_m}{L}
-  $$
+
+$$
+L I = -\mu_0 q_m \implies I = -\frac{\mu_0 q_m}{L}
+$$
+
   负号表示从上方（$+z$）往下看，超导环中的终态持久电流方向为**顺时针方向（Clockwise）**，大小为 $\dfrac{\mu_0 q_m}{L}$。
 
 </details>
@@ -420,14 +473,17 @@ $$
 <summary>Exercise 14.7, 14.8 & 14.9: Standing EM Waves, Radiating Current Sheet & Solar Sail Mechanics（电磁驻波、辐射电流薄板与全反射太阳帆力学）</summary>
 
 **Problem Statement:**
+
 - **Ex 14.7**: Two plane waves of amplitude $E_0$ and frequency $\omega = ck$ travel in opposite directions along $x$: $\vec{E}_1 = E_0\cos(kx - \omega t)\hat{y}$ and $\vec{E}_2 = E_0\cos(kx + \omega t)\hat{y}$.
   (a) Find the total fields $\vec{E}$ and $\vec{B}$, the nodal positions where $\vec{E} = \vec{0}$ at all times and where $\vec{B} = \vec{0}$ at all times, and the time from a maximum of $\vec{E}$ to the next maximum of $\vec{B}$.
   (b) Find the Poynting vector $\vec{S}$ of the total field, its time average at each $x$, and verify $\nabla\cdot\vec{S} + \partial u/\partial t = 0$.
   (c) If the two waves traveled at an unknown speed $v = \omega/k$ with $\vec{B} = (\hat{k}\times\vec{E})/v$, show that the total field satisfies Faraday's law for every $v$, but Ampère-Maxwell in vacuum only if $v = 1/\sqrt{\mu_0\epsilon_0}$.
+
 - **Ex 14.8**: An infinitely thin sheet at $x = 0$ carries a driven surface current $\vec{K}(t) = K_0\cos(\omega t)\hat{y}$, radiating plane waves away on both sides ($\vec{E}$ along $y$, $\vec{B}$ along $z$).
   (a) Show that $E_y$ is continuous at $x = 0$ while $B_z(0^+, t) - B_z(0^-, t) = -\mu_0 K_0\cos(\omega t)$.
   (b) Find $\vec{E}$ and $\vec{B}$ on both sides ($x > 0$ and $x < 0$).
   (c) Find the time-averaged power per unit area carried away on each side, and show that together they equal the time-averaged power per unit area spent by the source, $\langle -\vec{K}\cdot\vec{E}(0, t) \rangle$.
+
 - **Ex 14.9**: A flat mirror sail of area $A$ reflects light specularly in a beam of intensity $I$, with its normal at angle $\theta \ (0 \le \theta < \pi/2)$ to the beam.
   (a) Find the time-averaged force on the sail (magnitude and direction), and check $\theta = 0$.
   (b) Facing the Sun ($\theta = 0$, $L_\odot = 3.83 \times 10^{26}\text{ W}$, $M_\odot = 1.99 \times 10^{30}\text{ kg}$), find the areal mass density $m/A$ for which light's force balances solar gravity, show it is independent of $r$, and evaluate it.
@@ -442,31 +498,42 @@ $$
 - **(a) 总电场 $\vec{E}$、总磁场 $\vec{B}$ 与波节位置**：
   第一列波沿 $+\hat{x}$ 传播，$\vec{B}_1 = \frac{1}{c}(\hat{x}\times\vec{E}_1) = +\frac{E_0}{c}\cos(kx - \omega t)\hat{z}$；第二列波沿 $-\hat{x}$ 传播，$\vec{B}_2 = \frac{1}{c}(-\hat{x}\times\vec{E}_2) = -\frac{E_0}{c}\cos(kx + \omega t)\hat{z}$。
   利用和差化积公式相加：
-  $$
-  \vec{E}(x, t) = \vec{E}_1 + \vec{E}_2 = 2E_0 \cos(kx)\cos(\omega t)\,\hat{y}
-  $$
-  $$
-  \vec{B}(x, t) = \vec{B}_1 + \vec{B}_2 = \frac{2E_0}{c}\sin(kx)\sin(\omega t)\,\hat{z}
-  $$
+
+$$
+\vec{E}(x, t) = \vec{E}_1 + \vec{E}_2 = 2E_0 \cos(kx)\cos(\omega t)\,\hat{y}
+$$
+
+$$
+\vec{B}(x, t) = \vec{B}_1 + \vec{B}_2 = \frac{2E_0}{c}\sin(kx)\sin(\omega t)\,\hat{z}
+$$
+
   - **电场波节（$\vec{E} \equiv \vec{0}$）**：令 $\cos(kx) = 0 \implies x = \left(n + \dfrac{1}{2}\right)\dfrac{\pi}{k} = \left(n + \dfrac{1}{2}\right)\dfrac{\lambda}{2} \quad (n \in \mathbb{Z})$；
   - **磁场波节（$\vec{B} \equiv \vec{0}$）**：令 $\sin(kx) = 0 \implies x = \dfrac{n\pi}{k} = n\dfrac{\lambda}{2} \quad (n \in \mathbb{Z})$（注意电场的波节恰为磁场的波腹，反之亦然！）；
   - **时间相位差**：$|\vec{E}| \propto |\cos(\omega t)|$ 在 $\omega t = m\pi$ 时达到最大，而 $|\vec{B}| \propto |\sin(\omega t)|$ 在 $\omega t = \left(m + \frac{1}{2}\right)\pi$ 时达到最大，故从 $\vec{E}$ 最大到下一个 $\vec{B}$ 最大的间隔时间为 $\Delta t = \dfrac{\pi}{2\omega} = \dfrac{T}{4}$。
 - **(b) 驻波的坡印廷矢量与局域能量守恒验证**：
-  $$
-  \vec{S}(x, t) = \frac{1}{\mu_0}\vec{E} \times \vec{B} = \frac{4E_0^2}{\mu_0 c}\sin(kx)\cos(kx)\sin(\omega t)\cos(\omega t)\,\hat{x} = \frac{E_0^2}{\mu_0 c}\sin(2kx)\sin(2\omega t)\,\hat{x}
-  $$
+
+$$
+\vec{S}(x, t) = \frac{1}{\mu_0}\vec{E} \times \vec{B} = \frac{4E_0^2}{\mu_0 c}\sin(kx)\cos(kx)\sin(\omega t)\cos(\omega t)\,\hat{x} = \frac{E_0^2}{\mu_0 c}\sin(2kx)\sin(2\omega t)\,\hat{x}
+$$
+
   在一个周期内对时间求平均，因 $\langle\sin(2\omega t)\rangle = 0$，故**驻波在任何位置处的平均能流均为零（$\langle\vec{S}\rangle = \vec{0}$）**（能量仅在相邻的电场波腹与磁场波腹之间来回振荡吞吐，不向远处净传输）。
   验证连续性方程：
-  $$
-  \nabla \cdot \vec{S} = \frac{\partial S_x}{\partial x} = \frac{2k E_0^2}{\mu_0 c}\cos(2kx)\sin(2\omega t) = 2\epsilon_0 \omega E_0^2 \cos(2kx)\sin(2\omega t)
-  $$
+
+$$
+\nabla \cdot \vec{S} = \frac{\partial S_x}{\partial x} = \frac{2k E_0^2}{\mu_0 c}\cos(2kx)\sin(2\omega t) = 2\epsilon_0 \omega E_0^2 \cos(2kx)\sin(2\omega t)
+$$
+
   而总能量密度为 $u = \frac{1}{2}\epsilon_0 E^2 + \frac{1}{2\mu_0}B^2 = 2\epsilon_0 E_0^2\left[\cos^2(kx)\cos^2(\omega t) + \sin^2(kx)\sin^2(\omega t)\right]$，求时间偏导数：
-  $$
-  \frac{\partial u}{\partial t} = 2\epsilon_0 \omega E_0^2 \sin(2\omega t)\left[-\cos^2(kx) + \sin^2(kx)\right] = -2\epsilon_0 \omega E_0^2 \cos(2kx)\sin(2\omega t) = -\nabla \cdot \vec{S}
-  $$
+
+$$
+\frac{\partial u}{\partial t} = 2\epsilon_0 \omega E_0^2 \sin(2\omega t)\left[-\cos^2(kx) + \sin^2(kx)\right] = -2\epsilon_0 \omega E_0^2 \cos(2kx)\sin(2\omega t) = -\nabla \cdot \vec{S}
+$$
+
   故 $\nabla\cdot\vec{S} + \frac{\partial u}{\partial t} = 0$ 恒成立。
+
 - **(c) 任意假想波速 $v = \omega/k$ 的检验**：
   若将 $c$ 换为 $v = \omega/k$，则 $E_y = 2E_0\cos(kx)\cos(\omega t), \ B_z = \frac{2E_0}{v}\sin(kx)\sin(\omega t)$。
+
   - 检验法拉第定律：$(\nabla\times\vec{E})_z = \frac{\partial E_y}{\partial x} = -2kE_0\sin(kx)\cos(\omega t)$，而 $-\frac{\partial B_z}{\partial t} = -\frac{2\omega E_0}{v}\sin(kx)\cos(\omega t)$。由于 $\frac{\omega}{v} = k$，**对任意 $v$ 法拉第定律均自动满足**！
   - 检验安培-麦克斯韦定律：$(\nabla\times\vec{B})_y = -\frac{\partial B_z}{\partial x} = -\frac{2kE_0}{v}\cos(kx)\sin(\omega t)$，而右侧 $\mu_0\epsilon_0\frac{\partial E_y}{\partial t} = -2\mu_0\epsilon_0 \omega E_0\cos(kx)\sin(\omega t)$。要使两者相等，必须有 $\frac{k}{v} = \mu_0\epsilon_0\omega = \mu_0\epsilon_0 k v \implies v^2 = \frac{1}{\mu_0\epsilon_0}$，即**仅当 $v = \dfrac{1}{\sqrt{\mu_0\epsilon_0}} = c$ 时安培-麦克斯韦定律才成立**！
 
@@ -477,33 +544,42 @@ $$
 - **(a) 跨接 $x = 0$ 薄板的边界条件推导**：
   1. 取位于 $xy$ 平面内、跨接 $x = 0$ 的扁矩形回路（两条平行于 $y$ 轴的长边位于 $x = 0^\pm$，长为 $l$；法向沿 $+\hat{z}$）。当矩形宽度 $\Delta x \to 0$ 时，穿过矩形的磁通量 $\Phi_B \to 0$，由法拉第定律 $\oint \vec{E}\cdot d\vec{l} = \left[E_y(0^+, t) - E_y(0^-, t)\right]l = -\frac{d\Phi_B}{dt} = 0$，证得 **$E_y$ 在 $x = 0$ 处连续**：$E_y(0^+, t) = E_y(0^-, t)$。
   2. 取位于 $xz$ 平面内、跨接 $x = 0$ 的扁矩形安培环路（两条平行于 $z$ 轴的长边位于 $x = 0^\pm$，长为 $l$；积分绕行方向使右手拇指指向 $+\hat{y}$）。当宽度 $\Delta x \to 0$ 时，电通量变化率项为零，环路包围的净传导电流为 $I_{\text{enc}} = K_y(t)l = K_0 l\cos(\omega t)$。由右手法则（在 $x = 0^+$ 边沿 $-\hat{z}$ 走，在 $x = 0^-$ 边沿 $+\hat{z}$ 走）：
-     $$
-     \oint \vec{B}\cdot d\vec{l} = \left[-B_z(0^+, t) + B_z(0^-, t)\right]l = \mu_0 K_0 l \cos(\omega t) \implies B_z(0^+, t) - B_z(0^-, t) = -\mu_0 K_0 \cos(\omega t)
-     $$
+
+$$
+\oint \vec{B}\cdot d\vec{l} = \left[-B_z(0^+, t) + B_z(0^-, t)\right]l = \mu_0 K_0 l \cos(\omega t) \implies B_z(0^+, t) - B_z(0^-, t) = -\mu_0 K_0 \cos(\omega t)
+$$
+
 - **(b) 两侧向外传播的辐射平面波 $\vec{E}(x, t)$ 与 $\vec{B}(x, t)$**：
   薄板向右侧（$x > 0$，波矢 $+\hat{x}$）和左侧（$x < 0$，波矢 $-\hat{x}$）对称辐射外行平面波（含延迟相位 $\omega(t - |x|/c) = \omega t - k|x|$）。
   由偶对称性知两侧 $E_y$ 相等；对向外辐射的波，在 $x > 0$ 区有 $B_z = +\frac{1}{c}E_y$，在 $x < 0$ 区有 $B_z = -\frac{1}{c}E_y$（故 $B_z(0^+, t) = -B_z(0^-, t)$）。
   代入 (a) 的磁场跃变条件：$2B_z(0^+, t) = -\mu_0 K_0\cos(\omega t) \implies B_z(0^+, t) = -\frac{1}{2}\mu_0 K_0\cos(\omega t)$，进而 $E_y(0, t) = c B_z(0^+, t) = -\frac{1}{2}\mu_0 c K_0\cos(\omega t)$。
   将 $t$ 替换为推迟时间 $t - \frac{|x|}{c}$，即得两侧全空间的辐射电磁场：
-  $$
-  \vec{E}(x, t) = -\frac{1}{2}\mu_0 c K_0 \cos\left[\omega\left(t - \frac{|x|}{c}\right)\right]\hat{y} \qquad (\forall x \neq 0)
-  $$
-  $$
-  \vec{B}(x, t) = -\frac{1}{2}\mu_0 K_0 \operatorname{sgn}(x) \cos\left[\omega\left(t - \frac{|x|}{c}\right)\right]\hat{z} = \begin{cases}
-  -\dfrac{1}{2}\mu_0 K_0 \cos\left[\omega\left(t - \dfrac{x}{c}\right)\right]\hat{z}, & x > 0, \\[8pt]
-  +\dfrac{1}{2}\mu_0 K_0 \cos\left[\omega\left(t + \dfrac{x}{c}\right)\right]\hat{z}, & x < 0.
-  \end{cases}
-  $$
+
+$$
+\vec{E}(x, t) = -\frac{1}{2}\mu_0 c K_0 \cos\left[\omega\left(t - \frac{|x|}{c}\right)\right]\hat{y} \qquad (\forall x \neq 0)
+$$
+
+$$
+\vec{B}(x, t) = -\frac{1}{2}\mu_0 K_0 \operatorname{sgn}(x) \cos\left[\omega\left(t - \frac{|x|}{c}\right)\right]\hat{z} = \begin{cases}
+-\dfrac{1}{2}\mu_0 K_0 \cos\left[\omega\left(t - \dfrac{x}{c}\right)\right]\hat{z}, & x > 0, \\[8pt]
++\dfrac{1}{2}\mu_0 K_0 \cos\left[\omega\left(t + \dfrac{x}{c}\right)\right]\hat{z}, & x < 0.
+\end{cases}
+$$
+
 - **(c) 辐射功率与外源驱动功率守恒验证**：
   单侧辐射平面波的电场振幅为 $E_0 = \frac{1}{2}\mu_0 c K_0$，磁场振幅为 $B_0 = \frac{1}{2}\mu_0 K_0$。因此每侧单位面积带走的时间平均辐射功率（波强）为：
-  $$
-  \overline{S}_{\text{each side}} = \frac{E_0 B_0}{2\mu_0} = \frac{1}{8}\mu_0 c K_0^2
-  $$
+
+$$
+\overline{S}_{\text{each side}} = \frac{E_0 B_0}{2\mu_0} = \frac{1}{8}\mu_0 c K_0^2
+$$
+
   两侧合计辐射的总平均功率密度为 $2\overline{S}_{\text{each side}} = \dfrac{1}{4}\mu_0 c K_0^2$。
   另一方面，在 $x = 0$ 平面上，薄板自身产生的辐射电场 $E_y(0, t) = -\frac{1}{2}\mu_0 c K_0\cos(\omega t)$ 总是反抗面电流 $K_y(t) = K_0\cos(\omega t)$（这就是**辐射阻尼反作用力**！）。外源为单位面积面电流克服该电场做功的平均功率为：
-  $$
-  P_{\text{source}} = \big\langle -\vec{K}(t) \cdot \vec{E}(0, t) \big\rangle = \left\langle \frac{1}{2}\mu_0 c K_0^2 \cos^2(\omega t) \right\rangle = \frac{1}{4}\mu_0 c K_0^2 = 2\overline{S}_{\text{each side}}
-  $$
+
+$$
+P_{\text{source}} = \big\langle -\vec{K}(t) \cdot \vec{E}(0, t) \big\rangle = \left\langle \frac{1}{2}\mu_0 c K_0^2 \cos^2(\omega t) \right\rangle = \frac{1}{4}\mu_0 c K_0^2 = 2\overline{S}_{\text{each side}}
+$$
+
   外源消耗的功率一分不少地转化为了向两侧空间辐射出去的电磁波能量！
 
 ---
@@ -512,33 +588,45 @@ $$
 
 - **(a) 斜入射角 $\theta$ 下的平均光压力大小与方向**：
   设入射光束沿单位矢量 $\hat{k}_{\text{in}}$ 方向传播，太阳帆受光面的内法线（顺着受力方向背离光源一侧）单位矢量为 $\hat{n}$，两者夹角为 $\theta \ (0 \le \theta < \pi/2)$。
+
   1. **有效截光面积**：面积为 $A$ 的帆在垂直于入射光束平面上的投影截面积为 $A_\perp = A\cos\theta$，故单位时间内拦截的入射光功率为 $P_{\text{int}} = I A\cos\theta$；
   2. **动量传递方向与大小**：入射光束输入动量流率为 $\vec{\Pi}_{\text{in}} = \frac{P_{\text{int}}}{c}\hat{k}_{\text{in}}$；根据镜面反射定律（Specular reflection），反射光束方向为 $\hat{k}_{\text{ref}} = \hat{k}_{\text{in}} - 2(\hat{k}_{\text{in}}\cdot\hat{n})\hat{n} = \hat{k}_{\text{in}} - 2\cos\theta\,\hat{n}$，带走动量流率为 $\vec{\Pi}_{\text{ref}} = \frac{P_{\text{int}}}{c}\hat{k}_{\text{ref}}$。
   由动量守恒，光束对太阳帆施加的时间平均作用力为：
-  $$
-  \vec{F} = \vec{\Pi}_{\text{in}} - \vec{\Pi}_{\text{ref}} = \frac{I A\cos\theta}{c}\left(\hat{k}_{\text{in}} - \hat{k}_{\text{ref}}\right) = \frac{2 I A \cos^2\theta}{c}\hat{n}
-  $$
+
+$$
+\vec{F} = \vec{\Pi}_{\text{in}} - \vec{\Pi}_{\text{ref}} = \frac{I A\cos\theta}{c}\left(\hat{k}_{\text{in}} - \hat{k}_{\text{ref}}\right) = \frac{2 I A \cos^2\theta}{c}\hat{n}
+$$
+
   即光压力**方向严格垂直于帆面（沿法向 $\hat{n}$）**，大小为 $F = \dfrac{2IA\cos^2\theta}{c}$。当 $\theta = 0$（正入射）时，$F/A = \frac{2I}{c}$，与正文完全反射光压公式一致。
+
 - **(b) 太阳光压平衡太阳万有引力的临界比面质量 $m/A$**：
   在距太阳中心距离为 $r$ 处，太阳辐射强度为 $I(r) = \frac{L_\odot}{4\pi r^2}$。当正对太阳（$\theta = 0$）时，向外的光压力为 $F_{\text{rad}} = \frac{2 I(r) A}{c} = \frac{L_\odot A}{2\pi c r^2}$；太阳对总质量 $m$ 的万有引力为 $F_{\text{grav}} = \frac{G M_\odot m}{r^2}$。
   注意到**光压力与万有引力均严格按 $1/r^2$ 衰减**！令二力平衡，距离 $r^2$ 直接消去：
-  $$
-  \frac{L_\odot A}{2\pi c r^2} = \frac{G M_\odot m}{r^2} \implies \frac{m}{A} = \frac{L_\odot}{2\pi c G M_\odot} \qquad (\text{与距太阳的距离 } r \text{ 完全无关！})
-  $$
+
+$$
+\frac{L_\odot A}{2\pi c r^2} = \frac{G M_\odot m}{r^2} \implies \frac{m}{A} = \frac{L_\odot}{2\pi c G M_\odot} \qquad (\text{与距太阳的距离 } r \text{ 完全无关！})
+$$
+
   代入数值 $L_\odot = 3.83 \times 10^{26}\text{ W}, \ M_\odot = 1.99 \times 10^{30}\text{ kg}, \ G = 6.67 \times 10^{-11}\text{ N}\cdot\text{m}^2/\text{kg}^2, \ c = 3.00 \times 10^8\text{ m/s}$：
-  $$
-  \frac{m}{A} = \frac{3.83 \times 10^{26}}{2\pi \times (3.00 \times 10^8) \times (6.67 \times 10^{-11}) \times (1.99 \times 10^{30})} \approx 1.53 \times 10^{-3}\text{ kg/m}^2 = 1.53\text{ g/m}^2
-  $$
+
+$$
+\frac{m}{A} = \frac{3.83 \times 10^{26}}{2\pi \times (3.00 \times 10^8) \times (6.67 \times 10^{-11}) \times (1.99 \times 10^{30})} \approx 1.53 \times 10^{-3}\text{ kg/m}^2 = 1.53\text{ g/m}^2
+$$
+
 - **(c) 垂直于入射光束的横向升力分量 $F_\perp$ 及最佳倾角 $\theta$**：
   由于总力 $\vec{F}$ 沿法线 $\hat{n}$（与光束夹角为 $\theta$），其垂直于光束方向的横向分量大小为：
-  $$
-  F_\perp(\theta) = F \sin\theta = \frac{2IA}{c}\cos^2\theta \sin\theta
-  $$
+
+$$
+F_\perp(\theta) = F \sin\theta = \frac{2IA}{c}\cos^2\theta \sin\theta
+$$
+
   对 $\theta$ 求导令其为零：$\frac{d}{d\theta}(\cos^2\theta\sin\theta) = \cos\theta(-2\sin^2\theta + \cos^2\theta) = 0 \implies \tan^2\theta = \frac{1}{2}$。
   因此当倾角为：
-  $$
-  \theta = \arctan\left(\frac{1}{\sqrt{2}}\right) = \arcsin\left(\frac{1}{\sqrt{3}}\right) \approx 35.26^\circ
-  $$
+
+$$
+\theta = \arctan\left(\frac{1}{\sqrt{2}}\right) = \arcsin\left(\frac{1}{\sqrt{3}}\right) \approx 35.26^\circ
+$$
+
   时，横向控制力达到最大值 $F_{\perp,\max} = \dfrac{4}{3\sqrt{3}}\dfrac{IA}{c} \approx 0.770\,\dfrac{IA}{c}$（太阳帆正是利用这一横向分力来改变轨道角动量，实现星际变轨航行的！）。
 
 </details>

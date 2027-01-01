@@ -12,6 +12,7 @@
     - 关联作业：`homework11_25.pdf`（**P11-5**：三维方势阱中 8 个电子的基态填充，详见第 24 章 §5）
 
 !!! warning "期末复习提示（来自 CC98 与课程 `review.pdf`）"
+
     - 官方 `review.pdf` 明确标注：`[L27] Keep in mind the Pauli exclusion principle in the case of a system of multiple electrons.`
     - 24–25 / 23–24 期末均重视多电子高维势阱填充、泡利不相容原理、以及课程后段内容（激光、X 射线、莫塞莱定律、全同粒子等）。
 
@@ -91,9 +92,9 @@ $$
 * **子壳层 $(n, \ell)$**：给定 $\ell$ 有 $2\ell + 1$ 个 $m_\ell$ 取值，每个轨道容纳 2 个自旋态，共 **$2(2\ell+1)$** 个态（$s, p, d, f$ 分别容纳 **$2, 6, 10, 14$** 个电子）。
 * **主壳层 $n$**：
 
-    $$
-    \sum_{\ell=0}^{n-1} 2(2\ell + 1) = 2n^2
-    $$
+$$
+\sum_{\ell=0}^{n-1} 2(2\ell + 1) = 2n^2
+$$
 
 ### 3.2 X 射线的连续谱与特征谱
 
@@ -184,23 +185,22 @@ $$
 
 * **自旋单重态（Singlet，$S = 0$，仲氦 parahelium）**：
 
-    $$
-    \chi_{\mathrm{as}} = \frac{1}{\sqrt{2}}(\lvert\uparrow\downarrow\rangle - \lvert\downarrow\uparrow\rangle)
-    $$
+$$
+\chi_{\mathrm{as}} = \frac{1}{\sqrt{2}}(\lvert\uparrow\downarrow\rangle - \lvert\downarrow\uparrow\rangle)
+$$
 
 * **自旋三重态（Triplet，$S = 1$，$S_z = +1, 0, -1$，正氦 orthohelium）**：
 
-    $$
-    \chi_{\mathrm{sym}} \in \left\{\lvert\uparrow\uparrow\rangle,\; \frac{1}{\sqrt{2}}(\lvert\uparrow\downarrow\rangle + \lvert\downarrow\uparrow\rangle),\; \lvert\downarrow\downarrow\rangle\right\}
-    $$
+$$
+\chi_{\mathrm{sym}} \in \left\{\lvert\uparrow\uparrow\rangle,\; \frac{1}{\sqrt{2}}(\lvert\uparrow\downarrow\rangle + \lvert\downarrow\uparrow\rangle),\; \lvert\downarrow\downarrow\rangle\right\}
+$$
 
 * **为何氦基态 $1s^2$ 没有三重态？** 基态两电子同处 $\psi_{100}$，无法构造非零反对称空间波函数 $\Phi_{\mathrm{as}} = 0$，故只允许单重态（泡利原理的直接推论！）。
 * **交换能（Exchange Energy）**：对激发态 $1sn\ell$，单重态（空间对称、两电子靠得更近、排斥更大）与三重态（空间反对称、$\Phi_{\mathrm{as}}(\vec{r},\vec{r})=0$ 自动避开）存在能量差：
 
-    $$
-    E^T - E^S = -2J
-
-    $$
+$$
+E^T - E^S = -2J
+$$
 
 ![氦激发态单重态与三重态交换能劈裂](assets/27/he_singlet_triplet.svg)
 

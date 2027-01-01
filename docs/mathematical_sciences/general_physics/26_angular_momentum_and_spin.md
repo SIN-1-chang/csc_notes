@@ -11,6 +11,7 @@
     - 对应作业：`homework11_25.pdf`（**P11-4**：泡利矩阵、自旋本征态与级联施特恩-格拉赫实验）
 
 !!! warning "期末复习提示（来自 CC98 与课程 `review.pdf`）"
+
     - 课程官方 `review.pdf` 明确列出 `[L26] Orbital and spin magnetic dipole moments` 与原子能级磁矩。
     - 往届 `cc/llk` 与 `lx` 班同学多次提醒：**学期最后 1–2 讲**即便课堂节奏较赶，仍属于期末考察范围，务必结合本篇与第 27 章完整复习，并关注附录中的 **Spin-Orbit Coupling**。
 
@@ -24,15 +25,15 @@
 2. **等效电流**：$i = \dfrac{e}{T} = \dfrac{e}{2\pi r / v} = \dfrac{ev}{2\pi r}$。
 3. **轨道磁偶极矩大小**：
 
-    $$
-    \mu_{\mathrm{orb}} = i(\pi r^2) = \frac{evr}{2} = \frac{e}{2m} L_{\mathrm{orb}}
-    $$
+$$
+\mu_{\mathrm{orb}} = i(\pi r^2) = \frac{evr}{2} = \frac{e}{2m} L_{\mathrm{orb}}
+$$
 
 4. **矢量关系（负号源于电子带负电）**：
 
-    $$
-    \vec{\mu}_{\mathrm{orb}} = -\frac{e}{2m}\,\vec{L}_{\mathrm{orb}} \equiv \gamma\,\vec{L}_{\mathrm{orb}}, \qquad \gamma = -\frac{e}{2m}
-    $$
+$$
+\vec{\mu}_{\mathrm{orb}} = -\frac{e}{2m}\,\vec{L}_{\mathrm{orb}} \equiv \gamma\,\vec{L}_{\mathrm{orb}}, \qquad \gamma = -\frac{e}{2m}
+$$
 
    其中 $\gamma$ 称为**磁旋比（gyromagnetic ratio）**。因电子带负电，$\vec{\mu}_{\mathrm{orb}}$ 与 $\vec{L}_{\mathrm{orb}}$ **方向相反**；而质子带正电，其磁矩与自旋方向**相同**。
 
@@ -70,9 +71,9 @@ $$
 
 * **$s$ 轨道（$\ell = 0, m_\ell = 0$）**：仅依赖径向坐标 $\psi_{n00}(r,\theta,\varphi) = f(r)$，因不含 $\varphi, \theta$：
 
-    $$
-    \hat{L}^2 \psi_{n00} = 0, \qquad \hat{L}_z \psi_{n00} = 0
-    $$
+$$
+\hat{L}^2 \psi_{n00} = 0, \qquad \hat{L}_z \psi_{n00} = 0
+$$
 
 * **$p$ 轨道（$\ell = 1, m_\ell = +1, 0, -1$）**：
   * $p_x + ip_y$（$m_\ell = +1$）：$g(r)(x+iy) = \tilde{g}(r)\sin\theta\,e^{i\varphi} \implies \hat{L}_z = +\hbar$
@@ -197,11 +198,12 @@ $$
 * **自旋向下（$\mu_z < 0$，与 $\vec{B}$ 反向）**：**高能态** $U_{\downarrow} = +\mu_z B$
 * **共振跃迁能差**（射频 RF 波段光子）：
 
-    $$
-    \Delta E = \hbar\omega = hf = 2\mu_z B
-    $$
+$$
+\Delta E = \hbar\omega = hf = 2\mu_z B
+$$
 
   其中 $B = \lvert\vec{B}_{\mathrm{ext}} + \vec{B}_{\mathrm{int}}\rvert$。由于分子内不同化学基团（如乙醇 $\mathrm{CH_3CH_2OH}$ 中的 $\mathrm{CH_3}$、$\mathrm{CH_2}$、$\mathrm{OH}$）周围的**局部内磁场 $\vec{B}_{\mathrm{int}}$** 不同，固定 RF 频率扫描外场 $B_{\mathrm{ext}}$ 即可测得特征吸收峰（**NMR 谱**）。
+
 * **MRI 成像原理**：强磁场使人体质子部分极化，施加射频脉冲激发自旋翻转，关闭脉冲后质子弛豫发射拉莫尔频率 $\omega_L = \gamma_p B$ 的 RF 信号；**在空间施加磁场梯度**即可让不同位置对应不同拉莫尔频率，从而实现空间定位成像。
 
 ---
@@ -239,7 +241,6 @@ $$
 
 $$
 \Delta E = \frac{1}{2}\xi_{3p} - (-\xi_{3p}) = \frac{3}{2}\xi_{3p} = 2.1\ \mathrm{meV} \implies \boxed{\xi_{3p} = 1.4\ \mathrm{meV}}
-
 $$
 
 ![钠原子 3p 自旋-轨道耦合劈裂](assets/26/na_spin_orbit.svg)
@@ -298,6 +299,7 @@ $$
 **(b) 求 $X$ 的归一化本征态**
 
 设 $\begin{pmatrix} a \\ b \end{pmatrix}$ 满足 $X\begin{pmatrix} a \\ b \end{pmatrix} = \lambda\begin{pmatrix} a \\ b \end{pmatrix}$，即 $\begin{pmatrix} b \\ a \end{pmatrix} = \lambda\begin{pmatrix} a \\ b \end{pmatrix}$：
+
 * $\lambda = +1$：$b = a$，归一化 $\lvert a\rvert^2 + \lvert b\rvert^2 = 1 \implies \lvert +\rangle = \dfrac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ 1 \end{pmatrix} = \dfrac{1}{\sqrt{2}}(\lvert 0\rangle + \lvert 1\rangle)$；
 * $\lambda = -1$：$b = -a$，归一化得 $\lvert -\rangle = \dfrac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -1 \end{pmatrix} = \dfrac{1}{\sqrt{2}}(\lvert 0\rangle - \lvert 1\rangle)$。
 
@@ -311,6 +313,7 @@ $$
 **(d) 入射 $N$ 个 $\lvert 0\rangle$（$S_z = +\hbar/2$），先测 $S_x$ 再测 $S_z$**
 
 注意：本题题干表述是两路 $S_x$ 输出**是否都进入**后续 $S_z$ 装置（或仅保留单路）：
+
 * **若中间只选取其中一路（如 $S_x = +\hbar/2$）进入 $S_z$**：第一步投影后剩 $N/2$ 个 $\lvert +\rangle$，再经 $S_z$ 各占 $1/2$，最终 $S_z = +\hbar/2$ 与 $-\hbar/2$ 各出射 **$N/4$** 个。
 * **若两路（$\lvert +\rangle$ 与 $\lvert -\rangle$）各自独立经 $S_z$ 后汇总**（非相干混合态）：$\frac{N}{2}\cdot\frac{1}{2} + \frac{N}{2}\cdot\frac{1}{2} = \dfrac{N}{2}$，则两路各出射 **$N/2$** 个。
   *(关键洞察：测量 $S_x$ 会破坏原有的 $S_z$ 确定状态，因此即使最初全都是 $S_z = +\hbar/2$，现在仍会有一半变成 $S_z = -\hbar/2$！)*

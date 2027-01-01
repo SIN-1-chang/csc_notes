@@ -51,7 +51,9 @@ $$\lambda = \frac{h}{p}$$
 $$\lambda = \frac{h}{\sqrt{2m_e E_K}} = \frac{hc}{\sqrt{2(m_e c^2)E_K}}$$
 
 * **算例（电子束光刻分辨率，教材 §2.2）**：将电子加速到动能 $E_K = 10\text{ keV}$：
-  $$\lambda = \frac{12400\text{ eV}\cdot\text{Å}}{\sqrt{2 \times 511{,}000\text{ eV} \times 10{,}000\text{ eV}}} \approx 0.12\text{ Å}$$
+
+$$\lambda = \frac{12400\text{ eV}\cdot\text{Å}}{\sqrt{2 \times 511{,}000\text{ eV} \times 10{,}000\text{ eV}}} \approx 0.12\text{ Å}$$
+
   远小于可见光/极紫外光刻波长，因此电子束光刻（E-beam lithography）的分辨率几乎不受原子尺度衍射限制。
 
 ### 2.2 物质波关键实验里程碑对比
@@ -117,11 +119,15 @@ $$\Delta x \cdot \Delta p_x \ge \frac{\hbar}{2}, \qquad \Delta y \cdot \Delta p_
 <summary>展开剖析：为何平面波必须是复指数 $e^{i(kx-\omega t)}$？$\delta$ 函数的傅里叶变换</summary>
 
 1. **排除实三角函数 $\sin kx$ 与 $\cos kx$**：若用实数函数描述具有单一波数 $k$（即确定动量 $p_x = \hbar k$）的自由粒子，其概率密度为 $\sin^2(kx)$ 或 $\cos^2(kx)$，会在空间中周期性地出现零点（波节）和波腹，与“动量完全确定时粒子在空间任何位置被发现的概率均相同”相矛盾。改用复指数波函数并结合欧拉公式：
-   $$\psi(x, t) = e^{i(kx - \omega t)} = \cos(kx - \omega t) + i\sin(kx - \omega t)$$
+
+$$\psi(x, t) = e^{i(kx - \omega t)} = \cos(kx - \omega t) + i\sin(kx - \omega t)$$
+
    其模平方 $\lvert\psi(x, t)\rvert^2 = \cos^2(kx - \omega t) + \sin^2(kx - \omega t) = 1$ 恰好处处恒定，同时保留波长 $\lambda = 2\pi/k$ 的振荡相位信息。
 
 2. **$\delta(x - x_0)$ 的动量空间表示（傅里叶变换）**：
-   $$\tilde{\psi}(p) = \frac{1}{\sqrt{2\pi\hbar}}\int_{-\infty}^{\infty} \delta(x - x_0) e^{-ipx/\hbar}\,dx = \frac{1}{\sqrt{2\pi\hbar}} e^{-ipx_0/\hbar}$$
+
+$$\tilde{\psi}(p) = \frac{1}{\sqrt{2\pi\hbar}}\int_{-\infty}^{\infty} \delta(x - x_0) e^{-ipx/\hbar}\,dx = \frac{1}{\sqrt{2\pi\hbar}} e^{-ipx_0/\hbar}$$
+
    其模长 $\lvert\tilde{\psi}(p)\rvert = \dfrac{1}{\sqrt{2\pi\hbar}}$ 为**与 $p$ 无关的常数**（课件与教材简述为 $\mathcal{F}[\delta] = \text{constant}$），故所有动量 $p$ 的概率密度 $\lvert\tilde{\psi}(p)\rvert^2$ 相等，对应 $\Delta p_x = \infty$。
 
 </details>
@@ -138,9 +144,12 @@ $$\Delta x \cdot \Delta p_x \ge \frac{\hbar}{2}, \qquad \Delta y \cdot \Delta p_
 单色平面波 $\psi(x, t) = Ae^{i(kx - \omega t)}$（其中 $\omega = \dfrac{E}{\hbar} = \dfrac{\hbar k^2}{2m}$）虽然满足 $p = \hbar k$，但不能直接代表一个真实的经典自由粒子，原因有二：
 
 1. **相速度仅为经典速度的一半**：
-   $$v_{\text{ph}} = \frac{\omega}{k} = \frac{\hbar k}{2m} = \sqrt{\frac{E}{2m}} = \frac{1}{2}v_{\text{cl}} \qquad \left(v_{\text{cl}} = \sqrt{\frac{2E}{m}}\right)$$
+
+$$v_{\text{ph}} = \frac{\omega}{k} = \frac{\hbar k}{2m} = \sqrt{\frac{E}{2m}} = \frac{1}{2}v_{\text{cl}} \qquad \left(v_{\text{cl}} = \sqrt{\frac{2E}{m}}\right)$$
+
 2. **波函数不可归一化**：
-   $$\int_{-\infty}^{\infty}\lvert\psi(x)\rvert^2\,dx = \lvert A\rvert^2 \int_{-\infty}^{\infty} 1\,dx = \infty$$
+
+$$\int_{-\infty}^{\infty}\lvert\psi(x)\rvert^2\,dx = \lvert A\rvert^2 \int_{-\infty}^{\infty} 1\,dx = \infty$$
 
 **解决方案——构建波包（Wave Packet）**：将一系列波数 $k$ 略有差异的平面波按权重 $\phi(k)$（通常取高斯函数）连续叠加：
 
@@ -148,7 +157,8 @@ $$\Psi(x, t) = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty} \phi(k) e^{i\left(kx
 
 * **局域化与不确定度**：叠加的平面波 $k$ 范围（$\Delta k = \Delta p/\hbar$）越宽，空间波包宽度 $\Delta x$ 越窄，满足 $\Delta x \Delta p \ge \hbar/2$。
 * **群速度与经典粒子速度一致**：波包**包络峰值**的传播速度称为**群速度（Group velocity）**：
-  $$v_g = \frac{d\omega}{dk} = \frac{d}{dk}\!\left(\frac{\hbar k^2}{2m}\right) = \frac{\hbar k}{m} = \frac{p}{m} = \sqrt{\frac{2E}{m}} = v_{\text{cl}}$$
+
+$$v_g = \frac{d\omega}{dk} = \frac{d}{dk}\!\left(\frac{\hbar k^2}{2m}\right) = \frac{\hbar k}{m} = \frac{p}{m} = \sqrt{\frac{2E}{m}} = v_{\text{cl}}$$
 
 *(注：波包与时间演化将在第 23 章结合薛定谔方程进一步展开。)*
 
@@ -156,48 +166,65 @@ $$\Psi(x, t) = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty} \phi(k) e^{i\left(kx
 
 ## 6 课后作业重点精解 (Homework 10: P10-7 & P10-8)
 
-!!! tip "题面核对说明"
-    当前对话未重新附带 `homework10_25.pdf` 原件，仅保留此前记录的题型范围（P10-7：电子显微镜 vs. 光学显微镜分辨率能量对比；P10-8：原子轨道观测与测不准微扰分析）。下方提供完整的通用解析公式与典型数量级验算示例（如需核对原题具体参数，贴出题面即可补算）。
-
 <details markdown="1">
-<summary>P10-7: 电子显微镜 vs. 光学显微镜同分辨率所需能量对比（通用公式与算例）</summary>
+<summary>P10-7: 分辨 10 pm 原子内部细节：电子显微镜 vs. 光学显微镜所需能量</summary>
 
-由瑞利判据 $\theta_R \approx 1.22\lambda/a$ 可知，要达到**相同的空间分辨率**（相同孔径下），电子显微镜的德布罗意波长 $\lambda_e$ 应等于光学（或 X 射线）显微镜的光子波长 $\lambda_\gamma \equiv \lambda$。
+**题目（原题直译）**：显微镜的极限分辨本领受所用波长限制（最小可分辨尺度约等于波长 $\lambda$）。假设想“看清”直径为 $100\text{ pm}$ 的原子内部，需要分辨约 **$\lambda = 10\text{ pm}$** 的宽度。求：
 
-1. **光子能量**：
-   $$E_\gamma = \frac{hc}{\lambda}$$
-2. **电子动能（先按非相对论计算，再核验 $K_e \ll m_e c^2 \approx 511\text{ keV}$）**：
-   $$K_e = \frac{p_e^2}{2m_e} = \frac{h^2}{2m_e\lambda^2} = \frac{(hc)^2}{2(m_e c^2)\lambda^2} = \frac{E_\gamma^2}{2m_e c^2}$$
-3. **两者能量比值（非相对论区）**：
-   $$\frac{E_\gamma}{K_e} = \frac{2m_e c^2}{E_\gamma} = \frac{2m_e c^2 \lambda}{hc} = \frac{2\lambda}{\lambda_C}$$
-   其中 $\lambda_C = h/(m_e c) \approx 2.426\text{ pm}$ 为电子康普顿波长。只要 $\lambda \gg \lambda_C/2$（几乎涵盖所有可见光、紫外光与常规 X 射线），电子所需的动能就**远小于**同波长光子的能量。
-4. **若 $\lambda$ 极短进入相对论区（$K_e$ 可比或大于 $m_e c^2$）**：
-   由 $p_e c = hc/\lambda = E_\gamma$ 及 $E_e^2 = (p_e c)^2 + (m_e c^2)^2$，改用精确相对论公式：
-   $$K_e = \sqrt{\left(\frac{hc}{\lambda}\right)^2 + (m_e c^2)^2} - m_e c^2$$
-   （极限 $E_\gamma \gg m_e c^2$ 时，$K_e \approx E_\gamma - m_e c^2$，电子能量优势逐渐消失。）
+- **(a)** 若使用**电子显微镜**，所需电子的最小动能是多少？
+- **(b)** 若使用**光学（电磁波）显微镜**，所需光子的最小能量是多少？
+- **(c)** 哪种显微镜更切实可行？为什么？
 
-**典型波长算例速查（仅供参考校验，非原题指定数据）**：
+**解题思路**：两者波长同取 $\lambda = 10\text{ pm}$，但光子能量与 $1/\lambda$ 成正比（$E_\gamma = hc/\lambda$），而电子非相对论动能与 $1/\lambda^2$ 成正比（$K_e = h^2/(2m_e\lambda^2)$），且一定要**核验 $K_e$ 是否远小于 $m_e c^2 = 511\text{ keV}$**！
 
-| 目标波长 $\lambda$ | 光子能量 $E_\gamma$ | 电子动能 $K_e$ | 能量比 $E_\gamma / K_e$ | 备注 |
-| :---: | :---: | :---: | :---: | :--- |
-| $500\text{ nm}$ ($5000\text{ Å}$，绿光) | $2.48\text{ eV}$ | $6.02\text{ }\mu\text{eV}$ | $4.12 \times 10^5$ | 非相对论极准确 |
-| $0.10\text{ nm}$ ($1.0\text{ Å}$，原子尺度) | $12.4\text{ keV}$ | $150\text{ eV}$ | $82.4$ | 非相对论近似适用 |
-| $10\text{ pm}$ ($0.10\text{ Å}$) | $124\text{ keV}$ | $14.8\text{ keV}$（相对论） | $8.36$ | 非相对论约 $15.0\text{ keV}$，开始偏离 |
+**详细解答**：
+
+**(a) 电子显微镜所需最小动能**：
+先按非相对论公式估算（$p = h/\lambda$）：
+
+$$
+K_e^{\text{nr}} = \frac{p^2}{2m_e} = \frac{h^2}{2m_e\lambda^2} = \frac{(6.6261\times 10^{-34})^2}{2\times 9.1094\times 10^{-31}\times (10\times 10^{-12})^2} \approx 2.410\times 10^{-15}\text{ J} \approx \mathbf{15.0\text{ keV}}
+$$
+
+*(相对论精确核验：因 $15.0\text{ keV} / 511\text{ keV} \approx 2.9\%$，可用 $K_e = \sqrt{(pc)^2 + (m_e c^2)^2} - m_e c^2$ 得精确值 **$14.8\text{ keV}$**，偏差仅 $1.4\%$，非相对论近似很好！)*
+
+**(b) 光学显微镜所需最小光子能量**：
+
+$$
+E_\gamma = \frac{hc}{\lambda} = \frac{1239.84\text{ eV}\cdot\text{nm}}{0.010\text{ nm}} \approx \mathbf{124\text{ keV}} \quad (\text{硬 X 射线 / }\gamma\text{ 射线})
+$$
+
+**(c) 哪种更可行？**
+**电子显微镜**实用得多！原因有二：① 所需电子能量（`15 keV`）比同分辨率光子（`124 keV`）低 **8 倍以上**，只需 15 kV 静电加速器即可产生；② 电子带电，可用电磁场（磁透镜）轻松偏转聚焦成像，而高能硬 X 射线极难用透镜聚焦且会强烈电离/破坏样品。
 
 </details>
 
 <details markdown="1">
-<summary>P10-8: 能否直接观测氢原子内电子的经典轨道？（不确定度微扰分析）</summary>
+<summary>P10-8: 能否用 10 pm 光子连续“观测”原子内电子的经典轨道？</summary>
 
-**物理问题**：假设试图用光子“拍摄”氢原子基态（玻尔半径 $a_B \approx 0.529\text{ Å}$，电子结合能 $E_R = 13.6\text{ eV}$，基态轨道动量尺度 $p_1 = \hbar/a_B$）内电子的运动轨道，分析探测过程带来的动量与能量扰动。
+**题目（原题直译）**：为什么电子不能像行星绕太阳一样沿确定轨道运动？试着用波长 $\lambda = 10\text{ pm}$ 的光学显微镜把电子轨道位置测准到 $10\text{ pm}$（典型原子半径约 $100\text{ pm}$）：
 
-1. **分辨率要求**：若要把电子定位到不大于轨道尺寸（甚至更精细，如 $\Delta x \ll a_B$）的范围，所用探测光的波长必须满足：
-   $$\lambda \lesssim \Delta x$$
-2. **光子散射引入的动量与能量扰动**：
-   * 探测光子自身携带能量 $E_\gamma = \dfrac{hc}{\lambda}$ 与动量 $p_\gamma = \dfrac{h}{\lambda}$。以 $\Delta x = a_B = 0.529\text{ Å}$ 为例：
-     $$E_\gamma \gtrsim \frac{hc}{a_B} = \frac{12400\text{ eV}\cdot\text{Å}}{0.529\text{ Å}} \approx 23.4\text{ keV} \gg 13.6\text{ eV}$$
-   * 即使按散射动量转移 $\Delta p_e \sim p_\gamma = h/\lambda \gtrsim h/a_B = 2\pi p_1$ 估算，电子获得的反冲动能扰动高达：
-     $$\Delta K_e \sim \frac{(\Delta p_e)^2}{2m_e} \gtrsim \frac{(2\pi)^2\hbar^2}{2m_e a_B^2} = 4\pi^2 E_R \approx 537\text{ eV} \gg 13.6\text{ eV}$$
-3. **直接用不确定度下界 $\Delta x \cdot \Delta p_x \ge \hbar/2$ 检验**：
-   * 若仅要求 $\Delta x \sim a_B$，则 $\Delta p_x \ge \dfrac{\hbar}{2a_B} = \dfrac{1}{2}p_1$（相对动量不确定度已达 50%，相应 $\dfrac{(\Delta p_x)^2}{2m_e} \ge \dfrac{1}{4}E_R = 3.4\text{ eV}$）；
-   * 若要清晰分辨出轨道形状
+- **(a)** 该光子的能量是多少？
+- **(b)** 在一次**正碰（180° 背散射）**中，该光子会传递给电子多少能量？
+- **(c)** 结合“原子外层电子束缚能仅为几个 eV”的提示，分析能否在所谓轨道上**连续观测到两个及以上位置**？
+
+**解题思路**：直接复用 P10-7(b) 的光子能量 `124 keV`，并代入 P10-6 已推导出的**康普顿背散射最大反冲动能公式** $K_{\max} = \dfrac{E^2}{E + m_e c^2 / 2}$！
+
+**详细解答**：
+
+**(a) 光子能量**：
+
+$$
+E = \frac{hc}{\lambda} = \frac{1239.84\text{ eV}\cdot\text{nm}}{0.010\text{ nm}} \approx \mathbf{124\text{ keV}}
+$$
+
+**(b) 正碰传递给电子的能量**（$m_e c^2 / 2 \approx 255.5\text{ keV}$）：
+
+$$
+K_{\max} = \frac{E^2}{E + m_e c^2 / 2} = \frac{(123.98\text{ keV})^2}{123.98\text{ keV} + 255.50\text{ keV}} \approx \mathbf{40.5\text{ keV}}
+$$
+
+**(c) 能否连续观测两个轨道点？**
+**绝无可能！** 仅仅做一次位置测量，光子就向电子砸入了高达 **`40.5 keV`（$40{,}500\text{ eV}$）**的反冲动能，这比原子外层电子仅**几个 eV** 的束缚能大了**上万倍**！因此第一次测量瞬间就会把电子直接从原子里“撞飞”（电离），根本不存在后续“沿原轨道继续观测第二点”的可能——这正是海森堡测不准原理的深刻物理体现。
+
+</details>

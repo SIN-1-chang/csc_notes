@@ -75,18 +75,24 @@ U(x) = \begin{cases} 0, & x < 0 \quad (\text{区域 1}) \\ U_b, & x > 0 \quad (\
 $$
 
 * **分区定态解**（记 $k = \dfrac{\sqrt{2mE}}{\hbar}$，$k_b = \dfrac{\sqrt{2m(E - U_b)}}{\hbar}$）：
-  $$
-  \psi_1(x) = Ae^{ikx} + Be^{-ikx}, \qquad \psi_2(x) = Ce^{ik_b x} + De^{-ik_b x}
-  $$
+
+$$
+\psi_1(x) = Ae^{ikx} + Be^{-ikx}, \qquad \psi_2(x) = Ce^{ik_b x} + De^{-ik_b x}
+$$
+
   因为电子源位于**左侧**（右侧无穷远处无入射源，故区域 2 中不可能有向左传播的波），令 **$D = 0$**。
+
 * **边界条件（$x = 0$ 处波函数值与一阶导数均连续）**：
-  $$
-  A + B = C, \qquad ik(A - B) = ik_b C \implies k(A - B) = k_b C
-  $$
+
+$$
+A + B = C, \qquad ik(A - B) = ik_b C \implies k(A - B) = k_b C
+$$
+
   两个方程解出两个比值（绝对振幅由束流强度决定，不影响透射/反射概率）：
-  $$
-  \frac{B}{A} = \frac{k - k_b}{k + k_b}, \qquad \frac{C}{A} = \frac{2k}{k + k_b}
-  $$
+
+$$
+\frac{B}{A} = \frac{k - k_b}{k + k_b}, \qquad \frac{C}{A} = \frac{2k}{k + k_b}
+$$
 
 ### 2.2 概率流守恒、反射系数 $R$ 与透射系数 $T$
 
@@ -136,14 +142,19 @@ $$
 
 * **精确与近似透射系数**（完整证明见 §5 **P11-1**）：
   * **精确解（$E < U_b$）**：
-    $$
-    T(E) = \frac{1}{1 + \dfrac{U_b^2}{4E(U_b - E)}\sinh^2(\kappa L)}
-    $$
+
+$$
+T(E) = \frac{1}{1 + \dfrac{U_b^2}{4E(U_b - E)}\sinh^2(\kappa L)}
+$$
+
   * **厚/高势垒近似（$\kappa L \gg 1$）**：
-    $$
-    T(E) \approx \frac{16k_0^2\kappa^2}{(k_0^2 + \kappa^2)^2}e^{-2\kappa L} = 16\frac{E}{U_b}\left(1 - \frac{E}{U_b}\right)e^{-2\kappa L} \sim e^{-2\kappa L}
-    $$
+
+$$
+T(E) \approx \frac{16k_0^2\kappa^2}{(k_0^2 + \kappa^2)^2}e^{-2\kappa L} = 16\frac{E}{U_b}\left(1 - \frac{E}{U_b}\right)e^{-2\kappa L} \sim e^{-2\kappa L}
+$$
+
     核心敏感性：指数因子 $e^{-2\kappa L}$ 对**势垒宽度 $L$、粒子质量 $m$ 和势垒高度差 $U_b - E$** 极其敏感；在 $E < U_b$ 区间内，$\ln T$ 随 $E/U_b$ 近似线性增长。
+
   * **势垒上方（$E > U_b$）**：令 $\kappa = -ik_b$（$k_b = \sqrt{2m(E - U_b)}/\hbar$），得 $T(E) = \dfrac{1}{1 + \frac{U_b^2}{4E(E - U_b)}\sin^2(k_b L)}$；随 $E/U_b$ 增大，$T(E)$ 围绕 1 振荡并渐近趋于 1，且在 **$k_b L = n\pi$**（$n = 1, 2, \dots$）处达到 **100% 透射**。
 
 ### 3.2 扫描隧道显微镜 (Scanning Tunneling Microscope, STM)
@@ -188,21 +199,28 @@ $$
 设仅从左侧单位振幅入射（$a_1 = 1, \ a_4 = 0$）：
 
 1. **S 矩阵联立求解**：
-   $$
-   b_2 = t_1 + r_1 a_2, \qquad b_3 = r_2 a_3 = r_2 b_2 e^{i\theta} \implies a_2 = r_2 b_2 e^{2i\theta}
-   $$
+
+$$
+b_2 = t_1 + r_1 a_2, \qquad b_3 = r_2 a_3 = r_2 b_2 e^{i\theta} \implies a_2 = r_2 b_2 e^{2i\theta}
+$$
+
    代回第一式得 $b_2(1 - r_1 r_2 e^{2i\theta}) = t_1$，从而出射振幅为：
-   $$
-   b_4 = t_2 a_3 = t_2 b_2 e^{i\theta} = \frac{t_1 t_2 e^{i\theta}}{1 - r_1 r_2 e^{2i\theta}}
-   $$
+
+$$
+b_4 = t_2 a_3 = t_2 b_2 e^{i\theta} = \frac{t_1 t_2 e^{i\theta}}{1 - r_1 r_2 e^{2i\theta}}
+$$
+
 2. **多路径几何级数求和（物理等价视角）**：每次碰到势垒 $j$ 分别以 $t_j$ 透射、$r_j$ 反射，将所有来回反弹 $n$ 次的路径振幅相加：
-   $$
-   b_4 = t_1 e^{i\theta} t_2 + t_1 e^{i\theta} r_2 e^{i\theta} r_1 e^{i\theta} t_2 + \cdots = t_1 e^{i\theta}\left[\sum_{n=0}^{\infty}\big(r_1 r_2 e^{2i\theta}\big)^n\right] t_2 = \frac{t_1 t_2 e^{i\theta}}{1 - r_1 r_2 e^{2i\theta}}
-   $$
+
+$$
+b_4 = t_1 e^{i\theta} t_2 + t_1 e^{i\theta} r_2 e^{i\theta} r_1 e^{i\theta} t_2 + \cdots = t_1 e^{i\theta}\left[\sum_{n=0}^{\infty}\big(r_1 r_2 e^{2i\theta}\big)^n\right] t_2 = \frac{t_1 t_2 e^{i\theta}}{1 - r_1 r_2 e^{2i\theta}}
+$$
+
 3. **计算总透射率 $T = b_4^* b_4$**：将 $r_1 r_2 = \sqrt{R_1 R_2}\,e^{i\arg(r_1 r_2)}$ 代入，记往返一次的总相位为 $\Theta \equiv 2\theta + \arg(r_1 r_2)$：
-   $$
-   T = \frac{T_1 T_2}{1 + R_1 R_2 - 2\sqrt{R_1 R_2}\cos\Theta}
-   $$
+
+$$
+T = \frac{T_1 T_2}{1 + R_1 R_2 - 2\sqrt{R_1 R_2}\cos\Theta}
+$$
 
 </details>
 
@@ -210,9 +228,11 @@ $$
   * 当 $\cos\Theta = 1$（相长干涉）时，分母化为 $(1 - R)^2 = T_1 T_2$，**总透射率恒达 $T = 1$（100% 共振隧穿）**，哪怕单个势垒的透射率极低！
   * 当 $\cos\Theta = -1$（相消干涉）时，透射率取极小值 $T_{\min} = \left(\dfrac{1 - R}{1 + R}\right)^2$；单势垒反射率 $R$ 越高（例如教材 Fig. 3.7 中的 $R = 0.10, 0.45, 0.70$），共振峰越**尖锐**，谷底越低。
 * **量子化预告（与第 24 章衔接）**：简化假设 $\arg(r_1 r_2) = 0$ 时，共振条件 $\Theta = 2\theta = 2n\pi$ 给出：
-  $$
-  \theta = kL = n\pi \iff n\frac{\lambda}{2} = L \implies E_n = \frac{n^2 h^2}{8mL^2}
-  $$
+
+$$
+\theta = kL = n\pi \iff n\frac{\lambda}{2} = L \implies E_n = \frac{n^2 h^2}{8mL^2}
+$$
+
   这表明双势垒就是一台**电子版法布里-珀罗干涉仪**；同时它再次预示了第 24 章的核心结论——**把波限制在有限空间内必然导致驻波共振与能量量子化**。
 
 ---
@@ -234,9 +254,11 @@ $$
 
 1. **波函数连续**：$\psi(0^+) = \psi(0^-)$。
 2. **一阶导数发生跳跃**（将定态薛定谔方程 $-\frac{\hbar^2}{2m}\psi'' + \gamma\delta(x)\psi = E\psi$ 在 $[-\varepsilon, +\varepsilon]$ 上积分并令 $\varepsilon \to 0^+$）：
-   $$
-   -\frac{\hbar^2}{2m}\big[\psi'(0^+) - \psi'(0^-)\big] + \gamma\psi(0) = 0 \implies \boxed{\psi'(0^+) - \psi'(0^-) = \frac{2m\gamma}{\hbar^2}\psi(0)}
-   $$
+
+$$
+-\frac{\hbar^2}{2m}\big[\psi'(0^+) - \psi'(0^-)\big] + \gamma\psi(0) = 0 \implies \boxed{\psi'(0^+) - \psi'(0^-) = \frac{2m\gamma}{\hbar^2}\psi(0)}
+$$
+
    *(注：因为 $E\psi$ 有限，其积分在 $\varepsilon \to 0$ 时趋于零；只有 $\delta(x)$ 项保留下来。)*
 
 ### 2. 吸引 $\delta$ 势阱（$\gamma = -\alpha < 0$）的唯一束缚态（$E < 0$）
@@ -249,9 +271,11 @@ $$
 
 * 导数跳跃：$\psi'(0^+) - \psi'(0^-) = (-\kappa A) - (+\kappa A) = -2\kappa A = -\dfrac{2m\alpha}{\hbar^2}A \implies \kappa = \dfrac{m\alpha}{\hbar^2}$。
 * **唯一束缚态能量与归一化波函数**：
-  $$
-  E = -\frac{\hbar^2\kappa^2}{2m} = -\frac{m\alpha^2}{2\hbar^2}, \qquad \psi(x) = \frac{\sqrt{m\alpha}}{\hbar} e^{-\frac{m\alpha}{\hbar^2}\lvert x\rvert}
-  $$
+
+$$
+E = -\frac{\hbar^2\kappa^2}{2m} = -\frac{m\alpha^2}{2\hbar^2}, \qquad \psi(x) = \frac{\sqrt{m\alpha}}{\hbar} e^{-\frac{m\alpha}{\hbar^2}\lvert x\rvert}
+$$
+
   *(排斥 $\delta$ 势 $\gamma > 0$ 无束缚态。)*
 
 ![一维吸引 Dirac δ 势阱束缚态](assets/23/dirac_delta_potential.svg)
@@ -303,6 +327,20 @@ $$
 <details markdown="1">
 <summary>P11-1: 一维方势垒波函数衔接与透射率 $T$ 近似证明</summary>
 
+**题目（原题直译）**：考虑一维方势垒：
+
+$$
+U(x) = \begin{cases} 0, & x < 0 \text{ (区域 1)} \\ U_b, & 0 < x < L \text{ (区域 2)} \\ 0, & x > L \text{ (区域 3)} \end{cases}
+$$
+
+一束质量为 $m$ 的非相对论电子以能量 $0 < E < U_b$ 从 $x = -\infty$ 入射向势垒：
+
+- **(a)** 写出三个区域的空间定态试探波函数；
+- **(b)** 在 $x = 0$ 与 $x = L$ 处利用波函数值与斜率连续写出边界条件；
+- **(c)** 当势垒足够厚/高时，区域 2 内 $x=0$ 附近近似取 $\psi_2(x) \propto e^{-x/\xi}$（其中 $\xi = \dfrac{\hbar}{\sqrt{2m(U_b - E)}}$），证明透射系数近似为 $T = 16\dfrac{E}{U_b}\left(1 - \dfrac{E}{U_b}\right)e^{-2L/\xi}$。
+
+---
+
 **问题**：能量为 $E$ 的非相对论粒子（质量 $m$）从左侧入射到宽度为 $L$、高度为 $U_b > E$ 的一维方势垒（$0 < x < L$ 处 $U = U_b$，其余处 $U = 0$）。写出三区定态波函数与边界衔接条件，推导精确透射率 $T(E)$，并证明厚/高势垒（$\kappa L \gg 1$）下的近似公式：
 
 $$
@@ -346,37 +384,47 @@ $$
    *(可见 $C/D = \frac{\kappa + ik_0}{\kappa - ik_0}e^{-2\kappa L}$；当 $\kappa L \gg 1$ 时在 $x = 0$ 处 $\lvert C\rvert \ll \lvert D\rvert$，但在 $x = L$ 处 $\lvert Ce^{\kappa L}\rvert = \lvert De^{-\kappa L}\rvert$ 两者严格同量级！)*
 
 2. 由 (1)、(2) 消去 $B$，计算 $ik_0 \times (1) + (2)$：
-   $$
-   2ik_0 A = (ik_0 + \kappa)C + (ik_0 - \kappa)D = (\kappa + ik_0)C - (\kappa - ik_0)D
-   $$
+
+$$
+2ik_0 A = (ik_0 + \kappa)C + (ik_0 - \kappa)D = (\kappa + ik_0)C - (\kappa - ik_0)D
+$$
+
    将 $C, D$ 代入：
-   $$
-   2ik_0 A = \frac{Fe^{ik_0 L}}{2\kappa}\Big[(\kappa + ik_0)^2 e^{-\kappa L} - (\kappa - ik_0)^2 e^{\kappa L}\Big]
-   $$
+
+$$
+2ik_0 A = \frac{Fe^{ik_0 L}}{2\kappa}\Big[(\kappa + ik_0)^2 e^{-\kappa L} - (\kappa - ik_0)^2 e^{\kappa L}\Big]
+$$
+
    展开平方项 $(\kappa \pm ik_0)^2 = (\kappa^2 - k_0^2) \pm 2ik_0\kappa$ 并合并为双曲函数：
-   $$
-   \begin{aligned}
-   (\kappa + ik_0)^2 e^{-\kappa L} - (\kappa - ik_0)^2 e^{\kappa L}
-   &= (\kappa^2 - k_0^2)\big(e^{-\kappa L} - e^{\kappa L}\big) + 2ik_0\kappa\big(e^{-\kappa L} + e^{\kappa L}\big) \\
-   &= 2(k_0^2 - \kappa^2)\sinh(\kappa L) + 4ik_0\kappa\cosh(\kappa L)
-   \end{aligned}
-   $$
+
+$$
+\begin{aligned}
+(\kappa + ik_0)^2 e^{-\kappa L} - (\kappa - ik_0)^2 e^{\kappa L}
+&= (\kappa^2 - k_0^2)\big(e^{-\kappa L} - e^{\kappa L}\big) + 2ik_0\kappa\big(e^{-\kappa L} + e^{\kappa L}\big) \\
+&= 2(k_0^2 - \kappa^2)\sinh(\kappa L) + 4ik_0\kappa\cosh(\kappa L)
+\end{aligned}
+$$
+
    两边同除以 $2ik_0$ 得：
-   $$
-   \frac{A}{F} = e^{ik_0 L}\left[\cosh(\kappa L) - i\frac{k_0^2 - \kappa^2}{2k_0\kappa}\sinh(\kappa L)\right]
-   $$
+
+$$
+\frac{A}{F} = e^{ik_0 L}\left[\cosh(\kappa L) - i\frac{k_0^2 - \kappa^2}{2k_0\kappa}\sinh(\kappa L)\right]
+$$
 
 3. 因区域 1 与区域 3 波矢均为 $k_0$（粒子速率相同），透射率为 $T = \lvert F/A\rvert^2$。取模平方并利用 $\cosh^2(\kappa L) = 1 + \sinh^2(\kappa L)$：
-   $$
-   \begin{aligned}
-   \left\lvert\frac{A}{F}\right\rvert^2 &= \cosh^2(\kappa L) + \frac{(k_0^2 - \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L) \\
-   &= 1 + \frac{4k_0^2\kappa^2 + (k_0^2 - \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L) = 1 + \frac{(k_0^2 + \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L)
-   \end{aligned}
-   $$
+
+$$
+\begin{aligned}
+\left\lvert\frac{A}{F}\right\rvert^2 &= \cosh^2(\kappa L) + \frac{(k_0^2 - \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L) \\
+&= 1 + \frac{4k_0^2\kappa^2 + (k_0^2 - \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L) = 1 + \frac{(k_0^2 + \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L)
+\end{aligned}
+$$
+
    代回 $k_0^2 + \kappa^2 = \dfrac{2mU_b}{\hbar^2}$、$k_0^2\kappa^2 = \left(\dfrac{2m}{\hbar^2}\right)^2 E(U_b - E)$，即得**精确透射率**：
-   $$
-   T(E) = \frac{1}{1 + \dfrac{(k_0^2 + \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L)} = \frac{1}{1 + \dfrac{U_b^2}{4E(U_b - E)}\sinh^2(\kappa L)}
-   $$
+
+$$
+T(E) = \frac{1}{1 + \dfrac{(k_0^2 + \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L)} = \frac{1}{1 + \dfrac{U_b^2}{4E(U_b - E)}\sinh^2(\kappa L)}
+$$
 
 #### 4. 厚/高势垒近似（$\kappa L \gg 1$）
 

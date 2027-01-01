@@ -22,19 +22,25 @@
 
 * **物理效果**：干涉条纹的**位置不变**，仅相对亮度被单缝衍射因子压低；若某个干涉亮纹恰好落在单缝衍射的暗纹处，该级亮纹就会消失，即**缺级（Missing Order）**。
 * **完整光强分布**：
-  $$
-  I(\theta) = I_{\max}\left(\frac{\sin\alpha}{\alpha}\right)^2 \cos^2\beta
-  $$
+
+$$
+I(\theta) = I_{\max}\left(\frac{\sin\alpha}{\alpha}\right)^2 \cos^2\beta
+$$
+
   其中两个无量纲相位参数定义为：
-  $$
-  \beta \equiv \frac{\delta_2}{2} = \frac{\pi d}{\lambda}\sin\theta, \qquad \alpha \equiv \frac{\pi a}{\lambda}\sin\theta
-  $$
+
+$$
+\beta \equiv \frac{\delta_2}{2} = \frac{\pi d}{\lambda}\sin\theta, \qquad \alpha \equiv \frac{\pi a}{\lambda}\sin\theta
+$$
+
   * **$\delta_2 = \dfrac{2\pi d}{\lambda}\sin\theta$**：两缝中心对应光线间的相位差。第一个干涉暗纹位于 $\delta_2 = \pi$（即 $\beta = \pi/2, \ d\sin\theta = \lambda/2$）。
   * **$\alpha = \dfrac{\pi a}{\lambda}\sin\theta$**：单缝边缘到中心光线的相位差（全缝宽相位差的一半）。第一个衍射包络暗纹位于 $\alpha = \pi$（即 $a\sin\theta = \lambda$）。
   * **缺级条件**：干涉主极大（$d\sin\theta = m\lambda$）与单缝衍射极小（$a\sin\theta = p\lambda, \ p = \pm 1, \pm 2, \dots$）重合时发生缺级，即：
-    $$
-    m = p\frac{d}{a} \qquad (p = \pm 1, \pm 2, \dots)
-    $$
+
+$$
+m = p\frac{d}{a} \qquad (p = \pm 1, \pm 2, \dots)
+$$
+
   * **数条纹定 $d/a$**：由于 $d$ 和 $a$ 在角度空间（或 $k_x = k\sin\theta$）内呈倒易关系——**缝距或缝宽越大，对应的条纹角间隔越小**——在中央衍射包络（$-\pi < \alpha < \pi$）内可数出的干涉亮纹总数满足 $N_{\text{central}} = 2m_{\max} + 1$（$m_{\max}$ 为严格小于 $d/a$ 的最大整数；若 $d/a$ 为整数，则 $d/a = (N_{\text{central}} + 1)/2$）。
 
 ### 1.2 极限退化与干涉/衍射辨析
@@ -56,44 +62,56 @@
 <summary>展开推导：有限缝宽双缝 = 单缝方波 $*$ 双 $\delta$ 脉冲</summary>
 
 1. **单缝方波孔径及其傅里叶变换**：
-   $$
-   E_{\text{sq}}(x) = \begin{cases} E_0, & \lvert x \rvert \le a/2, \\ 0, & \text{其他}. \end{cases}
-   $$
-   $$
-   \mathcal{F}[E_{\text{sq}}](k_x) = \int_{-a/2}^{a/2} E_0 e^{ik_x x}\,dx = \frac{E_0}{ik_x}\left[e^{ik_x x}\right]_{-a/2}^{a/2} = E_0 a\frac{\sin(k_x a/2)}{k_x a/2} = E_0 a\frac{\sin\alpha}{\alpha}
-   $$
+
+$$
+E_{\text{sq}}(x) = \begin{cases} E_0, & \lvert x \rvert \le a/2, \\ 0, & \text{其他}. \end{cases}
+$$
+
+$$
+\mathcal{F}[E_{\text{sq}}](k_x) = \int_{-a/2}^{a/2} E_0 e^{ik_x x}\,dx = \frac{E_0}{ik_x}\left[e^{ik_x x}\right]_{-a/2}^{a/2} = E_0 a\frac{\sin(k_x a/2)}{k_x a/2} = E_0 a\frac{\sin\alpha}{\alpha}
+$$
 
 2. **极窄双缝脉冲函数及其傅里叶变换**：
-   $$
-   h(x) = \delta\!\left(x + \frac{d}{2}\right) + \delta\!\left(x - \frac{d}{2}\right)
-   $$
+
+$$
+h(x) = \delta\!\left(x + \frac{d}{2}\right) + \delta\!\left(x - \frac{d}{2}\right)
+$$
+
    利用狄拉克 $\delta$ 函数的筛选性质 $\int_{-\infty}^{\infty} f(x)\delta(x - x_0)\,dx = f(x_0)$：
-   $$
-   \mathcal{F}[h](k_x) = \int_{-\infty}^{\infty} h(x)e^{ik_x x}\,dx = e^{-ik_x d/2} + e^{ik_x d/2} = 2\cos\!\left(\frac{k_x d}{2}\right) = 2\cos\beta
-   $$
+
+$$
+\mathcal{F}[h](k_x) = \int_{-\infty}^{\infty} h(x)e^{ik_x x}\,dx = e^{-ik_x d/2} + e^{ik_x d/2} = 2\cos\!\left(\frac{k_x d}{2}\right) = 2\cos\beta
+$$
 
 3. **有限缝宽双缝的直接积分**：
    设双缝中心位于 $x = \pm d/2$、每缝宽 $a$（$d \ge a$），则孔径函数为：
-   $$
-   E_{\text{ds}}(x) = \begin{cases} E_0, & \dfrac{d-a}{2} \le \lvert x \rvert \le \dfrac{d+a}{2}, \\ 0, & \text{其他}. \end{cases}
-   $$
+
+$$
+E_{\text{ds}}(x) = \begin{cases} E_0, & \dfrac{d-a}{2} \le \lvert x \rvert \le \dfrac{d+a}{2}, \\ 0, & \text{其他}. \end{cases}
+$$
+
    作平移换元 $x' = x \pm d/2$：
-   $$
-   \begin{aligned}
-   \mathcal{F}[E_{\text{ds}}](k_x) &= \int_{-(d+a)/2}^{-(d-a)/2} E_0 e^{ik_x x}\,dx + \int_{(d-a)/2}^{(d+a)/2} E_0 e^{ik_x x}\,dx \\
-   &= \underbrace{\left(e^{-ik_x d/2} + e^{ik_x d/2}\right)}_{\text{双缝干涉因子 } \mathcal{F}[h]} \underbrace{\int_{-a/2}^{a/2} E_0 e^{ik_x x'}\,dx'}_{\text{单缝衍射因子 } \mathcal{F}[E_{\text{sq}}]} = 2E_0 a\cos\beta\cdot\frac{\sin\alpha}{\alpha}
-   \end{aligned}
-   $$
+
+$$
+\begin{aligned}
+\mathcal{F}[E_{\text{ds}}](k_x) &= \int_{-(d+a)/2}^{-(d-a)/2} E_0 e^{ik_x x}\,dx + \int_{(d-a)/2}^{(d+a)/2} E_0 e^{ik_x x}\,dx \\
+&= \underbrace{\left(e^{-ik_x d/2} + e^{ik_x d/2}\right)}_{\text{双缝干涉因子 } \mathcal{F}[h]} \underbrace{\int_{-a/2}^{a/2} E_0 e^{ik_x x'}\,dx'}_{\text{单缝衍射因子 } \mathcal{F}[E_{\text{sq}}]} = 2E_0 a\cos\beta\cdot\frac{\sin\alpha}{\alpha}
+\end{aligned}
+$$
 
 4. **卷积定理视角（Convolution Theorem）**：
    两个函数 $g_1, g_2$ 的卷积定义为 $(g_1 * g_2)(x) = \int_{-\infty}^{\infty} g_1(x - y)g_2(y)\,dy$。卷积定理指出：**两函数卷积的傅里叶变换，等于各自傅里叶变换的乘积**：
-   $$
-   \mathcal{F}[g_1 * g_2](k_x) = \mathcal{F}[g_1](k_x)\cdot\mathcal{F}[g_2](k_x)
-   $$
+
+$$
+\mathcal{F}[g_1 * g_2](k_x) = \mathcal{F}[g_1](k_x)\cdot\mathcal{F}[g_2](k_x)
+$$
+
    验证双缝孔径恰为 $E_{\text{sq}}$ 与 $h$ 的卷积：
-   $$
-   (E_{\text{sq}} * h)(x) = \int_{-\infty}^{\infty} E_{\text{sq}}(x - y)\left[\delta\!\left(y + \frac{d}{2}\right) + \delta\!\left(y - \frac{d}{2}\right)\right]dy = E_{\text{sq}}\!\left(x + \frac{d}{2}\right) + E_{\text{sq}}\!\left(x - \frac{d}{2}\right) = E_{\text{ds}}(x)
-   $$
+
+$$
+(E_{\text{sq}} * h)(x) = \int_{-\infty}^{\infty} E_{\text{sq}}(x - y)\left[\delta\!\left(y + \frac{d}{2}\right) + \delta\!\left(y - \frac{d}{2}\right)\right]dy = E_{\text{sq}}\!\left(x + \frac{d}{2}\right) + E_{\text{sq}}\!\left(x - \frac{d}{2}\right) = E_{\text{ds}}(x)
+$$
+
    故 $\mathcal{F}[E_{\text{ds}}](k_x) = \mathcal{F}[E_{\text{sq}}](k_x)\,\mathcal{F}[h](k_x)$；模方后即得 $I(\theta) = I_{\max}\left(\dfrac{\sin\alpha}{\alpha}\right)^2\cos^2\beta$。
 
    *(注：课件 p. 11 等式左端误印为 $\mathcal{F}[E_{\text{sq}}(x)]$，正确写法为 $\mathcal{F}[E_{\text{ds}}(x)]$；讲义 Fig. 5.4 中用 $b$ 表示单缝宽、$a$ 表示缝距，阅读图示时留意符号对应。)*
@@ -128,10 +146,13 @@ $$
 *(其中 $I_1 \propto E_0^2$ 为单缝光强；若考虑有限缝宽 $a$，整体再乘以单缝衍射包络 $\left(\dfrac{\sin\alpha}{\alpha}\right)^2$。)*
 
 * **主极大（Principal Maxima / 光栅方程）**：当分母为零，即 $\delta_N / 2 = m\pi$ 时，各缝子波完全同相相加，由洛必达法则得峰值强度正比于 **$N^2$**（$I_{\text{peak}} = N^2 I_1$）：
-  $$
-  \delta_N = \frac{2\pi}{\lambda}d\sin\theta = 2\pi m \iff d\sin\theta = m\lambda \qquad (m = 0, \pm 1, \pm 2, \dots)
-  $$
+
+$$
+\delta_N = \frac{2\pi}{\lambda}d\sin\theta = 2\pi m \iff d\sin\theta = m\lambda \qquad (m = 0, \pm 1, \pm 2, \dots)
+$$
+
   *(符号提醒：课件 p. 15 彩色光谱图中曾用 $N = 0, \pm 1, \pm 2$ 标注级次，正式公式统一使用 $m$ 表示级次、$N$ 表示狭缝总数。)*
+
 * **极小值（暗纹）与次极大个数**：当 $N\delta_N / 2 = p\pi$ 且 $p$ 不是 $N$ 的整数倍时，$I(\theta) = 0$。因此在任意相邻两个主极大之间，存在 **$N - 1$ 个极小（暗纹）**和 **$N - 2$ 个微弱次极大**。
   * $N = 2$：主峰相对值 $4$，间夹 $1$ 暗纹、$0$ 次极大；
   * $N = 3$：主峰相对值 $9$，间夹 $2$ 暗纹、$1$ 次极大（相对值 $1$，详见 **P9-6**）；
@@ -163,12 +184,15 @@ $$
 </details>
 
 !!! warning "考场防错：光栅方程中的 $N$ 与双缝缺级 $m, a, d$ 关系（25–26 / 23–24 期末真题考点！）"
+
     1. **主极大位置不含狭缝数 $N$**：主极大条件永远是 **$d\sin\theta = m\lambda$**（$m = 0, \pm 1, \pm 2, \dots$），只由光栅常数 $d$ 决定！
     2. **$N$ 出现在哪里？** 仅出现在**全部零点（极小值）条件** **$Nd\sin\theta = m'\lambda$**（$m' \in \mathbb{Z}$，但 **$m' \neq 0, \pm N, \pm 2N, \dots$**；当 $m' = mN$ 时刚好退化回主极大 $d\sin\theta = m\lambda$）。每相邻两主极大间有 **$N-1$ 个极小值**与 **$N-2$ 个微弱次极大**，主极大峰高 $\propto N^2$，角半宽 $\propto 1/N$。
     3. **双缝衍射缺级（Missing Orders，$m, a, d$ 关系）**：干涉极大 $d\sin\theta = m\lambda$ 与单缝衍射极小 $a\sin\theta = m'\lambda$ 重合时该级干涉亮纹消失，条件为：
-       $$
-       \frac{d}{a} = \frac{m}{m'} \qquad (m' = \pm 1, \pm 2, \dots)
-       $$
+
+$$
+\frac{d}{a} = \frac{m}{m'} \qquad (m' = \pm 1, \pm 2, \dots)
+$$
+
        *注意：23–24 期末有大题只要求快速写出 $m, a, d$ 的关系，直接联立两条件消去 $\sin\theta/\lambda$ 即可，不必做冗长积分推导。*
 
 ### 2.2 谱线半宽与光谱仪分辨特征
@@ -239,39 +263,45 @@ $$
 
 ## 4 课后作业重点精解 (Homework 09: P9-5 & P9-6)
 
-!!! tip "题面核对说明"
-    当前对话未重新附带 `homework09_25.pdf` 原件，以下给出 **P9-5** 的标准读图解题流程、缺级验证公式（无具体图谱数据，避免臆测数值）以及 **P9-6**（三缝光栅光强推导）的完整解析解答。如贴出 P9-5 的具体图谱或数值，可立即补算核对。
-
 <details markdown="1">
-<summary>P9-5: 双缝衍射-干涉光强图谱读取 $d, a$ 与缺级验证（通用解题模板）</summary>
+<summary>P9-5: 双缝衍射-干涉光强图谱读取缝宽 $a$、缝距 $d$ 与核验 $m=1,2$ 光强</summary>
 
-对于光强曲线 $I(\theta) = I_{\max}\left(\dfrac{\sin\alpha}{\alpha}\right)^2\cos^2\beta$（已知入射波长 $\lambda$）：
+**题目（原题直译，据 `homework09_25.pdf` p. 6 原图读取）**：波长 $\lambda = 440\text{ nm}$ 的单色光通过双缝，得到如图所示的 $I$–$\theta$ 衍射-干涉图样：中央主极大峰值 $I_m = 7.0\text{ mW/cm}^2$，衍射包络线**首次降至零**位于 $\theta_{\text{env},1} = 5.0^\circ$；在 $0^\circ \sim 5.0^\circ$ 之间清晰可见 $m=0$（峰值 $7.0$）、$m=1$（约 $5.7$）、$m=2$（约 $2.9$）、$m=3$（约 $0.65$）四个亮峰，而第 $m=4$ 级亮纹正好被包络线零点吞没（**缺级**）。求：
 
-1. **读取缝距 $d$**：
-   * 从图中读取任意清晰可见的第 $m$ 级干涉亮纹角度 $\theta_m$（或相邻亮纹平均角间距 $\Delta\theta$）。
-   * 小角近似下 $\Delta\theta \approx \dfrac{\lambda}{d}$，或精确利用：
-     $$
-     d = \frac{m\lambda}{\sin\theta_m}
-     $$
-   * *(防错检查：读取“亮纹”位置时应取 $\cos^2\beta = 1$ 的局部峰值中心；因衍射包络斜率影响，严格峰值会略偏向中央一点点，但通常取干涉极大方程估计 $d$，或改读相邻干涉暗纹 $\theta_k$ 用 $d\sin\theta_k = (k + \frac{1}{2})\lambda$ 读数更准确。)*
+- **(a)** 缝宽 $a$；
+- **(b)** 缝距 $d$；
+- **(c)** 理论核验 $m = 1$ 与 $m = 2$ 两级干涉亮纹的显示光强。
 
-2. **读取缝宽 $a$**：
-   * 找到光强包络线**首次平滑降至零**的位置 $\theta_{\text{env}, 1}$（此处可能正好吞掉某个干涉亮纹，也可能位于两亮纹之间）。
-   * 由单缝第一级暗纹条件 $a\sin\theta_{\text{env}, 1} = \lambda$ 解出：
-     $$
-     a = \frac{\lambda}{\sin\theta_{\text{env}, 1}}
-     $$
+**解题思路**：双缝总光强 $I(\theta) = I_m\left(\dfrac{\sin\alpha}{\alpha}\right)^2\cos^2\beta$，其中 $\alpha = \frac{\pi a}{\lambda}\sin\theta$，$\beta = \frac{\pi d}{\lambda}\sin\theta$。**包络零点定缝宽 $a$，缺级整数比定缝距 $d$**！
 
-3. **验证缺级（Missing Orders）**：
-   * 计算比值 $\dfrac{d}{a}$。若 $d/a$ 恰好等于某整数 $k$，则满足 $m = p k$（$p = \pm 1, \pm 2, \dots$）的干涉亮纹均因 $\sin\alpha = 0$ 而完全消失，例如 $d/a = 3$ 时第 $\pm 3, \pm 6, \dots$ 级缺级；
-   * 中央包络（$-\pi < \alpha < \pi$）内应有 $2k - 1$ 个亮峰（如 $d/a = 3$ 时中央有 $5$ 个亮峰：$m = -2, -1, 0, +1, +2$）。
+**详细解答**：
 
-4. **验证某级亮纹相对光强 $I_m / I_{\max}$**：
-   * 在第 $m$ 级干涉亮纹处，$\cos^2\beta = 1$ 且 $\sin\theta_m = \dfrac{m\lambda}{d}$，代入 $\alpha_m = \dfrac{\pi a}{\lambda}\sin\theta_m = \dfrac{\pi m a}{d}$：
-     $$
-     \frac{I_m}{I_{\max}} = \left[\frac{\sin(\pi m a / d)}{\pi m a / d}\right]^2
-     $$
-   * 与图中第 $m$ 级亮峰的纵坐标读数比对即可完成校验。
+**(a) 由衍射包络第一零点求缝宽 $a$**：
+单缝第一极小条件为 $a\sin\theta_{\text{env},1} = \lambda$：
+
+$$
+a = \frac{\lambda}{\sin 5.0^\circ} = \frac{440 \times 10^{-9}\text{ m}}{0.087156} \approx \mathbf{5.05\text{ }\mu\text{m}}
+$$
+
+**(b) 由缺级关系求缝距 $d$**：
+图中 $0^\circ < \theta < 5.0^\circ$ 内依次出现了 $m = 1, 2, 3$ 三个侧亮峰，而第 $m = 4$ 级干涉极大恰与 $\theta = 5.0^\circ$ 处的单缝衍射极小重合（缺级）。因此 $d/a = 4$：
+
+$$
+d = 4a = \frac{4\lambda}{\sin 5.0^\circ} \approx 4 \times 5.048\text{ }\mu\text{m} \approx \mathbf{20.2\text{ }\mu\text{m}}
+$$
+
+**(c) 理论核验各级干涉亮纹光强**：
+在第 $m$ 级干涉极大处 $\cos^2\beta = 1$ 且 $\sin\theta_m = \dfrac{m\lambda}{d}$，故 $\alpha_m = \dfrac{\pi a}{\lambda}\cdot\dfrac{m\lambda}{d} = \dfrac{m\pi}{4}$：
+
+| 级次 $m$ | 角度 $\theta_m$ | $\alpha_m = m\pi/4$ | 理论光强 $I_m\left(\frac{\sin\alpha_m}{\alpha_m}\right)^2$ | 原图目测读数 |
+| :---: | :---: | :---: | :---: | :---: |
+| $0$ | `0.00°` | $0$ | **`7.00 mW/cm²`** | `7.0` |
+| **$1$** | `1.25°` | $\pi/4$ | **`5.67 mW/cm²`** | `≈ 5.7` ✓ |
+| **$2$** | `2.50°` | $\pi/2$ | **`2.84 mW/cm²`** | `≈ 2.9` ✓ |
+| **$3$** | `3.75°` | $3\pi/4$ | **`0.63 mW/cm²`** | `≈ 0.65` ✓ |
+| $4$ | `5.00°` | $\pi$ | **`0.00`（缺级）** | `0` ✓ |
+
+*(与原图绿色曲线峰值完全吻合！考试做此类读图题时，先数“**中央主极大右边到第一个包络零点之间有几个峰**”，若为 $k-1$ 个峰且零点处恰好缺级，则 $d/a = k$。)*
 
 </details>
 

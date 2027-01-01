@@ -163,14 +163,17 @@ $$
 $$
 
 !!! tip "散度的几何意义与散度定理（Divergence Theorem）"
+
     - **散度的物理图像**：散度 $\nabla\cdot\vec{E}$ 度量了矢量场从某点向外涌出（发散）的趋势。在静电场中，只有存在净电荷（$\rho \neq 0$）的位置散度才非零（$\rho > 0$ 处为正散度“源”，$\rho < 0$ 处为负散度“汇”）。
     - **散度的两种几何成因（Lecture 4 Slides 19–20）**：判断某点散度是否为零，需同时考察**场线的张开程度（Spreading out）**与**场矢量模长的沿线变化（Changing length）**：
       1. 即使场线彼此平行（如 $\vec{A} = A_z(z)\hat{z}$），若箭头沿流动方向变长（$\partial_z A_z > 0$），则流出大于流入，散度依然为正（$\nabla\cdot\vec{A} > 0$）；若箭头变短则散度为负。
       2. 在球对称径向场 $\vec{E} = f(r)\hat{r}$ 中，虽然场线向外张开（贡献正项 $\frac{2}{r}f(r)$），但如果场强模长随 $r$ 按 $1/r^2$ 快速衰减（贡献负项 $f'(r) = -\frac{2}{r^3}$），两者在 $r > 0$ 处恰好抵消，使得无电荷空间 $\nabla\cdot\vec{E} = 0$！
     - **散度定理 / 高斯公式（Divergence Theorem / Gauss' Theorem）**：对任意光滑矢量场 $\vec{v}$，穿过闭合曲面 $S$ 的总通量恒等于其散度在内部体积 $V$ 上的体积分：
-      $$
-      \oint_S \vec{v} \cdot d\vec{A} = \int_V (\nabla \cdot \vec{v})\,dV
-      $$
+
+$$
+\oint_S \vec{v} \cdot d\vec{A} = \int_V (\nabla \cdot \vec{v})\,dV
+$$
+
       利用散度定理，可将积分形式的高斯定理瞬间转化为微分形式：$\int_V (\nabla\cdot\vec{E})\,dV = \oint_S \vec{E}\cdot d\vec{A} = \int_V \frac{\rho}{\epsilon_0}\,dV \implies \nabla\cdot\vec{E} = \frac{\rho}{\epsilon_0}$。
 
 ### 2.2 拉普拉斯算符、泊松方程与拉普拉斯方程
@@ -290,8 +293,11 @@ $$
 <summary>Exercise 4.1 & 4.2: Vector Identities Proof & Quadratic Potential Analysis（矢量恒等式证明与二次型电势的场及电荷密度）</summary>
 
 **Problem Statement:**
+
 - **Ex 4.1**: Prove equations (a) and (d) in Section 4.1.3, where $f$ and $g$ are scalar functions and $\vec{v}$ and $\vec{w}$ are vector functions, namely:
-  $$\nabla(fg) = (\nabla f)g + f(\nabla g) \quad \text{and} \quad \nabla\cdot(\vec{v}\times\vec{w}) = \vec{w}\cdot(\nabla\times\vec{v}) - \vec{v}\cdot(\nabla\times\vec{w})$$
+
+$$\nabla(fg) = (\nabla f)g + f(\nabla g) \quad \text{and} \quad \nabla\cdot(\vec{v}\times\vec{w}) = \vec{w}\cdot(\nabla\times\vec{v}) - \vec{v}\cdot(\nabla\times\vec{w})$$
+
 - **Ex 4.2**: An electric potential is given in Cartesian coordinates: $V = A(x^2 + y^2) + Bz^2$, where $A$ and $B$ are positive constants. (a) Find the electric field $\vec{E}$. (b) Show that the electric field satisfies the fundamental property $\nabla\times\vec{E} = \vec{0}$. (c) Find the charge density $\rho(x, y, z)$ using the differential form of Gauss' law $\nabla\cdot\vec{E} = \rho/\epsilon_0$.
 
 ---
@@ -302,41 +308,50 @@ $$
 
 - **证明 (a) $\nabla(fg) = (\nabla f)g + f(\nabla g)$**：
   由梯度定义及一元函数乘积求导法则 $\frac{\partial(fg)}{\partial x} = \frac{\partial f}{\partial x}g + f\frac{\partial g}{\partial x}$，展开得：
-  $$
-  \begin{aligned}
-  \nabla(fg) &= \hat{x}\frac{\partial(fg)}{\partial x} + \hat{y}\frac{\partial(fg)}{\partial y} + \hat{z}\frac{\partial(fg)}{\partial z} \\
-  &= \left(\hat{x}\frac{\partial f}{\partial x} + \hat{y}\frac{\partial f}{\partial y} + \hat{z}\frac{\partial f}{\partial z}\right)g + f\left(\hat{x}\frac{\partial g}{\partial x} + \hat{y}\frac{\partial g}{\partial y} + \hat{z}\frac{\partial g}{\partial z}\right) = (\nabla f)g + f(\nabla g)
-  \end{aligned}
-  $$
+
+$$
+\begin{aligned}
+\nabla(fg) &= \hat{x}\frac{\partial(fg)}{\partial x} + \hat{y}\frac{\partial(fg)}{\partial y} + \hat{z}\frac{\partial(fg)}{\partial z} \\
+&= \left(\hat{x}\frac{\partial f}{\partial x} + \hat{y}\frac{\partial f}{\partial y} + \hat{z}\frac{\partial f}{\partial z}\right)g + f\left(\hat{x}\frac{\partial g}{\partial x} + \hat{y}\frac{\partial g}{\partial y} + \hat{z}\frac{\partial g}{\partial z}\right) = (\nabla f)g + f(\nabla g)
+\end{aligned}
+$$
+
 - **证明 (d) $\nabla\cdot(\vec{v}\times\vec{w}) = \vec{w}\cdot(\nabla\times\vec{v}) - \vec{v}\cdot(\nabla\times\vec{w})$**：
   先写出叉乘 $\vec{v}\times\vec{w} = \hat{x}(v_y w_z - v_z w_y) + \hat{y}(v_z w_x - v_x w_z) + \hat{z}(v_x w_y - v_y w_x)$。代入散度定义并按乘积法则展开导数：
-  $$
-  \begin{aligned}
-  \nabla\cdot(\vec{v}\times\vec{w}) &= \frac{\partial}{\partial x}(v_y w_z - v_z w_y) + \frac{\partial}{\partial y}(v_z w_x - v_x w_z) + \frac{\partial}{\partial z}(v_x w_y - v_y w_x) \\
-  &= w_x\left(\frac{\partial v_z}{\partial y} - \frac{\partial v_y}{\partial z}\right) + w_y\left(\frac{\partial v_x}{\partial z} - \frac{\partial v_z}{\partial x}\right) + w_z\left(\frac{\partial v_y}{\partial x} - \frac{\partial v_x}{\partial y}\right) \\
-  &\quad - \left[ v_x\left(\frac{\partial w_z}{\partial y} - \frac{\partial w_y}{\partial z}\right) + v_y\left(\frac{\partial w_x}{\partial z} - \frac{\partial w_z}{\partial x}\right) + v_z\left(\frac{\partial w_y}{\partial x} - \frac{\partial w_x}{\partial y}\right) \right] \\
-  &= \vec{w}\cdot(\nabla\times\vec{v}) - \vec{v}\cdot(\nabla\times\vec{w})
-  \end{aligned}
-  $$
+
+$$
+\begin{aligned}
+\nabla\cdot(\vec{v}\times\vec{w}) &= \frac{\partial}{\partial x}(v_y w_z - v_z w_y) + \frac{\partial}{\partial y}(v_z w_x - v_x w_z) + \frac{\partial}{\partial z}(v_x w_y - v_y w_x) \\
+&= w_x\left(\frac{\partial v_z}{\partial y} - \frac{\partial v_y}{\partial z}\right) + w_y\left(\frac{\partial v_x}{\partial z} - \frac{\partial v_z}{\partial x}\right) + w_z\left(\frac{\partial v_y}{\partial x} - \frac{\partial v_x}{\partial y}\right) \\
+&\quad - \left[ v_x\left(\frac{\partial w_z}{\partial y} - \frac{\partial w_y}{\partial z}\right) + v_y\left(\frac{\partial w_x}{\partial z} - \frac{\partial w_z}{\partial x}\right) + v_z\left(\frac{\partial w_y}{\partial x} - \frac{\partial w_x}{\partial y}\right) \right] \\
+&= \vec{w}\cdot(\nabla\times\vec{v}) - \vec{v}\cdot(\nabla\times\vec{w})
+\end{aligned}
+$$
 
 ---
 
 **2. 二次型电势的电场、无旋性验证与体电荷密度（Exercise 4.2）**：
 
 - **(a) 求电场 $\vec{E}$**：
-  $$
-  \vec{E} = -\nabla V = -\left(\hat{x}\frac{\partial V}{\partial x} + \hat{y}\frac{\partial V}{\partial y} + \hat{z}\frac{\partial V}{\partial z}\right) = -2Ax\hat{x} - 2Ay\hat{y} - 2Bz\hat{z}
-  $$
+
+$$
+\vec{E} = -\nabla V = -\left(\hat{x}\frac{\partial V}{\partial x} + \hat{y}\frac{\partial V}{\partial y} + \hat{z}\frac{\partial V}{\partial z}\right) = -2Ax\hat{x} - 2Ay\hat{y} - 2Bz\hat{z}
+$$
+
 - **(b) 验证 $\nabla\times\vec{E} = \vec{0}$**：
   由于 $E_x = -2Ax$（仅依赖 $x$）、$E_y = -2Ay$（仅依赖 $y$）、$E_z = -2Bz$（仅依赖 $z$），所有交叉偏导数均为零：
-  $$
-  \nabla\times\vec{E} = \hat{x}\left(\frac{\partial E_z}{\partial y} - \frac{\partial E_y}{\partial z}\right) + \hat{y}\left(\frac{\partial E_x}{\partial z} - \frac{\partial E_z}{\partial x}\right) + \hat{z}\left(\frac{\partial E_y}{\partial x} - \frac{\partial E_x}{\partial y}\right) = \vec{0}
-  $$
+
+$$
+\nabla\times\vec{E} = \hat{x}\left(\frac{\partial E_z}{\partial y} - \frac{\partial E_y}{\partial z}\right) + \hat{y}\left(\frac{\partial E_x}{\partial z} - \frac{\partial E_z}{\partial x}\right) + \hat{z}\left(\frac{\partial E_y}{\partial x} - \frac{\partial E_x}{\partial y}\right) = \vec{0}
+$$
+
 - **(c) 求体电荷密度 $\rho(x, y, z)$**：
   由高斯定理微分形式 $\rho = \epsilon_0(\nabla\cdot\vec{E})$：
-  $$
-  \rho(x, y, z) = \epsilon_0\left(\frac{\partial E_x}{\partial x} + \frac{\partial E_y}{\partial y} + \frac{\partial E_z}{\partial z}\right) = \epsilon_0(-2A - 2A - 2B) = -2\epsilon_0(2A + B)
-  $$
+
+$$
+\rho(x, y, z) = \epsilon_0\left(\frac{\partial E_x}{\partial x} + \frac{\partial E_y}{\partial y} + \frac{\partial E_z}{\partial z}\right) = \epsilon_0(-2A - 2A - 2B) = -2\epsilon_0(2A + B)
+$$
+
   即该电势对应全空间均匀分布的负体电荷密度。
 
 </details>
@@ -345,9 +360,11 @@ $$
 <summary>Exercise 4.3 & 4.4: Circulation/Curl Connection & Charged Sphere Divergence（微元环流与旋度关系及带电球散度悖论解析）</summary>
 
 **Problem Statement:**
+
 - **Ex 4.3**: In Chapter 3 the electrostatic field was shown to satisfy $\oint \vec{E}\cdot d\vec{l} = 0$ around every closed path. This exercise connects that statement with $\nabla\times\vec{E} = \vec{0}$.
   (a) A small rectangle lies in the plane $z = z_0$, centered at $(x_0, y_0, z_0)$, with sides $\Delta x$ and $\Delta y$ parallel to the $x$ and $y$ axes, traversed counterclockwise as seen from $+z$. Show that, to leading order in $\Delta x$ and $\Delta y$, $\oint \vec{E}\cdot d\vec{l} = \left(\frac{\partial E_y}{\partial x} - \frac{\partial E_x}{\partial y}\right)\Delta x\Delta y$.
   (b) A field is proposed as $\vec{E} = E_0(y/a)\hat{x}$ everywhere ($E_0, a > 0$). Find $\nabla\times\vec{E}$. Then calculate $\oint \vec{E}\cdot d\vec{l}$ directly around the square with corners $(0,0,0), (L,0,0), (L,L,0), (0,L,0)$, compare with (a), and state whether any arrangement of charges at rest can produce this field.
+
 - **Ex 4.4**: A ball of radius $R$ centered at the origin carries a total charge $Q$ spread uniformly through its volume, with $\vec{E} = \frac{Q\vec{r}}{4\pi\epsilon_0 R^3}$ ($r < R$) and $\vec{E} = \frac{Q\vec{r}}{4\pi\epsilon_0 r^3}$ ($r > R$).
   (a) Calculate $\nabla\cdot\vec{E}$ for $r < R$, and compare with $\rho/\epsilon_0$.
   (b) Calculate $\nabla\cdot\vec{E}$ for $r > R$, using identity (b) of Sec. 4.1.3 with $f = r^{-3}$ and $\vec{v} = \vec{r}$.
@@ -360,19 +377,27 @@ $$
 **1. 微元矩形环流与旋度 $z$ 分量的推导及非保守场判别（Exercise 4.3）**：
 
 - **(a)** 逆时针沿矩形四条边积分：下边（$y = y_0 - \frac{\Delta y}{2}$，沿 $+\hat{x}$）与上边（$y = y_0 + \frac{\Delta y}{2}$，沿 $-\hat{x}$）的贡献之和为：
-  $$
-  \left[E_x\left(x_0, y_0 - \frac{\Delta y}{2}, z_0\right) - E_x\left(x_0, y_0 + \frac{\Delta y}{2}, z_0\right)\right]\Delta x \approx -\frac{\partial E_x}{\partial y}\Delta x\Delta y
-  $$
+
+$$
+\left[E_x\left(x_0, y_0 - \frac{\Delta y}{2}, z_0\right) - E_x\left(x_0, y_0 + \frac{\Delta y}{2}, z_0\right)\right]\Delta x \approx -\frac{\partial E_x}{\partial y}\Delta x\Delta y
+$$
+
   右边（$x = x_0 + \frac{\Delta x}{2}$，沿 $+\hat{y}$）与左边（$x = x_0 - \frac{\Delta x}{2}$，沿 $-\hat{y}$）的贡献之和为：
-  $$
-  \left[E_y\left(x_0 + \frac{\Delta x}{2}, y_0, z_0\right) - E_y\left(x_0 - \frac{\Delta x}{2}, y_0, z_0\right)\right]\Delta y \approx +\frac{\partial E_y}{\partial x}\Delta x\Delta y
-  $$
+
+$$
+\left[E_y\left(x_0 + \frac{\Delta x}{2}, y_0, z_0\right) - E_y\left(x_0 - \frac{\Delta x}{2}, y_0, z_0\right)\right]\Delta y \approx +\frac{\partial E_y}{\partial x}\Delta x\Delta y
+$$
+
   相加即得 $\oint \vec{E}\cdot d\vec{l} \approx \left(\dfrac{\partial E_y}{\partial x} - \dfrac{\partial E_x}{\partial y}\right)\Delta x\Delta y = (\nabla\times\vec{E})_z \Delta S$。
+
 - **(b)** 对 $\vec{E} = E_0\frac{y}{a}\hat{x}$，直接求旋度得：
-  $$
-  \nabla\times\vec{E} = -\hat{z}\frac{\partial E_x}{\partial y} = -\frac{E_0}{a}\hat{z} \neq \vec{0}
-  $$
+
+$$
+\nabla\times\vec{E} = -\hat{z}\frac{\partial E_x}{\partial y} = -\frac{E_0}{a}\hat{z} \neq \vec{0}
+$$
+
   沿顶点为 $(0,0,0) \to (L,0,0) \to (L,L,0) \to (0,L,0) \to (0,0,0)$ 的正方形直接计算环流：
+
   - 底边 $y=0$：$E_x = 0 \implies \int = 0$；
   - 右边 $x=L$ 与左边 $x=0$：$d\vec{l} = \pm dy\,\hat{y} \perp \hat{x} \implies \int = 0$；
   - 顶边 $y=L$（从 $x=L$ 到 $x=0$，$d\vec{l} = dx\,\hat{x}$）：$\int_L^0 \frac{E_0 L}{a}\,dx = -\dfrac{E_0 L^2}{a}$。
@@ -383,13 +408,17 @@ $$
 **2. 均匀带电实心球内外的散度计算与散度定理辨析（Exercise 4.4）**：
 
 - **(a) 球内（$r < R$）**：因 $\vec{r} = x\hat{x} + y\hat{y} + z\hat{z}$，有 $\nabla\cdot\vec{r} = \frac{\partial x}{\partial x} + \frac{\partial y}{\partial y} + \frac{\partial z}{\partial z} = 3$。故：
-  $$
-  \nabla\cdot\vec{E} = \frac{Q}{4\pi\epsilon_0 R^3}\nabla\cdot\vec{r} = \frac{3Q}{4\pi\epsilon_0 R^3} = \frac{Q / \left(\frac{4}{3}\pi R^3\right)}{\epsilon_0} = \frac{\rho}{\epsilon_0}
-  $$
+
+$$
+\nabla\cdot\vec{E} = \frac{Q}{4\pi\epsilon_0 R^3}\nabla\cdot\vec{r} = \frac{3Q}{4\pi\epsilon_0 R^3} = \frac{Q / \left(\frac{4}{3}\pi R^3\right)}{\epsilon_0} = \frac{\rho}{\epsilon_0}
+$$
+
 - **(b) 球外（$r > R$）**：利用恒等式 (b) $\nabla\cdot(f\vec{v}) = (\nabla f)\cdot\vec{v} + f(\nabla\cdot\vec{v})$，取 $f = r^{-3}, \ \vec{v} = \vec{r}$。注意到 $\nabla(r^{-3}) = -3r^{-4}\nabla r = -3r^{-4}\hat{r} = -3r^{-5}\vec{r}$，且 $\vec{r}\cdot\vec{r} = r^2$，$\nabla\cdot\vec{r} = 3$：
-  $$
-  \nabla\cdot\left(\frac{\vec{r}}{r^3}\right) = \left(-3r^{-5}\vec{r}\right)\cdot\vec{r} + r^{-3}(3) = -3r^{-3} + 3r^{-3} = 0 \implies \nabla\cdot\vec{E} = 0 \quad (r > R)
-  $$
+
+$$
+\nabla\cdot\left(\frac{\vec{r}}{r^3}\right) = \left(-3r^{-5}\vec{r}\right)\cdot\vec{r} + r^{-3}(3) = -3r^{-3} + 3r^{-3} = 0 \implies \nabla\cdot\vec{E} = 0 \quad (r > R)
+$$
+
 - **(c) 为什么不违背散度定理？**
   散度定理 $\oint_{r=b} \vec{E}\cdot d\vec{S} = \int_{r \le b} (\nabla\cdot\vec{E})\,dV$ 右侧的体积分**必须遍及球面 $r = b$ 所包围的整个内部体积 $0 \le r \le b$**，而不仅仅是在球面 $r = b$ 表面或外部区域 $R < r \le b$。虽然在 $R < r \le b$ 的无电荷球壳层内 $\nabla\cdot\vec{E} = 0$，但在核心区域 $0 \le r < R$ 内 $\nabla\cdot\vec{E} = \frac{\rho}{\epsilon_0} \neq 0$，对该核心球体积分恰好给出 $\int_{r < R} \frac{\rho}{\epsilon_0}\,dV = \frac{Q}{\epsilon_0}$，与散度定理完全一致！
 
@@ -399,14 +428,17 @@ $$
 <summary>Exercise 4.5, 4.6 & 4.7: Box Flux Verification, 1D Poisson Equation & Earnshaw's Theorem（长方体散度定理验证、一维泊松方程与恩绍定理）</summary>
 
 **Problem Statement:**
+
 - **Ex 4.5**: Take $\vec{E}(x, y, z) = E_0\left[\left(1 + \frac{xy}{a^2}\right)\hat{x} + \frac{x^2}{2a^2}\hat{y}\right]$ ($E_0, a > 0$).
   (a) Use $\nabla\cdot\vec{E} = \rho/\epsilon_0$ to find $\rho(x, y, z)$, and evaluate both $\rho$ and $\vec{E}$ at the origin.
   (b) Let $S$ be the closed surface of the rectangular box $0 \le x \le a, \ 0 \le y \le b, \ 0 \le z \le c$. Calculate the total electric flux $\Phi$ through $S$ directly from its six faces.
   (c) Calculate $q_{\text{enc}}$ by integrating $\rho$ over the box, and verify Gauss' theorem and Gauss' law.
+
 - **Ex 4.6**: A volume charge distribution has $\rho(x) = \rho_0\frac{x}{a}$ ($\rho_0, a > 0$). Assume $V$ depends only on $x$, with $V(0) = V_c$ and $E_x(0) = E_c < 0$.
   (a) Solve Poisson's equation for $V(x)$ and find $\vec{E}(x)$.
   (b) Explain separately the physical roles of $V_c$ and $E_c$.
   (c) Find the two planes on which $\vec{E} = \vec{0}$, and evaluate $\rho$ on each plane.
+
 - **Ex 4.7 (Earnshaw's Theorem)**: Poisson's equation limits where a charged particle can rest in stable equilibrium.
   (a) Show that at any point of a region that contains no charge, $\partial^2 V/\partial x^2$, $\partial^2 V/\partial y^2$, and $\partial^2 V/\partial z^2$ cannot all be positive.
   (b) Four point charges, each $Q > 0$, are fixed at $(\pm a, 0, 0)$ and $(0, \pm a, 0)$. Show that $\nabla V = \vec{0}$ at the origin, and calculate the three second derivatives of $V$ there.
@@ -419,21 +451,28 @@ $$
 **1. 长方体六面电通量与散度定理直接验证（Exercise 4.5）**：
 
 - **(a)** 计算散度：$\frac{\partial E_x}{\partial x} = \frac{E_0 y}{a^2}$，$\frac{\partial E_y}{\partial y} = 0$，$\frac{\partial E_z}{\partial z} = 0$。故体电荷密度为：
-  $$
-  \rho(x, y, z) = \epsilon_0 \nabla\cdot\vec{E} = \frac{\epsilon_0 E_0 y}{a^2}
-  $$
+
+$$
+\rho(x, y, z) = \epsilon_0 \nabla\cdot\vec{E} = \frac{\epsilon_0 E_0 y}{a^2}
+$$
+
   在原点 $(0, 0, 0)$ 处：$\rho(0, 0, 0) = 0$，但电场 $\vec{E}(0, 0, 0) = E_0\hat{x} \neq \vec{0}$。
+
 - **(b)** 分别计算六个面的通量：
   - 垂直于 $z$ 轴的上下两面（$z=0, c$）：因 $E_z = 0$，通量为 $0$；
   - 垂直于 $y$ 轴的前后两面（$y=0$ 与 $y=b$）：因 $E_y = E_0\frac{x^2}{2a^2}$ 与 $y$ 无关，两面法线相反（$-\hat{y}$ 与 $+\hat{y}$），通量精确抵消为 $0$；
   - 垂直于 $x$ 轴的左面（$x=0$，$\hat{n}=-\hat{x}$）与右面（$x=a$，$\hat{n}=+\hat{x}$）：
-    $$
-    \Phi = \int_0^c dz \int_0^b \left[E_x(a, y, z) - E_x(0, y, z)\right] dy = c \int_0^b E_0\left[\left(1 + \frac{ay}{a^2}\right) - 1\right] dy = \frac{E_0 c}{a}\left[\frac{y^2}{2}\right]_0^b = \frac{E_0 b^2 c}{2a}
-    $$
+
+$$
+\Phi = \int_0^c dz \int_0^b \left[E_x(a, y, z) - E_x(0, y, z)\right] dy = c \int_0^b E_0\left[\left(1 + \frac{ay}{a^2}\right) - 1\right] dy = \frac{E_0 c}{a}\left[\frac{y^2}{2}\right]_0^b = \frac{E_0 b^2 c}{2a}
+$$
+
 - **(c)** 对体积分求包围总电荷：
-  $$
-  q_{\text{enc}} = \int_0^c dz \int_0^a dx \int_0^b \frac{\epsilon_0 E_0 y}{a^2}\,dy = c \cdot a \cdot \frac{\epsilon_0 E_0}{a^2}\frac{b^2}{2} = \frac{\epsilon_0 E_0 b^2 c}{2a} = \epsilon_0 \Phi
-  $$
+
+$$
+q_{\text{enc}} = \int_0^c dz \int_0^a dx \int_0^b \frac{\epsilon_0 E_0 y}{a^2}\,dy = c \cdot a \cdot \frac{\epsilon_0 E_0}{a^2}\frac{b^2}{2} = \frac{\epsilon_0 E_0 b^2 c}{2a} = \epsilon_0 \Phi
+$$
+
   散度定理与高斯定理得到严格验证。
 
 ---
@@ -442,19 +481,25 @@ $$
 
 - **(a)** 一维泊松方程为 $\frac{d^2 V}{dx^2} = -\frac{\rho(x)}{\epsilon_0} = -\frac{\rho_0}{\epsilon_0 a}x$。
   第一次积分求电场 $E_x(x) = -\frac{dV}{dx}$：
-  $$
-  \frac{dE_x}{dx} = \frac{\rho_0}{\epsilon_0 a}x \implies E_x(x) = \frac{\rho_0}{2\epsilon_0 a}x^2 + C_1
-  $$
+
+$$
+\frac{dE_x}{dx} = \frac{\rho_0}{\epsilon_0 a}x \implies E_x(x) = \frac{\rho_0}{2\epsilon_0 a}x^2 + C_1
+$$
+
   代入初始条件 $E_x(0) = E_c$ 得 $C_1 = E_c$，故 $\vec{E}(x) = \left(E_c + \dfrac{\rho_0 x^2}{2\epsilon_0 a}\right)\hat{x}$。
   再积分求电势 $V(x) = -\int E_x(x)\,dx$ 并代入 $V(0) = V_c$：
-  $$
-  V(x) = V_c - E_c x - \frac{\rho_0}{6\epsilon_0 a}x^3
-  $$
+
+$$
+V(x) = V_c - E_c x - \frac{\rho_0}{6\epsilon_0 a}x^3
+$$
+
 - **(b) $V_c$ 与 $E_c$ 的物理角色**：$V_c$ 仅代表**电势零点（参考点）的选取**，改变 $V_c$ 不会对电场 $\vec{E}$ 或电荷密度 $\rho$ 产生任何物理影响；$E_c$ 则代表**叠加在系统上的背景匀强外电场**（由无穷远处的边界条件或外部电荷平面产生），由于匀强电场的散度为零（$\frac{dE_c}{dx} = 0$），求二阶导数 $-\epsilon_0\frac{d^2 V}{dx^2}$ 时 $V_c$ 与 $E_c x$ 均消去，总是给出同一个局域电荷密度 $\rho(x)$。
 - **(c) 零电场平面**：令 $E_x(x) = 0$（注意 $E_c < 0$，故 $-E_c = |E_c| > 0$）：
-  $$
-  \frac{\rho_0}{2\epsilon_0 a}x^2 + E_c = 0 \implies x = \pm\sqrt{\frac{-2\epsilon_0 a E_c}{\rho_0}}
-  $$
+
+$$
+\frac{\rho_0}{2\epsilon_0 a}x^2 + E_c = 0 \implies x = \pm\sqrt{\frac{-2\epsilon_0 a E_c}{\rho_0}}
+$$
+
   在这两个平面上的电荷密度分别为 $\rho = \pm\rho_0\sqrt{\dfrac{-2\epsilon_0 E_c}{\rho_0 a}}$。
 
 ---
@@ -462,26 +507,37 @@ $$
 **3. 恩绍定理（Earnshaw's Theorem）：静电场中不存在稳定平衡点（Exercise 4.7，经典名题）**：
 
 - **(a)** 在无电荷区域（$\rho = 0$），电势满足拉普拉斯方程：
-  $$
-  \nabla^2 V = \frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2} = 0
-  $$
+
+$$
+\nabla^2 V = \frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2} = 0
+$$
+
   三个实数之和为零，显然**不可能三个二阶偏导数同时为正**（若三个均 $>0$，其和必 $>0$，矛盾）。
+
 - **(b)** 四个正电荷 $Q$ 位于 $(\pm a, 0, 0)$ 和 $(0, \pm a, 0)$，空间点 $(x, y, z)$ 的电势为：
-  $$
-  V(x, y, z) = \frac{Q}{4\pi\epsilon_0}\left[ \frac{1}{\sqrt{(x-a)^2+y^2+z^2}} + \frac{1}{\sqrt{(x+a)^2+y^2+z^2}} + \frac{1}{\sqrt{x^2+(y-a)^2+z^2}} + \frac{1}{\sqrt{x^2+(y+a)^2+z^2}} \right]
-  $$
+
+$$
+V(x, y, z) = \frac{Q}{4\pi\epsilon_0}\left[ \frac{1}{\sqrt{(x-a)^2+y^2+z^2}} + \frac{1}{\sqrt{(x+a)^2+y^2+z^2}} + \frac{1}{\sqrt{x^2+(y-a)^2+z^2}} + \frac{1}{\sqrt{x^2+(y+a)^2+z^2}} \right]
+$$
+
   由对称性（关于 $x, y, z$ 均为偶函数），在原点 $(0, 0, 0)$ 处一阶偏导数全为零，即 $\nabla V(0,0,0) = \vec{0}$。
   分别沿 $x$ 轴、$y$ 轴和 $z$ 轴在原点附近作二阶泰勒展开（或直接求二阶偏导）：
+
   - 在 $z$ 轴上 $(0, 0, z)$：$V(0, 0, z) = \frac{4Q}{4\pi\epsilon_0(a^2+z^2)^{1/2}} \approx \frac{4Q}{4\pi\epsilon_0 a}\left(1 - \frac{z^2}{2a^2}\right)$，故：
-    $$
-    \left.\frac{\partial^2 V}{\partial z^2}\right|_0 = -\frac{4Q}{4\pi\epsilon_0 a^3} = -\frac{Q}{\pi\epsilon_0 a^3} < 0
-    $$
+
+$$
+\left.\frac{\partial^2 V}{\partial z^2}\right|_0 = -\frac{4Q}{4\pi\epsilon_0 a^3} = -\frac{Q}{\pi\epsilon_0 a^3} < 0
+$$
+
   - 由 $x, y$ 的完全对称性 $\left.\frac{\partial^2 V}{\partial x^2}\right|_0 = \left.\frac{\partial^2 V}{\partial y^2}\right|_0$，结合拉普拉斯方程 $\partial_x^2 V + \partial_y^2 V + \partial_z^2 V = 0$（或直接对 $V(x, 0, 0)$ 求二阶导：前两项贡献 $+\frac{4Q}{4\pi\epsilon_0 a^3}$，后两项贡献 $-\frac{2Q}{4\pi\epsilon_0 a^3}$），立即得到：
-    $$
-    \left.\frac{\partial^2 V}{\partial x^2}\right|_0 = \left.\frac{\partial^2 V}{\partial y^2}\right|_0 = +\frac{2Q}{4\pi\epsilon_0 a^3} = +\frac{Q}{2\pi\epsilon_0 a^3} > 0
-    $$
+
+$$
+\left.\frac{\partial^2 V}{\partial x^2}\right|_0 = \left.\frac{\partial^2 V}{\partial y^2}\right|_0 = +\frac{2Q}{4\pi\epsilon_0 a^3} = +\frac{Q}{2\pi\epsilon_0 a^3} > 0
+$$
+
 - **(c) 稳定性判别与恩绍定理**：
   正电荷 $q > 0$ 的电势能为 $U = qV$。在原点处：
+
   - 沿 $x$（或 $y$）方向：$\frac{\partial^2 U}{\partial x^2} = q\frac{\partial^2 V}{\partial x^2} > 0$，势能处于极小值，故**沿 $x$（及 $y$）方向是稳定平衡（Stable）**；
   - 沿 $z$ 方向：$\frac{\partial^2 U}{\partial z^2} = q\frac{\partial^2 V}{\partial z^2} < 0$，势能处于极大值，一旦沿 $z$ 轴有微小偏移就会被推离原点，故**沿 $z$ 方向是不稳定平衡（Unstable）**（原点是电势的鞍点 Saddle point）。
   - **普遍结论（Earnshaw's Theorem）**：要使正电荷 $q > 0$ 在无源自由空间某点处于三维全方向稳定平衡，其势能 $U = qV$ 在该点必须取得严格局部极小值，这要求 $\frac{\partial^2 V}{\partial x^2}, \frac{\partial^2 V}{\partial y^2}, \frac{\partial^2 V}{\partial z^2}$ 在三个方向上同时为正；但由 (a) 中的拉普拉斯方程 $\nabla^2 V = 0$ 知这在数学上绝无可能。因此，**仅靠静电力作用，任何带电粒子都无法在无电荷的自由空间中实现稳定的静态悬浮平衡**。

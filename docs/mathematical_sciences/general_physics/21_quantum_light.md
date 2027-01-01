@@ -17,9 +17,10 @@
 
 * **实验测量**：将频率为 $f$（教材中记作 $\nu$）的单色光照射到真空管内的金属靶极 $T$（Metal 1）上，打出**光电子（Photoelectrons）**，飞向收集杯 $C$（Metal 2）形成光电流 $i$。
 * **遏止电压（Stopping Potential，$V_{\text{stop}}$）**：调节滑动变阻器使收集极 $C$ 相对于靶极 $T$ 带负电，当光电流恰好降为零时的反向电压称为 $V_{\text{stop}}$。此时动能最大的光电子刚好在到达 $C$ 前被减速折返，其最大初动能为：
-  $$
-  K_{\max} = eV_{\text{stop}}
-  $$
+
+$$
+K_{\max} = eV_{\text{stop}}
+$$
 
 ### 1.2 经典波动理论遭遇的三大难题
 
@@ -47,16 +48,21 @@ $$
 * **量纲与常用自然单位**：普朗克常数 $h$ 的量纲为「能量 × 时间」，与角动量（动量 × 长度）相同。理论推导中常令 $\hbar = 1$（写 $E = \omega$）或 $c = 1$，最后再按量纲分析补回。
 * **逸出功（Work Function，$W$）**：电子从特定金属表面逃逸所需的最小束缚能，仅取决于金属材料本身，与光强和光频无关。典型值从约 **2.46 eV**（教材所列钠的取值）到 **6.35 eV**（铂），对应截止频率 $f_0 = W/h \sim 10^{15}\text{ Hz}$（多处于紫外波段）。
 * **爱因斯坦光电方程**：根据能量守恒 $hf = K + W$；表面电子若未因碰撞损耗额外动能，则获得最大初动能：
-  $$
-  K_{\max} = eV_{\text{stop}} = hf - W = h(f - f_0), \qquad W = hf_0
-  $$
+
+$$
+K_{\max} = eV_{\text{stop}} = hf - W = h(f - f_0), \qquad W = hf_0
+$$
+
   * **$V_{\text{stop}}$–$f$ 直线特征**（不同金属平行）：**斜率**恒为 **$h/e$**（$K_{\max}$–$f$ 图斜率恒为 **$h$**），与金属种类无关；**横截距**为截止频率 $f_0 = W/h$；外推至 $f \to 0$ 的**纵截距**为 $-W/e$（或 $-W$）。
   * *数据核对注记*：课件 p. 6 钠实验曲线所示 $f_0 \approx 5.5\times 10^{14}\text{ Hz}$，对应 $W = hf_0 \approx 2.28\text{ eV}$（略不同于教材 p. 10 列出的 2.46 eV）。
 * **光强与光子数密度（教材 Eq. 1.4–1.5）**：结合麦克斯韦电磁波理论，单色光强 $I$ 与光子数密度 $n$（单位体积光子数）分别为：
-  $$
-  I = \frac{\epsilon_0 E_m^2}{2}c = \frac{B_m^2}{2\mu_0}c, \qquad n = \frac{I/c}{hf} = \frac{\epsilon_0 E_m^2}{2hf}
-  $$
+
+$$
+I = \frac{\epsilon_0 E_m^2}{2}c = \frac{B_m^2}{2\mu_0}c, \qquad n = \frac{I/c}{hf} = \frac{\epsilon_0 E_m^2}{2hf}
+$$
+
   单位面积单位时间抵达的光子通量则为 $\Phi = nc = I/(hf)$。
+
 * **现实与生物医学联系**：皮肤癌常由紫外线诱发而不易由频率更低的可见光引起，关键在于分子/化学键响应依赖光子能量（频率）阈值而非总光强；人眼视觉极限方面，Hecht 等人（1942）测定可感知低至几个光子，Tinsley 等人（2016）还报告了显著高于随机水平的单光子探测证据。
 
 ---
@@ -77,16 +83,22 @@ $$
   1. **未频移峰**：中心始终保持在入射波长 $\lambda$ 附近；
   2. **频移峰（康普顿峰）**：中心位于更长波长 $\lambda' = \lambda + \Delta\lambda$ 处，且波长移动 $\Delta\lambda$ 随散射角 $\phi$ 增大而增大。
 * **康普顿频移公式**：
-  $$
-  \Delta\lambda \equiv \lambda' - \lambda = \frac{h}{mc}(1 - \cos\phi) = \lambda_C(1 - \cos\phi)
-  $$
+
+$$
+\Delta\lambda \equiv \lambda' - \lambda = \frac{h}{mc}(1 - \cos\phi) = \lambda_C(1 - \cos\phi)
+$$
+
   其中 $\lambda_C \equiv \dfrac{h}{mc}$ 称为散射粒子的**康普顿波长**（物理意义：能量恰好等于该粒子静质能 $mc^2$ 的光子所对应的波长）。
+
 * **双峰来源定量解释**：
   * **自由/松散束缚电子**（频移峰）：代入 $hc \approx 12400\text{ eV}\cdot\text{Å}$、$m_e c^2 \approx 511{,}000\text{ eV}$：
-    $$
-    \lambda_C = \frac{h}{m_e c} = \frac{hc}{m_e c^2} = \frac{12400\text{ eV}\cdot\text{Å}}{511{,}000\text{ eV}} \approx 2.426\text{ pm}
-    $$
+
+$$
+\lambda_C = \frac{h}{m_e c} = \frac{hc}{m_e c^2} = \frac{12400\text{ eV}\cdot\text{Å}}{511{,}000\text{ eV}} \approx 2.426\text{ pm}
+$$
+
     当 $\phi = 90^\circ$ 时 $\Delta\lambda = 2.426\text{ pm}$；$\phi = 180^\circ$（背散射）时达最大 $\Delta\lambda_{\max} = 2\lambda_C \approx 4.852\text{ pm}$。
+
   * **紧束缚电子 / 整个碳原子**（未频移峰）：12 个核子的碳原子质量约为电子的 $12 \times m_u/m_e \approx 12 \times 1836 \approx 22{,}000$ 倍（教材粗估为 $12 \times 2000 = 24{,}000$ 倍），康普顿波长小了四个数量级以上，频移小到可忽略，因此各角度都存在与入射波长重合的峰。
 
 <details markdown="1">
@@ -100,37 +112,47 @@ $$
 
 
 1. **写出三个守恒方程**：
-   $$
-   \begin{aligned}
-   \text{能量：}\quad & \frac{hc}{\lambda} + mc^2 = \frac{hc}{\lambda'} + \gamma mc^2 \\
-   x\text{ 动量：}\quad & \frac{h}{\lambda} = \frac{h}{\lambda'}\cos\phi + \gamma mv\cos\theta \\
-   y\text{ 动量：}\quad & 0 = \frac{h}{\lambda'}\sin\phi - \gamma mv\sin\theta
-   \end{aligned}
-   $$
+
+$$
+\begin{aligned}
+\text{能量：}\quad & \frac{hc}{\lambda} + mc^2 = \frac{hc}{\lambda'} + \gamma mc^2 \\
+x\text{ 动量：}\quad & \frac{h}{\lambda} = \frac{h}{\lambda'}\cos\phi + \gamma mv\cos\theta \\
+y\text{ 动量：}\quad & 0 = \frac{h}{\lambda'}\sin\phi - \gamma mv\sin\theta
+\end{aligned}
+$$
+
 2. **消元整理（把含 $\gamma, v, \theta$ 的项孤立到右侧）**：
-   $$
-   \frac{h}{\lambda} - \frac{h}{\lambda'} + mc = \gamma mc \tag{1}
-   $$
-   $$
-   \frac{h}{\lambda} - \frac{h}{\lambda'}\cos\phi = \gamma mv\cos\theta \tag{2}
-   $$
-   $$
-   \frac{h}{\lambda'}\sin\phi = \gamma mv\sin\theta \tag{3}
-   $$
+
+$$
+\frac{h}{\lambda} - \frac{h}{\lambda'} + mc = \gamma mc \tag{1}
+$$
+
+$$
+\frac{h}{\lambda} - \frac{h}{\lambda'}\cos\phi = \gamma mv\cos\theta \tag{2}
+$$
+
+$$
+\frac{h}{\lambda'}\sin\phi = \gamma mv\sin\theta \tag{3}
+$$
+
 3. **计算 $(1)^2 - (2)^2 - (3)^2$**：
    * 右侧利用 $\gamma^2 m^2(c^2 - v^2) = m^2 c^2$，直接消去 $\gamma, v, \theta$！
    * 左侧展开：
-     $$
-     \left(\frac{h^2}{\lambda^2} + \frac{h^2}{\lambda'^2} - \frac{2h^2}{\lambda\lambda'}\right) + 2mch\left(\frac{1}{\lambda} - \frac{1}{\lambda'}\right) + m^2 c^2 - \left(\frac{h^2}{\lambda^2} + \frac{h^2}{\lambda'^2} - \frac{2h^2}{\lambda\lambda'}\cos\phi\right) = m^2 c^2
-     $$
+
+$$
+\left(\frac{h^2}{\lambda^2} + \frac{h^2}{\lambda'^2} - \frac{2h^2}{\lambda\lambda'}\right) + 2mch\left(\frac{1}{\lambda} - \frac{1}{\lambda'}\right) + m^2 c^2 - \left(\frac{h^2}{\lambda^2} + \frac{h^2}{\lambda'^2} - \frac{2h^2}{\lambda\lambda'}\cos\phi\right) = m^2 c^2
+$$
+
 4. **化简**：消去 $m^2 c^2$、$\frac{h^2}{\lambda^2}$ 与 $\frac{h^2}{\lambda'^2}$，得：
-   $$
-   2mch\frac{\lambda' - \lambda}{\lambda\lambda'} = \frac{2h^2}{\lambda\lambda'}(1 - \cos\phi) \implies \Delta\lambda = \lambda' - \lambda = \frac{h}{mc}(1 - \cos\phi)
-   $$
+
+$$
+2mch\frac{\lambda' - \lambda}{\lambda\lambda'} = \frac{2h^2}{\lambda\lambda'}(1 - \cos\phi) \implies \Delta\lambda = \lambda' - \lambda = \frac{h}{mc}(1 - \cos\phi)
+$$
 
 </details>
 
 !!! tip "微观计算常用物理常数组合（SI 换算防错）"
+
     * $hc \approx 12400\text{ eV}\cdot\text{Å} = 1240\text{ eV}\cdot\text{nm}$
     * $\hbar c = hc/(2\pi) \approx 1973\text{ eV}\cdot\text{Å}$
     * $m_e c^2 \approx 511{,}000\text{ eV} = 0.511\text{ MeV}$
@@ -197,9 +219,10 @@ Alice 每次随机选择两种测量基之一（$+$ 直角基或 $\times$ 对角
 1. **Eve 猜对基（概率 50%，用 $+$ 基测量）**：无损测得 $\lvert H\rangle$ 并重发 $\lvert H\rangle$；Bob 用 $+$ 基测得 `0`，**错误概率为 0**。
 2. **Eve 猜错基（概率 50%，用 $\times$ 基测量）**：$\lvert H\rangle = \frac{1}{\sqrt{2}}(\lvert D\rangle + \lvert A\rangle)$ 随机坍缩到 $\lvert D\rangle$ 或 $\lvert A\rangle$，Eve 重发该错误基态；Bob 再用 $+$ 基测量时，以 **50%** 概率错得 `1`（50% 概率巧合得到 `0`）。
 3. **总误码率（QBER）**：
-   $$
-   P_{\text{mismatch}} = 50\% \times 0 + 50\% \times 50\% = \mathbf{25\%}
-   $$
+
+$$
+P_{\text{mismatch}} = 50\% \times 0 + 50\% \times 50\% = \mathbf{25\%}
+$$
 
 Alice 和 Bob 只需在公开信道抽样比对筛选密钥的一小段，一旦发现接近 25% 的不匹配率即可立即察觉 Eve 窃听并废弃本次密钥（**Eve 可以破坏密钥建立，但无法在不被发现的情况下窃取密钥**）。
 
@@ -213,48 +236,71 @@ Alice 和 Bob 只需在公开信道抽样比对筛选密钥的一小段，一旦
 
 ## 5 课后作业重点精解 (Homework 10: P10-4 ～ P10-6)
 
-!!! tip "题面核对说明"
-    当前上下文未附带 `homework10_25.pdf` 原件，仅保留题型范围（P10-4：单色光源光子数估算；P10-5：钠金属光电效应图谱测 $h$、逸出功与截止波长；P10-6：康普顿散射反冲电子最大动能推导）。以下为 **P10-4** 与 **P10-5** 提供通用计算模板（如需代入原题数据，贴出题面即可补算），为纯符号推导题 **P10-6** 提供完整解答。
-
 <details markdown="1">
-<summary>P10-4: 单色光源光子发射率与光子数估算（通用公式模板）</summary>
+<summary>P10-4: 60 W、效率 93% 的 630 nm 灯泡寿命 730 h 共发射多少光子</summary>
 
-设单色光源总功率为 $P$、发光波长为 $\lambda$（频率 $f = c/\lambda$）：
+**题目（原题直译）**：一种特殊灯泡发出波长 $\lambda = 630\text{ nm}$ 的单色光。输入电功率为 $P_{\text{in}} = 60\text{ W}$，电能转化为光能的效率为 $\eta = 93\%$，灯泡寿命为 $t = 730\text{ h}$。求该灯泡在整个寿命期内共发射多少个光子？
+
+**解题思路**：总光能 $E_{\text{tot}} = \eta P_{\text{in}} t$ 除以单个光子能量 $E_{\text{ph}} = hc/\lambda$。注意把小时换算成秒！
+
+**详细解答**：
 
 1. **单个光子能量**：
-   $$
-   E_{\text{photon}} = hf = \frac{hc}{\lambda}
-   $$
-   （若用 eV 快速估算：$E_{\text{photon}}\,[\text{eV}] \approx \dfrac{1240}{\lambda\,[\text{nm}]}$。）
-2. **单位时间发射的总光子数（发射率）**：
-   $$
-   R = \frac{dN}{dt} = \frac{P}{E_{\text{photon}}} = \frac{P\lambda}{hc}
-   $$
-3. **在时间 $t$ 内发射的总光子数**：$N = Rt = \dfrac{Pt\lambda}{hc}$。
-4. **拓展（各向同性点光源在距离 $r$ 处）**：光强 $I = \dfrac{P}{4\pi r^2}$，单位面积单位时间到达光子通量为 $\Phi = \dfrac{I}{hf} = \dfrac{P\lambda}{4\pi r^2 hc}$；半径为 $r$、厚度为 $dr$ 的球壳或接收面积 $A$ 对应的光子数直接乘以 $A$ 或 $4\pi r^2 dr/c$ 即可。
+
+$$
+E_{\text{ph}} = \frac{hc}{\lambda} = \frac{6.6261 \times 10^{-34}\text{ J}\cdot\text{s} \times 2.9979 \times 10^8\text{ m/s}}{630 \times 10^{-9}\text{ m}} \approx 3.153 \times 10^{-19}\text{ J} \;(\approx 1.97\text{ eV})
+$$
+
+2. **寿命期内发射的总光能**（$t = 730 \times 3600 = 2.628 \times 10^6\text{ s}$）：
+
+$$
+E_{\text{tot}} = 0.93 \times 60\text{ W} \times 2.628 \times 10^6\text{ s} \approx 1.4664 \times 10^8\text{ J}
+$$
+
+3. **发射光子总数**：
+
+$$
+N = \frac{E_{\text{tot}}}{E_{\text{ph}}} = \frac{1.4664 \times 10^8}{3.1531 \times 10^{-19}} \approx \mathbf{4.65 \times 10^{26}\text{ 个}}
+$$
 
 </details>
 
 <details markdown="1">
-<summary>P10-5: 钠金属光电效应 $V_{\text{stop}}$–$f$ 图谱测 $h$、$W$ 与 $\lambda_0$（通用模板）</summary>
+<summary>P10-5: 钠金属光电效应测普朗克常量 $h$、逸出功 $W$ 与截止波长 $\lambda_0$</summary>
 
-由爱因斯坦光电方程改写为线性关系：
+**题目（原题直译）**：在对钠（Na）表面做光电效应实验时，测得：
+
+- 波长 $\lambda_1 = 300\text{ nm}$ 时遏止电压 $V_1 = 1.85\text{ V}$；
+- 波长 $\lambda_2 = 400\text{ nm}$ 时遏止电压 $V_2 = 0.820\text{ V}$。
+
+由以上实验数据求：**(a)** 普朗克常量 $h$；**(b)** 钠的逸出功 $\Phi$（即 $W$）；**(c)** 钠的截止波长 $\lambda_0$。
+
+**解题思路**：爱因斯坦光电效应方程 $eV_{\text{stop}} = \dfrac{hc}{\lambda} - \Phi = hf - \Phi$，两方程相减直接消去 $\Phi$ 得 $h$！
+
+**详细解答**：
+
+**(a) 求普朗克常量 $h$**：
+先算两个频率：$f_1 = \dfrac{c}{\lambda_1} \approx 9.993 \times 10^{14}\text{ Hz}$，$f_2 = \dfrac{c}{\lambda_2} \approx 7.495 \times 10^{14}\text{ Hz}$。两式相减：
 
 $$
-V_{\text{stop}} = \left(\frac{h}{e}\right) f - \frac{W}{e}
+h = \frac{e(V_1 - V_2)}{f_1 - f_2} = \frac{1.6022 \times 10^{-19}\text{ C} \times (1.85 - 0.820)\text{ V}}{(9.9931 - 7.4948)\times 10^{14}\text{ Hz}} \approx \mathbf{6.61 \times 10^{-34}\text{ J}\cdot\text{s}}
 $$
 
-1. **从直线斜率测普朗克常数 $h$**：在拟合直线上读取尽量远离的两点 $(f_1, V_1)$ 与 $(f_2, V_2)$：
-   $$
-   \text{slope} = \frac{V_2 - V_1}{f_2 - f_1} = \frac{h}{e} \implies h = e\cdot\frac{V_2 - V_1}{f_2 - f_1}
-   $$
-   （若纵轴直接为 $K_{\max}$，单位 J 则斜率为 $h$；单位 eV 则斜率为 $h/e$。）
-2. **求截止频率 $f_0$ 与截止波长 $\lambda_0$**：直接读取直线与横轴（$V_{\text{stop}} = 0$）交点得 $f_0$，则：
-   $$
-   \lambda_0 = \frac{c}{f_0}
-   $$
-3. **求逸出功 $W$**：利用 $W = hf_0$（用上面测得的 $h$ 或标准 $h$，按题目要求），或在纵轴读取外推至 $f = 0$ 的截距 $V_0 = -W/e$ 得 $W = e\lvert V_0\rvert$（以 eV 计数值上等于 $\lvert V_0\rvert$）。
-4. **快速自检（对应课件 p. 6 钠图例）**：若 $f_0 \approx 5.5\times 10^{14}\text{ Hz}$，则 $\lambda_0 \approx 545\text{ nm}$，$W \approx 2.28\text{ eV}$；斜率标准值 $h/e \approx 4.14 \times 10^{-15}\text{ V}\cdot\text{s}$。
+*(与公认值 $6.626 \times 10^{-34}\text{ J}\cdot\text{s}$ 仅差 $0.3\%$！)*
+
+**(b) 求逸出功 $\Phi$**：代回第 1 组数据（以 eV 计算最清爽）：
+
+$$
+\Phi = \frac{hf_1}{e} - V_1 = \frac{6.6055\times 10^{-34} \times 9.9931\times 10^{14}}{1.6022\times 10^{-19}} - 1.85 \approx 4.120 - 1.85 = \mathbf{2.27\text{ eV}}
+$$
+
+**(c) 求截止波长 $\lambda_0$**（令 $eV_{\text{stop}} = 0 \implies \lambda_0 = hc/\Phi$，使用本实验测得的 $h$）：
+
+$$
+\lambda_0 = \frac{hc}{\Phi} = \frac{6.6055\times 10^{-34} \times 2.9979\times 10^8}{2.270 \times 1.6022\times 10^{-19}} \approx \mathbf{545\text{ nm}} \quad (\text{绿光区})
+$$
+
+*(注：若直接用公认 $hc \approx 1240\text{ eV}\cdot\text{nm}$ 计算则得 $546\text{ nm}$，仅差 $1\text{ nm}$。)*
 
 </details>
 
@@ -268,31 +314,40 @@ $$
 #### 方法一：由康普顿频移公式直接导出
 
 1. 由能量守恒，反冲电子获得的动能等于光子损失的能量：
-   $$
-   K_e = \frac{hc}{\lambda} - \frac{hc}{\lambda'} = \frac{hc(\lambda' - \lambda)}{\lambda\lambda'} = \frac{hc\Delta\lambda}{\lambda(\lambda + \Delta\lambda)} = \frac{hc}{\lambda}\left(1 - \frac{1}{1 + \Delta\lambda/\lambda}\right)
-   $$
+
+$$
+K_e = \frac{hc}{\lambda} - \frac{hc}{\lambda'} = \frac{hc(\lambda' - \lambda)}{\lambda\lambda'} = \frac{hc\Delta\lambda}{\lambda(\lambda + \Delta\lambda)} = \frac{hc}{\lambda}\left(1 - \frac{1}{1 + \Delta\lambda/\lambda}\right)
+$$
+
 2. 代入康普顿频移公式 $\Delta\lambda = \lambda_C(1 - \cos\phi)$，其中 $\lambda_C = \dfrac{h}{mc}$。显然 $K_e$ 是 $\Delta\lambda$ 的严格增函数；当散射角 **$\phi = 180^\circ$**（光子正碰后**反向弹回**，电子沿原方向正向前冲，$\theta = 0^\circ$）时，$1 - \cos\phi$ 取最大值 $2$，故：
-   $$
-   \Delta\lambda_{\max} = 2\lambda_C = \frac{2h}{mc}
-   $$
+
+$$
+\Delta\lambda_{\max} = 2\lambda_C = \frac{2h}{mc}
+$$
+
 3. 代入动能表达式得（**波长形式**）：
-   $$
-   K_{e,\max} = \frac{hc}{\lambda}\cdot\frac{2\lambda_C}{\lambda + 2\lambda_C} = \frac{2hc\lambda_C}{\lambda(\lambda + 2\lambda_C)} = \frac{2h^2 c}{\lambda(mc\lambda + 2h)}
-   $$
+
+$$
+K_{e,\max} = \frac{hc}{\lambda}\cdot\frac{2\lambda_C}{\lambda + 2\lambda_C} = \frac{2hc\lambda_C}{\lambda(\lambda + 2\lambda_C)} = \frac{2h^2 c}{\lambda(mc\lambda + 2h)}
+$$
+
 4. 用入射光子能量 $E_0 = hc/\lambda$（以及无量纲参数 $\alpha \equiv \dfrac{E_0}{mc^2} = \dfrac{\lambda_C}{\lambda}$）改写得（**能量形式**）：
-   $$
-   K_{e,\max} = \frac{2\alpha}{1 + 2\alpha}E_0 = \frac{2E_0^2}{mc^2 + 2E_0} = \frac{E_0}{1 + \dfrac{mc^2}{2E_0}}
-   $$
+
+$$
+K_{e,\max} = \frac{2\alpha}{1 + 2\alpha}E_0 = \frac{2E_0^2}{mc^2 + 2E_0} = \frac{E_0}{1 + \dfrac{mc^2}{2E_0}}
+$$
 
 #### 方法二：一维正碰能量-动量守恒直接验证（独立交叉核验）
 
 正碰背散射（$\phi = 180^\circ, \ \theta = 0^\circ$）时，设散射光子能量为 $E' = E_0 - K_e$，则：
+
 * **动量守恒**：$\dfrac{E_0}{c} = -\dfrac{E'}{c} + p_e \implies p_e c = E_0 + E' = 2E_0 - K_e$；
 * **电子相对论色散关系**：$(K_e + mc^2)^2 - (p_e c)^2 = m^2 c^4$；
 * 代入展开并消去 $K_e^2$ 与 $m^2 c^4$：
-  $$
-  2K_e mc^2 - 4E_0^2 + 4E_0 K_e = 0 \implies K_{e,\max} = \frac{2E_0^2}{mc^2 + 2E_0}
-  $$
+
+$$
+2K_e mc^2 - 4E_0^2 + 4E_0 K_e = 0 \implies K_{e,\max} = \frac{2E_0^2}{mc^2 + 2E_0}
+$$
 
 #### 两个物理极限检验
 
@@ -317,17 +372,21 @@ $$
 **详细解答**：
 
 **(a) 量纲分析**
+
 - $N$ 无量纲，故 $\dfrac{dN}{d\lambda}$ 的量纲为 $[\mathrm{L}]^{-1}$；
 - $V$ 的量纲为 $[\mathrm{L}]^3$，又因 $N \propto V$，需乘以 $\lambda^{-4}$（量纲 $[\mathrm{L}]^{-4}$）方得 $[\mathrm{L}]^3[\mathrm{L}]^{-4} = [\mathrm{L}]^{-1}$：
-  $$
-  \frac{dN}{d\lambda} = C\,\frac{V}{\lambda^4} \qquad \left(\text{三维严格计入两个偏振态后 } C = 8\pi\text{，即 }\frac{dN}{d\lambda} = \frac{8\pi V}{\lambda^4}\right)
-  $$
+
+$$
+\frac{dN}{d\lambda} = C\,\frac{V}{\lambda^4} \qquad \left(\text{三维严格计入两个偏振态后 } C = 8\pi\text{，即 }\frac{dN}{d\lambda} = \frac{8\pi V}{\lambda^4}\right)
+$$
 
 **(b) 瑞利-金斯（Rayleigh–Jeans）经典光谱辐射出射度**
 空腔内单位体积、单位波长的能量密度为 $u(\lambda) = \frac{1}{V}\frac{dN}{d\lambda}\langle E\rangle = \frac{8\pi k_B T}{\lambda^4}$。小孔辐射出射度与腔内能量密度满足 $S(\lambda) = \dfrac{c}{4}u(\lambda)$，故：
+
 $$
 S_{\mathrm{RJ}}(\lambda) = \frac{2\pi c k_B T}{\lambda^4}
 $$
+
 *短波 $\lambda \to 0$ 时 $S_{\mathrm{RJ}} \to \infty$，即著名的“**紫外灾难（Ultraviolet Catastrophe）**”。*
 
 ![黑体辐射普朗克曲线与瑞利-金斯紫外灾难](assets/21/blackbody_planck.svg)
@@ -336,29 +395,37 @@ $$
 
 
 **(c) 普朗克公式的长波极限**
+
 $$
 S(\lambda) = \frac{c}{4}\cdot\frac{8\pi}{\lambda^4}\cdot\frac{hc/\lambda}{e^{hc/(\lambda k_B T)} - 1} = \frac{2\pi h c^2}{\lambda^5}\frac{1}{e^{hc/(\lambda k_B T)} - 1}
 $$
+
 当长波极限满足 $\lambda \gg \dfrac{hc}{k_B T}$（即 $x \equiv \dfrac{hc}{\lambda k_B T} \ll 1$）时，泰勒展开 $e^x - 1 \approx x$：
+
 $$
 \langle E(\lambda)\rangle \approx \frac{hc/\lambda}{hc/(\lambda k_B T)} = k_B T \implies S(\lambda) \approx \frac{2\pi c k_B T}{\lambda^4} = S_{\mathrm{RJ}}(\lambda)
 $$
 
 **(d) 维恩位移定律**
 令无量纲变量 $x = \dfrac{hc}{\lambda k_B T}$，则 $S(\lambda) \propto \dfrac{x^5}{e^x - 1}$。对 $x$ 求极值：
+
 $$
 \frac{d}{dx}\left(\frac{x^5}{e^x - 1}\right) = 0 \implies 5(e^x - 1) - x e^x = 0 \implies (5 - x)e^x = 5
 $$
+
 数值解得非零根 **$x_0 \approx 4.9651$**，因此：
+
 $$
 \lambda_{\max} T = \frac{hc}{x_0 k_B} = \frac{6.626\times 10^{-34}\times 3.00\times 10^8}{4.9651\times 1.381\times 10^{-23}} \approx 2.898\times 10^{-3}\ \mathrm{m\cdot K} = \mathbf{2898\ \mu\mathrm{m\cdot K}}
 $$
 
 **(e) 太阳呈金黄色的原因**
 代入 $T = 6000\ \mathrm{K}$ 得太阳辐射峰值波长：
+
 $$
 \lambda_{\max} = \frac{2898\ \mu\mathrm{m\cdot K}}{6000\ \mathrm{K}} \approx 0.483\ \mu\mathrm{m} = 483\ \mathrm{nm} \quad (\text{青绿光区})
 $$
+
 太阳在可见光波段近似白光（略偏青绿）；穿过地球大气层时，**瑞利散射**（散射强度 $\propto \lambda^{-4}$）强烈散射掉较短波长的蓝紫光（使天空呈蓝色），剩余直射光以黄、橙、红等较长波长为主，因此我们看到**金色阳光**。
 
 </details>

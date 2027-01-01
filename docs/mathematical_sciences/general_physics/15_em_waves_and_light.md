@@ -101,13 +101,17 @@ $$
 入射角 $\theta_1$、反射角 $\theta_1'$ 与折射角 $\theta_2$ 均相对于**界面法线（Normal）**度量，且三条光线共面（位于入射面内）：
 
 * **反射定律（Law of Reflection）**：
-  $$
-  \theta_1' = \theta_1
-  $$
+
+$$
+\theta_1' = \theta_1
+$$
+
 * **折射定律 / 斯涅尔定律（Snell's Law）**：
-  $$
-  n_1 \sin\theta_1 = n_2 \sin\theta_2
-  $$
+
+$$
+n_1 \sin\theta_1 = n_2 \sin\theta_2
+$$
+
   * **$n_2 = n_1$**：$\theta_2 = \theta_1$，光线不偏折；
   * **$n_2 > n_1$**（光疏 $\to$ 光密）：$\theta_2 < \theta_1$，折射光线**偏向法线**；
   * **$n_2 < n_1$**（光密 $\to$ 光疏）：$\theta_2 > \theta_1$，折射光线**偏离法线**。
@@ -121,6 +125,7 @@ n_1 \sin\theta_c = n_2 \sin\frac{\pi}{2} \implies \sin\theta_c = \frac{n_2}{n_1}
 $$
 
 例如玻璃射向空气时 $n_{\text{glass}}\sin\theta_c = n_{\text{air}}$。当 $\theta_1 > \theta_c$ 时，不再有折射光线，**全部光能被反射回原介质**。
+
 * **典型应用**：通信光纤中的“之”字形光传输；医用内窥镜（endoscope）通常包含两束细光纤，一束负责导入照明光，另一束将体内图像传回相机。
 
 ---
@@ -146,15 +151,19 @@ $$
 
 *图 15.1　费马原理推导折射定律的光程极值路径*
 
-   $$
-   t(x) = \frac{\overline{SO}}{v_i} + \frac{\overline{OP}}{v_t} = \frac{\sqrt{h^2 + x^2}}{c / n_i} + \frac{\sqrt{b^2 + (a - x)^2}}{c / n_t}
-   $$
+$$
+t(x) = \frac{\overline{SO}}{v_i} + \frac{\overline{OP}}{v_t} = \frac{\sqrt{h^2 + x^2}}{c / n_i} + \frac{\sqrt{b^2 + (a - x)^2}}{c / n_t}
+$$
+
    令一阶导数为零求极值：
-   $$
-   \frac{dt}{dx} = \frac{n_i}{c}\frac{x}{\sqrt{h^2 + x^2}} - \frac{n_t}{c}\frac{a - x}{\sqrt{b^2 + (a - x)^2}} = \frac{n_i}{c}\sin\theta_i - \frac{n_t}{c}\sin\theta_t = 0
-   $$
+
+$$
+\frac{dt}{dx} = \frac{n_i}{c}\frac{x}{\sqrt{h^2 + x^2}} - \frac{n_t}{c}\frac{a - x}{\sqrt{b^2 + (a - x)^2}} = \frac{n_i}{c}\sin\theta_i - \frac{n_t}{c}\sin\theta_t = 0
+$$
+
    整理即得斯涅尔定律 **$n_i \sin\theta_i = n_t \sin\theta_t$**（二阶导数 $\frac{d^2 t}{dx^2} = \frac{n_i h^2}{c(h^2+x^2)^{3/2}} + \frac{n_t b^2}{c[b^2+(a-x)^2]^{3/2}} > 0$，确为极小值）。
    *注意：极小化的对象是**总时间**，而非总几何长度。*
+
 4. **海市蜃楼（下蜃景，Pool Mirage）**：炎热沙漠或夏季公路表面附近空气温度随高度下降（越贴近地面越热、密度越低、折射率越小、光速越快）。来自天空的光线在掠射角很小时，为使到达观察者眼睛的**总时间最短**，会向下弯曲并在靠近热路面处多走一段“更快”的路径再折回上方，观察者逆着光线望去便会在路面上看到倒立的天空虚像，宛如积水倒影。
 
 </details>
@@ -170,17 +179,22 @@ $$
 
 * 当波阵面一端 $h$ 刚触及界面时，另一端 $e$ 在空气中尚需经过时间 $\Delta t = \lambda_1 / v_1$ 才能到达界面上的 $c$ 点（$\overline{ec} = \lambda_1$）。
 * 在同一时间 $\Delta t$ 内，$h$ 点发出的次级子波在介质 2（玻璃）中以速度 $v_2$ 扩散形成半径为 $\overline{hg} = v_2 \Delta t = \lambda_2$ 的球面波，因此满足：
-  $$
-  \frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2}
-  $$
+
+$$
+\frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2}
+$$
+
 * 新的折射波阵面必为同时相切于 $c$ 点与半径 $\lambda_2$ 圆弧（切点 $g$）的平面 $cg$。在直角三角形 $ehc$ 与 $hgc$ 中，共同斜边为 $\overline{hc}$，故：
-  $$
-  \sin\theta_1 = \frac{\lambda_1}{\overline{hc}}, \qquad \sin\theta_2 = \frac{\lambda_2}{\overline{hc}}
-  $$
+
+$$
+\sin\theta_1 = \frac{\lambda_1}{\overline{hc}}, \qquad \sin\theta_2 = \frac{\lambda_2}{\overline{hc}}
+$$
+
 * 两式相除并代入 $n = c/v$：
-  $$
-  \frac{\sin\theta_1}{\sin\theta_2} = \frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2} = \frac{c/n_1}{c/n_2} = \frac{n_2}{n_1} \implies n_1\sin\theta_1 = n_2\sin\theta_2
-  $$
+
+$$
+\frac{\sin\theta_1}{\sin\theta_2} = \frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2} = \frac{c/n_1}{c/n_2} = \frac{n_2}{n_1} \implies n_1\sin\theta_1 = n_2\sin\theta_2
+$$
 
 </details>
 
@@ -198,30 +212,43 @@ $$
 $$
 
 1. **切向电场连续条件**：在界面处取跨两介质的极窄矩形闭合回路 $C$，应用法拉第电磁感应定律 $\oint \vec{E}\cdot d\vec{l} = -\frac{d\Phi_B}{dt}$。令回路高度趋于零（磁通量趋于零），得到界面两侧电场切向分量连续：
-   $$
-   \hat{u}_n \times (\vec{E}_i + \vec{E}_r) - \hat{u}_n \times \vec{E}_t = \vec{0}
-   $$
+
+$$
+\hat{u}_n \times (\vec{E}_i + \vec{E}_r) - \hat{u}_n \times \vec{E}_t = \vec{0}
+$$
+
 2. **时间匹配（频率守恒）**：上述等式须对**所有时刻 $t$** 恒成立，这要求三角函数的时间项完全相同，即：
-   $$
-   \omega_i = \omega_r = \omega_t
-   $$
+
+$$
+\omega_i = \omega_r = \omega_t
+$$
+
    物理意义：介质内的带电粒子在入射波驱动下作同频率的受迫振动。
+
 3. **空间相位匹配（共面与角度定律）**：上述等式还须对界面 $y = b$ 上的**所有位置 $\vec{r}$** 恒成立，即：
-   $$
-   (\vec{k}_i\cdot\vec{r})\big|_{y=b} = (\vec{k}_r\cdot\vec{r} + \phi_r)\big|_{y=b} = (\vec{k}_t\cdot\vec{r} + \phi_t)\big|_{y=b}
-   $$
+
+$$
+(\vec{k}_i\cdot\vec{r})\big|_{y=b} = (\vec{k}_r\cdot\vec{r} + \phi_r)\big|_{y=b} = (\vec{k}_t\cdot\vec{r} + \phi_t)\big|_{y=b}
+$$
+
    对界面上任意两点 $\vec{r}_1, \vec{r}_2$ 作差消去初相位常数，得到：
-   $$
-   (\vec{k}_i - \vec{k}_r)\cdot(\vec{r}_1 - \vec{r}_2) = 0, \qquad (\vec{k}_i - \vec{k}_t)\cdot(\vec{r}_1 - \vec{r}_2) = 0
-   $$
+
+$$
+(\vec{k}_i - \vec{k}_r)\cdot(\vec{r}_1 - \vec{r}_2) = 0, \qquad (\vec{k}_i - \vec{k}_t)\cdot(\vec{r}_1 - \vec{r}_2) = 0
+$$
+
    由于界面内任意矢量 $\vec{r}_1 - \vec{r}_2$ 均满足 $\hat{u}_n\cdot(\vec{r}_1 - \vec{r}_2) = 0$，故 $(\vec{k}_i - \vec{k}_r)$ 和 $(\vec{k}_i - \vec{k}_t)$ 均平行于 $\hat{u}_n$，等价于叉乘为零：
-   $$
-   \vec{k}_i \times \hat{u}_n = \vec{k}_r \times \hat{u}_n = \vec{k}_t \times \hat{u}_n
-   $$
+
+$$
+\vec{k}_i \times \hat{u}_n = \vec{k}_r \times \hat{u}_n = \vec{k}_t \times \hat{u}_n
+$$
+
    由此可见三者共面（入射面）；又因入射与反射波在同一介质中 $k_i = k_r$，得 **$\theta_i = \theta_r$**；代入 $\vec{k} = nk_0\hat{k}$ 即得斯涅尔定律的矢量形式：
-   $$
-   n_i(\hat{k}_i \times \hat{u}_n) = n_t(\hat{k}_t \times \hat{u}_n)
-   $$
+
+$$
+n_i(\hat{k}_i \times \hat{u}_n) = n_t(\hat{k}_t \times \hat{u}_n)
+$$
+
 4. **延伸注记**：反射与折射定律仅依赖界面的**相位匹配条件**；而振幅 $\vec{E}_{0i}, \vec{E}_{0r}, \vec{E}_{0t}$ 间的约束关系给出**菲涅尔方程（Fresnel Equations）**，将在第 20 章用于解释反射偏振现象。
 
 </details>
@@ -251,21 +278,26 @@ $$
 <summary>展开验证：两大电磁场不变量与平面光波的协变性</summary>
 
 1. **点积不变性 $\vec{E}'\cdot\vec{B}' = \vec{E}\cdot\vec{B}$**：
-   $$
-   \begin{aligned}
-   \vec{E}'\cdot\vec{B}' &= E_x B_x + \gamma^2\left(E_y B_y + \frac{\beta}{c}E_y E_z - c\beta B_y B_z - \beta^2 E_z B_z\right) \\
-   &\quad + \gamma^2\left(E_z B_z - \frac{\beta}{c}E_y E_z + c\beta B_y B_z - \beta^2 E_y B_y\right) \\
-   &= E_x B_x + \gamma^2(1 - \beta^2)(E_y B_y + E_z B_z) = \vec{E}\cdot\vec{B}
-   \end{aligned}
-   $$
+
+$$
+\begin{aligned}
+\vec{E}'\cdot\vec{B}' &= E_x B_x + \gamma^2\left(E_y B_y + \frac{\beta}{c}E_y E_z - c\beta B_y B_z - \beta^2 E_z B_z\right) \\
+&\quad + \gamma^2\left(E_z B_z - \frac{\beta}{c}E_y E_z + c\beta B_y B_z - \beta^2 E_y B_y\right) \\
+&= E_x B_x + \gamma^2(1 - \beta^2)(E_y B_y + E_z B_z) = \vec{E}\cdot\vec{B}
+\end{aligned}
+$$
+
 2. **模方差异不变性 $E'^2 - c^2 B'^2 = E^2 - c^2 B^2$**：
-   $$
-   \begin{aligned}
-   E_y'^2 - c^2 B_z'^2 &= \gamma^2\big[(E_y - \beta c B_z)^2 - (cB_z - \beta E_y)^2\big] = \gamma^2(1-\beta^2)(E_y^2 - c^2 B_z^2) = E_y^2 - c^2 B_z^2, \\
-   E_z'^2 - c^2 B_y'^2 &= \gamma^2\big[(E_z + \beta c B_y)^2 - (cB_y + \beta E_z)^2\big] = \gamma^2(1-\beta^2)(E_z^2 - c^2 B_y^2) = E_z^2 - c^2 B_y^2.
-   \end{aligned}
-   $$
+
+$$
+\begin{aligned}
+E_y'^2 - c^2 B_z'^2 &= \gamma^2\big[(E_y - \beta c B_z)^2 - (cB_z - \beta E_y)^2\big] = \gamma^2(1-\beta^2)(E_y^2 - c^2 B_z^2) = E_y^2 - c^2 B_z^2, \\
+E_z'^2 - c^2 B_y'^2 &= \gamma^2\big[(E_z + \beta c B_y)^2 - (cB_y + \beta E_z)^2\big] = \gamma^2(1-\beta^2)(E_z^2 - c^2 B_y^2) = E_z^2 - c^2 B_y^2.
+\end{aligned}
+$$
+
    再加上 $E_x'^2 - c^2 B_x'^2 = E_x^2 - c^2 B_x^2$ 相加即得证。
+
 3. **物理推论（联系狭义相对论光速不变原理）**：对于真空平面光波，因 $\vec{E} \perp \vec{B}$ 且 $E = cB$，上述两个不变量**均为零**。因此经过任意洛伦兹变换后仍有 $\vec{E}' \perp \vec{B}'$ 且 $E' = cB'$——**光波在任何惯性参考系中看起来仍然是光波**。
 
 </details>
@@ -285,15 +317,20 @@ $$
 ---
 
 **解答**：
+
 * **(a)** 真空平面波满足 $B_m = E_m / c$：
-  $$
-  B_m = \frac{2.0\text{ V/m}}{2.9979 \times 10^8\text{ m/s}} \approx 6.67 \times 10^{-9}\text{ T} = 6.67\text{ nT}
-  $$
+
+$$
+B_m = \frac{2.0\text{ V/m}}{2.9979 \times 10^8\text{ m/s}} \approx 6.67 \times 10^{-9}\text{ T} = 6.67\text{ nT}
+$$
+
 * **(b)** 传播方向 $\hat{k} = +\hat{x}$，电场 $\vec{E} \parallel \hat{z}$。由 $\vec{B} \perp \vec{E}$ 且 $\vec{B} \perp \vec{k}$，磁场沿 **$y$ 轴**方向振荡。
 * **(c)** 由 $\vec{B} = \dfrac{1}{c}(\hat{k} \times \vec{E})$，当 $\vec{E}$ 沿 $+\hat{z}$ 时：
-  $$
-  \hat{k} \times \hat{E} = \hat{x} \times \hat{z} = -\hat{y}
-  $$
+
+$$
+\hat{k} \times \hat{E} = \hat{x} \times \hat{z} = -\hat{y}
+$$
+
   即磁场指向 **$-y$ 方向**（复核坡印亭矢量：$\vec{E}\times\vec{B} \propto \hat{z}\times(-\hat{y}) = +\hat{x}$，与传播方向一致）。
 
 </details>
@@ -313,14 +350,17 @@ n_1 \sin\theta_1 = n_2 \sin\theta_2 = n_3 \sin\theta_3
 $$
 
 * **(a)** 从图 (b) 可清晰读出曲线穿过网格交点 **$(n_3 = 1.6, \ \theta_3 = 40.0^\circ)$**（验证其余交点：$n_3=1.5 \to \theta_3\approx 43.3^\circ$，$n_3=1.75 \to \theta_3\approx 36.0^\circ$，$n_3=2.0 \to \theta_3\approx 31.0^\circ$，完全吻合）。代入 $\theta_1 = 40^\circ$：
-  $$
-  n_1 = n_3 \frac{\sin\theta_3}{\sin\theta_1} = 1.6 \times \frac{\sin 40^\circ}{\sin 40^\circ} = \mathbf{1.6}
-  $$
+
+$$
+n_1 = n_3 \frac{\sin\theta_3}{\sin\theta_1} = 1.6 \times \frac{\sin 40^\circ}{\sin 40^\circ} = \mathbf{1.6}
+$$
+
 * **(b)** **无法计算（信息不足）**。因为平行边界使 $n_2\sin\theta_2$ 在首尾方程中完全消去，只要光不在 1–2 界面发生全反射（即满足 $n_2 \ge n_1\sin 40^\circ \approx 1.03$），$n_2$ 的具体数值不影响 $\theta_3$ 随 $n_3$ 的关系曲线。
 * **(c)** 仍假设光能顺利穿过介质 2（即 $n_2 \ge 1.6\sin 70^\circ \approx 1.50$），由 $n_1\sin\theta_1 = n_3\sin\theta_3$：
-  $$
-  \sin\theta_3 = \frac{1.6 \sin 70^\circ}{2.4} \approx \frac{1.6 \times 0.9397}{2.4} \approx 0.6265 \implies \theta_3 \approx \mathbf{38.8^\circ}
-  $$
+
+$$
+\sin\theta_3 = \frac{1.6 \sin 70^\circ}{2.4} \approx \frac{1.6 \times 0.9397}{2.4} \approx 0.6265 \implies \theta_3 \approx \mathbf{38.8^\circ}
+$$
 
 </details>
 
@@ -336,19 +376,26 @@ $$
 ---
 
 **证明**：
+
 1. 设光在入射面内的折射角为 $\theta_r$，在出射面内的入射角为 $\theta_r'$。因两侧外部均为空气（$n_{\text{air}} \approx 1$）且外部角均为 $\theta$，由斯涅尔定律得 $\sin\theta = n\sin\theta_r = n\sin\theta_r'$，故 **$\theta_r = \theta_r'$**。
 2. 考察三棱镜顶点、两处入射/出射点及两法线交点构成的四边形：两法线与棱镜侧面分别成 $90^\circ$，故两法线夹角为 $180^\circ - \phi$。再看内部光线与两法线构成的三角形：
-   $$
-   \theta_r + \theta_r' + (180^\circ - \phi) = 180^\circ \implies \theta_r + \theta_r' = \phi \implies \theta_r = \frac{1}{2}\phi
-   $$
+
+$$
+\theta_r + \theta_r' + (180^\circ - \phi) = 180^\circ \implies \theta_r + \theta_r' = \phi \implies \theta_r = \frac{1}{2}\phi
+$$
+
 3. 光线在入射面处偏转 $\delta_1 = \theta - \theta_r$，在出射面处偏转 $\delta_2 = \theta - \theta_r'$，总偏向角为：
-   $$
-   \psi = \delta_1 + \delta_2 = 2\theta - (\theta_r + \theta_r') = 2\theta - \phi \implies \theta = \frac{1}{2}(\psi + \phi)
-   $$
+
+$$
+\psi = \delta_1 + \delta_2 = 2\theta - (\theta_r + \theta_r') = 2\theta - \phi \implies \theta = \frac{1}{2}(\psi + \phi)
+$$
+
 4. 将 $\theta$ 与 $\theta_r$ 代入入射面的斯涅尔定律 $1\cdot\sin\theta = n\sin\theta_r$，立得：
-   $$
-   n = \frac{\sin\frac{1}{2}(\psi + \phi)}{\sin\frac{1}{2}\phi}
-   $$
+
+$$
+n = \frac{\sin\frac{1}{2}(\psi + \phi)}{\sin\frac{1}{2}\phi}
+$$
+
    （该对称光路对应的偏向角为最小偏向角，是实验室精密测量玻璃折射率的经典方法。）
 
 </details>

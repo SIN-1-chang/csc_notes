@@ -43,57 +43,75 @@ $$
 <summary>展开推导：从定态薛定谔方程与驻波类比导出本征波函数及能级</summary>
 
 1. **求解定态薛定谔方程**：在阱内 $0 < x < L$ 处 $U(x) = 0$，方程为：
-   $$
-   -\frac{\hbar^2}{2m}\frac{d^2\psi(x)}{dx^2} = E\psi(x) \implies \psi(x) = Ae^{ikx} + Be^{-ikx}, \qquad k = \frac{\sqrt{2mE}}{\hbar}
-   $$
+
+$$
+-\frac{\hbar^2}{2m}\frac{d^2\psi(x)}{dx^2} = E\psi(x) \implies \psi(x) = Ae^{ikx} + Be^{-ikx}, \qquad k = \frac{\sqrt{2mE}}{\hbar}
+$$
+
    （单一右行或左行行波 $e^{\pm ikx}$ 均无法同时满足两端为零的边界条件，必须作特定线性组合形成驻波。）
 
 2. **代入边界条件**：
    * $\psi(0) = 0 \implies A + B = 0 \implies B = -A$，因此 $\psi(x) = A\left(e^{ikx} - e^{-ikx}\right) = A'\sin(kx)$（其中 $A' = 2iA$）。
    * $\psi(L) = 0 \implies \sin(kL) = 0$（排除平凡解 $A' = 0$），故：
-     $$
-     k_n L = n\pi \implies k_n = \frac{n\pi}{L}, \qquad n = 1, 2, 3, \dots
-     $$
+
+$$
+k_n L = n\pi \implies k_n = \frac{n\pi}{L}, \qquad n = 1, 2, 3, \dots
+$$
+
    * **与弦驻波与德布罗意波长一致**：由 $k_n = 2\pi/\lambda_n$ 得 **$L = \dfrac{n\lambda_n}{2}$**（阱宽恰好等于半波长的整数倍）。
 
 3. **归一化确定振幅 $A'$**：
-   $$
-   \int_{-\infty}^{\infty}\lvert\psi_n(x)\rvert^2\,dx = \lvert A'\rvert^2 \int_0^L \sin^2\!\left(\frac{n\pi}{L}x\right)dx = \lvert A'\rvert^2 \cdot \frac{L}{2} = 1 \implies A' = \sqrt{\frac{2}{L}}
-   $$
+
+$$
+\int_{-\infty}^{\infty}\lvert\psi_n(x)\rvert^2\,dx = \lvert A'\rvert^2 \int_0^L \sin^2\!\left(\frac{n\pi}{L}x\right)dx = \lvert A'\rvert^2 \cdot \frac{L}{2} = 1 \implies A' = \sqrt{\frac{2}{L}}
+$$
+
    （在不计全局相位因子的约定下取正实数 $A' = \sqrt{2/L}$。）
 
 4. **导出量子化能级**：阱内 $U = 0$，总能量 $E = K = \dfrac{p^2}{2m} = \dfrac{h^2}{2m\lambda^2} = \dfrac{\hbar^2 k^2}{2m}$，代入 $\lambda_n = \dfrac{2L}{n}$ 或 $k_n = \dfrac{n\pi}{L}$：
-   $$
-   E_n = \frac{h^2}{8mL^2}n^2 = E_L^\infty n^2, \qquad n = 1, 2, 3, \dots
-   $$
+
+$$
+E_n = \frac{h^2}{8mL^2}n^2 = E_L^\infty n^2, \qquad n = 1, 2, 3, \dots
+$$
 
 </details>
 
 ### 2.2 本征态、能级特征与核心物理概念
 
 * **归一化本征波函数与概率密度**（$0 \le x \le L$，阱外为 $0$）：
-  $$
-  \psi_n(x) = \sqrt{\frac{2}{L}}\sin\!\left(\frac{n\pi}{L}x\right), \qquad \rho_n(x) = \lvert\psi_n(x)\rvert^2 = \frac{2}{L}\sin^2\!\left(\frac{n\pi}{L}x\right)
-  $$
+
+$$
+\psi_n(x) = \sqrt{\frac{2}{L}}\sin\!\left(\frac{n\pi}{L}x\right), \qquad \rho_n(x) = \lvert\psi_n(x)\rvert^2 = \frac{2}{L}\sin^2\!\left(\frac{n\pi}{L}x\right)
+$$
+
   其中第 $n$ 态的概率密度在阱内恰有 **$n$ 个波包峰（鼓包）**和 $n - 1$ 个内部节点。
+
 * **量子化能级**：
-  $$
-  E_n = \left(\frac{h^2}{8mL^2}\right)n^2 \equiv E_L^\infty n^2 \propto \frac{n^2}{L^2}, \qquad n = 1, 2, 3, \dots
-  $$
+
+$$
+E_n = \left(\frac{h^2}{8mL^2}\right)n^2 \equiv E_L^\infty n^2 \propto \frac{n^2}{L^2}, \qquad n = 1, 2, 3, \dots
+$$
+
   * **标度律**：**势阱越窄（$L$ 越小），能级越高、间距越大**（$E_n \uparrow$）；能级间距随 $n$ 增大而拉宽（$E_{n+1} - E_n = (2n + 1)E_1$）。
   * **数值基准（$L = 100\text{ pm} = 1.00\text{ Å}$ 的电子）**：用 $hc \approx 12400\text{ eV}\cdot\text{Å}$、$m_e c^2 \approx 511{,}000\text{ eV}$ 计算：
-    $$
-    E_1 = \frac{(hc)^2}{8(m_e c^2)L^2} \approx 37.6\text{ eV}
-    $$
+
+$$
+E_1 = \frac{(hc)^2}{8(m_e c^2)L^2} \approx 37.6\text{ eV}
+$$
+
     对应 $E_2 \approx 150\text{ eV}$、$E_3 \approx 338\text{ eV}$、$E_4 \approx 602\text{ eV}$、$E_5 \approx 940\text{ eV}$。
+
 * **基态与零点能（Zero-Point Energy）**：
   * $n = 1$ 的最低能态 $E_1$ 称为**基态（Ground state）**；$n = 2, 3, 4, \dots$ 分别称为第 1、第 2、第 3 …… 激发态。
   * **为何不允许 $n = 0$？** 代入 $n = 0$ 虽给出 $E_0 = 0$，但此时 $\psi_0(x) \equiv 0 \implies \lvert\psi_0\rvert^2 \equiv 0$，意味着阱中根本不存在电子。因此**受限量子系统必然具有非零的最小能量，称为零点能**（也与不确定度原理 $\Delta x \sim L \implies \Delta p \gtrsim \hbar/L \implies K \gtrsim \hbar^2/(2mL^2)$ 一致）。
 * **跃迁与光谱**：电子通过吸收或发射单个光子在两能级 $l$ 与 $n$（$n > l$）间跃迁，满足能量守恒：
-  $$
-  \hbar\omega_{ln} = \frac{hc}{\lambda} = \Delta E = E_n - E_l = E_L^\infty(n^2 - l^2)
-  $$
+
+$$
+\hbar\omega_{ln} = \frac{hc}{\lambda} = \Delta E = E_n - E_l = E_L^\infty(n^2 - l^2)
+$$
+
   高能级电子向低能级自发退激时有多条可能路径，具体走哪条路径由概率决定。
+
 * **玻尔对应原理（Correspondence Principle）**：经典粒子在箱内来回匀速弹跳，各位置探测概率密度处处均匀（$1/L$）；量子力学中虽然低能态（$n = 1, 2, 3$）概率密度剧烈起伏，但当 **$n$ 足够大**（如 $n = 15$）时，波峰极其密集，在粗粒化（宏观分辨率）尺度下概率分布趋近均匀——**大数极限下量子预言平滑过渡到经典物理**。
 
 ---
@@ -159,6 +177,7 @@ $$
 因左侧为常数 $E$，右侧分别只依赖独立变量 $x$ 与 $y$，必然满足 $F(x) = E_x$（常数）与 $G(y) = E_y = E - E_x$（常数），从而将偏微分方程拆解为两个独立的常微分方程（该技巧最初由洛必达 L'Hospital 于 1750 年使用，广泛应用于拉普拉斯、亥姆霍兹和薛定谔方程）。
 
 !!! note "回应课件 p. 24 提问：何时 $\Psi(x, y)$ 能 / 不能写成乘积 $X(x)Y(y)$？"
+
     * **可以分离成乘积态**：势能在所选坐标系下可加分离（如直角坐标 $U(x, y) = U_x(x) + U_y(y)$ 且边界沿坐标轴独立，或球坐标中心力场 $U(r, \theta, \phi) = V(r)$），此时存在完备的乘积形式**能量本征态**。
     * **不能写成单个乘积态**：
       1. 势能存在不可分离的交叉耦合项（如 $U(x, y) = \lambda xy$、斜置/椭圆边界，或多体粒子相互作用 $V(\lvert\vec{r}_1 - \vec{r}_2\rvert)$）；
@@ -207,9 +226,10 @@ $$
 **详细解答**：
 
 1. **单电子能级**：对于边长为 $L$ 的三维立方无限深势阱，记能量单位 $E_0 \equiv \dfrac{h^2}{8mL^2}$，单电子能级为：
-   $$
-   E_{n_x, n_y, n_z} = (n_x^2 + n_y^2 + n_z^2)E_0, \qquad n_x, n_y, n_z \in \{1, 2, 3, \dots\}
-   $$
+
+$$
+E_{n_x, n_y, n_z} = (n_x^2 + n_y^2 + n_z^2)E_0, \qquad n_x, n_y, n_z \in \{1, 2, 3, \dots\}
+$$
 
 2. **泡利不相容原理（Pauli Exclusion Principle）**：电子是自旋 $s = 1/2$ 的费米子，每个电子由 $(n_x, n_y, n_z, m_s)$ 四个量子数唯一标识（$m_s = \pm 1/2$，即自旋向上/向下）。因此**每一个空间轨道 $(n_x, n_y, n_z)$ 最多只能容纳 2 个自旋相反的电子**。
 
@@ -224,9 +244,10 @@ $$
    *(核对：由于 $n_i \ge 1$，不存在满足 $3 < n_x^2 + n_y^2 + n_z^2 < 6$ 的整数组合。)*
 
 4. **基态总能量求和**：
-   $$
-   E_{\text{GS}} = 2 \times 3E_0 + 6 \times 6E_0 = (6 + 36)E_0 = \mathbf{42}\,\frac{h^2}{8mL^2}
-   $$
+
+$$
+E_{\text{GS}} = 2 \times 3E_0 + 6 \times 6E_0 = (6 + 36)E_0 = \mathbf{42}\,\frac{h^2}{8mL^2}
+$$
 
    故基态能量是 $\dfrac{h^2}{8mL^2}$ 的 **42** 倍。
 

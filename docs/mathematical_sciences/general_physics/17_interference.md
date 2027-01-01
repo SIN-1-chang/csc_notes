@@ -72,6 +72,7 @@ $$
 普通热光源（如两根白炽灯丝）发出的光是**非相干光（Incoherent light）**：大量原子各自随机、独立地辐射极短波列（持续约纳秒量级），各点相位差迅速随机跳变，干涉项在人眼/探测器的观测时间尺度内被平均为零，屏幕呈现均匀照明。
 
 要观察到清晰稳定的干涉图样，两束光须满足：
+
 1. **频率（几乎）相同**：否则相位差 $\delta$ 随时间线性变化，干涉条纹会在检测时间内被平均抹平；
 2. **相位差保持恒定（相干性 Coherence）**：允许存在非零初相位差，但必须不随时间随机变化（激光器出现前，难以用两个独立光源产生稳定干涉）；
 3. **振幅相近/相等（衬比度最高）**：回答课件“Why?”——条纹可见度（对比度）定义为 $V = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}} = \frac{2E_{01}E_{02}}{E_{01}^2 + E_{02}^2}$；由均值不等式知当且仅当 $E_{01} = E_{02}$ 时 $V = 1$（暗纹光强降为零，明暗对比最鲜明）。
@@ -87,14 +88,19 @@ $$
 
 * **前置单缝 $S_0$ 的作用**：现实普通光源在空间上是非相干的。在双缝屏 $B$ 之前加一道窄单缝 $S_0$（基于惠更斯原理，孔径小于或接近波长时波向前散开），可制备出**空间相干**的波阵面，使 $S_1$ 和 $S_2$ 被同一波阵面同相位照明（现代实验可直接用激光平面波替代 $S_0$）。
 * **远场光程差与相位差**：设双缝间距为 $d$，双缝到屏幕距离为 $D$（满足远场条件 $d \ll D$），屏幕上某点 $P$ 的角位置为 $\theta$（垂直偏移 $y$）：
-  $$
-  \Delta L = r_1 - r_2 = d\sin\theta, \qquad \delta_2 = 2\beta = k\Delta L = \frac{2\pi d}{\lambda}\sin\theta
-  $$
+
+$$
+\Delta L = r_1 - r_2 = d\sin\theta, \qquad \delta_2 = 2\beta = k\Delta L = \frac{2\pi d}{\lambda}\sin\theta
+$$
+
 * **光强分布**：令 $L = (r_1 + r_2)/2 = \sqrt{D^2 + y^2}$，则 $E_1 = E_0\cos(kL + \beta - \omega t)$，$E_2 = E_0\cos(kL - \beta - \omega t)$。因单缝光强 $I_1 = \langle E_1^2 \rangle = \frac{1}{2}E_0^2$，叠加后时间平均光强为：
-  $$
-  I = E_0^2\big[1 + \cos(2\beta)\big] = 2E_0^2\cos^2\beta = I_{\max}\cos^2\beta, \qquad \beta = \frac{\pi d}{\lambda}\sin\theta
-  $$
+
+$$
+I = E_0^2\big[1 + \cos(2\beta)\big] = 2E_0^2\cos^2\beta = I_{\max}\cos^2\beta, \qquad \beta = \frac{\pi d}{\lambda}\sin\theta
+$$
+
   其中 $I_{\max} = 4I_1 = 2E_0^2$（若忽略时间平均系数 $1/2$，则 $I \propto 2E_0^2[1 + \cos(2\beta)]$）。
+
 * **明暗条纹条件与条纹间距**（$m = 0, \pm 1, \pm 2, \dots$）：
   * **明纹（Bright fringes）**：$\Delta L = d\sin\theta = m\lambda$；
   * **暗纹（Dark fringes）**：$\Delta L = d\sin\theta = \left(m + \dfrac{1}{2}\right)\lambda$；
@@ -112,6 +118,7 @@ $$
 
 
 光在两种折射率不同的介质界面发生反射或折射时：
+
 * **折射（透射）**：**无**附加相位突变（$0$）。
 * **从光密射向光疏（Off lower index，$n_{\text{inc}} > n_{\text{ref}}$）反射**：**无**附加相位突变（$0$）。
 * **从光疏射向光密（Off higher index，$n_{\text{inc}} < n_{\text{ref}}$）反射**：产生 **$\lambda/2$（即 $\pi$ rad，半个波长）的附加相位突变（半波损失）**。
@@ -142,25 +149,33 @@ $$
 将曲率半径为 $R$ 的平凸透镜置于平板玻璃上，两者之间形成中心厚度为零、向外逐渐增厚的**空气薄膜**（$n_{\text{air}} \approx 1 < n_{\text{glass}}$）。
 
 1. **几何厚度 $t(r)$**：在距接触中心水平距离为 $r$ 处，由直角三角形勾股定理（斜边为 $R$，两直角边为 $R - t$ 和 $r$）：
-   $$
-   R^2 = (R - t)^2 + r^2 = R^2 - 2Rt + t^2 + r^2 \implies 2Rt - t^2 = r^2
-   $$
+
+$$
+R^2 = (R - t)^2 + r^2 = R^2 - 2Rt + t^2 + r^2 \implies 2Rt - t^2 = r^2
+$$
+
    由于空气隙极薄（$t \ll R$），略去二阶小项 $t^2$，得：
-   $$
-   t \approx \frac{r^2}{2R} \implies 2t \approx \frac{r^2}{R}
-   $$
+
+$$
+t \approx \frac{r^2}{2R} \implies 2t \approx \frac{r^2}{R}
+$$
+
 2. **判断反射光的半波损失**：
    * 上表面（玻璃 → 空气）反射：由光密射向光疏，相移为 **$0$**；
    * 下表面（空气 → 玻璃）反射：由光疏射向光密，相移为 **$\lambda / 2$**（1 次半波损失）。
 3. **反射干涉明暗环半径**（$m = 0, 1, 2, \dots$）：
    * **暗环（相消）**：$2t = m\lambda \implies \dfrac{r^2}{R} = m\lambda \implies$
-     $$
-     r_{\text{dark}} = \sqrt{m\lambda R} \qquad (m = 0 \text{ 给出中心为暗斑！})
-     $$
+
+$$
+r_{\text{dark}} = \sqrt{m\lambda R} \qquad (m = 0 \text{ 给出中心为暗斑！})
+$$
+
    * **明环（相长）**：$2t = \left(m + \dfrac{1}{2}\right)\lambda \implies \dfrac{r^2}{R} = \left(m + \dfrac{1}{2}\right)\lambda \implies$
-     $$
-     r_{\text{bright}} = \sqrt{\left(m + \frac{1}{2}\right)\lambda R}
-     $$
+
+$$
+r_{\text{bright}} = \sqrt{\left(m + \frac{1}{2}\right)\lambda R}
+$$
+
    *(注：越向外圆环间距越密；若在缝隙中充入折射率为 $n$ 的液体且 $n < n_{\text{glass}}$，则将 $\lambda$ 替换为 $\lambda/n$；若从**透射光**观察，明环与暗环位置互换，中心为亮斑。)*
 
 </details>
@@ -180,19 +195,27 @@ $$
 ---
 
 **解答**：
+
 1. 放置厚度为 $t$ 的云母片后，光线穿过该厚度的光程由空气中的 $t$ 变为云母片中的 $nt$，引入的**额外光程差**（等效相位延迟）为：
-   $$
-   \Delta_{\text{OPL}} = nt - t = (n - 1)t
-   $$
+
+$$
+\Delta_{\text{OPL}} = nt - t = (n - 1)t
+$$
+
    （等价地，云母片内包含的波数减去同厚度空气内包含的波数：$\frac{t}{\lambda/n} - \frac{t}{\lambda} = \frac{(n - 1)t}{\lambda}$。）
+
 2. 屏幕中央点（几何路程差为零）现对应原来的第 $m = 7$ 级明纹，说明该额外光程差恰好等于 $7$ 个波长：
-   $$
-   (n - 1)t = m\lambda
-   $$
+
+$$
+(n - 1)t = m\lambda
+$$
+
 3. 代入数值求解：
-   $$
-   t = \frac{m\lambda}{n - 1} = \frac{7 \times 550\text{ nm}}{1.58 - 1} = \frac{3850\text{ nm}}{0.58} \approx 6.64 \times 10^3\text{ nm} = \mathbf{6.64\text{ }\mu\text{m}}
-   $$
+
+$$
+t = \frac{m\lambda}{n - 1} = \frac{7 \times 550\text{ nm}}{1.58 - 1} = \frac{3850\text{ nm}}{0.58} \approx 6.64 \times 10^3\text{ nm} = \mathbf{6.64\text{ }\mu\text{m}}
+$$
+
    （按 $n - 1 = 0.58$ 两位有效数字保留为 $6.6\text{ }\mu\text{m}$；干涉条纹整体向被云母片覆盖的那条缝一侧移动。）
 
 </details>
@@ -208,17 +231,22 @@ $$
 以初相为 $0^\circ$ 的 $y_1$ 为参考方向（设为 $t = 0$ 时的水平 $+x$ 轴，逆时针为相位超前；每个相量在竖直轴上的投影即为对应正弦函数值）。三支相量的直角坐标分量分别为：
 
 * **相量 1**（模 $10$，角 $0^\circ$）：
-  $$
-  y_{1x} = 10\cos 0^\circ = 10.000, \qquad y_{1y} = 10\sin 0^\circ = 0.000
-  $$
+
+$$
+y_{1x} = 10\cos 0^\circ = 10.000, \qquad y_{1y} = 10\sin 0^\circ = 0.000
+$$
+
 * **相量 2**（模 $15$，角 $+30^\circ$）：
-  $$
-  y_{2x} = 15\cos 30^\circ = \frac{15\sqrt{3}}{2} \approx 12.990, \qquad y_{2y} = 15\sin 30^\circ = 7.500
-  $$
+
+$$
+y_{2x} = 15\cos 30^\circ = \frac{15\sqrt{3}}{2} \approx 12.990, \qquad y_{2y} = 15\sin 30^\circ = 7.500
+$$
+
 * **相量 3**（模 $5.0$，角 $-45^\circ$）：
-  $$
-  y_{3x} = 5.0\cos(-45^\circ) = \frac{5\sqrt{2}}{2} \approx 3.536, \qquad y_{3y} = 5.0\sin(-45^\circ) = -\frac{5\sqrt{2}}{2} \approx -3.536
-  $$
+
+$$
+y_{3x} = 5.0\cos(-45^\circ) = \frac{5\sqrt{2}}{2} \approx 3.536, \qquad y_{3y} = 5.0\sin(-45^\circ) = -\frac{5\sqrt{2}}{2} \approx -3.536
+$$
 
 将分量相加得合相量 $\vec{y}_m = (y_{mx}, y_{my})$：
 
@@ -252,23 +280,30 @@ $$
 ---
 
 **解答**：
+
 1. **分析透射干涉的相位差（注意本题看的是透射，不是反射！）**：
    * 直接透射光 $t_1$：空气 → 薄膜 → 空气，两次折射均无半波损失（相对相移 $0$）；
    * 经薄膜内部上下界面各反射一次后再透射出的光 $t_2$：两次内部反射均为从光密介质（$n = 1.50$）射向光疏介质（空气 $n_{\text{air}} \approx 1$），**两次反射相移均为 $0$**；
    * 几何光程差：$\Delta_{\text{OPL}} = 2nL$。
    * 因此，透射光相长（亮纹）与相消（暗纹）条件为（$m = 0, 1, 2, \dots$）：
-     $$
-     \text{亮纹：} 2nL = m\lambda, \qquad \text{暗纹：} 2nL = \left(m + \frac{1}{2}\right)\lambda
-     $$
+
+$$
+\text{亮纹：} 2nL = m\lambda, \qquad \text{暗纹：} 2nL = \left(m + \frac{1}{2}\right)\lambda
+$$
+
 2. **求相邻亮纹对应的厚度差**：
-   $$
-   \Delta L_{\text{adj}} = \frac{\lambda}{2n} = \frac{630\text{ nm}}{2 \times 1.50} = 210\text{ nm}
-   $$
+
+$$
+\Delta L_{\text{adj}} = \frac{\lambda}{2n} = \frac{630\text{ nm}}{2 \times 1.50} = 210\text{ nm}
+$$
+
 3. **根据“10 亮 9 暗”计算总厚度变化**：
    10 条亮纹与夹在其间的 9 条暗纹按 `亮-暗-亮-…-暗-亮` 交替排列，从第 1 条亮纹（级次 $m_1$）到第 10 条亮纹（级次 $m_1 + 9$）共跨越 $\Delta m = 10 - 1 = 9$ 个级次间隔：
-   $$
-   \Delta L = L_{\text{right}} - L_{\text{left}} = \frac{9\lambda}{2n} = 9 \times 210\text{ nm} = 1890\text{ nm} = \mathbf{1.89\text{ }\mu\text{m}}
-   $$
+
+$$
+\Delta L = L_{\text{right}} - L_{\text{left}} = \frac{9\lambda}{2n} = 9 \times 210\text{ nm} = 1890\text{ nm} = \mathbf{1.89\text{ }\mu\text{m}}
+$$
+
    *（严谨说明：若薄膜左、右边界不恰好落在亮纹中心，而是各自向外延伸不足半个条纹间距但又尚未出现第 10 条暗纹，则严格范围为 $9\frac{\lambda}{2n} \le \Delta L < 10\frac{\lambda}{2n}$，即 $1.89\text{ }\mu\text{m} \le \Delta L < 2.10\text{ }\mu\text{m}$；标准教材按两端取第 1 与第 10 条亮纹中心计算，结果为 **$1.89\text{ }\mu\text{m}$**。）*
 
 </details>
