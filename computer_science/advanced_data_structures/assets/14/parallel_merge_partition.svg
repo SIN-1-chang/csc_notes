@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 182" width="550" height="182" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="550" height="182" fill="#ffffff"/>
+  <text x="22.0" y="42.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="13" font-weight="bold" fill="#111111">A</text>
+  <text x="22.0" y="92.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="13" font-weight="bold" fill="#111111">B</text>
+  <rect x="44.0" y="24.0" width="30.0" height="26.0" fill="#dcdcdc" stroke="#111111" stroke-width="1.1"/>
+  <text x="59.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-weight="bold" fill="#111111">4</text>
+  <rect x="74.0" y="24.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="89.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">6</text>
+  <rect x="104.0" y="24.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="119.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">8</text>
+  <rect x="134.0" y="24.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="149.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">9</text>
+  <rect x="164.0" y="24.0" width="30.0" height="26.0" fill="#dcdcdc" stroke="#111111" stroke-width="1.1"/>
+  <text x="179.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-weight="bold" fill="#111111">16</text>
+  <rect x="194.0" y="24.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="209.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">17</text>
+  <rect x="224.0" y="24.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="239.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">18</text>
+  <rect x="254.0" y="24.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="269.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">19</text>
+  <rect x="284.0" y="24.0" width="30.0" height="26.0" fill="#dcdcdc" stroke="#111111" stroke-width="1.1"/>
+  <text x="299.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-weight="bold" fill="#111111">20</text>
+  <rect x="314.0" y="24.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="329.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">21</text>
+  <rect x="344.0" y="24.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="359.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">23</text>
+  <rect x="374.0" y="24.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="389.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">25</text>
+  <rect x="404.0" y="24.0" width="30.0" height="26.0" fill="#dcdcdc" stroke="#111111" stroke-width="1.1"/>
+  <text x="419.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-weight="bold" fill="#111111">27</text>
+  <rect x="434.0" y="24.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="449.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">29</text>
+  <rect x="464.0" y="24.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="479.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">31</text>
+  <rect x="494.0" y="24.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="509.0" y="41.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">32</text>
+  <rect x="44.0" y="74.0" width="30.0" height="26.0" fill="#dcdcdc" stroke="#111111" stroke-width="1.1"/>
+  <text x="59.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-weight="bold" fill="#111111">1</text>
+  <rect x="74.0" y="74.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="89.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">2</text>
+  <rect x="104.0" y="74.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="119.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">3</text>
+  <rect x="134.0" y="74.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="149.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">5</text>
+  <rect x="164.0" y="74.0" width="30.0" height="26.0" fill="#dcdcdc" stroke="#111111" stroke-width="1.1"/>
+  <text x="179.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-weight="bold" fill="#111111">7</text>
+  <rect x="194.0" y="74.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="209.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">10</text>
+  <rect x="224.0" y="74.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="239.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">11</text>
+  <rect x="254.0" y="74.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="269.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">12</text>
+  <rect x="284.0" y="74.0" width="30.0" height="26.0" fill="#dcdcdc" stroke="#111111" stroke-width="1.1"/>
+  <text x="299.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-weight="bold" fill="#111111">13</text>
+  <rect x="314.0" y="74.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="329.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">14</text>
+  <rect x="344.0" y="74.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="359.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">15</text>
+  <rect x="374.0" y="74.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="389.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">22</text>
+  <rect x="404.0" y="74.0" width="30.0" height="26.0" fill="#dcdcdc" stroke="#111111" stroke-width="1.1"/>
+  <text x="419.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" font-weight="bold" fill="#111111">24</text>
+  <rect x="434.0" y="74.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="449.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">26</text>
+  <rect x="464.0" y="74.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="479.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">28</text>
+  <rect x="494.0" y="74.0" width="30.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+  <text x="509.0" y="91.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.5" fill="#111111">30</text>
+  <text x="284.0" y="128.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.8" fill="#111111">灰格 = 每隔 b = log L 选出的分界元素（共 O(L / log L) 个）</text>
+  <text x="284.0" y="148.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.8" fill="#111111">① 并行二分求分界位置: W = O((L/b)·log L) = O(L), D = O(log L)</text>
+  <text x="284.0" y="166.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10.8" fill="#111111">② 并行局部顺序归并（每段 ≤ 2b 项）: W = O(L), D = O(b) = O(log L)</text>
+</svg>

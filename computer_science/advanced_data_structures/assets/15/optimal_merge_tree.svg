@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455 206" width="455" height="206" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="455" height="206" fill="#ffffff"/>
+  <line x1="210.0" y1="32.0" x2="130.0" y2="82.0" stroke="#111111" stroke-width="1.2"/>
+  <line x1="210.0" y1="32.0" x2="290.0" y2="82.0" stroke="#111111" stroke-width="1.2"/>
+  <line x1="130.0" y1="82.0" x2="82.0" y2="132.0" stroke="#111111" stroke-width="1.2"/>
+  <line x1="130.0" y1="82.0" x2="178.0" y2="132.0" stroke="#111111" stroke-width="1.2"/>
+  <line x1="82.0" y1="132.0" x2="50.0" y2="178.0" stroke="#111111" stroke-width="1.2"/>
+  <line x1="82.0" y1="132.0" x2="114.0" y2="178.0" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="210.0" cy="32.0" r="15" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+  <text x="210.0" y="36.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-weight="bold" fill="#111111">26</text>
+  <circle cx="130.0" cy="82.0" r="15" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+  <text x="130.0" y="86.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-weight="bold" fill="#111111">11</text>
+  <circle cx="290.0" cy="82.0" r="15" fill="#111111" stroke="#111111" stroke-width="1.2"/>
+  <text x="290.0" y="86.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-weight="bold" fill="#ffffff">15</text>
+  <circle cx="82.0" cy="132.0" r="14" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+  <text x="82.0" y="136.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-weight="bold" fill="#111111">6</text>
+  <circle cx="178.0" cy="132.0" r="14" fill="#111111" stroke="#111111" stroke-width="1.2"/>
+  <text x="178.0" y="136.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-weight="bold" fill="#ffffff">5</text>
+  <circle cx="50.0" cy="178.0" r="14" fill="#111111" stroke="#111111" stroke-width="1.2"/>
+  <text x="50.0" y="182.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-weight="bold" fill="#ffffff">2</text>
+  <circle cx="114.0" cy="178.0" r="14" fill="#111111" stroke="#111111" stroke-width="1.2"/>
+  <text x="114.0" y="182.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-weight="bold" fill="#ffffff">4</text>
+  <text x="348.0" y="86.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="12" font-weight="bold" fill="#111111">总代价 = Σ wᵢ dᵢ</text>
+  <text x="348.0" y="108.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" fill="#111111">= 2×3 + 4×3 + 5×2 + 15×1</text>
+  <text x="348.0" y="128.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="11" font-weight="bold" fill="#111111">= 6 + 12 + 10 + 15 = 43</text>
+  <text x="348.0" y="152.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">等价于 Huffman 树构造！</text>
+</svg>

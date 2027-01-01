@@ -500,6 +500,22 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -567,6 +583,34 @@
     
   
     01 AVL树和Splay树,摊还分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_red_black_and_b_plus_trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 红黑树与B+树
   
 
     
@@ -988,6 +1032,202 @@
     
   
     09 贪心算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_np_completeness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 NP完全性理论
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_approximation_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 近似算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_local_search/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 局部搜索
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../13_randomized_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 随机算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_parallel_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 并行算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../15_external_sorting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15 外部排序
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../16_final_review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期末总复习与易错陷阱
   
 
     
@@ -3161,11 +3401,15 @@
 </blockquote>
 <p>考察最基础的<strong>斐波那契数列</strong>（或每次可跨 <span class="arithmatex">\(1\)</span> 阶或 <span class="arithmatex">\(2\)</span> 阶的<strong>爬楼梯计数问题</strong>）：<span class="arithmatex">\(F(0) = F(1) = 1, \ F(N) = F(N - 1) + F(N - 2) \ (N \ge 2)\)</span>。</p>
 <ul>
-<li><strong>朴素递归的灾难（Trouble-maker: Explosive redundant calculations）</strong>：
+<li>
+<p><strong>朴素递归的灾难（Trouble-maker: Explosive redundant calculations）</strong>：
   若直接将递推式写为递归函数 <code>return Fib(N - 1) + Fib(N - 2);</code>，在计算 <code>Fib(N - 1)</code> 的过程中已经完整算出了 <code>Fib(N - 2)</code>，但返回后又会为右侧分支重新递归计算一遍 <code>Fib(N - 2)</code>（例如算 <span class="arithmatex">\(F_6\)</span> 时，<span class="arithmatex">\(F_2\)</span> 被重复计算了 <span class="arithmatex">\(5\)</span> 次）。
-  设调用次数为 <span class="arithmatex">\(T(N)\)</span>，则 <span class="arithmatex">\(T(N) \ge T(N - 1) + T(N - 2) \implies T(N) \ge F(N) \approx \frac{1}{\sqrt{5}}\left(\frac{1+\sqrt{5}}{2}\right)^N\)</span>，时间复杂度呈<strong>指数级爆炸</strong>！</li>
-<li><strong>动态规划解法（自底向上迭代填表与滚动变量优化）</strong>：
-  从小到大依次计算 <span class="arithmatex">\(F(2), F(3), \dots, F(N)\)</span>，由于每次计算只需用到最近算出的前两项 <code>Last</code>（<span class="arithmatex">\(F(i-1)\)</span>）和 <code>NextToLast</code>（<span class="arithmatex">\(F(i-2)\)</span>），只需维护两个变量即可在 <strong><span class="arithmatex">\(T(N) = O(N)\)</span> 时间、<span class="arithmatex">\(O(1)\)</span> 空间</strong>内完成计算：</li>
+  设调用次数为 <span class="arithmatex">\(T(N)\)</span>，则 <span class="arithmatex">\(T(N) \ge T(N - 1) + T(N - 2) \implies T(N) \ge F(N) \approx \frac{1}{\sqrt{5}}\left(\frac{1+\sqrt{5}}{2}\right)^N\)</span>，时间复杂度呈<strong>指数级爆炸</strong>！</p>
+</li>
+<li>
+<p><strong>动态规划解法（自底向上迭代填表与滚动变量优化）</strong>：
+  从小到大依次计算 <span class="arithmatex">\(F(2), F(3), \dots, F(N)\)</span>，由于每次计算只需用到最近算出的前两项 <code>Last</code>（<span class="arithmatex">\(F(i-1)\)</span>）和 <code>NextToLast</code>（<span class="arithmatex">\(F(i-2)\)</span>），只需维护两个变量即可在 <strong><span class="arithmatex">\(T(N) = O(N)\)</span> 时间、<span class="arithmatex">\(O(1)\)</span> 空间</strong>内完成计算：</p>
+</li>
 </ul>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kt">int</span><span class="w"> </span><span class="nf">Fibonacci</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">N</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">Last</span><span class="p">,</span><span class="w"> </span><span class="n">NextToLast</span><span class="p">,</span><span class="w"> </span><span class="n">Answer</span><span class="p">;</span>
@@ -3193,10 +3437,12 @@
 <li><strong>暴力搜索代价</strong>：每个阶段都有 2 种选择，共有 <span class="arithmatex">\(2^n\)</span> 条可能路径，穷举搜索需 <span class="arithmatex">\(O(2^n)\)</span> 时间。</li>
 <li><strong>四步法设计 DP（<span class="arithmatex">\(O(n)\)</span> 时间 + <span class="arithmatex">\(O(n)\)</span> 空间）</strong>：</li>
 <li><strong>刻画最优子结构</strong>：若到达第 <code>stage</code> 阶段（位于装配线 <code>line</code>）的路径是最快的，那么它前半段到达第 <code>stage - 1</code> 阶段（位于 <code>line</code> 或 <code>1 - line</code>）的子路径也必定是到达该前置状态的最快路径！（<em>An optimal solution contains an optimal solution of a sub-problem</em>，可通过剪切-粘贴 Cut-and-paste 反证法证明：若前置子路径不是最快，替换为更快的前置子路径会使全路径更快，矛盾）。</li>
-<li><strong>定义状态与递推方程</strong>：设 <code>f[line][stage]</code> 表示完成第 <code>stage</code> 阶段且当前位于第 <code>line</code>（<span class="arithmatex">\(\in \{0, 1\}\)</span>）条装配线时的最少总耗时；用 <code>L[line][stage]</code> 记录该状态的前一步来自哪条装配线：
-     $<span class="arithmatex">\(f[\text{line}][\text{stage}] = \min\begin{cases} f[\text{line}][\text{stage}-1] + t_{\text{process}}[\text{line}][\text{stage}-1] &amp; (\text{留在原线 }\text{stay}) \\ f[1-\text{line}][\text{stage}-1] + t_{\text{transit}}[1-\text{line}][\text{stage}-1] &amp; (\text{从另一线转来 }\text{move}) \end{cases}\)</span>$</li>
-<li><strong>按 <code>stage = 1 .. n</code> 顺序填表并重构最优路径（Slide 16 完整代码）</strong>：</li>
+<li><strong>定义状态与递推方程</strong>：设 <code>f[line][stage]</code> 表示完成第 <code>stage</code> 阶段且当前位于第 <code>line</code>（<span class="arithmatex">\(\in \{0, 1\}\)</span>）条装配线时的最少总耗时；用 <code>L[line][stage]</code> 记录该状态的前一步来自哪条装配线：</li>
 </ul>
+<div class="arithmatex">\[f[\text{line}][\text{stage}] = \min\begin{cases} f[\text{line}][\text{stage}-1] + t_{\text{process}}[\text{line}][\text{stage}-1] &amp; (\text{留在原线 }\text{stay}) \\ f[1-\text{line}][\text{stage}-1] + t_{\text{transit}}[1-\text{line}][\text{stage}-1] &amp; (\text{从另一线转来 }\text{move}) \end{cases}\]</div>
+<ol>
+<li><strong>按 <code>stage = 1 .. n</code> 顺序填表并重构最优路径（Slide 16 完整代码）</strong>：</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="cm">/* Step 3: 自底向上按 stage 递增顺序填表，同时在 L[][] 中记录决策前驱 */</span>
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">f</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">f</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">L</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">L</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
@@ -3231,23 +3477,27 @@
 </ol>
 <div class="admonition warning">
 <p class="admonition-title">思考题（Discussion 11）：什么时候不能直接应用动态规划（When CAN'T we apply DP）？</p>
-<p><strong>当子问题之间存在“历史依赖性（History-dependency）”从而破坏无后效性/最优子结构时！</strong>
-- <strong>典型反例 1（带历史路径约束的装配线，Slide 17 &amp; 习题 8.5(2)）</strong>：如果在装配线问题中增加一条全局历史规则：“凡是在第 1 阶段走了 <code>0</code> 号线的产品，由于某种物理损耗，在最后一个阶段享有特权（或被禁止从 <code>0</code> 号线换到 <code>1</code> 号线）”。此时，子问题不仅取决于当前到达了哪个节点 <code>(line, stage)</code>，还依赖于<strong>过去是如何走到这里的（历史轨迹）</strong>！单纯的状态 <code>f[line][stage]</code> 不再满足最优子结构（消除较浅层的历史依赖需要将历史信息扩充进状态维度，如改为三维状态 <code>f[line][stage][first_line]</code>）。
-- <strong>典型反例 2（图中的无权最长简单路径问题 Longest Simple Path）</strong>：虽然“最短路径”满足最优子结构，但“<strong>最长简单路径</strong>（要求不能重复经过顶点）”完全不满足最优子结构！因为两段局部最长简单路径拼在一起极大可能会共享内部顶点从而形成环（违背“简单路径”约束），子问题之间高度历史耦合（实际上最长简单路径是 <strong>NP-Complete</strong> 问题）。</p>
+<p><strong>当子问题之间存在“历史依赖性（History-dependency）”从而破坏无后效性/最优子结构时！</strong></p>
+<ul>
+<li><strong>典型反例 1（带历史路径约束的装配线，Slide 17 &amp; 习题 8.5(2)）</strong>：如果在装配线问题中增加一条全局历史规则：“凡是在第 1 阶段走了 <code>0</code> 号线的产品，由于某种物理损耗，在最后一个阶段享有特权（或被禁止从 <code>0</code> 号线换到 <code>1</code> 号线）”。此时，子问题不仅取决于当前到达了哪个节点 <code>(line, stage)</code>，还依赖于<strong>过去是如何走到这里的（历史轨迹）</strong>！单纯的状态 <code>f[line][stage]</code> 不再满足最优子结构（消除较浅层的历史依赖需要将历史信息扩充进状态维度，如改为三维状态 <code>f[line][stage][first_line]</code>）。</li>
+<li><strong>典型反例 2（图中的无权最长简单路径问题 Longest Simple Path）</strong>：虽然“最短路径”满足最优子结构，但“<strong>最长简单路径</strong>（要求不能重复经过顶点）”完全不满足最优子结构！因为两段局部最长简单路径拼在一起极大可能会共享内部顶点从而形成环（违背“简单路径”约束），子问题之间高度历史耦合（实际上最长简单路径是 <strong>NP-Complete</strong> 问题）。</li>
+</ul>
 </div>
 <hr />
 <h2 id="2-interval-dp">2 经典区间动态规划：矩阵链乘法与最优二叉搜索树 (Interval DP)<a class="headerlink" href="#2-interval-dp" title="Permanent link">&para;</a></h2>
 <p>当问题涉及一个线性序列，且每次决策是将序列在某处切分开（或选定一个根将序列分为左右两段）时，子问题自然由序列的<strong>左右端点区间 <span class="arithmatex">\([i, j]\)</span></strong> 界定，这类 DP 统称为<strong>区间动态规划</strong>（特征：<strong>必须按区间长度 <span class="arithmatex">\(k = j - i\)</span> 从小到大递增的顺序填表</strong>）。</p>
 <h3 id="21-ordering-matrix-multiplications">2.1 矩阵链乘法的最佳加括号顺序 (Ordering Matrix Multiplications)<a class="headerlink" href="#21-ordering-matrix-multiplications" title="Permanent link">&para;</a></h3>
 <p><strong>1. 问题背景与卡特兰数（Catalan Number）枚举爆炸（PPT Slides 4–5）</strong></p>
-<p>矩阵乘法满足结合律，但不同的加括号计算顺序会导致标量乘法次数相差悬殊（设矩阵 <span class="arithmatex">\(P_{p \times q}\)</span> 与 <span class="arithmatex">\(Q_{q \times r}\)</span> 相乘需执行 <span class="arithmatex">\(p \cdot q \cdot r\)</span> 次标量乘法）。
-- <strong>课堂算例</strong>：给定四个矩阵：<span class="arithmatex">\(M_{1\,[10\times 20]}, \ M_{2\,[20\times 50]}, \ M_{3\,[50\times 1]}, \ M_{4\,[1\times 100]}\)</span>：
-  - 若按 <span class="arithmatex">\(M_1 * (M_2 * (M_3 * M_4))\)</span> 顺序计算：总乘法次数为 <span class="arithmatex">\(50\times 1\times 100 + 20\times 50\times 100 + 10\times 20\times 100 = \mathbf{125,000}\)</span> 次；
-  - 若按 <span class="arithmatex">\((M_1 * (M_2 * M_3)) * M_4\)</span> 顺序计算：总乘法次数仅为 <span class="arithmatex">\(20\times 50\times 1 + 10\times 20\times 1 + 10\times 1\times 100 = \mathbf{2,200}\)</span> 次！（相差超過 <span class="arithmatex">\(56\)</span> 倍）。
-- <strong>为什么不能暴力枚举所有加括号方式？</strong>
-  设对 <span class="arithmatex">\(n\)</span> 个矩阵的乘积 <span class="arithmatex">\(M_1 \cdot M_2 \cdots M_n\)</span> 共有 <span class="arithmatex">\(b_n\)</span> 种不同的完全加括号方式（其中 <span class="arithmatex">\(b_1 = 1, \ b_2 = 1, \ b_3 = 2, \ b_4 = 5\)</span>）。若最后一次乘法发生在第 <span class="arithmatex">\(i\)</span> 个矩阵之后（即 <span class="arithmatex">\((M_1\cdots M_i) \cdot (M_{i+1}\cdots M_n)\)</span>），则左半部分有 <span class="arithmatex">\(b_i\)</span> 种加括号法，右半部分有 <span class="arithmatex">\(b_{n-i}\)</span> 种加括号法。因此 <span class="arithmatex">\(b_n\)</span> 满足<strong>卡特兰数（Catalan Number）递推关系</strong>：
-  $<span class="arithmatex">\(b_n = \sum_{i=1}^{n-1} b_i b_{n-i} = \frac{1}{n}\binom{2n-2}{n-1} = O\left(\frac{4^n}{n\sqrt{n}}\right)\)</span>$
-  方案数随 <span class="arithmatex">\(n\)</span> 呈指数级增长，暴力穷举完全不可行。</p>
+<p>矩阵乘法满足结合律，但不同的加括号计算顺序会导致标量乘法次数相差悬殊（设矩阵 <span class="arithmatex">\(P_{p \times q}\)</span> 与 <span class="arithmatex">\(Q_{q \times r}\)</span> 相乘需执行 <span class="arithmatex">\(p \cdot q \cdot r\)</span> 次标量乘法）。</p>
+<ul>
+<li><strong>课堂算例</strong>：给定四个矩阵：<span class="arithmatex">\(M_{1\,[10\times 20]}, \ M_{2\,[20\times 50]}, \ M_{3\,[50\times 1]}, \ M_{4\,[1\times 100]}\)</span>：</li>
+<li>若按 <span class="arithmatex">\(M_1 * (M_2 * (M_3 * M_4))\)</span> 顺序计算：总乘法次数为 <span class="arithmatex">\(50\times 1\times 100 + 20\times 50\times 100 + 10\times 20\times 100 = \mathbf{125,000}\)</span> 次；</li>
+<li>若按 <span class="arithmatex">\((M_1 * (M_2 * M_3)) * M_4\)</span> 顺序计算：总乘法次数仅为 <span class="arithmatex">\(20\times 50\times 1 + 10\times 20\times 1 + 10\times 1\times 100 = \mathbf{2,200}\)</span> 次！（相差超過 <span class="arithmatex">\(56\)</span> 倍）。</li>
+<li><strong>为什么不能暴力枚举所有加括号方式？</strong>
+  设对 <span class="arithmatex">\(n\)</span> 个矩阵的乘积 <span class="arithmatex">\(M_1 \cdot M_2 \cdots M_n\)</span> 共有 <span class="arithmatex">\(b_n\)</span> 种不同的完全加括号方式（其中 <span class="arithmatex">\(b_1 = 1, \ b_2 = 1, \ b_3 = 2, \ b_4 = 5\)</span>）。若最后一次乘法发生在第 <span class="arithmatex">\(i\)</span> 个矩阵之后（即 <span class="arithmatex">\((M_1\cdots M_i) \cdot (M_{i+1}\cdots M_n)\)</span>），则左半部分有 <span class="arithmatex">\(b_i\)</span> 种加括号法，右半部分有 <span class="arithmatex">\(b_{n-i}\)</span> 种加括号法。因此 <span class="arithmatex">\(b_n\)</span> 满足<strong>卡特兰数（Catalan Number）递推关系</strong>：</li>
+</ul>
+<div class="arithmatex">\[b_n = \sum_{i=1}^{n-1} b_i b_{n-i} = \frac{1}{n}\binom{2n-2}{n-1} = O\left(\frac{4^n}{n\sqrt{n}}\right)\]</div>
+<p>方案数随 <span class="arithmatex">\(n\)</span> 呈指数级增长，暴力穷举完全不可行。</p>
 <p><strong>2. 状态转移方程与 <span class="arithmatex">\(O(N^3)\)</span> 填表算法（PPT Slides 5–6）</strong></p>
 <p>设要计算 <span class="arithmatex">\(n\)</span> 个矩阵的乘积 <span class="arithmatex">\(M_1 * M_2 * \dots * M_n\)</span>，其中矩阵 <span class="arithmatex">\(M_i\)</span> 的维度为 <strong><span class="arithmatex">\(r_{i-1} \times r_i\)</span></strong>（故子链乘积矩阵 <span class="arithmatex">\(M_{ij} = M_i \cdots M_j\)</span> 的维度为 <span class="arithmatex">\(r_{i-1} \times r_j\)</span>）。
 定义状态 <strong><span class="arithmatex">\(m_{ij}\)</span></strong> 为计算子链 <span class="arithmatex">\(M_i * \dots * M_j \ (1 \le i \le j \le n)\)</span> 所需的<strong>最少标量乘法次数</strong>。枚举这步区间最后一次乘法发生的位置 <span class="arithmatex">\(l \ (i \le l &lt; j)\)</span>，将子链切分为 <span class="arithmatex">\(M_{i\dots l}\)</span> 和 <span class="arithmatex">\(M_{l+1\dots j}\)</span> 两部分：</p>
@@ -3282,10 +3532,12 @@
 <div class="arithmatex">\[T(N) = \sum_{i=1}^N p_i \cdot (1 + d_i)\]</div>
 <p>我们的目标是构造一棵<strong>最优二叉搜索树（OBST）</strong>，使期望总比较次数最小。</p>
 <p><strong>2. 最优子结构与状态转移方程推导</strong></p>
-<p>考察由连续单词子集 <span class="arithmatex">\(w_i, \dots, w_j \ (i \le j)\)</span> 构成的局部最优二叉搜索树 <span class="arithmatex">\(T_{ij}\)</span>，定义三个核心量（约定当 <span class="arithmatex">\(j &lt; i\)</span> 空树时，<span class="arithmatex">\(c_{ij} = 0\)</span>）：
-- <span class="arithmatex">\(w_{ij} = \sum_{k=i}^j p_k\)</span>：子区间 <span class="arithmatex">\([i, j]\)</span> 内所有单词的概率权重之和（Weight of <span class="arithmatex">\(T_{ij}\)</span>）；
-- <span class="arithmatex">\(r_{ij}\)</span>：最优子树 <span class="arithmatex">\(T_{ij}\)</span> 选定的根节点下标（Root of <span class="arithmatex">\(T_{ij}\)</span>）；
-- <span class="arithmatex">\(c_{ij}\)</span>：最优子树 <span class="arithmatex">\(T_{ij}\)</span> 的最小期望代价（Cost of <span class="arithmatex">\(T_{ij}\)</span>）。</p>
+<p>考察由连续单词子集 <span class="arithmatex">\(w_i, \dots, w_j \ (i \le j)\)</span> 构成的局部最优二叉搜索树 <span class="arithmatex">\(T_{ij}\)</span>，定义三个核心量（约定当 <span class="arithmatex">\(j &lt; i\)</span> 空树时，<span class="arithmatex">\(c_{ij} = 0\)</span>）：</p>
+<ul>
+<li><span class="arithmatex">\(w_{ij} = \sum_{k=i}^j p_k\)</span>：子区间 <span class="arithmatex">\([i, j]\)</span> 内所有单词的概率权重之和（Weight of <span class="arithmatex">\(T_{ij}\)</span>）；</li>
+<li><span class="arithmatex">\(r_{ij}\)</span>：最优子树 <span class="arithmatex">\(T_{ij}\)</span> 选定的根节点下标（Root of <span class="arithmatex">\(T_{ij}\)</span>）；</li>
+<li><span class="arithmatex">\(c_{ij}\)</span>：最优子树 <span class="arithmatex">\(T_{ij}\)</span> 的最小期望代价（Cost of <span class="arithmatex">\(T_{ij}\)</span>）。</li>
+</ul>
 <p>若选定单词 <span class="arithmatex">\(w_k \ (i \le k \le j)\)</span> 作为 <span class="arithmatex">\(T_{ij}\)</span> 的根，则其左子树 <span class="arithmatex">\(L\)</span> 包含 <span class="arithmatex">\(w_i \dots w_{k-1}\)</span>，右子树 <span class="arithmatex">\(R\)</span> 包含 <span class="arithmatex">\(w_{k+1} \dots w_j\)</span>。由于左、右子树挂在根 <span class="arithmatex">\(w_k\)</span> 下方后，<strong>左、右子树中每一个节点的深度都比在原独立子树中增加了 <span class="arithmatex">\(1\)</span></strong>，因此左、右子树中所有节点各自多贡献了一次比较（合计多出 <span class="arithmatex">\(\text{weight}(L) + \text{weight}(R) = w_{i, k-1} + w_{k+1, j}\)</span>），再加上根节点 <span class="arithmatex">\(w_k\)</span> 自身的概率 <span class="arithmatex">\(p_k\)</span>：</p>
 <div class="arithmatex">\[\begin{aligned} c_{ij} &amp;= p_k + \text{cost}(L) + \text{cost}(R) + \text{weight}(L) + \text{weight}(R) \\ &amp;= \underbrace{\big(p_k + w_{i, k-1} + w_{k+1, j}\big)}_{=\,w_{ij}} + c_{i, k-1} + c_{k+1, j} = w_{ij} + c_{i, k-1} + c_{k+1, j} \end{aligned}\]</div>
 <p>枚举所有可能的根 <span class="arithmatex">\(l \in [i, j]\)</span> 取最小值，即得 <strong>OBST 的核心状态转移方程</strong>：</p>
@@ -3416,14 +3668,16 @@
 <ol>
 <li><strong>四边形不等式与最优根单调性定理（Monotonicity of Optimal Roots）</strong>：
    由于区间权重和 <span class="arithmatex">\(w_{ij} = \sum_{t=i}^j p_t\)</span> 满足<strong>区间包含单调性</strong>（当 <span class="arithmatex">\([b, c] \subseteq [a, d]\)</span> 时 <span class="arithmatex">\(w_{bc} \le w_{ad}\)</span>）和<strong>四边形不等式</strong>（Quadrangle Inequality：对 <span class="arithmatex">\(a \le b \le c \le d\)</span>，有 <span class="arithmatex">\(w_{ac} + w_{bd} \le w_{ad} + w_{bc}\)</span>，此处实际上取等号），可以归纳证明最优代价表 <span class="arithmatex">\(c_{ij}\)</span> 也满足四边形不等式，进而推出子区间的最优根下标 <span class="arithmatex">\(r_{ij}\)</span> 具有<strong>决策单调性</strong>：
-   <strong>当区间向右扩展一个单词（<span class="arithmatex">\(j \to j+1\)</span>）或从左端删去一个单词（<span class="arithmatex">\(i \to i+1\)</span>）时，最优根的位置绝不会向左倒退</strong>！即恒有：
-   $<span class="arithmatex">\(r_{i, j-1} \le r_{i, j} \le r_{i+1, j}\)</span>$</li>
+   <strong>当区间向右扩展一个单词（<span class="arithmatex">\(j \to j+1\)</span>）或从左端删去一个单词（<span class="arithmatex">\(i \to i+1\)</span>）时，最优根的位置绝不会向左倒退</strong>！即恒有：</li>
+</ol>
+<div class="arithmatex">\[r_{i, j-1} \le r_{i, j} \le r_{i+1, j}\]</div>
+<ol>
 <li><strong>收缩枚举范围实现 <span class="arithmatex">\(O(N^2)\)</span> 复杂度</strong>：
    在计算区间 <span class="arithmatex">\([i, j]\)</span>（设长度 <span class="arithmatex">\(j - i = k\)</span>）的最优根时，我们不再需要盲目枚举 <span class="arithmatex">\(l \in [i, j]\)</span> 的全部 <span class="arithmatex">\(k+1\)</span> 个位置，而是<strong>只需在上一层已算出的两个子区间最优根之间枚举：令 <span class="arithmatex">\(l\)</span> 从 <span class="arithmatex">\(r_{i, j-1}\)</span> 遍历到 <span class="arithmatex">\(r_{i+1, j}\)</span> 即可</strong>！
-   对同一长度 <span class="arithmatex">\(k\)</span> 的所有区间求和，内层循环的枚举次数构成<strong>望远镜相消和（Telescoping sum）</strong>：
-   $<span class="arithmatex">\(\sum_{i=1}^{N-k} \big(r_{i+1, i+k} - r_{i, i+k-1} + 1\big) = r_{N-k+1, N} - r_{1, k} + (N - k) \le 2N = O(N)\)</span>$
-   每条对角线所有格子的内层循环加起来总共才执行 <span class="arithmatex">\(O(N)\)</span> 次，共有 <span class="arithmatex">\(N\)</span> 条对角线，因此总时间复杂度从 <span class="arithmatex">\(O(N^3)\)</span> 直接降至 <strong><span class="arithmatex">\(O(N^2)\)</span></strong>！</li>
+   对同一长度 <span class="arithmatex">\(k\)</span> 的所有区间求和，内层循环的枚举次数构成<strong>望远镜相消和（Telescoping sum）</strong>：</li>
 </ol>
+<div class="arithmatex">\[\sum_{i=1}^{N-k} \big(r_{i+1, i+k} - r_{i, i+k-1} + 1\big) = r_{N-k+1, N} - r_{1, k} + (N - k) \le 2N = O(N)\]</div>
+<p>每条对角线所有格子的内层循环加起来总共才执行 <span class="arithmatex">\(O(N)\)</span> 次，共有 <span class="arithmatex">\(N\)</span> 条对角线，因此总时间复杂度从 <span class="arithmatex">\(O(N^3)\)</span> 直接降至 <strong><span class="arithmatex">\(O(N^2)\)</span></strong>！</p>
 </details>
 <hr />
 <h2 id="3-graph-counting-dp">3 图论与计数动态规划：全源最短路与红黑树计数 (Graph &amp; Counting DP)<a class="headerlink" href="#3-graph-counting-dp" title="Permanent link">&para;</a></h2>
@@ -3431,21 +3685,28 @@
 <p><strong>问题描述（PPT Slides 10–11 &amp; 讲义 §8.6.2）</strong>：
 给定含 <span class="arithmatex">\(N = |V|\)</span> 个顶点的有向带权图 <span class="arithmatex">\(G = (V, E)\)</span>（顶点编号为 <span class="arithmatex">\(0, 1, \dots, N-1\)</span>），求出<strong>任意一对顶点 <span class="arithmatex">\(v_i\)</span> 与 <span class="arithmatex">\(v_j \ (i \neq j)\)</span> 之间的最短路径长度</strong>。</p>
 <ul>
-<li><strong>Method 1（对每个顶点运行一次单源最短路算法）</strong>：
-  若边权非负，运行 <span class="arithmatex">\(|V|\)</span> 次线性扫描版 Dijkstra 耗时 <span class="arithmatex">\(O(|V|^3)\)</span>（用二叉堆优化为 <span class="arithmatex">\(O(|V||E|\log|V|)\)</span>，用斐波那契堆为 <span class="arithmatex">\(O(|V|^2\log|V| + |V||E|)\)</span>，在<strong>稀疏图 Sparse graph</strong> 上很快）；若有负权边，运行 <span class="arithmatex">\(|V|\)</span> 次 Bellman-Ford 耗时 <span class="arithmatex">\(O(|V|^2|E|)\)</span>，在稠密图上高达 <span class="arithmatex">\(O(|V|^4)\)</span>。</li>
-<li><strong>Method 2：Floyd-Warshall 动态规划算法（在稠密图 Dense graph 上极快，且支持负权边）</strong>：
-  <strong>核心状态定义</strong>：定义 <strong><span class="arithmatex">\(D^k[i][j]\)</span></strong> 为从顶点 <span class="arithmatex">\(i\)</span> 到顶点 <span class="arithmatex">\(j\)</span>、且<strong>路径上所有中间内部顶点（Intermediate vertices，不含起点 <span class="arithmatex">\(i\)</span> 和终点 <span class="arithmatex">\(j\)</span>）的编号均不超过 <span class="arithmatex">\(k\)</span>（即内部顶点 <span class="arithmatex">\(\in \{0, 1, \dots, k\}\)</span>）</strong>的所有路径中的最短长度。</li>
-<li><strong>初值（<span class="arithmatex">\(k = -1\)</span>）</strong>：不允许经过任何中间顶点，<span class="arithmatex">\(D^{-1}[i][j] = \text{Cost}[i][j]\)</span>（即邻接矩阵 <span class="arithmatex">\(A[i][j]\)</span>：有直接边则为边权，<span class="arithmatex">\(i=j\)</span> 时为 <span class="arithmatex">\(0\)</span>，无边则为 <span class="arithmatex">\(+\infty\)</span>）；</li>
+<li>
+<p><strong>Method 1（对每个顶点运行一次单源最短路算法）</strong>：
+  若边权非负，运行 <span class="arithmatex">\(|V|\)</span> 次线性扫描版 Dijkstra 耗时 <span class="arithmatex">\(O(|V|^3)\)</span>（用二叉堆优化为 <span class="arithmatex">\(O(|V||E|\log|V|)\)</span>，用斐波那契堆为 <span class="arithmatex">\(O(|V|^2\log|V| + |V||E|)\)</span>，在<strong>稀疏图 Sparse graph</strong> 上很快）；若有负权边，运行 <span class="arithmatex">\(|V|\)</span> 次 Bellman-Ford 耗时 <span class="arithmatex">\(O(|V|^2|E|)\)</span>，在稠密图上高达 <span class="arithmatex">\(O(|V|^4)\)</span>。</p>
+</li>
+<li>
+<p><strong>Method 2：Floyd-Warshall 动态规划算法（在稠密图 Dense graph 上极快，且支持负权边）</strong>：
+  <strong>核心状态定义</strong>：定义 <strong><span class="arithmatex">\(D^k[i][j]\)</span></strong> 为从顶点 <span class="arithmatex">\(i\)</span> 到顶点 <span class="arithmatex">\(j\)</span>、且<strong>路径上所有中间内部顶点（Intermediate vertices，不含起点 <span class="arithmatex">\(i\)</span> 和终点 <span class="arithmatex">\(j\)</span>）的编号均不超过 <span class="arithmatex">\(k\)</span>（即内部顶点 <span class="arithmatex">\(\in \{0, 1, \dots, k\}\)</span>）</strong>的所有路径中的最短长度。</p>
+</li>
+<li>
+<p><strong>初值（<span class="arithmatex">\(k = -1\)</span>）</strong>：不允许经过任何中间顶点，<span class="arithmatex">\(D^{-1}[i][j] = \text{Cost}[i][j]\)</span>（即邻接矩阵 <span class="arithmatex">\(A[i][j]\)</span>：有直接边则为边权，<span class="arithmatex">\(i=j\)</span> 时为 <span class="arithmatex">\(0\)</span>，无边则为 <span class="arithmatex">\(+\infty\)</span>）；</p>
+</li>
 <li><strong>状态转移（从 <span class="arithmatex">\(D^{k-1}\)</span> 递推 <span class="arithmatex">\(D^k\)</span>，<span class="arithmatex">\(k = 0, 1, \dots, N-1\)</span>）</strong>：
     当新允许使用编号为 <span class="arithmatex">\(k\)</span> 的顶点作为中转点时，从 <span class="arithmatex">\(i\)</span> 到 <span class="arithmatex">\(j\)</span>（中间顶点 <span class="arithmatex">\(\le k\)</span>）的最短路径只有两种可能：
     ① <strong>不经过顶点 <span class="arithmatex">\(k\)</span></strong>：最短长度仍为 <span class="arithmatex">\(D^{k-1}[i][j]\)</span>；
     ② <strong>经过顶点 <span class="arithmatex">\(k\)</span></strong>（在无负环图中简单路径至多经过 <span class="arithmatex">\(k\)</span> 一次）：路径在 <span class="arithmatex">\(k\)</span> 处拆分为 <span class="arithmatex">\(i \to k\)</span> 和 <span class="arithmatex">\(k \to j\)</span> 两段，每段内部顶点均 <span class="arithmatex">\(\le k-1\)</span>，长度为 <span class="arithmatex">\(D^{k-1}[i][k] + D^{k-1}[k][j]\)</span>。
-    因此递推方程为：
-    $$
-    D^k[i][j] = \min\Big{ D^{k-1}[i][j], \ \ D^{k-1}[i][k] + D^{k-1}[k][j] \Big}, \qquad k = 0, 1, \dots, N-1
-    $$
-    最终 <span class="arithmatex">\(D^{N-1}[i][j]\)</span> 即为允许经过任意顶点的全局最短路径长度！</li>
+    因此递推方程为：</li>
 </ul>
+<div class="arithmatex">\[
+D^k[i][j] = \min\Big\{ D^{k-1}[i][j], \ \ D^{k-1}[i][k] + D^{k-1}[k][j] \Big\}, \qquad k = 0, 1, \dots, N-1
+\]</div>
+<div class="highlight"><pre><span></span><code>最终 $D^{N-1}[i][j]$ 即为允许经过任意顶点的全局最短路径长度！
+</code></pre></div>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="cm">/* A[][] 为邻接矩阵 (A[i][i] = 0); D[][] 保存最终全源最短路径长度; Path[][] 记录中转点用于重构路径 */</span>
 <a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="cm">/* 时间复杂度 T(N) = O(N^3)，空间复杂度 O(N^2) */</span>
 <a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="kt">void</span><span class="w"> </span><span class="nf">AllPairs</span><span class="p">(</span><span class="n">TwoDimArray</span><span class="w"> </span><span class="n">A</span><span class="p">,</span><span class="w"> </span><span class="n">TwoDimArray</span><span class="w"> </span><span class="n">D</span><span class="p">,</span><span class="w"> </span><span class="n">TwoDimArray</span><span class="w"> </span><span class="n">Path</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">N</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
@@ -3469,43 +3730,59 @@
 <div class="admonition note">
 <p class="admonition-title">Floyd-Warshall 算法的三大核心考点（Slide 11 &amp; 习题 8.13）</p>
 <ol>
-<li><strong>负权边与负权环（Negative-cost cycles）检测</strong>：
-   Floyd-Warshall 算法在图中存在<strong>负权边（Negative edge costs）但不存在负权环</strong>时完全正确。如果图中存在负权环，如何检测？只需在算法运行中或结束后检查主对角线元素：<strong>图中存在负权环当且仅当存在某个顶点 <span class="arithmatex">\(i\)</span> 使得 <code>D[i][i] &lt; 0</code></strong>（从 <span class="arithmatex">\(i\)</span> 出发绕一圈回到 <span class="arithmatex">\(i\)</span> 总代价为负）！</li>
-<li><strong>为什么可以直接用单个二维数组 <code>D[i][j]</code> 原地覆盖更新（省去上标 <span class="arithmatex">\(k\)</span>）？</strong>
-   因为在计算第 <span class="arithmatex">\(k\)</span> 轮时，<code>D[i][k]</code> 和 <code>D[k][j]</code> 在第 <span class="arithmatex">\(k\)</span> 轮中自身不会被修改（因为 <span class="arithmatex">\(D[i][k] = \min(D[i][k], D[i][k] + D[k][k])\)</span>，只要无负环即 <span class="arithmatex">\(D[k][k] \ge 0\)</span>，它就不会变），所以原地覆盖绝不会污染本轮所需的旧值。</li>
-<li><strong>三层循环的顺序 <code>k -&gt; i -&gt; j</code> 能否交换为 <code>i -&gt; j -&gt; k</code>？</strong>
-   <strong>绝对不能</strong>！<span class="arithmatex">\(k\)</span> 是动态规划的“阶段（Stage）”变量，必须放在最外层。若把 <span class="arithmatex">\(k\)</span> 放在最内层，在计算 <code>D[i][j]</code> 时所依赖的 <code>D[i][k]</code> 和 <code>D[k][j]</code> 尚未解锁更高编号的中转点（见习题 8.13 反例）。</li>
+<li>
+<p><strong>负权边与负权环（Negative-cost cycles）检测</strong>：
+   Floyd-Warshall 算法在图中存在<strong>负权边（Negative edge costs）但不存在负权环</strong>时完全正确。如果图中存在负权环，如何检测？只需在算法运行中或结束后检查主对角线元素：<strong>图中存在负权环当且仅当存在某个顶点 <span class="arithmatex">\(i\)</span> 使得 <code>D[i][i] &lt; 0</code></strong>（从 <span class="arithmatex">\(i\)</span> 出发绕一圈回到 <span class="arithmatex">\(i\)</span> 总代价为负）！</p>
+</li>
+<li>
+<p><strong>为什么可以直接用单个二维数组 <code>D[i][j]</code> 原地覆盖更新（省去上标 <span class="arithmatex">\(k\)</span>）？</strong>
+   因为在计算第 <span class="arithmatex">\(k\)</span> 轮时，<code>D[i][k]</code> 和 <code>D[k][j]</code> 在第 <span class="arithmatex">\(k\)</span> 轮中自身不会被修改（因为 <span class="arithmatex">\(D[i][k] = \min(D[i][k], D[i][k] + D[k][k])\)</span>，只要无负环即 <span class="arithmatex">\(D[k][k] \ge 0\)</span>，它就不会变），所以原地覆盖绝不会污染本轮所需的旧值。</p>
+</li>
+<li>
+<p><strong>三层循环的顺序 <code>k -&gt; i -&gt; j</code> 能否交换为 <code>i -&gt; j -&gt; k</code>？</strong>
+   <strong>绝对不能</strong>！<span class="arithmatex">\(k\)</span> 是动态规划的“阶段（Stage）”变量，必须放在最外层。若把 <span class="arithmatex">\(k\)</span> 放在最内层，在计算 <code>D[i][j]</code> 时所依赖的 <code>D[i][k]</code> 和 <code>D[k][j]</code> 尚未解锁更高编号的中转点（见习题 8.13 反例）。</p>
+</li>
 </ol>
 </div>
 <h3 id="32-bellman-ford-dp">3.2 讲义补充：Bellman-Ford 算法与红黑树计数 DP<a class="headerlink" href="#32-bellman-ford-dp" title="Permanent link">&para;</a></h3>
 <details>
 <summary>点击展开：Bellman-Ford 单源最短路算法与给定键值红黑树计数 DP（讲义 §8.6.1 &amp; §8.7）</summary>
 <p><strong>1. Bellman-Ford 单源含负权边最短路算法（讲义 §8.6.1）</strong></p>
-<p>给定有向图 <span class="arithmatex">\(G = (V, E)\)</span>（<span class="arithmatex">\(n = |V|, \ m = |E|\)</span>）与源点 <span class="arithmatex">\(s\)</span>：
-- <strong>状态定义</strong>：设 <span class="arithmatex">\(D_k[v]\)</span> 为从源点 <span class="arithmatex">\(s\)</span> 出发、<strong>至多经过 <span class="arithmatex">\(k\)</span> 条边</strong>到达顶点 <span class="arithmatex">\(v\)</span> 的最短路径长度（初值 <span class="arithmatex">\(D_0[s] = 0\)</span>，其余 <span class="arithmatex">\(D_0[v] = +\infty\)</span>）。
-- <strong>状态转移</strong>：
-  $$
-  D_k[v] = \min\left{ D_{k-1}[v], \ \ \min_{(u, v) \in E}\big{ D_{k-1}[u] + w(u, v) \big} \right}, \qquad k = 1, 2, \dots, n
-  $$
-- <strong>负环判定定理</strong>：若图中不含从 <span class="arithmatex">\(s\)</span> 可达的负环，则任意最短简单路径至多包含 <span class="arithmatex">\(n - 1\)</span> 条边，故算到 <span class="arithmatex">\(D_{n-1}\)</span> 即已收敛。<strong>图中不存在从 <span class="arithmatex">\(s\)</span> 可达的负环，当且仅当第 <span class="arithmatex">\(n\)</span> 轮没有任何距离被更新（即对所有 <span class="arithmatex">\(v \in V\)</span> 均有 <span class="arithmatex">\(D_n[v] = D_{n-1}[v]\)</span>）</strong>！时间复杂度为 <span class="arithmatex">\(O(nm)\)</span>。</p>
+<p>给定有向图 <span class="arithmatex">\(G = (V, E)\)</span>（<span class="arithmatex">\(n = |V|, \ m = |E|\)</span>）与源点 <span class="arithmatex">\(s\)</span>：</p>
+<ul>
+<li><strong>状态定义</strong>：设 <span class="arithmatex">\(D_k[v]\)</span> 为从源点 <span class="arithmatex">\(s\)</span> 出发、<strong>至多经过 <span class="arithmatex">\(k\)</span> 条边</strong>到达顶点 <span class="arithmatex">\(v\)</span> 的最短路径长度（初值 <span class="arithmatex">\(D_0[s] = 0\)</span>，其余 <span class="arithmatex">\(D_0[v] = +\infty\)</span>）。</li>
+<li><strong>状态转移</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+D_k[v] = \min\left\{ D_{k-1}[v], \ \ \min_{(u, v) \in E}\big\{ D_{k-1}[u] + w(u, v) \big\} \right\}, \qquad k = 1, 2, \dots, n
+\]</div>
+<ul>
+<li><strong>负环判定定理</strong>：若图中不含从 <span class="arithmatex">\(s\)</span> 可达的负环，则任意最短简单路径至多包含 <span class="arithmatex">\(n - 1\)</span> 条边，故算到 <span class="arithmatex">\(D_{n-1}\)</span> 即已收敛。<strong>图中不存在从 <span class="arithmatex">\(s\)</span> 可达的负环，当且仅当第 <span class="arithmatex">\(n\)</span> 轮没有任何距离被更新（即对所有 <span class="arithmatex">\(v \in V\)</span> 均有 <span class="arithmatex">\(D_n[v] = D_{n-1}[v]\)</span>）</strong>！时间复杂度为 <span class="arithmatex">\(O(nm)\)</span>。</li>
+</ul>
 <hr />
 <p><strong>2. 给定 <span class="arithmatex">\(N\)</span> 个互异键值的合法红黑树计数（Counting Red-Black Trees，讲义 §8.7，经典树形计数 DP）</strong></p>
 <p><strong>问题</strong>：给定 <span class="arithmatex">\(N\)</span> 个互异键值（中序遍历唯一确定，故只需枚举树形与染色），一共能构造出多少棵合法的红黑树？
-<strong>状态设计</strong>：为了在拼接左右子树时验证红黑树的性质 4（红节点无红孩子）和性质 5（各路径黑节点数相同），子问题的状态必须同时记录三个维度：
-- <span class="arithmatex">\(n\)</span>：子树的内部节点总数（<span class="arithmatex">\(0 \le n \le N\)</span>）；
-- <span class="arithmatex">\(h\)</span>：从子树根到 <code>NIL</code> 路径上的<strong>黑色内部节点个数</strong>（含子树根自身，不含 <code>NIL</code>；由红黑树高度引理知 <span class="arithmatex">\(h \le H = \lfloor\log_2(N+1)\rfloor\)</span>）；
-- 根的颜色：用 <strong><span class="arithmatex">\(B[n, h]\)</span></strong> 表示根为<strong>黑色</strong>的合法子树方案数，用 <strong><span class="arithmatex">\(R[n, h]\)</span></strong> 表示根为<strong>红色</strong>的合法子树方案数。</p>
+<strong>状态设计</strong>：为了在拼接左右子树时验证红黑树的性质 4（红节点无红孩子）和性质 5（各路径黑节点数相同），子问题的状态必须同时记录三个维度：</p>
+<ul>
+<li><span class="arithmatex">\(n\)</span>：子树的内部节点总数（<span class="arithmatex">\(0 \le n \le N\)</span>）；</li>
+<li><span class="arithmatex">\(h\)</span>：从子树根到 <code>NIL</code> 路径上的<strong>黑色内部节点个数</strong>（含子树根自身，不含 <code>NIL</code>；由红黑树高度引理知 <span class="arithmatex">\(h \le H = \lfloor\log_2(N+1)\rfloor\)</span>）；</li>
+<li>根的颜色：用 <strong><span class="arithmatex">\(B[n, h]\)</span></strong> 表示根为<strong>黑色</strong>的合法子树方案数，用 <strong><span class="arithmatex">\(R[n, h]\)</span></strong> 表示根为<strong>红色</strong>的合法子树方案数。</li>
+</ul>
 <p><strong>初值与状态转移方程</strong>：
 空树（<span class="arithmatex">\(n=0\)</span>）对应单个黑色 <code>NIL</code>，含 <span class="arithmatex">\(0\)</span> 个黑色内部节点，故初值为 <span class="arithmatex">\(B[0, 0] = 1\)</span>，其余 <span class="arithmatex">\(B[0, h] = R[0, h] = 0\)</span>。
-对于 <span class="arithmatex">\(n \ge 1\)</span>，根节点占去 <span class="arithmatex">\(1\)</span> 个节点，枚举左子树分配 <span class="arithmatex">\(a \ (0 \le a \le n-1)\)</span> 个节点，则右子树分配 <span class="arithmatex">\(b = n - 1 - a\)</span> 个节点：
-1. <strong>若当前根染黑色（计算 <span class="arithmatex">\(B[n, h]\)</span>）</strong>：根自身贡献了 <span class="arithmatex">\(1\)</span> 个黑节点，故左、右子树内部需各有 <span class="arithmatex">\(h - 1\)</span> 个黑节点，且<strong>左右子树的根既可以是黑色也可以是红色</strong>，由乘法原理：
-   $$
-   B[n, h] = \sum_{a=0}^{n-1} \big(B[a, h-1] + R[a, h-1]\big)\big(B[n-1-a, h-1] + R[n-1-a, h-1]\big)
-   $$
-2. <strong>若当前根染红色（计算 <span class="arithmatex">\(R[n, h]\)</span>）</strong>：根不贡献黑节点，且由性质 4 知<strong>左右子树的根必须都是黑色</strong>，各含 <span class="arithmatex">\(h\)</span> 个黑节点：
-   $$
-   R[n, h] = \sum_{a=0}^{n-1} B[a, h] \cdot B[n-1-a, h]
-   $$</p>
+对于 <span class="arithmatex">\(n \ge 1\)</span>，根节点占去 <span class="arithmatex">\(1\)</span> 个节点，枚举左子树分配 <span class="arithmatex">\(a \ (0 \le a \le n-1)\)</span> 个节点，则右子树分配 <span class="arithmatex">\(b = n - 1 - a\)</span> 个节点：</p>
+<ol>
+<li><strong>若当前根染黑色（计算 <span class="arithmatex">\(B[n, h]\)</span>）</strong>：根自身贡献了 <span class="arithmatex">\(1\)</span> 个黑节点，故左、右子树内部需各有 <span class="arithmatex">\(h - 1\)</span> 个黑节点，且<strong>左右子树的根既可以是黑色也可以是红色</strong>，由乘法原理：</li>
+</ol>
+<div class="arithmatex">\[
+B[n, h] = \sum_{a=0}^{n-1} \big(B[a, h-1] + R[a, h-1]\big)\big(B[n-1-a, h-1] + R[n-1-a, h-1]\big)
+\]</div>
+<ol>
+<li><strong>若当前根染红色（计算 <span class="arithmatex">\(R[n, h]\)</span>）</strong>：根不贡献黑节点，且由性质 4 知<strong>左右子树的根必须都是黑色</strong>，各含 <span class="arithmatex">\(h\)</span> 个黑节点：</li>
+</ol>
+<div class="arithmatex">\[
+R[n, h] = \sum_{a=0}^{n-1} B[a, h] \cdot B[n-1-a, h]
+\]</div>
 <p>整棵红黑树要求根必须为黑色，故最终答案为 <span class="arithmatex">\(\sum_{h=0}^{\lfloor\log_2(N+1)\rfloor} B[N, h]\)</span>。共有 <span class="arithmatex">\(O(N\log N)\)</span> 个状态，每个状态枚举 <span class="arithmatex">\(N\)</span> 个分点，总时间复杂度为 <strong><span class="arithmatex">\(O(N^2 \log N)\)</span></strong>。</p>
 </details>
 <hr />
@@ -3589,30 +3866,35 @@
 <li><strong>正反两次滚动数组 DP 寻找最佳切分点 <span class="arithmatex">\(j^*\)</span></strong>：</li>
 <li>用两行滚动数组正向计算 <span class="arithmatex">\(X[1..r]\)</span> 与 <span class="arithmatex">\(Y[1..n]\)</span> 的最后一行 LCS 长度，记为 <span class="arithmatex">\(L[j] = \text{LCSLen}(X[1..r], Y[1..j]) \ (0 \le j \le n)\)</span>；</li>
 <li>将后半段 <span class="arithmatex">\(X[r+1..m]\)</span> 与 <span class="arithmatex">\(Y[1..n]\)</span> 反转（Reverse），用两行滚动数组反向计算 <span class="arithmatex">\(X[r+1..m]\)</span> 与后缀 <span class="arithmatex">\(Y[j+1..n]\)</span> 的 LCS 长度，记为 <span class="arithmatex">\(R[j] = \text{LCSLen}(X[r+1..m], Y[j+1..n])\)</span>；</li>
-<li>遍历 <span class="arithmatex">\(j \in [0, n]\)</span>，找到使前后两段 LCS 长度之和最大的分界点 <span class="arithmatex">\(j^*\)</span>：
-     $$
-     j^* = \arg\max_{0 \le j \le n} \big{ L[j] + R[j] \big}
-     $$
-     这表明全局最优 LCS 必然在 <span class="arithmatex">\((r, j^*)\)</span> 处穿过中线！</li>
+<li>遍历 <span class="arithmatex">\(j \in [0, n]\)</span>，找到使前后两段 LCS 长度之和最大的分界点 <span class="arithmatex">\(j^*\)</span>：</li>
+</ol>
+<div class="arithmatex">\[
+j^* = \arg\max_{0 \le j \le n} \big\{ L[j] + R[j] \big\}
+\]</div>
+<div class="highlight"><pre><span></span><code> 这表明全局最优 LCS 必然在 $(r, j^*)$ 处穿过中线！
+</code></pre></div>
+<ol>
 <li><strong>分治递归求解</strong>：释放临时数组 <span class="arithmatex">\(L, R\)</span>，分别递归调用 <code>Hirschberg(X[1..r], Y[1..j*])</code> 和 <code>Hirschberg(X[r+1..m], Y[j*+1..n])</code>（当子串行数 <span class="arithmatex">\(m = 1\)</span> 时直接扫描匹配输出）。</li>
 <li><strong>为什么时间复杂度依然是 <span class="arithmatex">\(O(mn)\)</span> 而没有多乘 <span class="arithmatex">\(\log m\)</span>？</strong></li>
 <li>第 <span class="arithmatex">\(0\)</span> 层（根）扫描网格面积为 <span class="arithmatex">\(m \times n\)</span>；</li>
 <li>第 <span class="arithmatex">\(1\)</span> 层两个子问题的网格面积分别为 <span class="arithmatex">\(\frac{m}{2} \times j^*\)</span> 和 <span class="arithmatex">\(\frac{m}{2} \times (n - j^*)\)</span>，<strong>面积之和恒等于 <span class="arithmatex">\(\frac{m}{2}(j^* + n - j^*) = \frac{1}{2}mn\)</span></strong>！</li>
-<li>每向下一层，总计算面积严格减半！由等比级数求和：
-     $$
-     T(m, n) = O\left(mn + \frac{1}{2}mn + \frac{1}{4}mn + \cdots\right) = O(2mn) = O(mn)
-     $$
-   空间复杂度仅为两行滚动数组 <span class="arithmatex">\(O(n)\)</span> 加上递归栈深度 <span class="arithmatex">\(O(\log m)\)</span> 及输入输出 <span class="arithmatex">\(O(m+n)\)</span>，总空间严格为 <strong><span class="arithmatex">\(O(m + n)\)</span></strong>！</li>
+<li>每向下一层，总计算面积严格减半！由等比级数求和：</li>
 </ol>
+<div class="arithmatex">\[
+T(m, n) = O\left(mn + \frac{1}{2}mn + \frac{1}{4}mn + \cdots\right) = O(2mn) = O(mn)
+\]</div>
+<p>空间复杂度仅为两行滚动数组 <span class="arithmatex">\(O(n)\)</span> 加上递归栈深度 <span class="arithmatex">\(O(\log m)\)</span> 及输入输出 <span class="arithmatex">\(O(m+n)\)</span>，总空间严格为 <strong><span class="arithmatex">\(O(m + n)\)</span></strong>！</p>
 <hr />
 <h2 id="5-chapter-8-selected-exercises">5 Chapter 8 核心习题精解 (Selected Exercises)<a class="headerlink" href="#5-chapter-8-selected-exercises" title="Permanent link">&para;</a></h2>
 <details>
 <summary>Exercise 8.1, 8.2, 8.3 &amp; 8.4: Tree Independent Set, Coin Change, Decode Ways &amp; Max Product（树的最大权独立集、零钱兑换、数字串解码与最大乘积子数组）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 8.1</strong>: 对任意无向图 <span class="arithmatex">\(G = (V, E)\)</span> 及顶点 <span class="arithmatex">\(v \in V\)</span>（权 <span class="arithmatex">\(w_v \ge 0\)</span>），令 <span class="arithmatex">\(H = G - v\)</span>，且 <span class="arithmatex">\(K = G - N[v]\)</span>（删去 <span class="arithmatex">\(v\)</span> 及其所有邻点）。递推式 <span class="arithmatex">\(W_G = \max\{W_H, W_K + w_v\}\)</span> 是否对任意图都正确？为什么它能对<strong>树（Tree）</strong>产生 <span class="arithmatex">\(O(n)\)</span> 时间的 DP 算法，却不能对一般图产生线性时间算法？
-- <strong>Ex 8.2 (Coin Change)</strong>: 给定正整数硬币面额数组 <code>coins[1..q]</code>（每种无限枚）和目标金额 <code>A</code>，求凑出金额 <code>A</code> 所需的最少硬币枚数。
-- <strong>Ex 8.3 (Decode Ways)</strong>: 字母 <code>A..Z</code> 编码为十进制串 <code>'0'..'25'</code>（两位编码不能有前导零，如 <code>07</code> 只能拆为 <code>0 | 7</code>）。给定长度为 <span class="arithmatex">\(n\)</span> 的数字串，设计 <span class="arithmatex">\(O(n)\)</span> DP 算法计算解码方式总数。
-- <strong>Ex 8.4 (Maximum Subsequence Product)</strong>: 给定含正数、负数、<span class="arithmatex">\(0\)</span> 及小数的实数数组 <span class="arithmatex">\(a[1..n]\)</span>，设计 <span class="arithmatex">\(O(n)\)</span> 算法求非空连续子序列的最大乘积。</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 8.1</strong>: 对任意无向图 <span class="arithmatex">\(G = (V, E)\)</span> 及顶点 <span class="arithmatex">\(v \in V\)</span>（权 <span class="arithmatex">\(w_v \ge 0\)</span>），令 <span class="arithmatex">\(H = G - v\)</span>，且 <span class="arithmatex">\(K = G - N[v]\)</span>（删去 <span class="arithmatex">\(v\)</span> 及其所有邻点）。递推式 <span class="arithmatex">\(W_G = \max\{W_H, W_K + w_v\}\)</span> 是否对任意图都正确？为什么它能对<strong>树（Tree）</strong>产生 <span class="arithmatex">\(O(n)\)</span> 时间的 DP 算法，却不能对一般图产生线性时间算法？</li>
+<li><strong>Ex 8.2 (Coin Change)</strong>: 给定正整数硬币面额数组 <code>coins[1..q]</code>（每种无限枚）和目标金额 <code>A</code>，求凑出金额 <code>A</code> 所需的最少硬币枚数。</li>
+<li><strong>Ex 8.3 (Decode Ways)</strong>: 字母 <code>A..Z</code> 编码为十进制串 <code>'0'..'25'</code>（两位编码不能有前导零，如 <code>07</code> 只能拆为 <code>0 | 7</code>）。给定长度为 <span class="arithmatex">\(n\)</span> 的数字串，设计 <span class="arithmatex">\(O(n)\)</span> DP 算法计算解码方式总数。</li>
+<li><strong>Ex 8.4 (Maximum Subsequence Product)</strong>: 给定含正数、负数、<span class="arithmatex">\(0\)</span> 及小数的实数数组 <span class="arithmatex">\(a[1..n]\)</span>，设计 <span class="arithmatex">\(O(n)\)</span> 算法求非空连续子序列的最大乘积。</li>
+</ul>
 <hr />
 <p><strong>解答与解析：</strong></p>
 <p><strong>1. 一般图与树上的最大加权独立集（Exercise 8.1）</strong>：</p>
@@ -3620,12 +3902,12 @@
 <li><strong>递推式的普适性</strong>：公式 <span class="arithmatex">\(W_G = \max\{W_H, W_K + w_v\}\)</span> <strong>对任意无向图都是完全正确的</strong>（因为最优独立集要么不含 <span class="arithmatex">\(v\)</span> [此时等价于在 <span class="arithmatex">\(G - v\)</span> 中找最大独立集]，要么包含 <span class="arithmatex">\(v\)</span> [此时 <span class="arithmatex">\(v\)</span> 的所有邻点均不能选，等价于在 <span class="arithmatex">\(G - N[v]\)</span> 中找最大独立集再加上 <span class="arithmatex">\(w_v\)</span>]）。</li>
 <li><strong>为什么在一般图上不是线性时间，而在树上是 <span class="arithmatex">\(O(n)\)</span> 时间？</strong>
   在一般无向图中，反复删去不同顶点及邻域会产生多达 <span class="arithmatex">\(O(2^n)\)</span> 个互不同构的导出子图状态（子问题数量呈指数级爆炸）。
-  而在<strong>树（Tree）</strong>上，固定任意根节点后，删去父节点或子节点只会留下标准的<strong>以各节点 <span class="arithmatex">\(u\)</span> 为根的子树 <span class="arithmatex">\(T_u\)</span></strong>（全树总共只有 <span class="arithmatex">\(n\)</span> 棵子树）！对每个树节点 <span class="arithmatex">\(u\)</span> 仅需维护两个状态：<span class="arithmatex">\(I[u]\)</span>（选 <span class="arithmatex">\(u\)</span> 时子树 <span class="arithmatex">\(T_u\)</span> 的最大独立集权和）与 <span class="arithmatex">\(O[u]\)</span>（不选 <span class="arithmatex">\(u\)</span> 时子树 <span class="arithmatex">\(T_u\)</span> 的最大独立集权和），按后序遍历自底向上递推：
-  $$
-  I[u] = w_u + \sum_{v \in \text{children}(u)} O[v], \qquad O[u] = \sum_{v \in \text{children}(u)} \max\big{I[v], \ O[v]\big}
-  $$
-  每个节点和每条树边仅被访问一次，总时间复杂度严格为 <strong><span class="arithmatex">\(O(n)\)</span></strong>！</li>
+  而在<strong>树（Tree）</strong>上，固定任意根节点后，删去父节点或子节点只会留下标准的<strong>以各节点 <span class="arithmatex">\(u\)</span> 为根的子树 <span class="arithmatex">\(T_u\)</span></strong>（全树总共只有 <span class="arithmatex">\(n\)</span> 棵子树）！对每个树节点 <span class="arithmatex">\(u\)</span> 仅需维护两个状态：<span class="arithmatex">\(I[u]\)</span>（选 <span class="arithmatex">\(u\)</span> 时子树 <span class="arithmatex">\(T_u\)</span> 的最大独立集权和）与 <span class="arithmatex">\(O[u]\)</span>（不选 <span class="arithmatex">\(u\)</span> 时子树 <span class="arithmatex">\(T_u\)</span> 的最大独立集权和），按后序遍历自底向上递推：</li>
 </ul>
+<div class="arithmatex">\[
+I[u] = w_u + \sum_{v \in \text{children}(u)} O[v], \qquad O[u] = \sum_{v \in \text{children}(u)} \max\big\{I[v], \ O[v]\big\}
+\]</div>
+<p>每个节点和每条树边仅被访问一次，总时间复杂度严格为 <strong><span class="arithmatex">\(O(n)\)</span></strong>！</p>
 <hr />
 <p><strong>2. 零钱兑换问题（Coin Change，Exercise 8.2）</strong>：
 令 <span class="arithmatex">\(D[x]\)</span> 表示凑出金额 <span class="arithmatex">\(x \ (0 \le x \le A)\)</span> 所需的最少硬币数（初值 <span class="arithmatex">\(D[0] = 0\)</span>，其余初始化为 <span class="arithmatex">\(+\infty\)</span>）。枚举最后一枚硬币的面额 <span class="arithmatex">\(c \in \text{coins}\)</span>：</p>
@@ -3635,21 +3917,25 @@ D[x] = 1 + \min_{c \in \text{coins},\, c \le x} D[x - c], \qquad x = 1, 2, \dots
 <p>时间复杂度为 <span class="arithmatex">\(O(Aq)\)</span>，空间复杂度为 <span class="arithmatex">\(O(A)\)</span>。</p>
 <hr />
 <p><strong>3. 数字串解码方式计数（Decode Ways，Exercise 8.3）</strong>：
-设数字串为 <span class="arithmatex">\(s[1..n]\)</span>，令 <span class="arithmatex">\(D[i]\)</span> 表示前缀 <span class="arithmatex">\(s[1..i]\)</span> 的合法解码方式总数（初值 <span class="arithmatex">\(D[0] = 1, \ D[1] = 1\)</span>）：
-- 最后一个数字 <span class="arithmatex">\(s[i]\)</span> 总是可以单独解码为一个字母（<code>'0'..'9'</code> <span class="arithmatex">\(\to\)</span> <code>A..J</code>），贡献 <span class="arithmatex">\(D[i-1]\)</span> 种方式；
-- 若倒数两个数字构成的十进制两位数满足 <span class="arithmatex">\(s[i-1] \neq \text{'0'}\)</span> 且 <span class="arithmatex">\(10 \le \text{val}(s[i-1..i]) \le 25\)</span>，则最后两位可以合并解码为一个字母（<code>'10'..'25'</code> <span class="arithmatex">\(\to\)</span> <code>K..Z</code>），额外贡献 <span class="arithmatex">\(D[i-2]\)</span> 种方式：
-  $$
-  D[i] = D[i-1] + \mathbb{I}\big(10 \le \text{val}(s[i-1..i]) \le 25\big) \cdot D[i-2]
-  $$
-  时间复杂度为 <span class="arithmatex">\(O(n)\)</span>。</p>
+设数字串为 <span class="arithmatex">\(s[1..n]\)</span>，令 <span class="arithmatex">\(D[i]\)</span> 表示前缀 <span class="arithmatex">\(s[1..i]\)</span> 的合法解码方式总数（初值 <span class="arithmatex">\(D[0] = 1, \ D[1] = 1\)</span>）：</p>
+<ul>
+<li>最后一个数字 <span class="arithmatex">\(s[i]\)</span> 总是可以单独解码为一个字母（<code>'0'..'9'</code> <span class="arithmatex">\(\to\)</span> <code>A..J</code>），贡献 <span class="arithmatex">\(D[i-1]\)</span> 种方式；</li>
+<li>若倒数两个数字构成的十进制两位数满足 <span class="arithmatex">\(s[i-1] \neq \text{'0'}\)</span> 且 <span class="arithmatex">\(10 \le \text{val}(s[i-1..i]) \le 25\)</span>，则最后两位可以合并解码为一个字母（<code>'10'..'25'</code> <span class="arithmatex">\(\to\)</span> <code>K..Z</code>），额外贡献 <span class="arithmatex">\(D[i-2]\)</span> 种方式：</li>
+</ul>
+<div class="arithmatex">\[
+D[i] = D[i-1] + \mathbb{I}\big(10 \le \text{val}(s[i-1..i]) \le 25\big) \cdot D[i-2]
+\]</div>
+<p>时间复杂度为 <span class="arithmatex">\(O(n)\)</span>。</p>
 <hr />
 <p><strong>4. 最大连续子序列乘积（Maximum Subsequence Product，Exercise 8.4，必考状态设计题）</strong>：
 <strong>为什么不能像最大子序列和那样只记一个最大值 <span class="arithmatex">\(E[i]\)</span>？</strong>
 因为乘法具有<strong>负负得正</strong>的性质！如果当前元素 <span class="arithmatex">\(a_i &lt; 0\)</span> 是负数，它乘以前面一个<strong>最小的负乘积</strong>反而会瞬间变成最大的正乘积！
-因此，对每个位置 <span class="arithmatex">\(i\)</span>，必须<strong>同时维护两个状态</strong>：
-- <span class="arithmatex">\(H[i]\)</span>：以 <span class="arithmatex">\(a_i\)</span> 结尾的连续子序列的<strong>最大乘积</strong>；
-- <span class="arithmatex">\(L[i]\)</span>：以 <span class="arithmatex">\(a_i\)</span> 结尾的连续子序列的<strong>最小乘积</strong>（最负值）。
-初值 <span class="arithmatex">\(H[1] = L[1] = a_1\)</span>。对 <span class="arithmatex">\(i = 2 \dots n\)</span>，状态转移方程为：</p>
+因此，对每个位置 <span class="arithmatex">\(i\)</span>，必须<strong>同时维护两个状态</strong>：</p>
+<ul>
+<li><span class="arithmatex">\(H[i]\)</span>：以 <span class="arithmatex">\(a_i\)</span> 结尾的连续子序列的<strong>最大乘积</strong>；</li>
+<li><span class="arithmatex">\(L[i]\)</span>：以 <span class="arithmatex">\(a_i\)</span> 结尾的连续子序列的<strong>最小乘积</strong>（最负值）。
+初值 <span class="arithmatex">\(H[1] = L[1] = a_1\)</span>。对 <span class="arithmatex">\(i = 2 \dots n\)</span>，状态转移方程为：</li>
+</ul>
 <div class="arithmatex">\[
 \begin{aligned}
 H[i] &amp;= \max\big\{ a_i, \ \ H[i-1] \cdot a_i, \ \ L[i-1] \cdot a_i \big\}, \\
@@ -3660,20 +3946,24 @@ L[i] &amp;= \min\big\{ a_i, \ \ H[i-1] \cdot a_i, \ \ L[i-1] \cdot a_i \big\},
 </details>
 <details>
 <summary>Exercise 8.5, 8.6, 8.7, 8.8 &amp; 8.9: Assembly History, Bread-Cream Pairing, Palindromes, LIS &amp; Rod Cutting（历史依赖扩维、面包奶油配对、回文分割、LIS 与钢条切割）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 8.5</strong>: 在 §1.2 的双生产线问题中，若增加历史约束：“第一阶段在生产线 <code>0</code> 加工的产品，最后一步（第 <span class="arithmatex">\(n\)</span> 阶段）不能从生产线 <code>0</code> 换到生产线 <code>1</code>”，应如何修改状态设计以在 <span class="arithmatex">\(O(n)\)</span> 时间内求解？
-- <strong>Ex 8.6 (Hand-made Cream)</strong>: 给定 <span class="arithmatex">\(n\)</span> 片面包评分 <span class="arithmatex">\(a[1..n]\)</span> 和 <span class="arithmatex">\(m\)</span> 份奶油评分 <span class="arithmatex">\(b[1..m]\)</span>（评分可正可负）。按原相对顺序挑选相同数量的面包和奶油一一配对，每对得分为 <span class="arithmatex">\(a_i \cdot b_j\)</span>（允许一对都不选得 <span class="arithmatex">\(0\)</span> 分），求最大总得分。
-- <strong>Ex 8.7 (Palindromes)</strong>: 给定长度为 <span class="arithmatex">\(n\)</span> 的字符串 <span class="arithmatex">\(s[1..n]\)</span>，设计 <span class="arithmatex">\(O(n^2)\)</span> DP 算法解决：(1) 求最长回文子串；(2) 将整个字符串切割为若干回文子串，求最少切割次数。
-- <strong>Ex 8.8 (Longest Increasing Subsequence, LIS)</strong>: 给定数组 <span class="arithmatex">\(a[1..n]\)</span>，设计 <span class="arithmatex">\(O(n^2)\)</span> DP 算法求最长严格递增子序列的长度并恢复方案。
-- <strong>Ex 8.9 (Rod Cutting)</strong>: 给定长度为 <span class="arithmatex">\(n\)</span> 英寸的钢条和长度 <span class="arithmatex">\(1 \dots n\)</span> 的价格表 <span class="arithmatex">\(p_1, \dots, p_n\)</span>，求使销售总收益最大的切割方案。</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 8.5</strong>: 在 §1.2 的双生产线问题中，若增加历史约束：“第一阶段在生产线 <code>0</code> 加工的产品，最后一步（第 <span class="arithmatex">\(n\)</span> 阶段）不能从生产线 <code>0</code> 换到生产线 <code>1</code>”，应如何修改状态设计以在 <span class="arithmatex">\(O(n)\)</span> 时间内求解？</li>
+<li><strong>Ex 8.6 (Hand-made Cream)</strong>: 给定 <span class="arithmatex">\(n\)</span> 片面包评分 <span class="arithmatex">\(a[1..n]\)</span> 和 <span class="arithmatex">\(m\)</span> 份奶油评分 <span class="arithmatex">\(b[1..m]\)</span>（评分可正可负）。按原相对顺序挑选相同数量的面包和奶油一一配对，每对得分为 <span class="arithmatex">\(a_i \cdot b_j\)</span>（允许一对都不选得 <span class="arithmatex">\(0\)</span> 分），求最大总得分。</li>
+<li><strong>Ex 8.7 (Palindromes)</strong>: 给定长度为 <span class="arithmatex">\(n\)</span> 的字符串 <span class="arithmatex">\(s[1..n]\)</span>，设计 <span class="arithmatex">\(O(n^2)\)</span> DP 算法解决：(1) 求最长回文子串；(2) 将整个字符串切割为若干回文子串，求最少切割次数。</li>
+<li><strong>Ex 8.8 (Longest Increasing Subsequence, LIS)</strong>: 给定数组 <span class="arithmatex">\(a[1..n]\)</span>，设计 <span class="arithmatex">\(O(n^2)\)</span> DP 算法求最长严格递增子序列的长度并恢复方案。</li>
+<li><strong>Ex 8.9 (Rod Cutting)</strong>: 给定长度为 <span class="arithmatex">\(n\)</span> 英寸的钢条和长度 <span class="arithmatex">\(1 \dots n\)</span> 的价格表 <span class="arithmatex">\(p_1, \dots, p_n\)</span>，求使销售总收益最大的切割方案。</li>
+</ul>
 <hr />
 <p><strong>解答与解析：</strong></p>
 <p><strong>1. 消除历史依赖的维度扩充技巧（Exercise 8.5）</strong>：
 由于第 <span class="arithmatex">\(n\)</span> 步的转移合法性依赖于“第 1 阶段在哪条生产线上”，我们在状态中增加一个二元维度 <span class="arithmatex">\(z \in \{0, 1\}\)</span> 来记住起点！
-定义三维状态 <strong><span class="arithmatex">\(F[l, j, z]\)</span></strong> 表示：<strong>第 1 阶段固定在生产线 <span class="arithmatex">\(z\)</span> 加工</strong>，且完成第 <span class="arithmatex">\(j\)</span> 阶段时位于生产线 <span class="arithmatex">\(l\)</span> 的最少总用时：
-- <strong>初值（<span class="arithmatex">\(j = 1\)</span>）</strong>：对 <span class="arithmatex">\(z \in \{0, 1\}\)</span>，<span class="arithmatex">\(F[z, 1, z] = \min\{a_{z, 1}, b_{1-z, 1}\}\)</span>，<span class="arithmatex">\(F[1-z, 1, z] = +\infty\)</span>；
-- <strong>状态转移（<span class="arithmatex">\(2 \le j \le n\)</span>）</strong>：中间阶段 <span class="arithmatex">\(2 \le j &lt; n\)</span> 照常转移；仅在最后一步 <strong><span class="arithmatex">\(j = n\)</span> 且 <span class="arithmatex">\(z = 0, \ l = 1\)</span></strong> 时，禁止从 <span class="arithmatex">\((0, n-1)\)</span> 转移过来，只允许留在 <span class="arithmatex">\(1\)</span> 号线：<span class="arithmatex">\(F[1, n, 0] = F[1, n-1, 0] + a_{1, n}\)</span>。
-最终全局最优解为 <span class="arithmatex">\(\min_{l, z \in \{0,1\}} F[l, n, z]\)</span>，状态数仅扩大 2 倍，时间复杂度仍为 <strong><span class="arithmatex">\(O(n)\)</span></strong>！</p>
+定义三维状态 <strong><span class="arithmatex">\(F[l, j, z]\)</span></strong> 表示：<strong>第 1 阶段固定在生产线 <span class="arithmatex">\(z\)</span> 加工</strong>，且完成第 <span class="arithmatex">\(j\)</span> 阶段时位于生产线 <span class="arithmatex">\(l\)</span> 的最少总用时：</p>
+<ul>
+<li><strong>初值（<span class="arithmatex">\(j = 1\)</span>）</strong>：对 <span class="arithmatex">\(z \in \{0, 1\}\)</span>，<span class="arithmatex">\(F[z, 1, z] = \min\{a_{z, 1}, b_{1-z, 1}\}\)</span>，<span class="arithmatex">\(F[1-z, 1, z] = +\infty\)</span>；</li>
+<li><strong>状态转移（<span class="arithmatex">\(2 \le j \le n\)</span>）</strong>：中间阶段 <span class="arithmatex">\(2 \le j &lt; n\)</span> 照常转移；仅在最后一步 <strong><span class="arithmatex">\(j = n\)</span> 且 <span class="arithmatex">\(z = 0, \ l = 1\)</span></strong> 时，禁止从 <span class="arithmatex">\((0, n-1)\)</span> 转移过来，只允许留在 <span class="arithmatex">\(1\)</span> 号线：<span class="arithmatex">\(F[1, n, 0] = F[1, n-1, 0] + a_{1, n}\)</span>。
+最终全局最优解为 <span class="arithmatex">\(\min_{l, z \in \{0,1\}} F[l, n, z]\)</span>，状态数仅扩大 2 倍，时间复杂度仍为 <strong><span class="arithmatex">\(O(n)\)</span></strong>！</li>
+</ul>
 <hr />
 <p><strong>2. 面包与奶油顺序配对（Hand-made Cream，Exercise 8.6）</strong>：
 类比 LCS：令 <span class="arithmatex">\(F[i, j]\)</span> 表示从前 <span class="arithmatex">\(i\)</span> 片面包和前 <span class="arithmatex">\(j\)</span> 份奶油中按序配对能获得的最大总得分（初值 <span class="arithmatex">\(F[i, 0] = F[0, j] = 0\)</span>）。考察末尾的 <span class="arithmatex">\(a_i\)</span> 与 <span class="arithmatex">\(b_j\)</span>：要么放弃 <span class="arithmatex">\(a_i\)</span>，要么放弃 <span class="arithmatex">\(b_j\)</span>，要么将 <span class="arithmatex">\(a_i\)</span> 与 <span class="arithmatex">\(b_j\)</span> 配成最后一对：</p>
@@ -3685,49 +3975,57 @@ F[i, j] = \max\Big\{ F[i-1, j], \ \ F[i, j-1], \ \ F[i-1, j-1] + a_i \cdot b_j \
 <p><strong>3. 最长回文子串与最少回文分割（Exercise 8.7）</strong>：</p>
 <ul>
 <li><strong>(1) 最长回文子串</strong>：
-  定义布尔区间状态 <span class="arithmatex">\(H[i, j]\)</span> 表示子串 <span class="arithmatex">\(s[i..j]\)</span> 是否为回文串。按子串长度 <span class="arithmatex">\(len = j - i + 1\)</span> 从 <span class="arithmatex">\(1\)</span> 到 <span class="arithmatex">\(n\)</span> 递增填表：
-  $$
-  H[i, j] = \big(s[i] == s[j]\big) \land \big(j - i \le 1 \ \lor \ H[i+1, j-1]\big)
-  $$
-  所有满足 <span class="arithmatex">\(H[i, j] = \text{true}\)</span> 中长度 <span class="arithmatex">\(j - i + 1\)</span> 最大者即为最长回文子串，耗时 <span class="arithmatex">\(O(n^2)\)</span>。</li>
-<li><strong>(2) 最少回文切割次数</strong>：
-  先用 (1) 预处理出全表 <span class="arithmatex">\(H[i, j]\)</span>。再令 <span class="arithmatex">\(F[j]\)</span> 表示前缀 <span class="arithmatex">\(s[1..j]\)</span> 最少能被分成多少段回文子串（初值 <span class="arithmatex">\(F[0] = 0\)</span>，最少切割刀数为 <span class="arithmatex">\(F[n] - 1\)</span>）。枚举最后一段回文子串的起点 <span class="arithmatex">\(i \ (1 \le i \le j)\)</span>：
-  $$
-  F[j] = \min_{1 \le i \le j,\, H[i, j] = \text{true}} \big{ F[i - 1] + 1 \big}
-  $$
-  总时间复杂度为 <span class="arithmatex">\(O(n^2)\)</span>。</li>
+  定义布尔区间状态 <span class="arithmatex">\(H[i, j]\)</span> 表示子串 <span class="arithmatex">\(s[i..j]\)</span> 是否为回文串。按子串长度 <span class="arithmatex">\(len = j - i + 1\)</span> 从 <span class="arithmatex">\(1\)</span> 到 <span class="arithmatex">\(n\)</span> 递增填表：</li>
 </ul>
+<div class="arithmatex">\[
+H[i, j] = \big(s[i] == s[j]\big) \land \big(j - i \le 1 \ \lor \ H[i+1, j-1]\big)
+\]</div>
+<p>所有满足 <span class="arithmatex">\(H[i, j] = \text{true}\)</span> 中长度 <span class="arithmatex">\(j - i + 1\)</span> 最大者即为最长回文子串，耗时 <span class="arithmatex">\(O(n^2)\)</span>。</p>
+<ul>
+<li><strong>(2) 最少回文切割次数</strong>：
+  先用 (1) 预处理出全表 <span class="arithmatex">\(H[i, j]\)</span>。再令 <span class="arithmatex">\(F[j]\)</span> 表示前缀 <span class="arithmatex">\(s[1..j]\)</span> 最少能被分成多少段回文子串（初值 <span class="arithmatex">\(F[0] = 0\)</span>，最少切割刀数为 <span class="arithmatex">\(F[n] - 1\)</span>）。枚举最后一段回文子串的起点 <span class="arithmatex">\(i \ (1 \le i \le j)\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+F[j] = \min_{1 \le i \le j,\, H[i, j] = \text{true}} \big\{ F[i - 1] + 1 \big\}
+\]</div>
+<p>总时间复杂度为 <span class="arithmatex">\(O(n^2)\)</span>。</p>
 <hr />
 <p><strong>4. 最长严格递增子序列（LIS，Exercise 8.8）与钢条切割（Rod Cutting，Exercise 8.9）</strong>：</p>
 <ul>
-<li><strong>LIS（Exercise 8.8）</strong>：令 <span class="arithmatex">\(E[i]\)</span> 表示<strong>以 <span class="arithmatex">\(a_i\)</span> 结尾</strong>的最长严格递增子序列长度。枚举倒数第二项的位置 <span class="arithmatex">\(j &lt; i\)</span>（需满足 <span class="arithmatex">\(a_j &lt; a_i\)</span>）：
-  $$
-  E[i] = 1 + \max\Big( \big{ E[j] : 1 \le j &lt; i \text{ and } a_j &lt; a_i \big} \cup {0} \Big)
-  $$
-  全局 LIS 长度为 <span class="arithmatex">\(\max_{1 \le i \le n} E[i]\)</span>，同步用 <code>prev[i]</code> 记录取到最大值的 <span class="arithmatex">\(j\)</span> 即可逆向恢复序列，时间 <span class="arithmatex">\(O(n^2)\)</span>。</li>
-<li><strong>钢条切割（Exercise 8.9）</strong>：令 <span class="arithmatex">\(R[j]\)</span> 表示长度为 <span class="arithmatex">\(j\)</span> 的钢条的最大销售收益（<span class="arithmatex">\(R[0] = 0\)</span>）。枚举切下的第一段长度 <span class="arithmatex">\(i \ (1 \le i \le j)\)</span>：
-  $$
-  R[j] = \max_{1 \le i \le j} \big{ p_i + R[j - i] \big} \qquad (\text{时间复杂度 } O(n^2))
-  $$</li>
+<li><strong>LIS（Exercise 8.8）</strong>：令 <span class="arithmatex">\(E[i]\)</span> 表示<strong>以 <span class="arithmatex">\(a_i\)</span> 结尾</strong>的最长严格递增子序列长度。枚举倒数第二项的位置 <span class="arithmatex">\(j &lt; i\)</span>（需满足 <span class="arithmatex">\(a_j &lt; a_i\)</span>）：</li>
 </ul>
+<div class="arithmatex">\[
+E[i] = 1 + \max\Big( \big\{ E[j] : 1 \le j &lt; i \text{ and } a_j &lt; a_i \big\} \cup \{0\} \Big)
+\]</div>
+<p>全局 LIS 长度为 <span class="arithmatex">\(\max_{1 \le i \le n} E[i]\)</span>，同步用 <code>prev[i]</code> 记录取到最大值的 <span class="arithmatex">\(j\)</span> 即可逆向恢复序列，时间 <span class="arithmatex">\(O(n^2)\)</span>。</p>
+<ul>
+<li><strong>钢条切割（Exercise 8.9）</strong>：令 <span class="arithmatex">\(R[j]\)</span> 表示长度为 <span class="arithmatex">\(j\)</span> 的钢条的最大销售收益（<span class="arithmatex">\(R[0] = 0\)</span>）。枚举切下的第一段长度 <span class="arithmatex">\(i \ (1 \le i \le j)\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+R[j] = \max_{1 \le i \le j} \big\{ p_i + R[j - i] \big\} \qquad (\text{时间复杂度 } O(n^2))
+\]</div>
 </details>
 <details>
 <summary>Exercise 8.10, 8.11, 8.12 &amp; 8.13: Batch Task Scheduling, Perfect Squares, RNA Pairing &amp; Shortest Path Pitfalls（任务分批费用提前计算、完全平方数、RNA二级结构配对与最短路辨析）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 8.10 (Manager of Tasks)</strong>: 机器从时刻 <span class="arithmatex">\(0\)</span> 开始按顺序将任务 <span class="arithmatex">\(1 \dots n\)</span> 分成若干连续批次处理。每批启动需耗时 <span class="arithmatex">\(S\)</span>，批内任务执行时间依次为 <span class="arithmatex">\(T_k\)</span>，同批任务在整批全部做完的同一时刻 <span class="arithmatex">\(d\)</span> 才一起算作完成，任务 <span class="arithmatex">\(k\)</span> 的成本为 <span class="arithmatex">\(d \cdot C_k\)</span>。设计 <span class="arithmatex">\(O(n^2)\)</span> DP 算法求最小总成本。
-- <strong>Ex 8.11</strong>: 将正整数 <span class="arithmatex">\(n\)</span> 写成若干个正整数平方之和（如 <span class="arithmatex">\(13 = 4 + 9\)</span> 需 2 项），求最少项数及复杂度。
-- <strong>Ex 8.12 (RNA Secondary Structure Pairing)</strong>: 给定由 <code>A, C, G, U</code> 组成的长度为 <span class="arithmatex">\(n\)</span> 的 RNA 序列 <span class="arithmatex">\(s[1..n]\)</span>。配对规则：① 只允许 <code>A-U</code>、<code>C-G</code> 互补配对，每个位置至多配对一次；② 严禁急转弯：配对的 <span class="arithmatex">\((i, j)\)</span> 必须满足 <strong><span class="arithmatex">\(j - i \ge 5\)</span></strong>；③ 严禁假结（弧线不能交叉）：不能同时选 <span class="arithmatex">\(i &lt; k &lt; j &lt; l\)</span>。设计 DP 算法求最大配对数。
-- <strong>Ex 8.13</strong>: 判断正误并解释：(1) 用一维数组 <code>d[v]</code> 原地实现的 Bellman-Ford 算法，在第 <span class="arithmatex">\(k\)</span> 轮循环结束后恰好得到至多 <span class="arithmatex">\(k\)</span> 条边的最短距离 <span class="arithmatex">\(D_k[v]\)</span>；(2) Floyd-Warshall 算法的三层循环 <code>k, i, j</code> 可以任意交换顺序。</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 8.10 (Manager of Tasks)</strong>: 机器从时刻 <span class="arithmatex">\(0\)</span> 开始按顺序将任务 <span class="arithmatex">\(1 \dots n\)</span> 分成若干连续批次处理。每批启动需耗时 <span class="arithmatex">\(S\)</span>，批内任务执行时间依次为 <span class="arithmatex">\(T_k\)</span>，同批任务在整批全部做完的同一时刻 <span class="arithmatex">\(d\)</span> 才一起算作完成，任务 <span class="arithmatex">\(k\)</span> 的成本为 <span class="arithmatex">\(d \cdot C_k\)</span>。设计 <span class="arithmatex">\(O(n^2)\)</span> DP 算法求最小总成本。</li>
+<li><strong>Ex 8.11</strong>: 将正整数 <span class="arithmatex">\(n\)</span> 写成若干个正整数平方之和（如 <span class="arithmatex">\(13 = 4 + 9\)</span> 需 2 项），求最少项数及复杂度。</li>
+<li><strong>Ex 8.12 (RNA Secondary Structure Pairing)</strong>: 给定由 <code>A, C, G, U</code> 组成的长度为 <span class="arithmatex">\(n\)</span> 的 RNA 序列 <span class="arithmatex">\(s[1..n]\)</span>。配对规则：① 只允许 <code>A-U</code>、<code>C-G</code> 互补配对，每个位置至多配对一次；② 严禁急转弯：配对的 <span class="arithmatex">\((i, j)\)</span> 必须满足 <strong><span class="arithmatex">\(j - i \ge 5\)</span></strong>；③ 严禁假结（弧线不能交叉）：不能同时选 <span class="arithmatex">\(i &lt; k &lt; j &lt; l\)</span>。设计 DP 算法求最大配对数。</li>
+<li><strong>Ex 8.13</strong>: 判断正误并解释：(1) 用一维数组 <code>d[v]</code> 原地实现的 Bellman-Ford 算法，在第 <span class="arithmatex">\(k\)</span> 轮循环结束后恰好得到至多 <span class="arithmatex">\(k\)</span> 条边的最短距离 <span class="arithmatex">\(D_k[v]\)</span>；(2) Floyd-Warshall 算法的三层循环 <code>k, i, j</code> 可以任意交换顺序。</li>
+</ul>
 <hr />
 <p><strong>解答与解析：</strong></p>
 <p><strong>1. 任务分批调度的“费用提前计算 / 后缀成本累加”技巧（Exercise 8.10，经典高阶 DP 题）</strong>：
 如果我们从前往后定义状态，由于当前批次花费的时间 <span class="arithmatex">\(S + \sum_{k=i}^j T_k\)</span> 会把后面所有尚未分批的任务完成时刻整体往后推迟，如果不记录当前累计时刻，就无法算代价。
 <strong>巧妙解法（从后往前定义后缀状态 / 费用提前计算）</strong>：
 定义 <strong><span class="arithmatex">\(F[i]\)</span></strong> 为将后缀任务 <span class="arithmatex">\(i, i+1, \dots, n\)</span> 从时刻 <span class="arithmatex">\(0\)</span> 开始分批处理所能取得的最小总成本（边界 <span class="arithmatex">\(F[n + 1] = 0\)</span>）。
-假设当前第一批包含了任务 <span class="arithmatex">\(i, \dots, j \ (i \le j \le n)\)</span>：
-- 这一批任务本身的耗时为 <span class="arithmatex">\(d = S + \sum_{k=i}^j T_k\)</span>；
-- 这一批任务不仅让本批内的任务 <span class="arithmatex">\(i \dots j\)</span> 在时刻 <span class="arithmatex">\(d\)</span> 完成（产生成本 <span class="arithmatex">\(d \sum_{k=i}^j C_k\)</span>），而且<strong>使后面所有的剩余任务 <span class="arithmatex">\(j+1 \dots n\)</span> 的完成时刻全都统一往后推迟了 <span class="arithmatex">\(d\)</span></strong>（额外增加成本 <span class="arithmatex">\(d \sum_{k=j+1}^n C_k\)</span>）！
-将这两部分合并，当前批次耗时 <span class="arithmatex">\(d\)</span> 对后续所有任务 <span class="arithmatex">\(i \dots n\)</span> 造成的总成本贡献恰好是 <strong><span class="arithmatex">\(d \cdot \sum_{k=i}^n C_k\)</span></strong>！因此状态转移方程为：</p>
+假设当前第一批包含了任务 <span class="arithmatex">\(i, \dots, j \ (i \le j \le n)\)</span>：</p>
+<ul>
+<li>这一批任务本身的耗时为 <span class="arithmatex">\(d = S + \sum_{k=i}^j T_k\)</span>；</li>
+<li>这一批任务不仅让本批内的任务 <span class="arithmatex">\(i \dots j\)</span> 在时刻 <span class="arithmatex">\(d\)</span> 完成（产生成本 <span class="arithmatex">\(d \sum_{k=i}^j C_k\)</span>），而且<strong>使后面所有的剩余任务 <span class="arithmatex">\(j+1 \dots n\)</span> 的完成时刻全都统一往后推迟了 <span class="arithmatex">\(d\)</span></strong>（额外增加成本 <span class="arithmatex">\(d \sum_{k=j+1}^n C_k\)</span>）！
+将这两部分合并，当前批次耗时 <span class="arithmatex">\(d\)</span> 对后续所有任务 <span class="arithmatex">\(i \dots n\)</span> 造成的总成本贡献恰好是 <strong><span class="arithmatex">\(d \cdot \sum_{k=i}^n C_k\)</span></strong>！因此状态转移方程为：</li>
+</ul>
 <div class="arithmatex">\[
 F[i] = \min_{i \le j \le n} \left\{ F[j + 1] + \left(S + \sum_{k=i}^j T_k\right) \sum_{k=i}^n C_k \right\}, \qquad i = n, n-1, \dots, 1
 \]</div>
@@ -3742,15 +4040,17 @@ Q[x] = 1 + \min_{1 \le t \le \lfloor\sqrt{x}\rfloor} Q[x - t^2]
 <hr />
 <p><strong>3. RNA 二级结构最大不交叉碱基配对（Exercise 8.12，Kleinberg &amp; Tardos 经典区间 DP）</strong>：
 定义区间状态 <strong><span class="arithmatex">\(R[i, j]\)</span></strong> 为子序列 <span class="arithmatex">\(s[i..j]\)</span> 内部能形成的最大合法配对数（当 <span class="arithmatex">\(j - i &lt; 5\)</span> 时 <span class="arithmatex">\(R[i, j] = 0\)</span>）。
-考察区间右端点 <span class="arithmatex">\(j\)</span> 的碱基 <span class="arithmatex">\(s[j]\)</span>：
-1. <strong>若 <span class="arithmatex">\(s[j]\)</span> 不参与任何配对</strong>：最大配对数为 <span class="arithmatex">\(R[i, j - 1]\)</span>；
-2. <strong>若 <span class="arithmatex">\(s[j]\)</span> 与区间内某个位置 <span class="arithmatex">\(k \ (i \le k \le j - 5\)</span>，且 <span class="arithmatex">\(s[k]\)</span> 与 <span class="arithmatex">\(s[j]\)</span> 满足 <code>A-U</code> 或 <code>C-G</code> 互补) 配对</strong>：
+考察区间右端点 <span class="arithmatex">\(j\)</span> 的碱基 <span class="arithmatex">\(s[j]\)</span>：</p>
+<ol>
+<li><strong>若 <span class="arithmatex">\(s[j]\)</span> 不参与任何配对</strong>：最大配对数为 <span class="arithmatex">\(R[i, j - 1]\)</span>；</li>
+<li><strong>若 <span class="arithmatex">\(s[j]\)</span> 与区间内某个位置 <span class="arithmatex">\(k \ (i \le k \le j - 5\)</span>，且 <span class="arithmatex">\(s[k]\)</span> 与 <span class="arithmatex">\(s[j]\)</span> 满足 <code>A-U</code> 或 <code>C-G</code> 互补) 配对</strong>：
    由于弧线不能交叉，弧线 <span class="arithmatex">\((k, j)\)</span> 将剩余位置严格隔离为<strong>弧线左侧外部 <span class="arithmatex">\([i, k - 1]\)</span></strong> 和<strong>弧线内部 <span class="arithmatex">\([k + 1, j - 1]\)</span></strong> 两个互不干扰的独立子区间！
-   因此状态转移方程为：
-   $$
-   R[i, j] = \max\left{ R[i, j - 1], \ \ \max_{\substack{i \le k \le j - 5 \ s[k]\text{ pairs with }s[j]}} \big{ 1 + R[i, k - 1] + R[k + 1, j - 1] \big} \right}
-   $$
-   按区间长度 <span class="arithmatex">\(len = j - i\)</span> 从 <span class="arithmatex">\(5\)</span> 到 <span class="arithmatex">\(n-1\)</span> 递增填表，共有 <span class="arithmatex">\(O(n^2)\)</span> 个区间，每个区间枚举 <span class="arithmatex">\(O(n)\)</span> 个配对点 <span class="arithmatex">\(k\)</span>，总时间复杂度为 <strong><span class="arithmatex">\(O(n^3)\)</span></strong>。</p>
+   因此状态转移方程为：</li>
+</ol>
+<div class="arithmatex">\[
+R[i, j] = \max\left\{ R[i, j - 1], \ \ \max_{\substack{i \le k \le j - 5 \\ s[k]\text{ pairs with }s[j]}} \big\{ 1 + R[i, k - 1] + R[k + 1, j - 1] \big\} \right\}
+\]</div>
+<p>按区间长度 <span class="arithmatex">\(len = j - i\)</span> 从 <span class="arithmatex">\(5\)</span> 到 <span class="arithmatex">\(n-1\)</span> 递增填表，共有 <span class="arithmatex">\(O(n^2)\)</span> 个区间，每个区间枚举 <span class="arithmatex">\(O(n)\)</span> 个配对点 <span class="arithmatex">\(k\)</span>，总时间复杂度为 <strong><span class="arithmatex">\(O(n^3)\)</span></strong>。</p>
 <hr />
 <p><strong>4. Bellman-Ford 一维原地数组与 Floyd 循环顺序辨析（Exercise 8.13）</strong>：</p>
 <ul>

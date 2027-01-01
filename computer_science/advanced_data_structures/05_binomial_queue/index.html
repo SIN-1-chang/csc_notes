@@ -500,6 +500,22 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -567,6 +583,34 @@
     
   
     01 AVL树和Splay树,摊还分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_red_black_and_b_plus_trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 红黑树与B+树
   
 
     
@@ -1038,6 +1082,202 @@
     
   
     09 贪心算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_np_completeness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 NP完全性理论
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_approximation_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 近似算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_local_search/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 局部搜索
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../13_randomized_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 随机算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_parallel_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 并行算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../15_external_sorting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15 外部排序
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../16_final_review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期末总复习与易错陷阱
   
 
     
@@ -3259,9 +3499,11 @@
 <strong>二项队列</strong>（Binomial Queue，又称<strong>二项堆</strong> Binomial Heap）正是为了实现这一目标而设计的。</p>
 <h3 id="12-b_k">1.2 二项树 (<span class="arithmatex">\(B_k\)</span>) 的递归定义与二项式性质<a class="headerlink" href="#12-b_k" title="Permanent link">&para;</a></h3>
 <p>与普通二叉堆、左偏堆或斜堆不同，<strong>二项队列不是一棵单一的堆序树，而是由若干棵堆序树组成的集合，即一片森林（Forest）</strong>。森林中的每一棵树都具有严格规定的形态，称为<strong>二项树</strong>（Binomial Tree）：</p>
-<p><strong>定义 1.1（二项树 Binomial Tree, <span class="arithmatex">\(B_k\)</span>）</strong>：
-- 高度为 <span class="arithmatex">\(0\)</span> 的二项树 <span class="arithmatex">\(B_0\)</span> 是一棵单节点树（One-node tree）；
-- 高度为 <span class="arithmatex">\(k \ (k \ge 1)\)</span> 的二项树 <span class="arithmatex">\(B_k\)</span>，是通过将一棵高度为 <span class="arithmatex">\(k - 1\)</span> 的二项树 <span class="arithmatex">\(B_{k-1}\)</span> 直接挂接到另一棵高度为 <span class="arithmatex">\(k - 1\)</span> 的二项树 <span class="arithmatex">\(B_{k-1}\)</span> 的根节点下方（作为其新的最左子树）而构成的：</p>
+<p><strong>定义 1.1（二项树 Binomial Tree, <span class="arithmatex">\(B_k\)</span>）</strong>：</p>
+<ul>
+<li>高度为 <span class="arithmatex">\(0\)</span> 的二项树 <span class="arithmatex">\(B_0\)</span> 是一棵单节点树（One-node tree）；</li>
+<li>高度为 <span class="arithmatex">\(k \ (k \ge 1)\)</span> 的二项树 <span class="arithmatex">\(B_k\)</span>，是通过将一棵高度为 <span class="arithmatex">\(k - 1\)</span> 的二项树 <span class="arithmatex">\(B_{k-1}\)</span> 直接挂接到另一棵高度为 <span class="arithmatex">\(k - 1\)</span> 的二项树 <span class="arithmatex">\(B_{k-1}\)</span> 的根节点下方（作为其新的最左子树）而构成的：</li>
+</ul>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>  B0       B1          B2                 B3
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>  o        o           o                  o
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>           |          / \               / | \
@@ -3284,14 +3526,19 @@
 <ul>
 <li><strong>归纳基（<span class="arithmatex">\(k = 0\)</span>）</strong>：<span class="arithmatex">\(B_0\)</span> 只有一个根节点，孩子数为 <span class="arithmatex">\(0\)</span>，总节点数为 <span class="arithmatex">\(2^0 = 1\)</span>，深度 <span class="arithmatex">\(d = 0\)</span> 处有 <span class="arithmatex">\(\binom{0}{0} = 1\)</span> 个节点，命题成立。</li>
 <li><strong>归纳假设</strong>：假设当阶数为 <span class="arithmatex">\(k - 1\)</span> 时命题成立，即 <span class="arithmatex">\(B_{k-1}\)</span> 的根有孩子 <span class="arithmatex">\(B_0, \dots, B_{k-2}\)</span>，总节点数为 <span class="arithmatex">\(2^{k-1}\)</span>，且深度 <span class="arithmatex">\(d\)</span> 处有 <span class="arithmatex">\(\binom{k-1}{d}\)</span> 个节点。</li>
-<li><strong>归纳步（考察 <span class="arithmatex">\(B_k\)</span>）</strong>：
-  由定义，<span class="arithmatex">\(B_k\)</span> 是将一棵 <span class="arithmatex">\(B_{k-1}\)</span> 挂接到另一棵 <span class="arithmatex">\(B_{k-1}\)</span> 的根下构成的：</li>
-<li>原根本来已有孩子 <span class="arithmatex">\(B_0, \dots, B_{k-2}\)</span>，新挂入一棵 <span class="arithmatex">\(B_{k-1}\)</span> 后，其孩子恰好变为 <span class="arithmatex">\(B_0, B_1, \dots, B_{k-1}\)</span>，共 <span class="arithmatex">\(k\)</span> 个孩子；</li>
+<li>
+<p><strong>归纳步（考察 <span class="arithmatex">\(B_k\)</span>）</strong>：
+  由定义，<span class="arithmatex">\(B_k\)</span> 是将一棵 <span class="arithmatex">\(B_{k-1}\)</span> 挂接到另一棵 <span class="arithmatex">\(B_{k-1}\)</span> 的根下构成的：</p>
+</li>
+<li>
+<p>原根本来已有孩子 <span class="arithmatex">\(B_0, \dots, B_{k-2}\)</span>，新挂入一棵 <span class="arithmatex">\(B_{k-1}\)</span> 后，其孩子恰好变为 <span class="arithmatex">\(B_0, B_1, \dots, B_{k-1}\)</span>，共 <span class="arithmatex">\(k\)</span> 个孩子；</p>
+</li>
 <li>总节点数为 <span class="arithmatex">\(2^{k-1} + 2^{k-1} = 2^k\)</span>；</li>
-<li>考察 <span class="arithmatex">\(B_k\)</span> 中深度为 <span class="arithmatex">\(d \ (1 \le d \le k-1)\)</span> 的节点：它们一部分来自原本作为根的那棵 <span class="arithmatex">\(B_{k-1}\)</span> 的第 <span class="arithmatex">\(d\)</span> 层（共有 <span class="arithmatex">\(\binom{k-1}{d}\)</span> 个），另一部分来自被挂接下移一层的那棵 <span class="arithmatex">\(B_{k-1}\)</span> 的第 <span class="arithmatex">\(d - 1\)</span> 层（下移后深度变为 <span class="arithmatex">\(d\)</span>，共有 <span class="arithmatex">\(\binom{k-1}{d-1}\)</span> 个）。由帕斯卡恒等式（Pascal's identity）：
-     $<span class="arithmatex">\(\text{\# nodes at depth } d = \binom{k-1}{d} + \binom{k-1}{d-1} = \binom{k}{d}\)</span>$
-     对于边界层 <span class="arithmatex">\(d = 0\)</span> 和 <span class="arithmatex">\(d = k\)</span>，节点数均为 <span class="arithmatex">\(1 = \binom{k}{0} = \binom{k}{k}\)</span>，归纳完成。</li>
+<li>考察 <span class="arithmatex">\(B_k\)</span> 中深度为 <span class="arithmatex">\(d \ (1 \le d \le k-1)\)</span> 的节点：它们一部分来自原本作为根的那棵 <span class="arithmatex">\(B_{k-1}\)</span> 的第 <span class="arithmatex">\(d\)</span> 层（共有 <span class="arithmatex">\(\binom{k-1}{d}\)</span> 个），另一部分来自被挂接下移一层的那棵 <span class="arithmatex">\(B_{k-1}\)</span> 的第 <span class="arithmatex">\(d - 1\)</span> 层（下移后深度变为 <span class="arithmatex">\(d\)</span>，共有 <span class="arithmatex">\(\binom{k-1}{d-1}\)</span> 个）。由帕斯卡恒等式（Pascal's identity）：</li>
 </ul>
+<div class="arithmatex">\[\text{\# nodes at depth } d = \binom{k-1}{d} + \binom{k-1}{d-1} = \binom{k}{d}\]</div>
+<div class="highlight"><pre><span></span><code> 对于边界层 $d = 0$ 和 $d = k$，节点数均为 $1 = \binom{k}{0} = \binom{k}{k}$，归纳完成。
+</code></pre></div>
 </details>
 <h3 id="13">1.3 二项队列的定义与二进制唯一表示定理<a class="headerlink" href="#13" title="Permanent link">&para;</a></h3>
 <p><strong>定义 1.2（二项队列 Binomial Queue）</strong>：
@@ -3305,9 +3552,13 @@
 <div class="arithmatex">\[N = \sum_{k=0}^{\lfloor\log_2 N\rfloor} b_k 2^k, \qquad b_k \in \{0, 1\}\]</div>
 <p>可以立即得出：<strong>任意大小 <span class="arithmatex">\(N\)</span> 的优先队列都可以由二项树的集合唯一表示</strong>！其中第 <span class="arithmatex">\(k\)</span> 位二进制位 <span class="arithmatex">\(b_k = 1\)</span> 当且仅当森林中存在二项树 <span class="arithmatex">\(B_k\)</span>。</p>
 <ul>
-<li><strong>课堂实例（Slide 3 Example）</strong>：用二项队列表示规模为 <span class="arithmatex">\(N = 13\)</span> 的优先队列。
-  因为 <span class="arithmatex">\(13 = 8 + 4 + 0 + 1 = 2^3 + 2^2 + 0\times 2^1 + 2^0 = 1101_2\)</span>，所以规模为 <span class="arithmatex">\(13\)</span> 的二项队列必定唯一地由 <strong>一棵 <span class="arithmatex">\(B_3\)</span>（8 节点）、一棵 <span class="arithmatex">\(B_2\)</span>（4 节点）和一棵 <span class="arithmatex">\(B_0\)</span>（1 节点）</strong> 组成（没有 <span class="arithmatex">\(B_1\)</span>）。</li>
-<li><strong>树的数量上界</strong>：含有 <span class="arithmatex">\(N\)</span> 个节点的非空二项队列，至多包含 <span class="arithmatex">\(\lfloor\log_2 N\rfloor + 1\)</span>（课件亦写作 <span class="arithmatex">\(\lceil\log N\rceil\)</span>）棵二项树。</li>
+<li>
+<p><strong>课堂实例（Slide 3 Example）</strong>：用二项队列表示规模为 <span class="arithmatex">\(N = 13\)</span> 的优先队列。
+  因为 <span class="arithmatex">\(13 = 8 + 4 + 0 + 1 = 2^3 + 2^2 + 0\times 2^1 + 2^0 = 1101_2\)</span>，所以规模为 <span class="arithmatex">\(13\)</span> 的二项队列必定唯一地由 <strong>一棵 <span class="arithmatex">\(B_3\)</span>（8 节点）、一棵 <span class="arithmatex">\(B_2\)</span>（4 节点）和一棵 <span class="arithmatex">\(B_0\)</span>（1 节点）</strong> 组成（没有 <span class="arithmatex">\(B_1\)</span>）。</p>
+</li>
+<li>
+<p><strong>树的数量上界</strong>：含有 <span class="arithmatex">\(N\)</span> 个节点的非空二项队列，至多包含 <span class="arithmatex">\(\lfloor\log_2 N\rfloor + 1\)</span>（课件亦写作 <span class="arithmatex">\(\lceil\log N\rceil\)</span>）棵二项树。</p>
+</li>
 </ul>
 <hr />
 <h2 id="2-operations-on-binomial-queues">2 二项队列的基本操作原理 (Operations on Binomial Queues)<a class="headerlink" href="#2-operations-on-binomial-queues" title="Permanent link">&para;</a></h2>
@@ -3329,23 +3580,25 @@
 <li>若共有 <strong>3 棵</strong> <span class="arithmatex">\(B_k\)</span>：保留其中任意一棵（如 <code>Carry</code>）在结果堆的第 <span class="arithmatex">\(k\)</span> 阶位置，将另外两棵合并为一棵 <span class="arithmatex">\(B_{k+1}\)</span> 作为新的进位 <code>Carry</code> 传给第 <span class="arithmatex">\(k+1\)</span> 阶。</li>
 <li><strong>时间复杂度</strong>：共有至多 <span class="arithmatex">\(\lfloor\log_2 N\rfloor + 1\)</span> 个阶位，每个阶位最多执行一次 <span class="arithmatex">\(O(1)\)</span> 的 <code>CombineTrees</code>，因此合并的最坏时间复杂度为 <strong><span class="arithmatex">\(T_p = O(\log N)\)</span></strong>。</li>
 </ul>
-<p><strong>课堂合并实例追踪（Slide 4 &amp; 板书 <code>W4</code> Page 9）</strong>：
-- <span class="arithmatex">\(H_1\)</span>（含 <span class="arithmatex">\(6 = 110_2\)</span> 个节点）：有 <span class="arithmatex">\(B_1\)</span>（根 <code>16</code>）、<span class="arithmatex">\(B_2\)</span>（根 <code>12</code>）；
-- <span class="arithmatex">\(H_2\)</span>（含 <span class="arithmatex">\(7 = 111_2\)</span> 个节点）：有 <span class="arithmatex">\(B_0\)</span>（根 <code>13</code>）、<span class="arithmatex">\(B_1\)</span>（根 <code>14</code>）、<span class="arithmatex">\(B_2\)</span>（根 <code>23</code>）；
-- 执行二进制加法 <span class="arithmatex">\(110_2 + 111_2 = 1101_2 \ (6 + 7 = 13)\)</span>：
-  1. <strong><span class="arithmatex">\(k = 0\)</span> 位（<span class="arithmatex">\(0 + 1 = 1\)</span>）</strong>：仅 <span class="arithmatex">\(H_2\)</span> 有 <span class="arithmatex">\(B_0\)</span>（根 <code>13</code>），直接保留为结果的 <span class="arithmatex">\(B_0\)</span>，无进位；
-  2. <strong><span class="arithmatex">\(k = 1\)</span> 位（<span class="arithmatex">\(1 + 1 = 10_2\)</span>）</strong>：<span class="arithmatex">\(H_1\)</span> 的 <span class="arithmatex">\(B_1\)</span>（根 <code>16</code>）与 <span class="arithmatex">\(H_2\)</span> 的 <span class="arithmatex">\(B_1\)</span>（根 <code>14</code>）合并（因 <span class="arithmatex">\(14 &lt; 16\)</span>，<code>16</code> 挂在 <code>14</code> 下），形成进位树 <code>Carry</code> <span class="arithmatex">\(= B_2\)</span>（根 <code>14</code>），结果的 <span class="arithmatex">\(B_1\)</span> 位置置空；
-  3. <strong><span class="arithmatex">\(k = 2\)</span> 位（<span class="arithmatex">\(1 + 1 + \text{Carry } 1 = 11_2\)</span>）</strong>：共有三棵 <span class="arithmatex">\(B_2\)</span>（<span class="arithmatex">\(H_1\)</span> 根 <code>12</code>、<span class="arithmatex">\(H_2\)</span> 根 <code>23</code>、进位根 <code>14</code>）。将进位树 <span class="arithmatex">\(B_2\)</span>（根 <code>14</code>）留在结果的 <span class="arithmatex">\(B_2\)</span> 位置，将 <span class="arithmatex">\(H_1\)</span> 和 <span class="arithmatex">\(H_2\)</span> 的两棵 <span class="arithmatex">\(B_2\)</span>（根 <code>12</code> 与 <code>23</code>）合并成进位树 <span class="arithmatex">\(B_3\)</span>（根 <code>12</code>）；
-  4. <strong><span class="arithmatex">\(k = 3\)</span> 位</strong>：将进位树 <span class="arithmatex">\(B_3\)</span>（根 <code>12</code>）放入结果的 <span class="arithmatex">\(B_3\)</span> 位置，合并结束！</p>
+<p><strong>课堂合并实例追踪（Slide 4 &amp; 板书 <code>W4</code> Page 9）</strong>：</p>
+<ul>
+<li><span class="arithmatex">\(H_1\)</span>（含 <span class="arithmatex">\(6 = 110_2\)</span> 个节点）：有 <span class="arithmatex">\(B_1\)</span>（根 <code>16</code>）、<span class="arithmatex">\(B_2\)</span>（根 <code>12</code>）；</li>
+<li><span class="arithmatex">\(H_2\)</span>（含 <span class="arithmatex">\(7 = 111_2\)</span> 个节点）：有 <span class="arithmatex">\(B_0\)</span>（根 <code>13</code>）、<span class="arithmatex">\(B_1\)</span>（根 <code>14</code>）、<span class="arithmatex">\(B_2\)</span>（根 <code>23</code>）；</li>
+<li>执行二进制加法 <span class="arithmatex">\(110_2 + 111_2 = 1101_2 \ (6 + 7 = 13)\)</span>：</li>
+<li><strong><span class="arithmatex">\(k = 0\)</span> 位（<span class="arithmatex">\(0 + 1 = 1\)</span>）</strong>：仅 <span class="arithmatex">\(H_2\)</span> 有 <span class="arithmatex">\(B_0\)</span>（根 <code>13</code>），直接保留为结果的 <span class="arithmatex">\(B_0\)</span>，无进位；</li>
+<li><strong><span class="arithmatex">\(k = 1\)</span> 位（<span class="arithmatex">\(1 + 1 = 10_2\)</span>）</strong>：<span class="arithmatex">\(H_1\)</span> 的 <span class="arithmatex">\(B_1\)</span>（根 <code>16</code>）与 <span class="arithmatex">\(H_2\)</span> 的 <span class="arithmatex">\(B_1\)</span>（根 <code>14</code>）合并（因 <span class="arithmatex">\(14 &lt; 16\)</span>，<code>16</code> 挂在 <code>14</code> 下），形成进位树 <code>Carry</code> <span class="arithmatex">\(= B_2\)</span>（根 <code>14</code>），结果的 <span class="arithmatex">\(B_1\)</span> 位置置空；</li>
+<li><strong><span class="arithmatex">\(k = 2\)</span> 位（<span class="arithmatex">\(1 + 1 + \text{Carry } 1 = 11_2\)</span>）</strong>：共有三棵 <span class="arithmatex">\(B_2\)</span>（<span class="arithmatex">\(H_1\)</span> 根 <code>12</code>、<span class="arithmatex">\(H_2\)</span> 根 <code>23</code>、进位根 <code>14</code>）。将进位树 <span class="arithmatex">\(B_2\)</span>（根 <code>14</code>）留在结果的 <span class="arithmatex">\(B_2\)</span> 位置，将 <span class="arithmatex">\(H_1\)</span> 和 <span class="arithmatex">\(H_2\)</span> 的两棵 <span class="arithmatex">\(B_2\)</span>（根 <code>12</code> 与 <code>23</code>）合并成进位树 <span class="arithmatex">\(B_3\)</span>（根 <code>12</code>）；</li>
+<li><strong><span class="arithmatex">\(k = 3\)</span> 位</strong>：将进位树 <span class="arithmatex">\(B_3\)</span>（根 <code>12</code>）放入结果的 <span class="arithmatex">\(B_3\)</span> 位置，合并结束！</li>
+</ul>
 <p><strong>2. 插入操作 <code>Insert(X, H)</code>：二进制加一（短程进位传播）</strong></p>
 <p>插入一个新元素 <span class="arithmatex">\(X\)</span>，等价于将一棵仅含节点 <span class="arithmatex">\(X\)</span> 的单节点二项队列（<span class="arithmatex">\(B_0\)</span>，大小 <span class="arithmatex">\(1 = 1_2\)</span>）与原队列 <span class="arithmatex">\(H\)</span> 执行 <code>Merge</code>：</p>
 <ul>
 <li><strong>单次插入的精确耗时规律（Slide 5 Note）</strong>：
   设在插入前，原队列 <span class="arithmatex">\(H\)</span> 中<strong>最小的不存在的二项树是 <span class="arithmatex">\(B_i\)</span></strong>（即原队列大小 <span class="arithmatex">\(N\)</span> 的二进制表示末尾恰好有 <span class="arithmatex">\(i\)</span> 个连续的 <code>1</code>：<span class="arithmatex">\(b_0 = b_1 = \dots = b_{i-1} = 1, \ b_i = 0\)</span>）。
-  那么插入新节点 <span class="arithmatex">\(B_0\)</span> 后，会从第 <span class="arithmatex">\(0\)</span> 位开始连续触发 <span class="arithmatex">\(i\)</span> 次同阶合并进位（<span class="arithmatex">\(B_0 + B_0 \to B_1, \ B_1 + B_1 \to B_2, \ \dots, \ B_{i-1} + B_{i-1} \to B_i\)</span>），直到放入原本为空的第 <span class="arithmatex">\(i\)</span> 位才停止！因此本次插入的耗时为：
-  $<span class="arithmatex">\(T_p = \text{Const} \cdot (i + 1)\)</span>$
-  在最坏情况下（当 <span class="arithmatex">\(N = 2^k - 1\)</span> 全为 <code>1</code> 时），单次插入耗时 <span class="arithmatex">\(O(\log N)\)</span>；但正如二进制计数器连续加一，昂贵的进位极少发生，连续 <span class="arithmatex">\(N\)</span> 次插入的总耗时仅为 <span class="arithmatex">\(O(N)\)</span>，平均（摊还）每次插入时间为 <strong><span class="arithmatex">\(O(1)\)</span></strong>。</li>
+  那么插入新节点 <span class="arithmatex">\(B_0\)</span> 后，会从第 <span class="arithmatex">\(0\)</span> 位开始连续触发 <span class="arithmatex">\(i\)</span> 次同阶合并进位（<span class="arithmatex">\(B_0 + B_0 \to B_1, \ B_1 + B_1 \to B_2, \ \dots, \ B_{i-1} + B_{i-1} \to B_i\)</span>），直到放入原本为空的第 <span class="arithmatex">\(i\)</span> 位才停止！因此本次插入的耗时为：</li>
 </ul>
+<div class="arithmatex">\[T_p = \text{Const} \cdot (i + 1)\]</div>
+<p>在最坏情况下（当 <span class="arithmatex">\(N = 2^k - 1\)</span> 全为 <code>1</code> 时），单次插入耗时 <span class="arithmatex">\(O(\log N)\)</span>；但正如二进制计数器连续加一，昂贵的进位极少发生，连续 <span class="arithmatex">\(N\)</span> 次插入的总耗时仅为 <span class="arithmatex">\(O(N)\)</span>，平均（摊还）每次插入时间为 <strong><span class="arithmatex">\(O(1)\)</span></strong>。</p>
 <h3 id="23-deletemin-decreasekey">2.3 删除最小值 (<code>DeleteMin</code>)、降键 (<code>DecreaseKey</code>) 与任意删除<a class="headerlink" href="#23-deletemin-decreasekey" title="Permanent link">&para;</a></h3>
 <p><strong>1. 删除最小值 <code>DeleteMin(H)</code> 的四步流程（Slide 6 &amp; 板书 <code>W4</code> Page 10）</strong></p>
 <ol>
@@ -3365,11 +3618,17 @@
 <h3 id="31-">3.1 为什么采用“左孩子-右兄弟”且按子树规模递减链接？<a class="headerlink" href="#31-" title="Permanent link">&para;</a></h3>
 <p>在实现二项队列时，我们需要解决两个核心工程问题（对应 PPT Slide 7 的 <strong>Discussion 7 &amp; Discussion 8</strong>）：</p>
 <ol>
-<li><strong>Discussion 7：一棵二项树 <span class="arithmatex">\(B_k\)</span> 的根节点有 <span class="arithmatex">\(k\)</span> 个孩子（变长多叉树），且 <code>DeleteMin</code> 需要快速找到所有子树，如何表示树节点？</strong>
-   <strong>解决方案</strong>：二项队列整体用<strong>二项树根指针的数组</strong> <code>TheTrees[MaxTrees]</code> 表示（下标 <span class="arithmatex">\(i\)</span> 存 <span class="arithmatex">\(B_i\)</span>）；每棵二项树内部采用<strong>左孩子-右兄弟表示法（Left-Child, Next-Sibling representation）</strong>——每个节点只需维护两个指针：<code>LeftChild</code>（指向自己的第一个孩子）和 <code>NextSibling</code>（指向自己的下一个亲兄弟）。</li>
-<li><strong>Discussion 8：同一个父节点下的各棵孩子子树，必须按什么顺序链接（In which order must we link the subtrees）？</strong>
-   <strong>解决方案</strong>：<strong>必须按子树规模从大到小（即高度从高到低：<span class="arithmatex">\(B_{k-1} \to B_{k-2} \to \dots \to B_1 \to B_0\)</span>）的逆序链接，<code>LeftChild</code> 直接指向最大的孩子 <span class="arithmatex">\(B_{k-1}\)</span></strong>！</li>
-<li><strong>核心原因 1（保证 <code>CombineTrees</code> 为 <span class="arithmatex">\(O(1)\)</span>）</strong>：当我们将两棵 <span class="arithmatex">\(B_{k-1}\)</span>（根为 <span class="arithmatex">\(T_1, T_2\)</span>，设 <span class="arithmatex">\(T_1 &lt; T_2\)</span>）合并为 <span class="arithmatex">\(B_k\)</span> 时，<span class="arithmatex">\(T_1\)</span> 原本已经挂着孩子链表 <span class="arithmatex">\(B_{k-2} \to \dots \to B_0\)</span>。为了在 <strong><span class="arithmatex">\(O(1)\)</span> 时间</strong>内把 <span class="arithmatex">\(T_2\)</span>（一棵 <span class="arithmatex">\(B_{k-1}\)</span>）加为 <span class="arithmatex">\(T_1\)</span> 的新孩子，我们绝不能顺着 <code>NextSibling</code> 链表遍历到末尾去尾插，而是必须采用<strong>链表头插法</strong>——直接令 <code>T2-&gt;NextSibling = T1-&gt;LeftChild; T1-&gt;LeftChild = T2;</code>！这样每次合并新挂入的最大子树自然排在孩子链表的最前端（<code>LeftChild</code>），孩子链表自动呈现 <span class="arithmatex">\(B_{k-1} \to B_{k-2} \to \dots \to B_0\)</span> 的降序排列！</li>
+<li>
+<p><strong>Discussion 7：一棵二项树 <span class="arithmatex">\(B_k\)</span> 的根节点有 <span class="arithmatex">\(k\)</span> 个孩子（变长多叉树），且 <code>DeleteMin</code> 需要快速找到所有子树，如何表示树节点？</strong>
+   <strong>解决方案</strong>：二项队列整体用<strong>二项树根指针的数组</strong> <code>TheTrees[MaxTrees]</code> 表示（下标 <span class="arithmatex">\(i\)</span> 存 <span class="arithmatex">\(B_i\)</span>）；每棵二项树内部采用<strong>左孩子-右兄弟表示法（Left-Child, Next-Sibling representation）</strong>——每个节点只需维护两个指针：<code>LeftChild</code>（指向自己的第一个孩子）和 <code>NextSibling</code>（指向自己的下一个亲兄弟）。</p>
+</li>
+<li>
+<p><strong>Discussion 8：同一个父节点下的各棵孩子子树，必须按什么顺序链接（In which order must we link the subtrees）？</strong>
+   <strong>解决方案</strong>：<strong>必须按子树规模从大到小（即高度从高到低：<span class="arithmatex">\(B_{k-1} \to B_{k-2} \to \dots \to B_1 \to B_0\)</span>）的逆序链接，<code>LeftChild</code> 直接指向最大的孩子 <span class="arithmatex">\(B_{k-1}\)</span></strong>！</p>
+</li>
+<li>
+<p><strong>核心原因 1（保证 <code>CombineTrees</code> 为 <span class="arithmatex">\(O(1)\)</span>）</strong>：当我们将两棵 <span class="arithmatex">\(B_{k-1}\)</span>（根为 <span class="arithmatex">\(T_1, T_2\)</span>，设 <span class="arithmatex">\(T_1 &lt; T_2\)</span>）合并为 <span class="arithmatex">\(B_k\)</span> 时，<span class="arithmatex">\(T_1\)</span> 原本已经挂着孩子链表 <span class="arithmatex">\(B_{k-2} \to \dots \to B_0\)</span>。为了在 <strong><span class="arithmatex">\(O(1)\)</span> 时间</strong>内把 <span class="arithmatex">\(T_2\)</span>（一棵 <span class="arithmatex">\(B_{k-1}\)</span>）加为 <span class="arithmatex">\(T_1\)</span> 的新孩子，我们绝不能顺着 <code>NextSibling</code> 链表遍历到末尾去尾插，而是必须采用<strong>链表头插法</strong>——直接令 <code>T2-&gt;NextSibling = T1-&gt;LeftChild; T1-&gt;LeftChild = T2;</code>！这样每次合并新挂入的最大子树自然排在孩子链表的最前端（<code>LeftChild</code>），孩子链表自动呈现 <span class="arithmatex">\(B_{k-1} \to B_{k-2} \to \dots \to B_0\)</span> 的降序排列！</p>
+</li>
 <li><strong>核心原因 2（配合 <code>DeleteMin</code> 拆分子树）</strong>：在 <code>DeleteMin</code> 删去 <span class="arithmatex">\(B_k\)</span> 的根后，从 <code>LeftChild</code> 开始顺着 <code>NextSibling</code> 遍历，依次取出的正好是 <span class="arithmatex">\(B_{k-1}, B_{k-2}, \dots, B_0\)</span>，只需用一个循环变量 <code>j</code> 从 <code>MinTree - 1</code> 递减到 <code>0</code>，就能直接对号入座填入 <code>DeletedQueue-&gt;TheTrees[j]</code>。</li>
 </ol>
 <h3 id="32">3.2 核心数据结构声明与三大函数标准源码<a class="headerlink" href="#32" title="Permanent link">&para;</a></h3>
@@ -3496,51 +3755,63 @@
 <p>课堂 PPT（Slides 12–13）与老师手写板书（<code>W4</code> Page 11）分别给出了<strong>聚合分析</strong>与<strong>势能法</strong>两种严格证明：</p>
 <h3 id="aggregate-analysis">证明方法一：聚合分析 (Aggregate Analysis)<a class="headerlink" href="#aggregate-analysis" title="Permanent link">&para;</a></h3>
 <p>每次 <code>Insert</code> 包含两部分工作：① 新建单节点树 <span class="arithmatex">\(B_0\)</span> 并放入最低位（称为 <span class="arithmatex">\(1\)</span> 次基础 <code>step</code>，<span class="arithmatex">\(N\)</span> 次插入共执行 <span class="arithmatex">\(N\)</span> 次 <code>step</code>）；② 若低位已满，依次向上进位执行同阶树链接 <code>CombineTrees</code>（称为 <code>link</code>）。</p>
-<p>考察从空堆开始连续插入 <span class="arithmatex">\(N\)</span> 个元素的过程（与二进制计数器从 <span class="arithmatex">\(0\)</span> 累加到 <span class="arithmatex">\(N\)</span> 完全相同）：
-- 每隔 <span class="arithmatex">\(2\)</span> 次插入（即第 <span class="arithmatex">\(2, 4, 6, \dots\)</span> 次），最低位 <span class="arithmatex">\(B_0\)</span> 发生冲突，产生 <span class="arithmatex">\(B_0 + B_0 \to B_1\)</span> 的链接；
-- 更进一步，按每次插入<strong>恰好执行了多少次链接（<code>link</code>）</strong>来分类统计：
-  - 恰好产生 <span class="arithmatex">\(1\)</span> 次链接（止步于生成 <span class="arithmatex">\(B_1\)</span>，即奇数位变偶数位 <code>...01 + 1 -&gt; ...10</code>）的插入，占总次数的 <span class="arithmatex">\(\dfrac{1}{4}\)</span>；
-  - 恰好产生 <span class="arithmatex">\(2\)</span> 次链接（止步于生成 <span class="arithmatex">\(B_2\)</span>，即 <code>...011 + 1 -&gt; ...100</code>）的插入，占总次数的 <span class="arithmatex">\(\dfrac{1}{8}\)</span>；
-  - 恰好产生 <span class="arithmatex">\(k\)</span> 次链接（止步于生成 <span class="arithmatex">\(B_k\)</span>）的插入，至多占总次数的 <span class="arithmatex">\(\dfrac{1}{2^{k+1}}\)</span>。
-- 因此，<span class="arithmatex">\(N\)</span> 次插入产生的总链接次数（Total links）至多为错位相减级数之和：
-  $$
-  \text{Total links} \le N\left(1 \times \frac{1}{4} + 2 \times \frac{1}{8} + 3 \times \frac{1}{16} + \cdots\right) = N \sum_{k=1}^{\infty} \frac{k}{2^{k+1}} = N \cdot 1 = O(N)
-  $$
-  加上 <span class="arithmatex">\(N\)</span> 次基础 <code>step</code>，总时间严格为 <span class="arithmatex">\(O(N)\)</span>！</p>
+<p>考察从空堆开始连续插入 <span class="arithmatex">\(N\)</span> 个元素的过程（与二进制计数器从 <span class="arithmatex">\(0\)</span> 累加到 <span class="arithmatex">\(N\)</span> 完全相同）：</p>
+<ul>
+<li>每隔 <span class="arithmatex">\(2\)</span> 次插入（即第 <span class="arithmatex">\(2, 4, 6, \dots\)</span> 次），最低位 <span class="arithmatex">\(B_0\)</span> 发生冲突，产生 <span class="arithmatex">\(B_0 + B_0 \to B_1\)</span> 的链接；</li>
+<li>更进一步，按每次插入<strong>恰好执行了多少次链接（<code>link</code>）</strong>来分类统计：</li>
+<li>恰好产生 <span class="arithmatex">\(1\)</span> 次链接（止步于生成 <span class="arithmatex">\(B_1\)</span>，即奇数位变偶数位 <code>...01 + 1 -&gt; ...10</code>）的插入，占总次数的 <span class="arithmatex">\(\dfrac{1}{4}\)</span>；</li>
+<li>恰好产生 <span class="arithmatex">\(2\)</span> 次链接（止步于生成 <span class="arithmatex">\(B_2\)</span>，即 <code>...011 + 1 -&gt; ...100</code>）的插入，占总次数的 <span class="arithmatex">\(\dfrac{1}{8}\)</span>；</li>
+<li>恰好产生 <span class="arithmatex">\(k\)</span> 次链接（止步于生成 <span class="arithmatex">\(B_k\)</span>）的插入，至多占总次数的 <span class="arithmatex">\(\dfrac{1}{2^{k+1}}\)</span>。</li>
+<li>因此，<span class="arithmatex">\(N\)</span> 次插入产生的总链接次数（Total links）至多为错位相减级数之和：</li>
+</ul>
+<div class="arithmatex">\[
+\text{Total links} \le N\left(1 \times \frac{1}{4} + 2 \times \frac{1}{8} + 3 \times \frac{1}{16} + \cdots\right) = N \sum_{k=1}^{\infty} \frac{k}{2^{k+1}} = N \cdot 1 = O(N)
+\]</div>
+<p>加上 <span class="arithmatex">\(N\)</span> 次基础 <code>step</code>，总时间严格为 <span class="arithmatex">\(O(N)\)</span>！</p>
 <h3 id="potential-method">证明方法二：势能法 (Potential Method，必考核心推导)<a class="headerlink" href="#potential-method" title="Permanent link">&para;</a></h3>
 <p>观察插入操作的特征：<strong>昂贵的插入操作（执行了多次 <code>link</code> 合并）会消灭森林中已有的多棵二项树，使树的总数大幅减少；而廉价的插入操作（不合并或少合并）则会增加森林中二项树的数量</strong>（<em>"Expensive insertions remove trees, while cheap ones create trees"</em>）。</p>
 <ol>
 <li><strong>定义势能函数 <span class="arithmatex">\(\Phi_i\)</span></strong>：
-   定义第 <span class="arithmatex">\(i\)</span> 次插入完成后的势能 <span class="arithmatex">\(\Phi_i\)</span> 为<strong>当前二项队列森林中所含二项树的总棵数</strong>（Number of trees in the forest，即二进制表示中 <code>1</code> 的个数）：
-   $$
-   \Phi_i = \text{number of binomial trees after the } i\text{-th insertion} \qquad (\text{初态空堆 } \Phi_0 = 0, \text{ 且恒有 } \Phi_i \ge 0)
-   $$</li>
-<li><strong>建立单步代价与势能变化的恒等式</strong>：
-   设第 <span class="arithmatex">\(i\)</span> 次插入的实际成本为 <span class="arithmatex">\(C_i = c\)</span> 个单位（其中 <span class="arithmatex">\(1\)</span> 个单位用于创建新树 <span class="arithmatex">\(B_0\)</span> 并放入空位，另外 <span class="arithmatex">\(c - 1\)</span> 个单位用于执行了 <span class="arithmatex">\(c - 1\)</span> 次 <code>CombineTrees</code> 合并链接）。</li>
-<li>创建新节点 <span class="arithmatex">\(B_0\)</span> 使树的数量 <span class="arithmatex">\(+1\)</span>；</li>
-<li>每执行一次 <code>CombineTrees</code> 将两棵同阶树合二为一，使树的总数净减少 <span class="arithmatex">\(1\)</span>（共执行了 <span class="arithmatex">\(c - 1\)</span> 次合并，故树的数量减少 <span class="arithmatex">\(c - 1\)</span>）。
-   因此，一次成本为 <span class="arithmatex">\(c\)</span> 的插入，必然导致森林中二项树的棵数净增加 <span class="arithmatex">\(1 - (c - 1) = 2 - c\)</span> 棵！即：
-   $$
-   \Delta\Phi_i = \Phi_i - \Phi_{i-1} = 2 - C_i \iff \hat{C}<em i-1="i-1">i = C_i + (\Phi_i - \Phi</em>) = 2 \qquad (\forall i = 1, 2, \dots, N)
-   $$</li>
-<li><strong>累加望远镜求和</strong>：
-   将上述 <span class="arithmatex">\(N\)</span> 个等式从 <span class="arithmatex">\(i = 1\)</span> 到 <span class="arithmatex">\(N\)</span> 全部相加：
-   $$
-   \sum_{i=1}^N C_i + \Phi_N - \Phi_0 = 2N
-   $$
-   代入 <span class="arithmatex">\(\Phi_0 = 0\)</span>，由于终态至少有 <span class="arithmatex">\(\Phi_N \ge 1\)</span> 棵树（且精确有 <span class="arithmatex">\(\Phi_N = \text{popcount}(N)\)</span> 棵树），立得：
-   $$
-   \sum_{i=1}^N C_i = 2N - \Phi_N \le 2N = O(N) \implies T_{\text{amortized}} = 2 = O(1)
-   $$
-   （注：由此还可直接推出 <span class="arithmatex">\(N\)</span> 次插入中执行 <code>CombineTrees</code> 的<strong>精确总次数</strong>恒等于 <span class="arithmatex">\(N - \Phi_N = N - \text{popcount}(N)\)</span>，见习题 5.1！）。</li>
+   定义第 <span class="arithmatex">\(i\)</span> 次插入完成后的势能 <span class="arithmatex">\(\Phi_i\)</span> 为<strong>当前二项队列森林中所含二项树的总棵数</strong>（Number of trees in the forest，即二进制表示中 <code>1</code> 的个数）：</li>
 </ol>
+<div class="arithmatex">\[
+\Phi_i = \text{number of binomial trees after the } i\text{-th insertion} \qquad (\text{初态空堆 } \Phi_0 = 0, \text{ 且恒有 } \Phi_i \ge 0)
+\]</div>
+<ol>
+<li>
+<p><strong>建立单步代价与势能变化的恒等式</strong>：
+   设第 <span class="arithmatex">\(i\)</span> 次插入的实际成本为 <span class="arithmatex">\(C_i = c\)</span> 个单位（其中 <span class="arithmatex">\(1\)</span> 个单位用于创建新树 <span class="arithmatex">\(B_0\)</span> 并放入空位，另外 <span class="arithmatex">\(c - 1\)</span> 个单位用于执行了 <span class="arithmatex">\(c - 1\)</span> 次 <code>CombineTrees</code> 合并链接）。</p>
+</li>
+<li>
+<p>创建新节点 <span class="arithmatex">\(B_0\)</span> 使树的数量 <span class="arithmatex">\(+1\)</span>；</p>
+</li>
+<li>每执行一次 <code>CombineTrees</code> 将两棵同阶树合二为一，使树的总数净减少 <span class="arithmatex">\(1\)</span>（共执行了 <span class="arithmatex">\(c - 1\)</span> 次合并，故树的数量减少 <span class="arithmatex">\(c - 1\)</span>）。
+   因此，一次成本为 <span class="arithmatex">\(c\)</span> 的插入，必然导致森林中二项树的棵数净增加 <span class="arithmatex">\(1 - (c - 1) = 2 - c\)</span> 棵！即：</li>
+</ol>
+<div class="arithmatex">\[
+\Delta\Phi_i = \Phi_i - \Phi_{i-1} = 2 - C_i \iff \hat{C}_i = C_i + (\Phi_i - \Phi_{i-1}) = 2 \qquad (\forall i = 1, 2, \dots, N)
+\]</div>
+<ol>
+<li><strong>累加望远镜求和</strong>：
+   将上述 <span class="arithmatex">\(N\)</span> 个等式从 <span class="arithmatex">\(i = 1\)</span> 到 <span class="arithmatex">\(N\)</span> 全部相加：</li>
+</ol>
+<div class="arithmatex">\[
+\sum_{i=1}^N C_i + \Phi_N - \Phi_0 = 2N
+\]</div>
+<p>代入 <span class="arithmatex">\(\Phi_0 = 0\)</span>，由于终态至少有 <span class="arithmatex">\(\Phi_N \ge 1\)</span> 棵树（且精确有 <span class="arithmatex">\(\Phi_N = \text{popcount}(N)\)</span> 棵树），立得：</p>
+<div class="arithmatex">\[
+\sum_{i=1}^N C_i = 2N - \Phi_N \le 2N = O(N) \implies T_{\text{amortized}} = 2 = O(1)
+\]</div>
+<p>（注：由此还可直接推出 <span class="arithmatex">\(N\)</span> 次插入中执行 <code>CombineTrees</code> 的<strong>精确总次数</strong>恒等于 <span class="arithmatex">\(N - \Phi_N = N - \text{popcount}(N)\)</span>，见习题 5.1！）。</p>
 <hr />
 <h2 id="5-dijkstra-heaps-in-dijkstra-fibonacci-heaps">5 堆加速 Dijkstra 算法与斐波那契堆拓展 (Heaps in Dijkstra &amp; Fibonacci Heaps)<a class="headerlink" href="#5-dijkstra-heaps-in-dijkstra-fibonacci-heaps" title="Permanent link">&para;</a></h2>
 <h3 id="51-dijkstra-project-1">5.1 优先队列在 Dijkstra 单源最短路算法中的复杂度分析 (Project 1)<a class="headerlink" href="#51-dijkstra-project-1" title="Permanent link">&para;</a></h3>
-<p>在有向非负权图 <span class="arithmatex">\(G = (V, E)\)</span>（顶点数 <span class="arithmatex">\(n = |V|\)</span>，边数 <span class="arithmatex">\(m = |E|\)</span>）上运行 Dijkstra 算法时，我们需要维护未确定最短距离的顶点集合，共需执行：
-- <strong><span class="arithmatex">\(1\)</span> 次建堆（或 <span class="arithmatex">\(n\)</span> 次 <code>Insert</code>）</strong>；
-- <strong><span class="arithmatex">\(n\)</span> 次 <code>DeleteMin</code></strong>（每轮取出暂定距离 <span class="arithmatex">\(d[u]\)</span> 最小的顶点 <span class="arithmatex">\(u\)</span>）；
-- <strong>至多 <span class="arithmatex">\(m\)</span> 次 <code>DecreaseKey</code></strong>（遍历每条边 <span class="arithmatex">\((u, v)\)</span> 进行松弛 <span class="arithmatex">\(d[v] \gets d[u] + w(u, v)\)</span> 时更新堆中键值）。</p>
+<p>在有向非负权图 <span class="arithmatex">\(G = (V, E)\)</span>（顶点数 <span class="arithmatex">\(n = |V|\)</span>，边数 <span class="arithmatex">\(m = |E|\)</span>）上运行 Dijkstra 算法时，我们需要维护未确定最短距离的顶点集合，共需执行：</p>
+<ul>
+<li><strong><span class="arithmatex">\(1\)</span> 次建堆（或 <span class="arithmatex">\(n\)</span> 次 <code>Insert</code>）</strong>；</li>
+<li><strong><span class="arithmatex">\(n\)</span> 次 <code>DeleteMin</code></strong>（每轮取出暂定距离 <span class="arithmatex">\(d[u]\)</span> 最小的顶点 <span class="arithmatex">\(u\)</span>）；</li>
+<li><strong>至多 <span class="arithmatex">\(m\)</span> 次 <code>DecreaseKey</code></strong>（遍历每条边 <span class="arithmatex">\((u, v)\)</span> 进行松弛 <span class="arithmatex">\(d[v] \gets d[u] + w(u, v)\)</span> 时更新堆中键值）。</li>
+</ul>
 <p>因此，Dijkstra 算法的总时间复杂度由堆的操作复杂度直接决定：</p>
 <div class="arithmatex">\[
 T_{\text{Dijkstra}} = O(n + m) + n \cdot T_{\text{DeleteMin}} + m \cdot T_{\text{DecreaseKey}}
@@ -3556,12 +3827,18 @@ T_{\text{Dijkstra}} = O(n + m) + n \cdot T_{\text{DeleteMin}} + m \cdot T_{\text
 <ol>
 <li><strong>放宽结构约束</strong>：允许根链表（循环双向链表）中同时存在多棵度数相同的树，也不要求每棵树必须是标准二项树，并用指针 <code>H.min</code> 直接指向最小根。</li>
 <li><strong><code>Insert</code> 与 <code>Merge</code> 均为 <span class="arithmatex">\(O(1)\)</span> 实际时间</strong>：插入时直接将新节点扔进根链表而不做任何合并；合并两堆时直接将两条循环双向根链表首尾拼接，耗时均为 <span class="arithmatex">\(O(1)\)</span>！</li>
-<li><strong><code>DeleteMin</code> 时才集中整理（<code>Consolidate</code>，摊还 <span class="arithmatex">\(O(\log n)\)</span>）</strong>：
-   只有在执行 <code>DeleteMin</code> 摘除最小根并将其孩子全部放入根链表后，才借助辅助度数桶数组 <code>A[d]</code> 遍历根链表，将所有度数相同的根两两合并（同 <code>CombineTrees</code>），直到每个度数至多只剩一棵树。</li>
-<li><strong><code>DecreaseKey</code> 的切断与级联切断（Cut &amp; Cascading Cut，摊还 <span class="arithmatex">\(O(1)\)</span>）</strong>：
+<li>
+<p><strong><code>DeleteMin</code> 时才集中整理（<code>Consolidate</code>，摊还 <span class="arithmatex">\(O(\log n)\)</span>）</strong>：
+   只有在执行 <code>DeleteMin</code> 摘除最小根并将其孩子全部放入根链表后，才借助辅助度数桶数组 <code>A[d]</code> 遍历根链表，将所有度数相同的根两两合并（同 <code>CombineTrees</code>），直到每个度数至多只剩一棵树。</p>
+</li>
+<li>
+<p><strong><code>DecreaseKey</code> 的切断与级联切断（Cut &amp; Cascading Cut，摊还 <span class="arithmatex">\(O(1)\)</span>）</strong>：
    当降低节点 <span class="arithmatex">\(x\)</span> 的键值导致其小于父节点 <span class="arithmatex">\(y\)</span> 时，<strong>不做上滤交换</strong>，而是直接将 <span class="arithmatex">\(x\)</span> 连同其子树从父节点 <span class="arithmatex">\(y\)</span> 处<strong>切断（Cut）</strong>并扔进根链表！
-   为了防止某个节点被无限次切走孩子而导致“度数为 <span class="arithmatex">\(k\)</span> 的树却只有极少节点”，为每个节点引入一个布尔标记 <code>mark</code>（记录该非根节点自从上次成为别人的孩子以来，是否已经失去过 1 个孩子）：</li>
-<li>当父节点 <span class="arithmatex">\(y\)</span> 第一次失去孩子时，将其标记置为 <code>y.mark = true</code>；</li>
+   为了防止某个节点被无限次切走孩子而导致“度数为 <span class="arithmatex">\(k\)</span> 的树却只有极少节点”，为每个节点引入一个布尔标记 <code>mark</code>（记录该非根节点自从上次成为别人的孩子以来，是否已经失去过 1 个孩子）：</p>
+</li>
+<li>
+<p>当父节点 <span class="arithmatex">\(y\)</span> 第一次失去孩子时，将其标记置为 <code>y.mark = true</code>；</p>
+</li>
 <li>当 <span class="arithmatex">\(y\)</span> <strong>第二次失去孩子</strong>时，立即将 <span class="arithmatex">\(y\)</span> 也从其父节点处切下扔进根链表（并清除 <code>y.mark</code>），并对其祖先递归检查——这称为<strong>级联切断（Cascading Cut）</strong>！</li>
 <li><strong>度数上界定理</strong>：级联切断保证了度数为 <span class="arithmatex">\(k\)</span> 的节点其子树至少包含 <span class="arithmatex">\(F_{k+2} \ge \varphi^k\)</span> 个节点，故任意节点的最大度数不超过 <span class="arithmatex">\(D(n) \le \lfloor\log_\varphi n\rfloor \approx 1.44\log_2 n\)</span>！</li>
 <li><strong>势能函数</strong>：取 <span class="arithmatex">\(\Phi(H) = t(H) + 2m(H)\)</span>，其中 <span class="arithmatex">\(t(H)\)</span> 为当前根链表中的树根个数，<span class="arithmatex">\(m(H)\)</span> 为带 <code>mark</code> 标记的节点个数（系数取 <span class="arithmatex">\(2\)</span> 是因为级联切断每切下一个带标记节点，标记数减 <span class="arithmatex">\(1\)</span> [<span class="arithmatex">\(-2\)</span>] 而根数加 <span class="arithmatex">\(1\)</span> [<span class="arithmatex">\(+1\)</span>]，净势能变化为 <span class="arithmatex">\(-1\)</span>，正好支付切断该节点的 <span class="arithmatex">\(1\)</span> 单位实际开销！）。</li>
@@ -3634,25 +3911,29 @@ T_{\text{Dijkstra}} = O(n + m) + n \cdot T_{\text{DeleteMin}} + m \cdot T_{\text
 <h2 id="6-chapter-5-selected-exercises">6 Chapter 5 核心习题精解 (Selected Exercises)<a class="headerlink" href="#6-chapter-5-selected-exercises" title="Permanent link">&para;</a></h2>
 <details>
 <summary>Exercise 5.1, 5.2 &amp; 5.3: Exact Number of Combines, Even/Odd Depth Nodes &amp; Merge Loop Pitfall（精确合并次数、奇偶深度节点差与通用 Merge 循环陷阱）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 5.1</strong>: 如果从空二项堆开始连续插入 <span class="arithmatex">\(n\)</span> 个元素，总共会执行多少次 <code>CombineTrees</code>？请给出关于 <span class="arithmatex">\(n\)</span> 的精确表达式。
-- <strong>Ex 5.2</strong>: 约定根的深度为 <span class="arithmatex">\(0\)</span>，记二项堆中深度为偶数、奇数的节点数分别为 <span class="arithmatex">\(N_0\)</span>、<span class="arithmatex">\(N_1\)</span>。证明 <span class="arithmatex">\(N_0 - N_1\)</span> 只能等于 <span class="arithmatex">\(0\)</span> 或 <span class="arithmatex">\(1\)</span>，并说明这个差值由元素总数 <span class="arithmatex">\(n\)</span> 的奇偶性如何决定。当 <span class="arithmatex">\(N_0 &gt; N_1\)</span> 时，元素总数是否可能为偶数？
-- <strong>Ex 5.3</strong>: 解释为什么如果直接调用 §3.2 中完整的通用 <code>Merge(H1, H2)</code> 代码来实现从空堆开始的连续 <span class="arithmatex">\(n\)</span> 次插入，就不能保证每次插入 <span class="arithmatex">\(O(1)\)</span> 的常数摊还时间？应当如何小幅修改 <code>Merge</code> 的循环终止条件以恢复 <span class="arithmatex">\(O(1)\)</span> 摊还时间？</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 5.1</strong>: 如果从空二项堆开始连续插入 <span class="arithmatex">\(n\)</span> 个元素，总共会执行多少次 <code>CombineTrees</code>？请给出关于 <span class="arithmatex">\(n\)</span> 的精确表达式。</li>
+<li><strong>Ex 5.2</strong>: 约定根的深度为 <span class="arithmatex">\(0\)</span>，记二项堆中深度为偶数、奇数的节点数分别为 <span class="arithmatex">\(N_0\)</span>、<span class="arithmatex">\(N_1\)</span>。证明 <span class="arithmatex">\(N_0 - N_1\)</span> 只能等于 <span class="arithmatex">\(0\)</span> 或 <span class="arithmatex">\(1\)</span>，并说明这个差值由元素总数 <span class="arithmatex">\(n\)</span> 的奇偶性如何决定。当 <span class="arithmatex">\(N_0 &gt; N_1\)</span> 时，元素总数是否可能为偶数？</li>
+<li><strong>Ex 5.3</strong>: 解释为什么如果直接调用 §3.2 中完整的通用 <code>Merge(H1, H2)</code> 代码来实现从空堆开始的连续 <span class="arithmatex">\(n\)</span> 次插入，就不能保证每次插入 <span class="arithmatex">\(O(1)\)</span> 的常数摊还时间？应当如何小幅修改 <code>Merge</code> 的循环终止条件以恢复 <span class="arithmatex">\(O(1)\)</span> 摊还时间？</li>
+</ul>
 <hr />
 <p><strong>解答与解析：</strong></p>
-<p><strong>1. 连续插入 <span class="arithmatex">\(n\)</span> 个元素的精确 <code>CombineTrees</code> 次数（Exercise 5.1，高频填空/选择题）</strong>：
-- <strong>不变量巧妙推导</strong>：
+<p><strong>1. 连续插入 <span class="arithmatex">\(n\)</span> 个元素的精确 <code>CombineTrees</code> 次数（Exercise 5.1，高频填空/选择题）</strong>：</p>
+<ul>
+<li><strong>不变量巧妙推导</strong>：
   每次插入最初都会创建一个独立的单节点树 <span class="arithmatex">\(B_0\)</span>，因此 <span class="arithmatex">\(n\)</span> 次插入一共诞生了 <span class="arithmatex">\(n\)</span> 棵初始树。
   而每执行一次 <code>CombineTrees(T1, T2)</code>，就会把两棵树合并为一棵树，使<strong>森林中树的总棵数精确减少 <span class="arithmatex">\(1\)</span></strong>！
-  设最终含有 <span class="arithmatex">\(n\)</span> 个节点的二项堆森林中共有 <span class="arithmatex">\(\text{popcount}(n)\)</span> 棵二项树（其中 <span class="arithmatex">\(\text{popcount}(n)\)</span> 即 <span class="arithmatex">\(n\)</span> 的二进制表示中位值为 <code>1</code> 的个数）。由树的数量守恒：
-  $$
-  \text{初始树总数 } n - \text{合并次数 } (#\text{CombineTrees}) = \text{最终树总数 } \text{popcount}(n)
-  $$
-  立即得到精确表达式：
-  $$
-  #\text{CombineTrees} = n - \text{popcount}(n)
-  $$
-  （例如插入 <span class="arithmatex">\(n = 13 = 1101_2\)</span> 个元素，<span class="arithmatex">\(\text{popcount}(13) = 3\)</span>，故期间一共精确执行了 <span class="arithmatex">\(13 - 3 = 10\)</span> 次 <code>CombineTrees</code>！）。</p>
+  设最终含有 <span class="arithmatex">\(n\)</span> 个节点的二项堆森林中共有 <span class="arithmatex">\(\text{popcount}(n)\)</span> 棵二项树（其中 <span class="arithmatex">\(\text{popcount}(n)\)</span> 即 <span class="arithmatex">\(n\)</span> 的二进制表示中位值为 <code>1</code> 的个数）。由树的数量守恒：</li>
+</ul>
+<div class="arithmatex">\[
+\text{初始树总数 } n - \text{合并次数 } (\#\text{CombineTrees}) = \text{最终树总数 } \text{popcount}(n)
+\]</div>
+<p>立即得到精确表达式：</p>
+<div class="arithmatex">\[
+\#\text{CombineTrees} = n - \text{popcount}(n)
+\]</div>
+<p>（例如插入 <span class="arithmatex">\(n = 13 = 1101_2\)</span> 个元素，<span class="arithmatex">\(\text{popcount}(13) = 3\)</span>，故期间一共精确执行了 <span class="arithmatex">\(13 - 3 = 10\)</span> 次 <code>CombineTrees</code>！）。</p>
 <hr />
 <p><strong>2. 二项堆中偶数深度与奇数深度节点数之差（Exercise 5.2）</strong>：
 先考察单棵阶数为 <span class="arithmatex">\(k\)</span> 的二项树 <span class="arithmatex">\(B_k\)</span>。由定理 1.1 知，<span class="arithmatex">\(B_k\)</span> 在深度 <span class="arithmatex">\(d \ (0 \le d \le k)\)</span> 处的节点数为 <span class="arithmatex">\(\binom{k}{d}\)</span>。因此 <span class="arithmatex">\(B_k\)</span> 中偶数深度节点数与奇数深度节点数之差为交错二项式系数和：</p>
@@ -3663,15 +3944,23 @@ T_{\text{Dijkstra}} = O(n + m) + n \cdot T_{\text{DeleteMin}} + m \cdot T_{\text
 \end{cases}
 \]</div>
 <p>这意味着：<strong>对于任意阶数 <span class="arithmatex">\(k \ge 1\)</span> 的二项树 <span class="arithmatex">\(B_k\)</span>，其内部的偶数深度节点数与奇数深度节点数永远严格相等（差值为 <span class="arithmatex">\(0\)</span>）</strong>！只有单节点树 <span class="arithmatex">\(B_0\)</span>（仅含一个深度为 <span class="arithmatex">\(0\)</span> 的根）会贡献 <span class="arithmatex">\(+1\)</span> 的差值。
-将二项堆森林中所有树的差值相加，总差值 <span class="arithmatex">\(N_0 - N_1\)</span> 完全取决于森林中<strong>是否存在 <span class="arithmatex">\(B_0\)</span></strong>（即总节点数 <span class="arithmatex">\(n\)</span> 的二进制最低位 <span class="arithmatex">\(b_0\)</span> 是 <span class="arithmatex">\(1\)</span> 还是 <span class="arithmatex">\(0\)</span>）：
-- 当元素总数 <span class="arithmatex">\(n\)</span> 为<strong>偶数</strong>时：二进制最低位为 <span class="arithmatex">\(0\)</span>，堆中不含 <span class="arithmatex">\(B_0\)</span>，故 <strong><span class="arithmatex">\(N_0 - N_1 = 0\)</span></strong>（即 <span class="arithmatex">\(N_0 = N_1\)</span>）；
-- 当元素总数 <span class="arithmatex">\(n\)</span> 为<strong>奇数</strong>时：二进制最低位为 <span class="arithmatex">\(1\)</span>，堆中恰有一棵 <span class="arithmatex">\(B_0\)</span>，故 <strong><span class="arithmatex">\(N_0 - N_1 = 1\)</span></strong>（即 <span class="arithmatex">\(N_0 = N_1 + 1\)</span>）。
-因此，当 <span class="arithmatex">\(N_0 &gt; N_1\)</span> 时，元素总数 <span class="arithmatex">\(n\)</span> <strong>必定为奇数，绝不可能为偶数</strong>。</p>
+将二项堆森林中所有树的差值相加，总差值 <span class="arithmatex">\(N_0 - N_1\)</span> 完全取决于森林中<strong>是否存在 <span class="arithmatex">\(B_0\)</span></strong>（即总节点数 <span class="arithmatex">\(n\)</span> 的二进制最低位 <span class="arithmatex">\(b_0\)</span> 是 <span class="arithmatex">\(1\)</span> 还是 <span class="arithmatex">\(0\)</span>）：</p>
+<ul>
+<li>当元素总数 <span class="arithmatex">\(n\)</span> 为<strong>偶数</strong>时：二进制最低位为 <span class="arithmatex">\(0\)</span>，堆中不含 <span class="arithmatex">\(B_0\)</span>，故 <strong><span class="arithmatex">\(N_0 - N_1 = 0\)</span></strong>（即 <span class="arithmatex">\(N_0 = N_1\)</span>）；</li>
+<li>当元素总数 <span class="arithmatex">\(n\)</span> 为<strong>奇数</strong>时：二进制最低位为 <span class="arithmatex">\(1\)</span>，堆中恰有一棵 <span class="arithmatex">\(B_0\)</span>，故 <strong><span class="arithmatex">\(N_0 - N_1 = 1\)</span></strong>（即 <span class="arithmatex">\(N_0 = N_1 + 1\)</span>）。
+因此，当 <span class="arithmatex">\(N_0 &gt; N_1\)</span> 时，元素总数 <span class="arithmatex">\(n\)</span> <strong>必定为奇数，绝不可能为偶数</strong>。</li>
+</ul>
 <hr />
-<p><strong>3. 通用 <code>Merge</code> 循环在单点插入时的提前终止优化（Exercise 5.3）</strong>：
-- <strong>原因剖析</strong>：观察 §3.2 中 <code>Merge(H1, H2)</code> 的 <code>for</code> 循环条件：<code>for (i = 0, j = 1; j &lt;= H1-&gt;CurrentSize; i++, j *= 2)</code>。
-  该循环无条件地从第 <span class="arithmatex">\(0\)</span> 阶一直遍历到最高阶 <span class="arithmatex">\(\lfloor\log_2 N\rfloor\)</span>（即使在低阶早已没有进位 <code>Carry == NULL</code> 且 <code>H2</code> 已经全部合并完毕，循环依然会空转执行 <code>case 0</code> 或 <code>case 1</code> 直到最高位）。如果每次 <code>Insert</code> 都调用这个不提前退出的 <code>Merge</code>，那么第 <span class="arithmatex">\(k\)</span> 次插入固定耗时 <span class="arithmatex">\(\Theta(\log k)\)</span>，连续 <span class="arithmatex">\(n\)</span> 次插入的总耗时将变为 <span class="arithmatex">\(\sum_{k=1}^n \Theta(\log k) = \Theta(n\log n)\)</span>，破坏了 <span class="arithmatex">\(O(1)\)</span> 的摊还上界！
-- <strong>修复方法</strong>：在 <code>Merge</code>（或专门的 <code>Insert</code>）循环中增加<strong>提前终止条件</strong>：一旦某阶处理完毕后发现 <strong><code>H2</code> 中已无更高阶的树且当前进位 <code>Carry == NULL</code></strong>（对于单点插入，即遇到了第一个空位放下了进位树），立即 <code>break</code> 跳出循环！这样每次插入循环迭代的步数才真正等于“连续进位的次数 <span class="arithmatex">\(+ 1\)</span>”，从而严格保证 <span class="arithmatex">\(O(1)\)</span> 的摊还插入时间。</p>
+<p><strong>3. 通用 <code>Merge</code> 循环在单点插入时的提前终止优化（Exercise 5.3）</strong>：</p>
+<ul>
+<li>
+<p><strong>原因剖析</strong>：观察 §3.2 中 <code>Merge(H1, H2)</code> 的 <code>for</code> 循环条件：<code>for (i = 0, j = 1; j &lt;= H1-&gt;CurrentSize; i++, j *= 2)</code>。
+  该循环无条件地从第 <span class="arithmatex">\(0\)</span> 阶一直遍历到最高阶 <span class="arithmatex">\(\lfloor\log_2 N\rfloor\)</span>（即使在低阶早已没有进位 <code>Carry == NULL</code> 且 <code>H2</code> 已经全部合并完毕，循环依然会空转执行 <code>case 0</code> 或 <code>case 1</code> 直到最高位）。如果每次 <code>Insert</code> 都调用这个不提前退出的 <code>Merge</code>，那么第 <span class="arithmatex">\(k\)</span> 次插入固定耗时 <span class="arithmatex">\(\Theta(\log k)\)</span>，连续 <span class="arithmatex">\(n\)</span> 次插入的总耗时将变为 <span class="arithmatex">\(\sum_{k=1}^n \Theta(\log k) = \Theta(n\log n)\)</span>，破坏了 <span class="arithmatex">\(O(1)\)</span> 的摊还上界！</p>
+</li>
+<li>
+<p><strong>修复方法</strong>：在 <code>Merge</code>（或专门的 <code>Insert</code>）循环中增加<strong>提前终止条件</strong>：一旦某阶处理完毕后发现 <strong><code>H2</code> 中已无更高阶的树且当前进位 <code>Carry == NULL</code></strong>（对于单点插入，即遇到了第一个空位放下了进位树），立即 <code>break</code> 跳出循环！这样每次插入循环迭代的步数才真正等于“连续进位的次数 <span class="arithmatex">\(+ 1\)</span>”，从而严格保证 <span class="arithmatex">\(O(1)\)</span> 的摊还插入时间。</p>
+</li>
+</ul>
 </details>
 
 

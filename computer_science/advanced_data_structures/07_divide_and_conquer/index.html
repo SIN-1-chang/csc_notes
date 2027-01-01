@@ -500,6 +500,22 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -567,6 +583,34 @@
     
   
     01 AVL树和Splay树,摊还分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_red_black_and_b_plus_trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 红黑树与B+树
   
 
     
@@ -971,6 +1015,202 @@
     
   
     09 贪心算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_np_completeness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 NP完全性理论
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_approximation_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 近似算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_local_search/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 局部搜索
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../13_randomized_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 随机算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_parallel_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 并行算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../15_external_sorting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15 外部排序
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../16_final_review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期末总复习与易错陷阱
   
 
     
@@ -3135,39 +3375,56 @@
 <p><strong>1. 正确示例：证明 <span class="arithmatex">\(T(N) = 2T(\lfloor N/2 \rfloor) + N = O(N\log N)\)</span>（Slide 8）</strong></p>
 <ul>
 <li><strong>猜测</strong>：<span class="arithmatex">\(T(N) \le c N \log_2 N\)</span>（对所有 <span class="arithmatex">\(N \ge 2\)</span> 及某个待定常数 <span class="arithmatex">\(c &gt; 0\)</span>）。</li>
-<li><strong>归纳证明</strong>：假设对所有小于 <span class="arithmatex">\(N\)</span> 的正整数（特别是 <span class="arithmatex">\(m = \lfloor N/2 \rfloor\)</span>）有 <span class="arithmatex">\(T(\lfloor N/2 \rfloor) \le c \lfloor N/2 \rfloor \log_2 \lfloor N/2 \rfloor\)</span>。代入原递推式：
-  $<span class="arithmatex">\(\begin{aligned} T(N) &amp;\le 2\Big(c \lfloor N/2 \rfloor \log_2 \lfloor N/2 \rfloor\Big) + N \\ &amp;\le c N \log_2(N / 2) + N = c N (\log_2 N - \log_2 2) + N \\ &amp;= c N \log_2 N - (c - 1)N \le c N \log_2 N \qquad (\text{只需取 } c \ge 1) \end{aligned}\)</span>$
-  再检查边界基例 <span class="arithmatex">\(T(2) = 4, \ T(3) = 5\)</span>，只需把常数 <span class="arithmatex">\(c\)</span> 取得足够大（如 <span class="arithmatex">\(c \ge 2\)</span>）即可同时满足归纳基与归纳步。</li>
+<li><strong>归纳证明</strong>：假设对所有小于 <span class="arithmatex">\(N\)</span> 的正整数（特别是 <span class="arithmatex">\(m = \lfloor N/2 \rfloor\)</span>）有 <span class="arithmatex">\(T(\lfloor N/2 \rfloor) \le c \lfloor N/2 \rfloor \log_2 \lfloor N/2 \rfloor\)</span>。代入原递推式：</li>
 </ul>
+<div class="arithmatex">\[\begin{aligned} T(N) &amp;\le 2\Big(c \lfloor N/2 \rfloor \log_2 \lfloor N/2 \rfloor\Big) + N \\ &amp;\le c N \log_2(N / 2) + N = c N (\log_2 N - \log_2 2) + N \\ &amp;= c N \log_2 N - (c - 1)N \le c N \log_2 N \qquad (\text{只需取 } c \ge 1) \end{aligned}\]</div>
+<p>再检查边界基例 <span class="arithmatex">\(T(2) = 4, \ T(3) = 5\)</span>，只需把常数 <span class="arithmatex">\(c\)</span> 取得足够大（如 <span class="arithmatex">\(c \ge 2\)</span>）即可同时满足归纳基与归纳步。</p>
 <p><strong>2. 经典归纳陷阱与“减去低阶项”强化归纳法（Slide 9 &amp; 讲义例 7.3）</strong></p>
 <div class="admonition danger">
 <p class="admonition-title">核心考点：为什么在归纳步中绝不能寫出 <span class="arithmatex">\(\le cN + N = O(N)\)</span>？</p>
 <ul>
-<li><strong>错误示范（Slide 9）</strong>：对 <span class="arithmatex">\(T(N) = 2T(\lfloor N/2 \rfloor) + N\)</span>，若错误猜测 <span class="arithmatex">\(T(N) = O(N)\)</span>（即 <span class="arithmatex">\(T(m) \le cm\)</span>），代入后会得到：
-  $<span class="arithmatex">\(T(N) \le 2c\lfloor N/2 \rfloor + N \le cN + N = (c + 1)N \stackrel{?}{=} O(N) \quad (\times \text{ 严格错误！})\)</span>$
-  <strong>错误原因</strong>：数学归纳法要求在归纳步結束时必须<strong>严格恢复与归纳假设完全一致的形式 <span class="arithmatex">\(\le cN\)</span>（常数 <span class="arithmatex">\(c\)</span> 绝对不能变大）</strong>！如果每递归一层常数从 <span class="arithmatex">\(c\)</span> 变成 <span class="arithmatex">\(c+1\)</span>，递归 <span class="arithmatex">\(\log N\)</span> 层后常数就会膨胀为 <span class="arithmatex">\(c + \log N\)</span>，不再是常数！</li>
-<li><strong>正确技巧：当猜测本身是正确的（如 <span class="arithmatex">\(T(N) = 2T(N/2) + 1 = O(N)\)</span>），但直接代入 <span class="arithmatex">\(cN\)</span> 会多出 <span class="arithmatex">\(+1\)</span>（得到 <span class="arithmatex">\(cN + 1\)</span>）时怎么办？</strong>
-  此时应采用<strong>减去低阶项的强化归纳假设（Subtracting a lower-order term）</strong>——设 <span class="arithmatex">\(T(m) \le cm - d\)</span>（其中 <span class="arithmatex">\(d &gt; 0\)</span> 为待定常数）。代入递推式：
-  $<span class="arithmatex">\(T(N) = 2T(N/2) + 1 \le 2\left(c\frac{N}{2} - d\right) + 1 = cN - 2d + 1 \le cN - d \qquad (\text{只需取 } d \ge 1)\)</span>$
-  通过两个子问题各自贡献一个 <span class="arithmatex">\(-d\)</span>，产生 <span class="arithmatex">\(-2d\)</span> 来抵消多出的 <span class="arithmatex">\(+1\)</span>，完美保持了 <span class="arithmatex">\(\le cN - d\)</span> 的精确形式！</li>
+<li><strong>错误示范（Slide 9）</strong>：对 <span class="arithmatex">\(T(N) = 2T(\lfloor N/2 \rfloor) + N\)</span>，若错误猜测 <span class="arithmatex">\(T(N) = O(N)\)</span>（即 <span class="arithmatex">\(T(m) \le cm\)</span>），代入后会得到：</li>
 </ul>
 </div>
+<div class="arithmatex">\[T(N) \le 2c\lfloor N/2 \rfloor + N \le cN + N = (c + 1)N \stackrel{?}{=} O(N) \quad (\times \text{ 严格错误！})\]</div>
+<div class="highlight"><pre><span></span><code>  **错误原因**：数学归纳法要求在归纳步結束时必须**严格恢复与归纳假设完全一致的形式 $\le cN$（常数 $c$ 绝对不能变大）**！如果每递归一层常数从 $c$ 变成 $c+1$，递归 $\log N$ 层后常数就会膨胀为 $c + \log N$，不再是常数！
+
+- **正确技巧：当猜测本身是正确的（如 $T(N) = 2T(N/2) + 1 = O(N)$），但直接代入 $cN$ 会多出 $+1$（得到 $cN + 1$）时怎么办？**
+  此时应采用**减去低阶项的强化归纳假设（Subtracting a lower-order term）**——设 $T(m) \le cm - d$（其中 $d &gt; 0$ 为待定常数）。代入递推式：
+</code></pre></div>
+<div class="arithmatex">\[T(N) = 2T(N/2) + 1 \le 2\left(c\frac{N}{2} - d\right) + 1 = cN - 2d + 1 \le cN - d \qquad (\text{只需取 } d \ge 1)\]</div>
+<div class="highlight"><pre><span></span><code>  通过两个子问题各自贡献一个 $-d$，产生 $-2d$ 来抵消多出的 $+1$，完美保持了 $\le cN - d$ 的精确形式！
+</code></pre></div>
 <h3 id="13-recursion-tree-method">1.3 方法二：递归树法 (Recursion-Tree Method)<a class="headerlink" href="#13-recursion-tree-method" title="Permanent link">&para;</a></h3>
 <p>将递推式展开为一棵<strong>递归树</strong>（Recursion tree），根节点代表原问题的非递归开销 <span class="arithmatex">\(f(N)\)</span>，第 <span class="arithmatex">\(i\)</span> 层代表规模为 <span class="arithmatex">\(N/b^i\)</span> 的 <span class="arithmatex">\(a^i\)</span> 个子问题的非递归开销，叶子代表规模为 <span class="arithmatex">\(1\)</span> 的基准开销 <span class="arithmatex">\(\Theta(1)\)</span>。将树中所有层的开销累加即可求出总时间（既可直接求精确渐近阶，也可用于生成好的猜测再由代入法验证）。</p>
 <ol>
-<li><strong>等分递归树与老师板书 <span class="arithmatex">\(\dfrac{a}{b^c}\)</span> 判据（板书 <code>W8</code> Pages 8–11）</strong>：
-   考察 <span class="arithmatex">\(T(n) = aT(n/b) + n^c, \ T(1) = 1\)</span>。递归树深度为 <span class="arithmatex">\(\log_b n\)</span>：</li>
-<li>第 <span class="arithmatex">\(0\)</span> 层开销：<span class="arithmatex">\(n^c\)</span>；</li>
+<li>
+<p><strong>等分递归树与老师板书 <span class="arithmatex">\(\dfrac{a}{b^c}\)</span> 判据（板书 <code>W8</code> Pages 8–11）</strong>：
+   考察 <span class="arithmatex">\(T(n) = aT(n/b) + n^c, \ T(1) = 1\)</span>。递归树深度为 <span class="arithmatex">\(\log_b n\)</span>：</p>
+</li>
+<li>
+<p>第 <span class="arithmatex">\(0\)</span> 层开销：<span class="arithmatex">\(n^c\)</span>；</p>
+</li>
 <li>第 <span class="arithmatex">\(1\)</span> 层开销：<span class="arithmatex">\(a \cdot \left(\frac{n}{b}\right)^c = n^c \left(\frac{a}{b^c}\right)\)</span>；</li>
-<li>第 <span class="arithmatex">\(i\)</span> 层开销：<span class="arithmatex">\(a^i \cdot \left(\frac{n}{b^i}\right)^c = n^c \left(\frac{a}{b^c}\right)^i\)</span>。
-   对所有层从 <span class="arithmatex">\(i = 0\)</span> 到 <span class="arithmatex">\(\log_b n\)</span> 求等比级数和，完全取决于公比 <span class="arithmatex">\(r = \dfrac{a}{b^c}\)</span> 与 <span class="arithmatex">\(1\)</span> 的大小关系：</li>
-<li><strong>情形 A（<span class="arithmatex">\(\dfrac{a}{b^c} &lt; 1\)</span>，每层开销按等比级数递减，根主导）</strong>：如 <span class="arithmatex">\(T(N) = 3T(N/4) + cN^2\)</span>（公比 <span class="arithmatex">\(\frac{3}{16} &lt; 1\)</span>），总和收敛于首项的常数倍：<span class="arithmatex">\(T(n) = O(n^c)\)</span>；</li>
+<li>
+<p>第 <span class="arithmatex">\(i\)</span> 层开销：<span class="arithmatex">\(a^i \cdot \left(\frac{n}{b^i}\right)^c = n^c \left(\frac{a}{b^c}\right)^i\)</span>。
+   对所有层从 <span class="arithmatex">\(i = 0\)</span> 到 <span class="arithmatex">\(\log_b n\)</span> 求等比级数和，完全取决于公比 <span class="arithmatex">\(r = \dfrac{a}{b^c}\)</span> 与 <span class="arithmatex">\(1\)</span> 的大小关系：</p>
+</li>
+<li>
+<p><strong>情形 A（<span class="arithmatex">\(\dfrac{a}{b^c} &lt; 1\)</span>，每层开销按等比级数递减，根主导）</strong>：如 <span class="arithmatex">\(T(N) = 3T(N/4) + cN^2\)</span>（公比 <span class="arithmatex">\(\frac{3}{16} &lt; 1\)</span>），总和收敛于首项的常数倍：<span class="arithmatex">\(T(n) = O(n^c)\)</span>；</p>
+</li>
 <li><strong>情形 B（<span class="arithmatex">\(\dfrac{a}{b^c} = 1\)</span>，每层开销全部相等）</strong>：如 <span class="arithmatex">\(T(n) = 2T(n/2) + n\)</span>（公比 <span class="arithmatex">\(\frac{2}{2^1} = 1\)</span>），共 <span class="arithmatex">\(\log_b n\)</span> 层每层均为 <span class="arithmatex">\(n^c\)</span>，故 <span class="arithmatex">\(T(n) = \Theta(n^c \log_b n)\)</span>；</li>
-<li><strong>情形 C（<span class="arithmatex">\(\dfrac{a}{b^c} &gt; 1\)</span>，每层开销按等比级数递增，叶子主导）</strong>：如 <span class="arithmatex">\(T(n) = 2T(n/2) + \sqrt{n}\)</span>（公比 <span class="arithmatex">\(\frac{2}{\sqrt{2}} = \sqrt{2} &gt; 1\)</span>），等比级数和由最后一层（<span class="arithmatex">\(i = \log_b n\)</span>）主导。利用对数换底公式 <span class="arithmatex">\(a^{\log_b n} = \left(b^{\log_b a}\right)^{\log_b n} = \left(b^{\log_b n}\right)^{\log_b a} = n^{\log_b a}\)</span>：
-     $<span class="arithmatex">\(T(n) = \Theta\left(n^c \left(\frac{a}{b^c}\right)^{\log_b n}\right) = \Theta\left(n^c \frac{a^{\log_b n}}{(b^{\log_b n})^c}\right) = \Theta\left(a^{\log_b n}\right) = \Theta\left(n^{\log_b a}\right)\)</span>$</li>
-<li><strong>非均匀划分递归树：<span class="arithmatex">\(T(N) = T(N/3) + T(2N/3) + cN\)</span>（Slide 11）</strong>：
-   每次将问题分为 <span class="arithmatex">\(1/3\)</span> 和 <span class="arithmatex">\(2/3\)</span> 两部分。在到达最早叶子之前，每一层所有子问题的规模之和恒为 <span class="arithmatex">\(\left(\frac{1}{3} + \frac{2}{3}\right)^i N = N\)</span>，故每层开销恒为 <span class="arithmatex">\(cN\)</span>！</li>
-<li>最短路径（一路走 <span class="arithmatex">\(N/3\)</span>）深度为 <span class="arithmatex">\(\log_3 N\)</span> <span class="arithmatex">\(\implies T(N) \ge cN\log_3 N = \Omega(N\log N)\)</span>；</li>
+<li><strong>情形 C（<span class="arithmatex">\(\dfrac{a}{b^c} &gt; 1\)</span>，每层开销按等比级数递增，叶子主导）</strong>：如 <span class="arithmatex">\(T(n) = 2T(n/2) + \sqrt{n}\)</span>（公比 <span class="arithmatex">\(\frac{2}{\sqrt{2}} = \sqrt{2} &gt; 1\)</span>），等比级数和由最后一层（<span class="arithmatex">\(i = \log_b n\)</span>）主导。利用对数换底公式 <span class="arithmatex">\(a^{\log_b n} = \left(b^{\log_b a}\right)^{\log_b n} = \left(b^{\log_b n}\right)^{\log_b a} = n^{\log_b a}\)</span>：</li>
+</ol>
+<div class="arithmatex">\[T(n) = \Theta\left(n^c \left(\frac{a}{b^c}\right)^{\log_b n}\right) = \Theta\left(n^c \frac{a^{\log_b n}}{(b^{\log_b n})^c}\right) = \Theta\left(a^{\log_b n}\right) = \Theta\left(n^{\log_b a}\right)\]</div>
+<ol>
+<li>
+<p><strong>非均匀划分递归树：<span class="arithmatex">\(T(N) = T(N/3) + T(2N/3) + cN\)</span>（Slide 11）</strong>：
+   每次将问题分为 <span class="arithmatex">\(1/3\)</span> 和 <span class="arithmatex">\(2/3\)</span> 两部分。在到达最早叶子之前，每一层所有子问题的规模之和恒为 <span class="arithmatex">\(\left(\frac{1}{3} + \frac{2}{3}\right)^i N = N\)</span>，故每层开销恒为 <span class="arithmatex">\(cN\)</span>！</p>
+</li>
+<li>
+<p>最短路径（一路走 <span class="arithmatex">\(N/3\)</span>）深度为 <span class="arithmatex">\(\log_3 N\)</span> <span class="arithmatex">\(\implies T(N) \ge cN\log_3 N = \Omega(N\log N)\)</span>；</p>
+</li>
 <li>最长路径（一路走 <span class="arithmatex">\(2N/3\)</span>）深度为 <span class="arithmatex">\(\log_{3/2} N\)</span>（树并非满树，后面几层开销 <span class="arithmatex">\(&lt; cN\)</span>）<span class="arithmatex">\(\implies T(N) \le cN\log_{3/2} N = O(N\log N)\)</span>。</li>
 <li>代入法严格验证：取 <span class="arithmatex">\(T(N) \le d N \log_2 N\)</span>，代入得 <span class="arithmatex">\(T(N) \le d N \log_2 N - dN\left(\log_2 3 - \frac{2}{3}\right) + cN \le d N \log_2 N\)</span>（只需取常数 <span class="arithmatex">\(d \ge \frac{c}{\log_2 3 - 2/3}\)</span>），证得 <span class="arithmatex">\(T(N) = \Theta(N\log N)\)</span>。</li>
 </ol>
@@ -3203,11 +3460,13 @@
 </tr>
 </tbody>
 </table>
-<p><strong>高频典型算例速查（Slides 12, 15, 16 &amp; 讲义例 7.6）</strong>：
-- <span class="arithmatex">\(T(N) = 2T(N/2) + N\log N\)</span>：此处 <span class="arithmatex">\(a = b = 2 \implies N^{\log_b a} = N\)</span>。虽然 <span class="arithmatex">\(N\log N\)</span> 渐近大于 <span class="arithmatex">\(N\)</span>，但 <span class="arithmatex">\(\frac{N\log N}{N} = \log N = o(N^\epsilon)\)</span>（<strong>不是多项式级大于，不满足标准形式 Case 3</strong>！）。直接套用<strong>形式三</strong>（<span class="arithmatex">\(a=b=2, \ k=1, \ p=1 \implies a = b^k\)</span>），立得 <strong><span class="arithmatex">\(T(N) = \Theta(N\log^2 N)\)</span></strong>！
-- <span class="arithmatex">\(T(N) = 4T(N/2) + N\log N\)</span>：<span class="arithmatex">\(a = 4, b = 2 \implies N^{\log_b a} = N^2\)</span>。因为 <span class="arithmatex">\(N\log N = O(N^{2 - \epsilon})\)</span>（取 <span class="arithmatex">\(\epsilon = 0.5\)</span>），满足标准形式 Case 1（或形式三 <span class="arithmatex">\(a = 4 &gt; 2^1 = b^k\)</span>），立得 <strong><span class="arithmatex">\(T(N) = \Theta(N^2)\)</span></strong>（注意：此题不能直接套形式二，因为 <span class="arithmatex">\(af(N/b) = 4(N/2)\log(N/2) = 2N\log N - 2N\)</span> 与 <span class="arithmatex">\(f(N)\)</span> 的比值不是精确常数）。
-- <span class="arithmatex">\(T(N) = 2T(N/2) + \dfrac{N}{\log N}\)</span>：套用形式三（<span class="arithmatex">\(a = b = 2, \ k = 1, \ p = -1\)</span>，处于调和级数临界点），立得 <strong><span class="arithmatex">\(T(N) = \Theta(N\log\log N)\)</span></strong>。
-- <span class="arithmatex">\(T(N) = 2T(N/2) + \dfrac{N}{\log^2 N}\)</span>：套用形式三（<span class="arithmatex">\(a = b = 2, \ k = 1, \ p = -2 &lt; -1\)</span>，级数 <span class="arithmatex">\(\sum \frac{1}{j^2} = \frac{\pi^2}{6}\)</span> 收敛），立得 <strong><span class="arithmatex">\(T(N) = \Theta(N)\)</span></strong>。</p>
+<p><strong>高频典型算例速查（Slides 12, 15, 16 &amp; 讲义例 7.6）</strong>：</p>
+<ul>
+<li><span class="arithmatex">\(T(N) = 2T(N/2) + N\log N\)</span>：此处 <span class="arithmatex">\(a = b = 2 \implies N^{\log_b a} = N\)</span>。虽然 <span class="arithmatex">\(N\log N\)</span> 渐近大于 <span class="arithmatex">\(N\)</span>，但 <span class="arithmatex">\(\frac{N\log N}{N} = \log N = o(N^\epsilon)\)</span>（<strong>不是多项式级大于，不满足标准形式 Case 3</strong>！）。直接套用<strong>形式三</strong>（<span class="arithmatex">\(a=b=2, \ k=1, \ p=1 \implies a = b^k\)</span>），立得 <strong><span class="arithmatex">\(T(N) = \Theta(N\log^2 N)\)</span></strong>！</li>
+<li><span class="arithmatex">\(T(N) = 4T(N/2) + N\log N\)</span>：<span class="arithmatex">\(a = 4, b = 2 \implies N^{\log_b a} = N^2\)</span>。因为 <span class="arithmatex">\(N\log N = O(N^{2 - \epsilon})\)</span>（取 <span class="arithmatex">\(\epsilon = 0.5\)</span>），满足标准形式 Case 1（或形式三 <span class="arithmatex">\(a = 4 &gt; 2^1 = b^k\)</span>），立得 <strong><span class="arithmatex">\(T(N) = \Theta(N^2)\)</span></strong>（注意：此题不能直接套形式二，因为 <span class="arithmatex">\(af(N/b) = 4(N/2)\log(N/2) = 2N\log N - 2N\)</span> 与 <span class="arithmatex">\(f(N)\)</span> 的比值不是精确常数）。</li>
+<li><span class="arithmatex">\(T(N) = 2T(N/2) + \dfrac{N}{\log N}\)</span>：套用形式三（<span class="arithmatex">\(a = b = 2, \ k = 1, \ p = -1\)</span>，处于调和级数临界点），立得 <strong><span class="arithmatex">\(T(N) = \Theta(N\log\log N)\)</span></strong>。</li>
+<li><span class="arithmatex">\(T(N) = 2T(N/2) + \dfrac{N}{\log^2 N}\)</span>：套用形式三（<span class="arithmatex">\(a = b = 2, \ k = 1, \ p = -2 &lt; -1\)</span>，级数 <span class="arithmatex">\(\sum \frac{1}{j^2} = \frac{\pi^2}{6}\)</span> 收敛），立得 <strong><span class="arithmatex">\(T(N) = \Theta(N)\)</span></strong>。</li>
+</ul>
 <details>
 <summary>点击展开：不均匀分治的终极武器——Akra-Bazzi 公式（讲义 §7.3.1 补充）</summary>
 <p>对于子问题缩放比例不相同的一般线性递推式：</p>
@@ -3230,30 +3489,40 @@
 <li><strong>分治法（Divide and Conquer）设计思路</strong>：</li>
 <li><strong>预处理排序（Pre-sorting）</strong>：在进入递归前，先将所有点分别按 <span class="arithmatex">\(x\)</span> 坐标和 <span class="arithmatex">\(y\)</span> 坐标排序，得到两个有序数组 <span class="arithmatex">\(P_x\)</span> 和 <span class="arithmatex">\(P_y\)</span>（耗时 <span class="arithmatex">\(O(N\log N)\)</span>）。</li>
 <li><strong>Divide（划分）</strong>：取 <span class="arithmatex">\(P_x\)</span> 的中位数位置画一条垂直分割线 <span class="arithmatex">\(x = \bar{x}\)</span>，将点集均匀切分为左半集 <span class="arithmatex">\(L\)</span>（<span class="arithmatex">\(\lfloor N/2 \rfloor\)</span> 个点）和右半集 <span class="arithmatex">\(R\)</span>（<span class="arithmatex">\(\lceil N/2 \rceil\)</span> 个点），并通过一次线性扫描将 <span class="arithmatex">\(P_y\)</span> 拆分为保持 <span class="arithmatex">\(y\)</span> 坐标有序的 <span class="arithmatex">\(L_y\)</span> 和 <span class="arithmatex">\(R_y\)</span>（耗时 <span class="arithmatex">\(O(N)\)</span>）。</li>
-<li><strong>Conquer（递归求解左右半区）</strong>：分别在左半区和右半区递归找出最近点对，记最小距离分别为 <span class="arithmatex">\(\delta_L\)</span> 和 <span class="arithmatex">\(\delta_R\)</span>，令当前已知最小距离为：
-     $<span class="arithmatex">\(\delta = \min(\delta_L, \delta_R)\)</span>$</li>
-<li><strong>Combine（寻找跨越分割线的更近点对 <code>ClosestSplitPair</code>）</strong>：
-     这是决定整个算法复杂度的命门！因为 <span class="arithmatex">\(a = b = 2\)</span>：<ul>
+<li><strong>Conquer（递归求解左右半区）</strong>：分别在左半区和右半区递归找出最近点对，记最小距离分别为 <span class="arithmatex">\(\delta_L\)</span> 和 <span class="arithmatex">\(\delta_R\)</span>，令当前已知最小距离为：</li>
+</ul>
+<div class="arithmatex">\[\delta = \min(\delta_L, \delta_R)\]</div>
+<ol>
+<li>
+<p><strong>Combine（寻找跨越分割线的更近点对 <code>ClosestSplitPair</code>）</strong>：
+     这是决定整个算法复杂度的命门！因为 <span class="arithmatex">\(a = b = 2\)</span>：</p>
+<ul>
 <li>如果在合并阶段使用暴力两两检查，耗时 <span class="arithmatex">\(f(N) = cN^2\)</span>，则 <span class="arithmatex">\(T(N) = 2T(N/2) + cN^2 = O(N^2)\)</span>，毫无改进（Slide 5）！</li>
 <li>如果在每层递归内部重新对条带内的点按 <span class="arithmatex">\(y\)</span> 排序，耗时 <span class="arithmatex">\(f(N) = O(N\log N)\)</span>，则 <span class="arithmatex">\(T(N) = 2T(N/2) + O(N\log N) = O(N\log^2 N)\)</span>；</li>
 <li><strong>目标</strong>：必须在<strong>线性时间 <span class="arithmatex">\(f(N) = O(N)\)</span></strong> 内完成跨界最近点对的查找，从而使 <span class="arithmatex">\(T(N) = 2T(N/2) + O(N) = O(N\log N)\)</span>！</li>
 </ul>
 </li>
-</ul>
+</ol>
 <p><strong>如何在 <span class="arithmatex">\(O(N)\)</span> 时间内完成中心 <span class="arithmatex">\(\delta\)</span>-条带（<span class="arithmatex">\(\delta\)</span>-strip）扫描？（Slide 6 &amp; 板书 <code>W8</code> Pages 5–6）</strong></p>
 <ol>
 <li><strong>水平筛选 <span class="arithmatex">\(\delta\)</span>-strip</strong>：若一对跨界点 <span class="arithmatex">\((p_L, p_R)\)</span> 的距离小于 <span class="arithmatex">\(\delta\)</span>，则它们到分割线 <span class="arithmatex">\(x = \bar{x}\)</span> 的水平距离必定都小于 <span class="arithmatex">\(\delta\)</span>。因此，我们只需遍历已按 <span class="arithmatex">\(y\)</span> 坐标排好序的数组 <span class="arithmatex">\(P_y\)</span>，将满足 <span class="arithmatex">\(\vert{}x - \bar{x}\vert{} &lt; \delta\)</span> 的点按顺序提取到数组 <span class="arithmatex">\(S_y = (q_1, q_2, \dots, q_k)\)</span> 中（此步耗时 <span class="arithmatex">\(O(N)\)</span>，且 <span class="arithmatex">\(S_y\)</span> <strong>天然按 <span class="arithmatex">\(y\)</span> 坐标递增有序</strong>！注意在最坏情况下条带内的点数 <code>NumPointsInStrip</code> 仍可能等于 <span class="arithmatex">\(N\)</span>）。</li>
-<li><strong>竖直截断与八格抽屉原理（最多向后检查 7 个点！）</strong>：
+<li>
+<p><strong>竖直截断与八格抽屉原理（最多向后检查 7 个点！）</strong>：
    对于条带中的每个点 <span class="arithmatex">\(q_i\)</span>，我们只需向后检查满足纵坐标之差 <strong><code>Dist_y(q_i, q_j) &lt; delta</code></strong> 的后续点 <span class="arithmatex">\(q_j \ (j &gt; i)\)</span>；一旦发现 <span class="arithmatex">\(q_j.y - q_i.y \ge \delta\)</span>，立即 <strong><code>break</code> 跳出内层循环</strong>！
    <strong>为什么内层循环对每个 <span class="arithmatex">\(q_i\)</span> 最多只会检查后面的 <span class="arithmatex">\(7\)</span> 个点？（几何打包证明）</strong>：
    考察以 <span class="arithmatex">\(q_i\)</span> 所在水平线为底边、跨越分割线左右各宽 <span class="arithmatex">\(\delta\)</span>、向上高为 <span class="arithmatex">\(\delta\)</span> 的 <strong><span class="arithmatex">\(2\delta \times \delta\)</span> 矩形区域</strong>（所有满足 <span class="arithmatex">\(q_j.y \in [q_i.y, q_i.y + \delta)\)</span> 的候选点 <span class="arithmatex">\(q_j\)</span> 都必须落在这个矩形内）。
-   我们将这个 <span class="arithmatex">\(2\delta \times \delta\)</span> 的矩形平分为 <strong><span class="arithmatex">\(8\)</span> 个边长为 <span class="arithmatex">\(\dfrac{\delta}{2} \times \dfrac{\delta}{2}\)</span> 的小正方形</strong>（左半区 4 个，右半区 4 个）：</li>
-<li>每个小正方形完全位于左半区 <span class="arithmatex">\(L\)</span> 或完全位于右半区 <span class="arithmatex">\(R\)</span>；</li>
-<li>每个小正方形的最大内部距离为其对角线长度：
-     $<span class="arithmatex">\(d_{\text{diag}} = \sqrt{\left(\frac{\delta}{2}\right)^2 + \left(\frac{\delta}{2}\right)^2} = \frac{\delta}{\sqrt{2}} &lt; \delta\)</span>$</li>
+   我们将这个 <span class="arithmatex">\(2\delta \times \delta\)</span> 的矩形平分为 <strong><span class="arithmatex">\(8\)</span> 个边长为 <span class="arithmatex">\(\dfrac{\delta}{2} \times \dfrac{\delta}{2}\)</span> 的小正方形</strong>（左半区 4 个，右半区 4 个）：</p>
+</li>
+<li>
+<p>每个小正方形完全位于左半区 <span class="arithmatex">\(L\)</span> 或完全位于右半区 <span class="arithmatex">\(R\)</span>；</p>
+</li>
+<li>每个小正方形的最大内部距离为其对角线长度：</li>
+</ol>
+<div class="arithmatex">\[d_{\text{diag}} = \sqrt{\left(\frac{\delta}{2}\right)^2 + \left(\frac{\delta}{2}\right)^2} = \frac{\delta}{\sqrt{2}} &lt; \delta\]</div>
+<ul>
 <li>由于同属左半区（或同属右半区）的任意两点之间的距离已知<strong>至少为 <span class="arithmatex">\(\delta\)</span></strong>，根据抽屉原理，<strong>每个 <span class="arithmatex">\(\frac{\delta}{2} \times \frac{\delta}{2}\)</span> 小正方形内至多只能包含 <span class="arithmatex">\(1\)</span> 个点</strong>！（极端最坏情况如 Slide 6 左下角图所示：在分割线与左右边界的角点上恰好重合放置）。</li>
 <li>因此，整个 <span class="arithmatex">\(2\delta \times \delta\)</span> 矩形区域内总共<strong>至多只能容纳 <span class="arithmatex">\(8\)</span> 个点</strong>！扣除起点 <span class="arithmatex">\(q_i\)</span> 自身后，排在 <span class="arithmatex">\(q_i\)</span> 后面的候选点<strong>至多只有 <span class="arithmatex">\(7\)</span> 个</strong>！</li>
-</ol>
+</ul>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="cm">/* PPT Slide 6 &amp; 板书 W8 Page 6: 线性时间检查 delta-strip 内的跨界点对 */</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="cm">/* S_y (即 P[]) 包含所有在条带 |x - x_bar| &lt; delta 内的点，且已按 y 坐标递增排好序 */</span>
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">NumPointsInStrip</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
@@ -3282,13 +3551,17 @@
 <h3 id="31-counting-inversions-w8-pages-24">3.1 逆序对计数 (Counting Inversions — 板书 <code>W8</code> Pages 2–4)<a class="headerlink" href="#31-counting-inversions-w8-pages-24" title="Permanent link">&para;</a></h3>
 <p><strong>问题描述</strong>：给定长度为 <span class="arithmatex">\(n\)</span> 的数组 <span class="arithmatex">\(A[1..n]\)</span>，若下标对 <span class="arithmatex">\((i, j)\)</span> 满足 <strong><span class="arithmatex">\(i &lt; j\)</span> 且 <span class="arithmatex">\(A[i] &gt; A[j]\)</span></strong>，则称 <span class="arithmatex">\((i, j)\)</span> 为一个<strong>逆序对</strong>（Inversion）。数组的最大可能逆序对数为完全逆序时的 <span class="arithmatex">\(\binom{n}{2} = \frac{n(n-1)}{2}\)</span>。</p>
 <p><strong>分治策略（借力归并排序 <code>Sort-and-CountInv</code>）</strong>：
-将数组平分为左半部 <span class="arithmatex">\(L\)</span> 和右半部 <span class="arithmatex">\(R\)</span>，所有的逆序对 <span class="arithmatex">\((i, j)\)</span> 被划分为三类：
-1. <strong>左内部逆序对（Left inversions）</strong>：<span class="arithmatex">\(i, j \in L\)</span>，由左半递归计数返回；
-2. <strong>右内部逆序对（Right inversions）</strong>：<span class="arithmatex">\(i, j \in R\)</span>，由右半递归计数返回；
-3. <strong>跨越中点的分裂逆序对（Split inversions）</strong>：<span class="arithmatex">\(i \in L\)</span> 且 <span class="arithmatex">\(j \in R\)</span>，由合并过程 <code>Merge-and-CountSplit</code> 统计。</p>
-<p>为了在 <span class="arithmatex">\(O(n)\)</span> 时间内数出所有的分裂逆序对，我们在递归计数后顺便返回<strong>已排好序</strong>的左半数组 <span class="arithmatex">\(B\)</span> 和右半数组 <span class="arithmatex">\(C\)</span>（各自长度为 <span class="arithmatex">\(n/2\)</span>）。用双指针 <span class="arithmatex">\(i, j\)</span> 归并 <span class="arithmatex">\(B\)</span> 和 <span class="arithmatex">\(C\)</span> 到输出数组 <span class="arithmatex">\(D\)</span>：
-- 若 <strong><span class="arithmatex">\(B[i] \le C[j]\)</span></strong>：将 <span class="arithmatex">\(B[i]\)</span> 放入 <span class="arithmatex">\(D[k]\)</span>，此时 <span class="arithmatex">\(B[i]\)</span> 小于等于 <span class="arithmatex">\(C\)</span> 中所有剩余元素，<strong>不产生任何分裂逆序对</strong>，<span class="arithmatex">\(i \gets i + 1\)</span>；
-- 若 <strong><span class="arithmatex">\(B[i] &gt; C[j]\)</span></strong>：将 <span class="arithmatex">\(C[j]\)</span> 放入 <span class="arithmatex">\(D[k]\)</span>。由于左半数组 <span class="arithmatex">\(B\)</span> 是递增有序的，既然 <span class="arithmatex">\(B[i] &gt; C[j]\)</span>，那么<strong><span class="arithmatex">\(B\)</span> 中从下标 <span class="arithmatex">\(i\)</span> 到末尾 <span class="arithmatex">\(\frac{n}{2}\)</span> 的所有剩余元素全都严格大于 <span class="arithmatex">\(C[j]\)</span></strong>！因此，这一个右侧元素 <span class="arithmatex">\(C[j]\)</span> 与 <span class="arithmatex">\(B\)</span> 中剩余元素恰好构成了 <strong><span class="arithmatex">\(\left(\dfrac{n}{2} - i + 1\right)\)</span> 个分裂逆序对</strong>！直接累加 <code>splitInv += n/2 - i + 1</code>，然后 <span class="arithmatex">\(j \gets j + 1\)</span>。</p>
+将数组平分为左半部 <span class="arithmatex">\(L\)</span> 和右半部 <span class="arithmatex">\(R\)</span>，所有的逆序对 <span class="arithmatex">\((i, j)\)</span> 被划分为三类：</p>
+<ol>
+<li><strong>左内部逆序对（Left inversions）</strong>：<span class="arithmatex">\(i, j \in L\)</span>，由左半递归计数返回；</li>
+<li><strong>右内部逆序对（Right inversions）</strong>：<span class="arithmatex">\(i, j \in R\)</span>，由右半递归计数返回；</li>
+<li><strong>跨越中点的分裂逆序对（Split inversions）</strong>：<span class="arithmatex">\(i \in L\)</span> 且 <span class="arithmatex">\(j \in R\)</span>，由合并过程 <code>Merge-and-CountSplit</code> 统计。</li>
+</ol>
+<p>为了在 <span class="arithmatex">\(O(n)\)</span> 时间内数出所有的分裂逆序对，我们在递归计数后顺便返回<strong>已排好序</strong>的左半数组 <span class="arithmatex">\(B\)</span> 和右半数组 <span class="arithmatex">\(C\)</span>（各自长度为 <span class="arithmatex">\(n/2\)</span>）。用双指针 <span class="arithmatex">\(i, j\)</span> 归并 <span class="arithmatex">\(B\)</span> 和 <span class="arithmatex">\(C\)</span> 到输出数组 <span class="arithmatex">\(D\)</span>：</p>
+<ul>
+<li>若 <strong><span class="arithmatex">\(B[i] \le C[j]\)</span></strong>：将 <span class="arithmatex">\(B[i]\)</span> 放入 <span class="arithmatex">\(D[k]\)</span>，此时 <span class="arithmatex">\(B[i]\)</span> 小于等于 <span class="arithmatex">\(C\)</span> 中所有剩余元素，<strong>不产生任何分裂逆序对</strong>，<span class="arithmatex">\(i \gets i + 1\)</span>；</li>
+<li>若 <strong><span class="arithmatex">\(B[i] &gt; C[j]\)</span></strong>：将 <span class="arithmatex">\(C[j]\)</span> 放入 <span class="arithmatex">\(D[k]\)</span>。由于左半数组 <span class="arithmatex">\(B\)</span> 是递增有序的，既然 <span class="arithmatex">\(B[i] &gt; C[j]\)</span>，那么<strong><span class="arithmatex">\(B\)</span> 中从下标 <span class="arithmatex">\(i\)</span> 到末尾 <span class="arithmatex">\(\frac{n}{2}\)</span> 的所有剩余元素全都严格大于 <span class="arithmatex">\(C[j]\)</span></strong>！因此，这一个右侧元素 <span class="arithmatex">\(C[j]\)</span> 与 <span class="arithmatex">\(B\)</span> 中剩余元素恰好构成了 <strong><span class="arithmatex">\(\left(\dfrac{n}{2} - i + 1\right)\)</span> 个分裂逆序对</strong>！直接累加 <code>splitInv += n/2 - i + 1</code>，然后 <span class="arithmatex">\(j \gets j + 1\)</span>。</li>
+</ul>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="cm">/* 老师板书 W8 Pages 3-4: 归并排序并统计逆序对 O(n log n) */</span>
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="p">(</span><span class="n">Array</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="p">)</span><span class="w"> </span><span class="n">Sort_and_CountInv</span><span class="p">(</span><span class="n">Array</span><span class="w"> </span><span class="n">A</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="n">A</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
@@ -3331,18 +3604,18 @@ A \cdot B = (A_H B_H) \cdot 10^n + (A_H B_L + A_L B_H) \cdot 10^{n/2} + A_L B_L
 <ul>
 <li><strong>朴素分治的失败</strong>：上式包含 <span class="arithmatex">\(A_H B_H, \ A_H B_L, \ A_L B_H, \ A_L B_L\)</span> 共 <strong><span class="arithmatex">\(4\)</span> 次</strong>规模为 <span class="arithmatex">\(n/2\)</span> 的乘法，递推式为 <span class="arithmatex">\(T(n) = 4T(n/2) + O(n)\)</span>。由主定理 Case 1 知 <span class="arithmatex">\(T(n) = \Theta(n^{\log_2 4}) = \Theta(n^2)\)</span>，毫无加速！</li>
 <li><strong>Karatsuba 的神来之笔（代数消元将 4 次乘法降为 3 次乘法）</strong>：
-  注意到 <span class="arithmatex">\(A_H B_H\)</span> 和 <span class="arithmatex">\(A_L B_L\)</span> 本来就必须算，而中间的交叉项 <span class="arithmatex">\(A_H B_L + A_L B_H\)</span> 可以通过<strong>1 次乘法加几次加减法</strong>湊出来（板书形式与讲义形式等价）：
-  $$
-  \begin{aligned}
-  A_H B_L + A_L B_H &amp;= A_H B_H + A_L B_L - (A_H - A_L)(B_H - B_L) \qquad (\text{老师板书公式}) \
-  &amp;= (A_H + A_L)(B_H + B_L) - A_H B_H - A_L B_L \qquad (\text{讲义公式})
-  \end{aligned}
-  $$
-  这样，每层只需递归计算 <strong><span class="arithmatex">\(3\)</span> 个</strong>规模为 <span class="arithmatex">\(n/2\)</span> 的乘法：<span class="arithmatex">\(P_1 = A_H B_H\)</span>、<span class="arithmatex">\(P_2 = A_L B_L\)</span> 和 <span class="arithmatex">\(P_3 = (A_H - A_L)(B_H - B_L)\)</span>！递推式降为：
-  $$
-  T(n) = 3T(n / 2) + O(n) \implies T(n) = \Theta\left(n^{\log_2 3}\right) \approx O\left(n^{1.585}\right) \ll O(n^2)
-  $$</li>
+  注意到 <span class="arithmatex">\(A_H B_H\)</span> 和 <span class="arithmatex">\(A_L B_L\)</span> 本来就必须算，而中间的交叉项 <span class="arithmatex">\(A_H B_L + A_L B_H\)</span> 可以通过<strong>1 次乘法加几次加减法</strong>湊出来（板书形式与讲义形式等价）：</li>
 </ul>
+<div class="arithmatex">\[
+\begin{aligned}
+A_H B_L + A_L B_H &amp;= A_H B_H + A_L B_L - (A_H - A_L)(B_H - B_L) \qquad (\text{老师板书公式}) \\
+&amp;= (A_H + A_L)(B_H + B_L) - A_H B_H - A_L B_L \qquad (\text{讲义公式})
+\end{aligned}
+\]</div>
+<p>这样，每层只需递归计算 <strong><span class="arithmatex">\(3\)</span> 个</strong>规模为 <span class="arithmatex">\(n/2\)</span> 的乘法：<span class="arithmatex">\(P_1 = A_H B_H\)</span>、<span class="arithmatex">\(P_2 = A_L B_L\)</span> 和 <span class="arithmatex">\(P_3 = (A_H - A_L)(B_H - B_L)\)</span>！递推式降为：</p>
+<div class="arithmatex">\[
+T(n) = 3T(n / 2) + O(n) \implies T(n) = \Theta\left(n^{\log_2 3}\right) \approx O\left(n^{1.585}\right) \ll O(n^2)
+\]</div>
 <p><strong>2. Strassen 矩阵快速乘法（1969）</strong></p>
 <p>将两个 <span class="arithmatex">\(n \times n\)</span> 方阵 <span class="arithmatex">\(A, B\)</span> 均分为四个 <span class="arithmatex">\(\frac{n}{2} \times \frac{n}{2}\)</span> 的子分块矩阵 <span class="arithmatex">\(\begin{pmatrix} A_1 &amp; A_2 \\ A_3 &amp; A_4 \end{pmatrix}\)</span> 与 <span class="arithmatex">\(\begin{pmatrix} B_1 &amp; B_2 \\ B_3 &amp; B_4 \end{pmatrix}\)</span>。
 朴素分块乘法需要计算 <span class="arithmatex">\(8\)</span> 次子矩阵乘法（<span class="arithmatex">\(T(n) = 8T(n/2) + O(n^2) = \Theta(n^{\log_2 8}) = \Theta(n^3)\)</span>）。
@@ -3361,52 +3634,74 @@ T(n) = 7T(n / 2) + O(n^2) \implies T(n) = \Theta\left(n^{\log_2 7}\right) \appro
 <details>
 <summary>点击展开：五元组中位数的中位数算法（BFPRT 最坏 O(n) 选择）与 FFT 原理（讲义 §7.2.4 &amp; §7.3.2）</summary>
 <p><strong>1. 确定性线性时间选择算法（Selection in Worst-Case <span class="arithmatex">\(O(n)\)</span> Time）</strong></p>
-<p>要在未排序的 <span class="arithmatex">\(n\)</span> 个元素中找出第 <span class="arithmatex">\(k\)</span> 小的元素，快速选择（Quickselect）在最坏情况下若每次选到极值作为主元（Pivot），会退化为 <span class="arithmatex">\(T(n) = T(n-1) + O(n) = O(n^2)\)</span>。为了保证在<strong>最坏情况下也能每次淘汰固定比例的元素</strong>，BFPRT 算法按如下步骤确定好主元 <span class="arithmatex">\(v\)</span>：
-1. <strong>五元分组</strong>：将 <span class="arithmatex">\(n\)</span> 个元素每 <span class="arithmatex">\(5\)</span> 个分成一组（共 <span class="arithmatex">\(g = \lceil n/5 \rceil\)</span> 组），每组内部用 <span class="arithmatex">\(O(1)\)</span> 时间排序并取出各自的中位数；
-2. <strong>递归找中位数的中位数</strong>：递归调用 <code>Select</code> 找出这 <span class="arithmatex">\(\lceil n/5 \rceil\)</span> 个组中位数的中位数，作为划分基准值 <span class="arithmatex">\(v\)</span>（耗时 <span class="arithmatex">\(T(\lceil n/5 \rceil)\)</span>）；
-3. <strong>三路划分与淘汰比例下界</strong>：
+<p>要在未排序的 <span class="arithmatex">\(n\)</span> 个元素中找出第 <span class="arithmatex">\(k\)</span> 小的元素，快速选择（Quickselect）在最坏情况下若每次选到极值作为主元（Pivot），会退化为 <span class="arithmatex">\(T(n) = T(n-1) + O(n) = O(n^2)\)</span>。为了保证在<strong>最坏情况下也能每次淘汰固定比例的元素</strong>，BFPRT 算法按如下步骤确定好主元 <span class="arithmatex">\(v\)</span>：</p>
+<ol>
+<li><strong>五元分组</strong>：将 <span class="arithmatex">\(n\)</span> 个元素每 <span class="arithmatex">\(5\)</span> 个分成一组（共 <span class="arithmatex">\(g = \lceil n/5 \rceil\)</span> 组），每组内部用 <span class="arithmatex">\(O(1)\)</span> 时间排序并取出各自的中位数；</li>
+<li><strong>递归找中位数的中位数</strong>：递归调用 <code>Select</code> 找出这 <span class="arithmatex">\(\lceil n/5 \rceil\)</span> 个组中位数的中位数，作为划分基准值 <span class="arithmatex">\(v\)</span>（耗时 <span class="arithmatex">\(T(\lceil n/5 \rceil)\)</span>）；</li>
+<li>
+<p><strong>三路划分与淘汰比例下界</strong>：
    在 <span class="arithmatex">\(\lceil n/5 \rceil\)</span> 个组中，至少有一半（<span class="arithmatex">\(\ge \lceil g/2 \rceil\)</span> 个组）的组中位数 <span class="arithmatex">\(\ge v\)</span>；而在每个这样的完整 <span class="arithmatex">\(5\)</span> 元组中，中位数及其上方的两个元素（共 <span class="arithmatex">\(3\)</span> 个元素）都 <span class="arithmatex">\(\ge v\)</span>！除去可能不满 <span class="arithmatex">\(5\)</span> 人的最后一组和 <span class="arithmatex">\(v\)</span> 所在组，全数组中<strong>至少有 <span class="arithmatex">\(3\left(\lceil n/10 \rceil - 2\right) \ge \frac{3}{10}n - 6\)</span> 个元素 <span class="arithmatex">\(\ge v\)</span></strong>（同理也至少有 <span class="arithmatex">\(\frac{3}{10}n - 6\)</span> 个元素 <span class="arithmatex">\(\le v\)</span>）。
-   因此，下一轮递归进入的 <span class="arithmatex">\(L\)</span>（严格小于 <span class="arithmatex">\(v\)</span>）或 <span class="arithmatex">\(G\)</span>（严格大于 <span class="arithmatex">\(v\)</span>）的规模<strong>至多为 <span class="arithmatex">\(\frac{7}{10}n + 6\)</span></strong>！
-4. <strong>递推方程求解</strong>：
-   $$
-   T(n) \le T(\lceil n / 5 \rceil) + T(\lfloor 7n / 10 + 6 \rfloor) + cn
-   $$
-   因为子问题规模比例之和为 <span class="arithmatex">\(\frac{1}{5} + \frac{7}{10} = \frac{9}{10} &lt; 1\)</span>（严格小于 <span class="arithmatex">\(1\)</span>！），用代入法（当 <span class="arithmatex">\(n &gt; 140\)</span> 时取 <span class="arithmatex">\(d \ge 20c\)</span>）或 Akra-Bazzi 公式立证 <strong><span class="arithmatex">\(T(n) = O(n)\)</span></strong>！</p>
+   因此，下一轮递归进入的 <span class="arithmatex">\(L\)</span>（严格小于 <span class="arithmatex">\(v\)</span>）或 <span class="arithmatex">\(G\)</span>（严格大于 <span class="arithmatex">\(v\)</span>）的规模<strong>至多为 <span class="arithmatex">\(\frac{7}{10}n + 6\)</span></strong>！</p>
+</li>
+<li>
+<p><strong>递推方程求解</strong>：</p>
+</li>
+</ol>
+<div class="arithmatex">\[
+T(n) \le T(\lceil n / 5 \rceil) + T(\lfloor 7n / 10 + 6 \rfloor) + cn
+\]</div>
+<p>因为子问题规模比例之和为 <span class="arithmatex">\(\frac{1}{5} + \frac{7}{10} = \frac{9}{10} &lt; 1\)</span>（严格小于 <span class="arithmatex">\(1\)</span>！），用代入法（当 <span class="arithmatex">\(n &gt; 140\)</span> 时取 <span class="arithmatex">\(d \ge 20c\)</span>）或 Akra-Bazzi 公式立证 <strong><span class="arithmatex">\(T(n) = O(n)\)</span></strong>！</p>
 <hr />
 <p><strong>2. 快速傅里叶变换（Fast Fourier Transform, FFT）求多项式乘法</strong></p>
-<p>计算两个 <span class="arithmatex">\(n-1\)</span> 次多项式 <span class="arithmatex">\(A(x) = \sum_{j=0}^{n-1} a_j x^j\)</span> 与 <span class="arithmatex">\(B(x)\)</span> 的乘积 <span class="arithmatex">\(C(x) = A(x)B(x)\)</span>（系数卷积）：
-1. <strong>系数表示 <span class="arithmatex">\(\xrightarrow{\text{FFT } O(n\log n)}\)</span> 点值表示</strong>：选取 <span class="arithmatex">\(n\)</span>（补零至 <span class="arithmatex">\(2\)</span> 的幂）个复平面上的 <strong><span class="arithmatex">\(n\)</span> 次本原单位根</strong> <span class="arithmatex">\(\omega_n^k = e^{i 2\pi k / n} = \cos\frac{2\pi k}{n} + i\sin\frac{2\pi k}{n} \ (k = 0, \dots, n-1)\)</span>。
-   将 <span class="arithmatex">\(A(x)\)</span> 按偶次项和奇次项拆分为 <span class="arithmatex">\(A(x) = E(x^2) + x O(x^2)\)</span>。利用单位根的折半性质 <span class="arithmatex">\(\left(\omega_n^{j + n/2}\right)^2 = \left(-\omega_n^j\right)^2 = \omega_n^{2j} = \omega_{n/2}^j\)</span>，<span class="arithmatex">\(n\)</span> 个点的求值问题瞬间折半为两个规模为 <span class="arithmatex">\(n/2\)</span> 的子问题 <span class="arithmatex">\(E(\omega_{n/2}^j)\)</span> 和 <span class="arithmatex">\(O(\omega_{n/2}^j)\)</span>，再通过<strong>蝶形运算</strong>（Butterfly operation）合并：
-   $$
-   A(\omega_n^j) = E(\omega_{n/2}^j) + \omega_n^j O(\omega_{n/2}^j), \qquad A(\omega_n^{j + n/2}) = E(\omega_{n/2}^j) - \omega_n^j O(\omega_{n/2}^j)
-   $$
-   递推式为 <span class="arithmatex">\(T(n) = 2T(n/2) + O(n) = O(n\log n)\)</span>。
-2. <strong>逐点相乘 <span class="arithmatex">\(O(n)\)</span></strong>：<span class="arithmatex">\(C(\omega_n^j) = A(\omega_n^j) \cdot B(\omega_n^j)\)</span>。
-3. <strong>逆变换 IDFT <span class="arithmatex">\(\xrightarrow{\text{IFFT } O(n\log n)}\)</span> 恢复系数</strong>：将单位根换为共轭逆元 <span class="arithmatex">\(\omega_n^{-1}\)</span> 再次调用同一个 FFT 算法，最后将结果除以 <span class="arithmatex">\(n\)</span>，即可在 <span class="arithmatex">\(O(n\log n)\)</span> 时间内恢复乘积多项式的全部系数（在模素数 <span class="arithmatex">\(p\)</span> 整数环下可用原根替代复单位根，即<strong>数论变换 NTT</strong>，避免浮点舍入误差）。</p>
+<p>计算两个 <span class="arithmatex">\(n-1\)</span> 次多项式 <span class="arithmatex">\(A(x) = \sum_{j=0}^{n-1} a_j x^j\)</span> 与 <span class="arithmatex">\(B(x)\)</span> 的乘积 <span class="arithmatex">\(C(x) = A(x)B(x)\)</span>（系数卷积）：</p>
+<ol>
+<li><strong>系数表示 <span class="arithmatex">\(\xrightarrow{\text{FFT } O(n\log n)}\)</span> 点值表示</strong>：选取 <span class="arithmatex">\(n\)</span>（补零至 <span class="arithmatex">\(2\)</span> 的幂）个复平面上的 <strong><span class="arithmatex">\(n\)</span> 次本原单位根</strong> <span class="arithmatex">\(\omega_n^k = e^{i 2\pi k / n} = \cos\frac{2\pi k}{n} + i\sin\frac{2\pi k}{n} \ (k = 0, \dots, n-1)\)</span>。
+   将 <span class="arithmatex">\(A(x)\)</span> 按偶次项和奇次项拆分为 <span class="arithmatex">\(A(x) = E(x^2) + x O(x^2)\)</span>。利用单位根的折半性质 <span class="arithmatex">\(\left(\omega_n^{j + n/2}\right)^2 = \left(-\omega_n^j\right)^2 = \omega_n^{2j} = \omega_{n/2}^j\)</span>，<span class="arithmatex">\(n\)</span> 个点的求值问题瞬间折半为两个规模为 <span class="arithmatex">\(n/2\)</span> 的子问题 <span class="arithmatex">\(E(\omega_{n/2}^j)\)</span> 和 <span class="arithmatex">\(O(\omega_{n/2}^j)\)</span>，再通过<strong>蝶形运算</strong>（Butterfly operation）合并：</li>
+</ol>
+<div class="arithmatex">\[
+A(\omega_n^j) = E(\omega_{n/2}^j) + \omega_n^j O(\omega_{n/2}^j), \qquad A(\omega_n^{j + n/2}) = E(\omega_{n/2}^j) - \omega_n^j O(\omega_{n/2}^j)
+\]</div>
+<p>递推式为 <span class="arithmatex">\(T(n) = 2T(n/2) + O(n) = O(n\log n)\)</span>。</p>
+<ol>
+<li><strong>逐点相乘 <span class="arithmatex">\(O(n)\)</span></strong>：<span class="arithmatex">\(C(\omega_n^j) = A(\omega_n^j) \cdot B(\omega_n^j)\)</span>。</li>
+<li><strong>逆变换 IDFT <span class="arithmatex">\(\xrightarrow{\text{IFFT } O(n\log n)}\)</span> 恢复系数</strong>：将单位根换为共轭逆元 <span class="arithmatex">\(\omega_n^{-1}\)</span> 再次调用同一个 FFT 算法，最后将结果除以 <span class="arithmatex">\(n\)</span>，即可在 <span class="arithmatex">\(O(n\log n)\)</span> 时间内恢复乘积多项式的全部系数（在模素数 <span class="arithmatex">\(p\)</span> 整数环下可用原根替代复单位根，即<strong>数论变换 NTT</strong>，避免浮点舍入误差）。</li>
+</ol>
 </details>
 <hr />
 <h2 id="4-chapter-7-selected-exercises">4 Chapter 7 核心习题精解 (Selected Exercises)<a class="headerlink" href="#4-chapter-7-selected-exercises" title="Permanent link">&para;</a></h2>
 <details>
 <summary>Exercise 7.1, 7.2 &amp; 7.3: Recurrence True/False, Shifted Recurrence &amp; Non-Constant Base Case（递推式辨析、含常数偏移换元与非1终止阈值）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 7.1</strong>: 判断下列结论是否正确并说明理由：
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li>
+<p><strong>Ex 7.1</strong>: 判断下列结论是否正确并说明理由：
   (1) 若 <span class="arithmatex">\(T(n) = T(n/5) + T(7n/10) + O(n)\)</span>，则 <span class="arithmatex">\(T(n) = O(n)\)</span>。如果把两个比例改为 <span class="arithmatex">\(1/6\)</span> 和 <span class="arithmatex">\(7/9\)</span>，结论是否仍成立？
   (2) 每次递归产生 <span class="arithmatex">\(7\)</span> 个规模为 <span class="arithmatex">\(n/3\)</span> 的子问题，且附加成本为 <span class="arithmatex">\(O(n^2)\)</span>，则总成本一定为 <span class="arithmatex">\(\Theta(n^2)\)</span>。
-  (3) 若 <span class="arithmatex">\(T(n) = 2T(n/2) + n / (\log n)^2\)</span>，则 <span class="arithmatex">\(T(n) = \Theta(n)\)</span>。
-- <strong>Ex 7.2</strong>: 设正整数函数 <span class="arithmatex">\(T(n)\)</span> 满足：当 <span class="arithmatex">\(1 \le n \le 68\)</span> 时 <span class="arithmatex">\(T(n) = 1\)</span>；当 <span class="arithmatex">\(n &gt; 68\)</span> 时 <span class="arithmatex">\(T(n) = 2T(\lfloor n/2 \rfloor + 17) + n\)</span>。求 <span class="arithmatex">\(T(n)\)</span> 的渐近紧界。
-- <strong>Ex 7.3</strong>: 设整数 <span class="arithmatex">\(M \ge 1\)</span>，递推式为：当 <span class="arithmatex">\(n^2 &gt; M\)</span> 时 <span class="arithmatex">\(T(n) = 8T(n/2) + 1\)</span>；当 <span class="arithmatex">\(n^2 \le M\)</span> 时停止递归且耗时 <span class="arithmatex">\(T(n) = M\)</span>。求 <span class="arithmatex">\(T(n)\)</span> 关于 <span class="arithmatex">\(n\)</span> 和 <span class="arithmatex">\(M\)</span> 的渐近紧界。</p>
+  (3) 若 <span class="arithmatex">\(T(n) = 2T(n/2) + n / (\log n)^2\)</span>，则 <span class="arithmatex">\(T(n) = \Theta(n)\)</span>。</p>
+</li>
+<li>
+<p><strong>Ex 7.2</strong>: 设正整数函数 <span class="arithmatex">\(T(n)\)</span> 满足：当 <span class="arithmatex">\(1 \le n \le 68\)</span> 时 <span class="arithmatex">\(T(n) = 1\)</span>；当 <span class="arithmatex">\(n &gt; 68\)</span> 时 <span class="arithmatex">\(T(n) = 2T(\lfloor n/2 \rfloor + 17) + n\)</span>。求 <span class="arithmatex">\(T(n)\)</span> 的渐近紧界。</p>
+</li>
+<li><strong>Ex 7.3</strong>: 设整数 <span class="arithmatex">\(M \ge 1\)</span>，递推式为：当 <span class="arithmatex">\(n^2 &gt; M\)</span> 时 <span class="arithmatex">\(T(n) = 8T(n/2) + 1\)</span>；当 <span class="arithmatex">\(n^2 \le M\)</span> 时停止递归且耗时 <span class="arithmatex">\(T(n) = M\)</span>。求 <span class="arithmatex">\(T(n)\)</span> 关于 <span class="arithmatex">\(n\)</span> 和 <span class="arithmatex">\(M\)</span> 的渐近紧界。</li>
+</ul>
 <hr />
 <p><strong>解答与解析：</strong></p>
 <p><strong>1. 基础递推式概念辨析（Exercise 7.1）</strong>：</p>
 <ul>
-<li><strong>(1) 正确（且改为 <span class="arithmatex">\(1/6\)</span> 和 <span class="arithmatex">\(7/9\)</span> 依然成立）</strong>：
+<li>
+<p><strong>(1) 正确（且改为 <span class="arithmatex">\(1/6\)</span> 和 <span class="arithmatex">\(7/9\)</span> 依然成立）</strong>：
   对于 <span class="arithmatex">\(T(n) \le T(\alpha n) + T(\beta n) + cn\)</span>，只要两个缩放比例之和满足 <strong><span class="arithmatex">\(\alpha + \beta &lt; 1\)</span></strong>，递归树每向下一层，所有子问题的总规模就按公比 <span class="arithmatex">\(r = \alpha + \beta &lt; 1\)</span> 严格指数衰减，所有层的开销之和为收敛等比级数 <span class="arithmatex">\(\le \frac{cn}{1 - (\alpha + \beta)} = O(n)\)</span>！
-  这里 <span class="arithmatex">\(\frac{1}{5} + \frac{7}{10} = \frac{9}{10} &lt; 1\)</span>；改为 <span class="arithmatex">\(\frac{1}{6} + \frac{7}{9} = \frac{3 + 14}{18} = \frac{17}{18} &lt; 1\)</span>，依然小于 <span class="arithmatex">\(1\)</span>，故仍为 <span class="arithmatex">\(O(n)\)</span>。</li>
-<li><strong>(2) 错误（大 <span class="arithmatex">\(O\)</span> 与 <span class="arithmatex">\(\Theta\)</span> 的经典陷阱！）</strong>：
+  这里 <span class="arithmatex">\(\frac{1}{5} + \frac{7}{10} = \frac{9}{10} &lt; 1\)</span>；改为 <span class="arithmatex">\(\frac{1}{6} + \frac{7}{9} = \frac{3 + 14}{18} = \frac{17}{18} &lt; 1\)</span>，依然小于 <span class="arithmatex">\(1\)</span>，故仍为 <span class="arithmatex">\(O(n)\)</span>。</p>
+</li>
+<li>
+<p><strong>(2) 错误（大 <span class="arithmatex">\(O\)</span> 与 <span class="arithmatex">\(\Theta\)</span> 的经典陷阱！）</strong>：
   题目说附加成本是 <strong><span class="arithmatex">\(O(n^2)\)</span>（只给了上界，没给下界）</strong>，而不是 <span class="arithmatex">\(\Theta(n^2)\)</span>！
-  例如，若附加成本实际上恒为常数 <span class="arithmatex">\(f(n) = 1\)</span>（显然 <span class="arithmatex">\(1 \in O(n^2)\)</span>），此时递推式为 <span class="arithmatex">\(T(n) = 7T(n/3) + 1\)</span>，由主定理 Case 1 知其真实紧界为 <span class="arithmatex">\(\Theta(n^{\log_3 7}) \approx \Theta(n^{1.77})\)</span>，根本达不到 <span class="arithmatex">\(\Theta(n^2)\)</span>！只能说总成本为 <span class="arithmatex">\(O(n^2)\)</span>，不能断定是 <span class="arithmatex">\(\Theta(n^2)\)</span>。</li>
-<li><strong>(3) 正确</strong>：
-  直接套用主定理形式三（定理 7.8）：<span class="arithmatex">\(a = b = 2 \implies k = \log_2 2 = 1\)</span>，而对数幂指数 <span class="arithmatex">\(p = -2 &lt; -1\)</span>。因为级数 <span class="arithmatex">\(\sum_{j=1}^{\log_2 n} \frac{1}{j^2} &lt; \frac{\pi^2}{6} = O(1)\)</span> 收敛，故总时间由叶子层主导，为 <span class="arithmatex">\(\Theta(n^k) = \Theta(n)\)</span>。</li>
+  例如，若附加成本实际上恒为常数 <span class="arithmatex">\(f(n) = 1\)</span>（显然 <span class="arithmatex">\(1 \in O(n^2)\)</span>），此时递推式为 <span class="arithmatex">\(T(n) = 7T(n/3) + 1\)</span>，由主定理 Case 1 知其真实紧界为 <span class="arithmatex">\(\Theta(n^{\log_3 7}) \approx \Theta(n^{1.77})\)</span>，根本达不到 <span class="arithmatex">\(\Theta(n^2)\)</span>！只能说总成本为 <span class="arithmatex">\(O(n^2)\)</span>，不能断定是 <span class="arithmatex">\(\Theta(n^2)\)</span>。</p>
+</li>
+<li>
+<p><strong>(3) 正确</strong>：
+  直接套用主定理形式三（定理 7.8）：<span class="arithmatex">\(a = b = 2 \implies k = \log_2 2 = 1\)</span>，而对数幂指数 <span class="arithmatex">\(p = -2 &lt; -1\)</span>。因为级数 <span class="arithmatex">\(\sum_{j=1}^{\log_2 n} \frac{1}{j^2} &lt; \frac{\pi^2}{6} = O(1)\)</span> 收敛，故总时间由叶子层主导，为 <span class="arithmatex">\(\Theta(n^k) = \Theta(n)\)</span>。</p>
+</li>
 </ul>
 <hr />
 <p><strong>2. 换元法消去子问题规模中的常数偏移 <span class="arithmatex">\(+17\)</span>（Exercise 7.2）</strong>：
@@ -3418,21 +3713,24 @@ S(m) = T(m + 34) = 2 T\big(\lfloor m/2 \rfloor + 34\big) + (m + 34) = 2 S(\lfloo
 \]</div>
 <p>当 <span class="arithmatex">\(m &gt; 34\)</span> 时，<span class="arithmatex">\(m &lt; m + 34 &lt; 2m\)</span>，即非递归附加项为 <span class="arithmatex">\(\Theta(m)\)</span>。由标准主定理 Case 2 知 <span class="arithmatex">\(S(m) = \Theta(m\log m)\)</span>。代回 <span class="arithmatex">\(m = n - 34 = \Theta(n)\)</span>，即得 <strong><span class="arithmatex">\(T(n) = \Theta(n\log n)\)</span></strong>。</p>
 <hr />
-<p><strong>3. 终止阈值含参数 <span class="arithmatex">\(M\)</span> 的递归树求解（Exercise 7.3）</strong>：
-- 若初始就有 <span class="arithmatex">\(n^2 \le M\)</span>（即 <span class="arithmatex">\(n \le \sqrt{M}\)</span>），则无需递归直接返回，耗时 <span class="arithmatex">\(T(n) = \Theta(M)\)</span>。
-- 若 <span class="arithmatex">\(n^2 &gt; M\)</span>（即 <span class="arithmatex">\(n &gt; \sqrt{M}\)</span>），设经过 <span class="arithmatex">\(d\)</span> 层递归后子问题规模 <span class="arithmatex">\(n / 2^d\)</span> 首次满足终止条件 <span class="arithmatex">\((n / 2^d)^2 \le M \iff \frac{n}{2^d} \le \sqrt{M}\)</span>：
-  $$
-  2^d = \Theta\left(\frac{n}{\sqrt{M}}\right) \implies d = \left\lceil \log_2\left(\frac{n}{\sqrt{M}}\right) \right\rceil
-  $$
-  在深度为 <span class="arithmatex">\(d\)</span> 的终止层上，共有 <span class="arithmatex">\(8^d\)</span> 个叶子，<strong>每个叶子的基准开销为 <span class="arithmatex">\(M\)</span></strong>！而前面 <span class="arithmatex">\(i = 0, \dots, d-1\)</span> 层的非叶节点每个仅耗时 <span class="arithmatex">\(1\)</span>。因此总耗时为：
-  $$
-  T(n) = M \cdot 8^d + \sum_{i=0}^{d-1} 8^i = M \cdot 8^d + \frac{8^d - 1}{7} = \Theta\left(M \cdot (2^d)^3\right) = \Theta\left(M \cdot \left(\frac{n}{\sqrt{M}}\right)^3\right) = \Theta\left(\frac{n^3}{\sqrt{M}}\right)
-  $$</p>
+<p><strong>3. 终止阈值含参数 <span class="arithmatex">\(M\)</span> 的递归树求解（Exercise 7.3）</strong>：</p>
+<ul>
+<li>若初始就有 <span class="arithmatex">\(n^2 \le M\)</span>（即 <span class="arithmatex">\(n \le \sqrt{M}\)</span>），则无需递归直接返回，耗时 <span class="arithmatex">\(T(n) = \Theta(M)\)</span>。</li>
+<li>若 <span class="arithmatex">\(n^2 &gt; M\)</span>（即 <span class="arithmatex">\(n &gt; \sqrt{M}\)</span>），设经过 <span class="arithmatex">\(d\)</span> 层递归后子问题规模 <span class="arithmatex">\(n / 2^d\)</span> 首次满足终止条件 <span class="arithmatex">\((n / 2^d)^2 \le M \iff \frac{n}{2^d} \le \sqrt{M}\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+2^d = \Theta\left(\frac{n}{\sqrt{M}}\right) \implies d = \left\lceil \log_2\left(\frac{n}{\sqrt{M}}\right) \right\rceil
+\]</div>
+<p>在深度为 <span class="arithmatex">\(d\)</span> 的终止层上，共有 <span class="arithmatex">\(8^d\)</span> 个叶子，<strong>每个叶子的基准开销为 <span class="arithmatex">\(M\)</span></strong>！而前面 <span class="arithmatex">\(i = 0, \dots, d-1\)</span> 层的非叶节点每个仅耗时 <span class="arithmatex">\(1\)</span>。因此总耗时为：</p>
+<div class="arithmatex">\[
+T(n) = M \cdot 8^d + \sum_{i=0}^{d-1} 8^i = M \cdot 8^d + \frac{8^d - 1}{7} = \Theta\left(M \cdot (2^d)^3\right) = \Theta\left(M \cdot \left(\frac{n}{\sqrt{M}}\right)^3\right) = \Theta\left(\frac{n^3}{\sqrt{M}}\right)
+\]</div>
 </details>
 <details>
 <summary>Exercise 7.4, 7.5 &amp; 7.6: Harmonic Loop Recurrence, Ternary Search &amp; Selection Group Size（调和循环递推式、单谷三分搜索与线性选择分组大小分析）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 7.4</strong>: 在下面的分治程序 <code>Fun(l, r)</code> 中，单次 <code>Calc</code> 耗时 <span class="arithmatex">\(\Theta(1)\)</span>，求 <code>Fun(1, N)</code> 的时间复杂度紧界：
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 7.4</strong>: 在下面的分治程序 <code>Fun(l, r)</code> 中，单次 <code>Calc</code> 耗时 <span class="arithmatex">\(\Theta(1)\)</span>，求 <code>Fun(1, N)</code> 的时间复杂度紧界：
   <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kt">void</span><span class="w"> </span><span class="nf">Fun</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">l</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">r</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">r</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">l</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 <a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">n</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">1234</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="p">;</span>
@@ -3444,9 +3742,10 @@ S(m) = T(m + 34) = 2 T\big(\lfloor m/2 \rfloor + 34\big) + (m + 34) = 2 S(\lfloo
 <a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">                </span><span class="n">Calc</span><span class="p">(</span><span class="n">j</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">);</span>
 <a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">    </span><span class="n">Fun</span><span class="p">(</span><span class="n">m</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">r</span><span class="p">);</span><span class="w"> </span><span class="n">Fun</span><span class="p">(</span><span class="n">m1</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">m2</span><span class="p">);</span>
 <a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="p">}</span>
-</code></pre></div>
-- <strong>Ex 7.5</strong>: 设非空数组 <span class="arithmatex">\(A[1..n]\)</span> 先严格递减、后严格递增（单谷函数 Unimodal array），且最低点唯一。设计三分搜索（Ternary search）算法找出最低点，并分析时间复杂度。
-- <strong>Ex 7.6</strong>: 在确定性线性时间选择（Median-of-Medians）算法中，如果将“每 5 个元素一组”改为“每 7 个元素一组”，证明算法仍有 <span class="arithmatex">\(O(n)\)</span> 时间上界；如果改为“每 3 个元素一组”，能得到什么时间上界？</p>
+</code></pre></div></li>
+<li><strong>Ex 7.5</strong>: 设非空数组 <span class="arithmatex">\(A[1..n]\)</span> 先严格递减、后严格递增（单谷函数 Unimodal array），且最低点唯一。设计三分搜索（Ternary search）算法找出最低点，并分析时间复杂度。</li>
+<li><strong>Ex 7.6</strong>: 在确定性线性时间选择（Median-of-Medians）算法中，如果将“每 5 个元素一组”改为“每 7 个元素一组”，证明算法仍有 <span class="arithmatex">\(O(n)\)</span> 时间上界；如果改为“每 3 个元素一组”，能得到什么时间上界？</li>
+</ul>
 <hr />
 <p><strong>解答与解析：</strong></p>
 <p><strong>1. 变步长调和循环与四分支递归分析（Exercise 7.4，期末必考代码阅读题型）</strong>：</p>
@@ -3454,51 +3753,59 @@ S(m) = T(m + 34) = 2 T\big(\lfloor m/2 \rfloor + 34\big) + (m + 34) = 2 S(\lfloo
 <li><strong>第一步：计算三层 <code>for</code> 循环的非递归开销 <span class="arithmatex">\(f(n)\)</span></strong>：
   注意最内层 <code>j</code> 循环的步长是 <strong><code>j += i</code></strong>（而不是 <code>j++</code>）！
   因此对于固定的 <span class="arithmatex">\(i\)</span>，内层循环执行的次数为 <span class="arithmatex">\(\lceil n / i \rceil = \Theta\left(\frac{n}{i}\right)\)</span>。
-  对中间层 <span class="arithmatex">\(i = 1, 2, \dots, n\)</span> 求和，得到调和级数：
-  $$
-  \sum_{i=1}^n \left\lceil \frac{n}{i} \right\rceil = \Theta\left(n \sum_{i=1}^n \frac{1}{i}\right) = \Theta(n \log n)
-  $$
-  再乘上最外层 <span class="arithmatex">\(k = 1 \dots n\)</span> 的 <span class="arithmatex">\(n\)</span> 次循环，得到本层的非递归附加开销为：
-  $$
-  f(n) = n \cdot \Theta(n\log n) = \Theta\left(n^2 \log n\right)
-  $$</li>
+  对中间层 <span class="arithmatex">\(i = 1, 2, \dots, n\)</span> 求和，得到调和级数：</li>
+</ul>
+<div class="arithmatex">\[
+\sum_{i=1}^n \left\lceil \frac{n}{i} \right\rceil = \Theta\left(n \sum_{i=1}^n \frac{1}{i}\right) = \Theta(n \log n)
+\]</div>
+<p>再乘上最外层 <span class="arithmatex">\(k = 1 \dots n\)</span> 的 <span class="arithmatex">\(n\)</span> 次循环，得到本层的非递归附加开销为：</p>
+<div class="arithmatex">\[
+f(n) = n \cdot \Theta(n\log n) = \Theta\left(n^2 \log n\right)
+\]</div>
+<ul>
 <li><strong>第二步：统计递归调用次数 <span class="arithmatex">\(a\)</span> 与缩放因子 <span class="arithmatex">\(b\)</span></strong>：
   函数内部共调用了 <strong>4 次</strong> <code>Fun</code>：<code>Fun(l, m)</code>（长度 <span class="arithmatex">\(n/2\)</span>）、两次 <code>Fun(m1+1, m2)</code>（区间从 <span class="arithmatex">\(n/4\)</span> 到 <span class="arithmatex">\(3n/4\)</span>，长度也是 <span class="arithmatex">\(n/2\)</span>！）以及 <code>Fun(m+1, r)</code>（长度 <span class="arithmatex">\(n/2\)</span>）。
-  因此 <span class="arithmatex">\(a = 4, \ b = 2\)</span>，递推方程为：
-  $$
-  T(n) = 4T(n / 2) + \Theta\left(n^2 \log n\right)
-  $$</li>
+  因此 <span class="arithmatex">\(a = 4, \ b = 2\)</span>，递推方程为：</li>
+</ul>
+<div class="arithmatex">\[
+T(n) = 4T(n / 2) + \Theta\left(n^2 \log n\right)
+\]</div>
+<ul>
 <li><strong>第三步：套用扩展主定理（定理 7.8）求解</strong>：
   此处 <span class="arithmatex">\(\log_b a = \log_2 4 = 2 = k\)</span>，且对数幂 <span class="arithmatex">\(p = 1 &gt; -1\)</span>（处于 Case 2 的共振区，多乘一个 <span class="arithmatex">\(\log n\)</span> 因子），故总时间复杂度紧界为 <strong><span class="arithmatex">\(\Theta\left(N^2 \log^2 N\right)\)</span></strong>！</li>
 </ul>
 <hr />
 <p><strong>2. 单谷数组的三分搜索算法（Exercise 7.5）</strong>：
-在区间 <span class="arithmatex">\([l, r]\)</span> 内取两个三等分点：<span class="arithmatex">\(m_1 = l + \lfloor(r - l)/3\rfloor\)</span>，<span class="arithmatex">\(m_2 = l + \lfloor 2(r - l)/3 \rfloor\)</span>（满足 <span class="arithmatex">\(l \le m_1 &lt; m_2 \le r\)</span>）。比较 <span class="arithmatex">\(A[m_1]\)</span> 与 <span class="arithmatex">\(A[m_2]\)</span>：
-- <strong>若 <span class="arithmatex">\(A[m_1] &lt; A[m_2]\)</span></strong>：由于数组先严格递减后严格递增，最低点绝不可能位于 <span class="arithmatex">\(m_2\)</span> 的右侧（在 <span class="arithmatex">\(m_2\)</span> 右侧函数必然处于递增段，高于 <span class="arithmatex">\(A[m_1]\)</span>），故直接舍弃右段的 <span class="arithmatex">\((m_2, r]\)</span>，保留区间 <strong><span class="arithmatex">\([l, m_2]\)</span></strong>；
-- <strong>若 <span class="arithmatex">\(A[m_1] &gt; A[m_2]\)</span></strong>：同理，最低点绝不可能位于 <span class="arithmatex">\(m_1\)</span> 的左侧，直接舍弃左段的 <span class="arithmatex">\([l, m_1)\)</span>，保留区间 <strong><span class="arithmatex">\([m_1, r]\)</span></strong>；
-- <strong>若 <span class="arithmatex">\(A[m_1] == A[m_2]\)</span></strong>：最低点必严格夹在 <span class="arithmatex">\([m_1, m_2]\)</span> 之间，保留 <span class="arithmatex">\([m_1, m_2]\)</span>；
-- 当区间长度 <span class="arithmatex">\(r - l + 1 \le 3\)</span> 时，直接比较这至多 3 个元素返回最小值。
-每次比较耗时 <span class="arithmatex">\(O(1)\)</span>，且将搜索区间长度缩减为原来的至多 <span class="arithmatex">\(2/3\)</span>，递推式为 <span class="arithmatex">\(T(n) = T(2n / 3) + O(1) \implies T(n) = O(\log n)\)</span>。</p>
+在区间 <span class="arithmatex">\([l, r]\)</span> 内取两个三等分点：<span class="arithmatex">\(m_1 = l + \lfloor(r - l)/3\rfloor\)</span>，<span class="arithmatex">\(m_2 = l + \lfloor 2(r - l)/3 \rfloor\)</span>（满足 <span class="arithmatex">\(l \le m_1 &lt; m_2 \le r\)</span>）。比较 <span class="arithmatex">\(A[m_1]\)</span> 与 <span class="arithmatex">\(A[m_2]\)</span>：</p>
+<ul>
+<li><strong>若 <span class="arithmatex">\(A[m_1] &lt; A[m_2]\)</span></strong>：由于数组先严格递减后严格递增，最低点绝不可能位于 <span class="arithmatex">\(m_2\)</span> 的右侧（在 <span class="arithmatex">\(m_2\)</span> 右侧函数必然处于递增段，高于 <span class="arithmatex">\(A[m_1]\)</span>），故直接舍弃右段的 <span class="arithmatex">\((m_2, r]\)</span>，保留区间 <strong><span class="arithmatex">\([l, m_2]\)</span></strong>；</li>
+<li><strong>若 <span class="arithmatex">\(A[m_1] &gt; A[m_2]\)</span></strong>：同理，最低点绝不可能位于 <span class="arithmatex">\(m_1\)</span> 的左侧，直接舍弃左段的 <span class="arithmatex">\([l, m_1)\)</span>，保留区间 <strong><span class="arithmatex">\([m_1, r]\)</span></strong>；</li>
+<li><strong>若 <span class="arithmatex">\(A[m_1] == A[m_2]\)</span></strong>：最低点必严格夹在 <span class="arithmatex">\([m_1, m_2]\)</span> 之间，保留 <span class="arithmatex">\([m_1, m_2]\)</span>；</li>
+<li>当区间长度 <span class="arithmatex">\(r - l + 1 \le 3\)</span> 时，直接比较这至多 3 个元素返回最小值。
+每次比较耗时 <span class="arithmatex">\(O(1)\)</span>，且将搜索区间长度缩减为原来的至多 <span class="arithmatex">\(2/3\)</span>，递推式为 <span class="arithmatex">\(T(n) = T(2n / 3) + O(1) \implies T(n) = O(\log n)\)</span>。</li>
+</ul>
 <hr />
 <p><strong>3. 线性时间选择算法改为 7 元分组 vs. 3 元分组（Exercise 7.6，经典理论必考题）</strong>：</p>
 <ul>
 <li><strong>若改为每 <span class="arithmatex">\(7\)</span> 个元素一组（仍为线性 <span class="arithmatex">\(O(n)\)</span>）</strong>：
   共有 <span class="arithmatex">\(\lceil n/7 \rceil\)</span> 个组，找中位数的中位数 <span class="arithmatex">\(v\)</span> 耗时 <span class="arithmatex">\(T(\lceil n/7 \rceil)\)</span>。
   在至少一半（<span class="arithmatex">\(\frac{1}{2}\lceil n/7 \rceil\)</span>）的组中，每组有 <strong><span class="arithmatex">\(4\)</span> 个元素</strong>（中位数及上方 3 个元素）<span class="arithmatex">\(\ge v\)</span>。因此至少有 <span class="arithmatex">\(\frac{4}{14}n - O(1) = \frac{2}{7}n - O(1)\)</span> 个元素被淘汰，剩余进入下一轮递归的子问题规模至多为 <span class="arithmatex">\(n - \frac{2}{7}n = \frac{5}{7}n + O(1)\)</span>。
-  递推式为：
-  $$
-  T(n) \le T(n / 7 + O(1)) + T(5n / 7 + O(1)) + cn
-  $$
-  由于两个子问题规模比例之和为 <strong><span class="arithmatex">\(\dfrac{1}{7} + \dfrac{5}{7} = \dfrac{6}{7} &lt; 1\)</span></strong>，总时间依然收敛为线性 <strong><span class="arithmatex">\(O(n)\)</span></strong>！</li>
+  递推式为：</li>
+</ul>
+<div class="arithmatex">\[
+T(n) \le T(n / 7 + O(1)) + T(5n / 7 + O(1)) + cn
+\]</div>
+<p>由于两个子问题规模比例之和为 <strong><span class="arithmatex">\(\dfrac{1}{7} + \dfrac{5}{7} = \dfrac{6}{7} &lt; 1\)</span></strong>，总时间依然收敛为线性 <strong><span class="arithmatex">\(O(n)\)</span></strong>！</p>
+<ul>
 <li><strong>若改为每 <span class="arithmatex">\(3\)</span> 个元素一组（退化为 <span class="arithmatex">\(O(n\log n)\)</span>，失去线性保证！）</strong>：
   共有 <span class="arithmatex">\(\lceil n/3 \rceil\)</span> 个组，找中位数的中位数耗时 <span class="arithmatex">\(T(\lceil n/3 \rceil)\)</span>。
   在至少一半（<span class="arithmatex">\(\frac{1}{2}\lceil n/3 \rceil\)</span>）的组中，每组只有 <strong><span class="arithmatex">\(2\)</span> 个元素</strong> <span class="arithmatex">\(\ge v\)</span>，故至少淘汰 <span class="arithmatex">\(\frac{2}{6}n - O(1) = \frac{1}{3}n - O(1)\)</span> 个元素，剩余子问题规模至多为 <span class="arithmatex">\(n - \frac{1}{3}n = \frac{2}{3}n + O(1)\)</span>。
-  此时的递推式变为：
-  $$
-  T(n) = T(n / 3) + T(2n / 3) + cn
-  $$
-  由于两个子问题规模比例之和恰好等于 <strong><span class="arithmatex">\(\dfrac{1}{3} + \dfrac{2}{3} = 1\)</span></strong>（递归树每一层的总工作量都不衰减，恒为 <span class="arithmatex">\(cn\)</span>），由 §1.3 例 2 可知，时间复杂度将退化为 <strong><span class="arithmatex">\(T(n) = \Theta(n\log n)\)</span></strong>！（这解释了为什么 BFPRT 算法最少必须以 <strong><span class="arithmatex">\(5\)</span></strong> 个元素为一组）。</li>
+  此时的递推式变为：</li>
 </ul>
+<div class="arithmatex">\[
+T(n) = T(n / 3) + T(2n / 3) + cn
+\]</div>
+<p>由于两个子问题规模比例之和恰好等于 <strong><span class="arithmatex">\(\dfrac{1}{3} + \dfrac{2}{3} = 1\)</span></strong>（递归树每一层的总工作量都不衰减，恒为 <span class="arithmatex">\(cn\)</span>），由 §1.3 例 2 可知，时间复杂度将退化为 <strong><span class="arithmatex">\(T(n) = \Theta(n\log n)\)</span></strong>！（这解释了为什么 BFPRT 算法最少必须以 <strong><span class="arithmatex">\(5\)</span></strong> 个元素为一组）。</p>
 </details>
 
 

@@ -11,7 +11,7 @@
         <link rel="canonical" href="https://SIN-1-chang.github.io/csc_notes/computer_science/advanced_data_structures/03_inverted_file_index/">
       
       
-        <link rel="prev" href="../01_avl_splay_trees/">
+        <link rel="prev" href="../02_red_black_and_b_plus_trees/">
       
       
         <link rel="next" href="../04_leftist_skew_heaps/">
@@ -500,6 +500,22 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -567,6 +583,34 @@
     
   
     01 AVL树和Splay树,摊还分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_red_black_and_b_plus_trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 红黑树与B+树
   
 
     
@@ -1021,6 +1065,202 @@
     
   
     09 贪心算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_np_completeness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 NP完全性理论
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_approximation_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 近似算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_local_search/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 局部搜索
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../13_randomized_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 随机算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_parallel_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 并行算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../15_external_sorting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15 外部排序
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../16_final_review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期末总复习与易错陷阱
   
 
     
@@ -3493,16 +3733,26 @@
 <h3 id="22">2.2 文本预处理：分词、词干提取与停用词过滤<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
 <p>在 <code>read a term T in D</code> 阶段（Token Analyzer &amp; Stop Filter），原始文本需要经过以下标准化处理（注意：<strong>查询时必须对用户输入的查询词执行完全相同的预处理规则</strong>）：</p>
 <ol>
-<li><strong>分词与归一化（Tokenization &amp; Normalization）</strong>：
-   识别标点、连字符与空格边界，将英文文本切分为独立单词并统一转换为小写（Case-folding，如 <code>Truck</code> <span class="arithmatex">\(\to\)</span> <code>truck</code>）；对于中文等无空格分隔的语言，则需借助词典（如最大匹配法）或统计语言模型进行中文分词（Word Segmentation）。</li>
-<li><strong>词干提取（Word Stemming）与词形还原（Lemmatization）</strong>：
-   剥离单词的词缀或曲折变化，只保留词根（Stem / Root form），使同一语义的不同语法形式归并到同一个词项下：</li>
-<li><span class="arithmatex">\(\text{Process, processing, processes, processed} \implies \text{\textbf{process}}\)</span></li>
+<li>
+<p><strong>分词与归一化（Tokenization &amp; Normalization）</strong>：
+   识别标点、连字符与空格边界，将英文文本切分为独立单词并统一转换为小写（Case-folding，如 <code>Truck</code> <span class="arithmatex">\(\to\)</span> <code>truck</code>）；对于中文等无空格分隔的语言，则需借助词典（如最大匹配法）或统计语言模型进行中文分词（Word Segmentation）。</p>
+</li>
+<li>
+<p><strong>词干提取（Word Stemming）与词形还原（Lemmatization）</strong>：
+   剥离单词的词缀或曲折变化，只保留词根（Stem / Root form），使同一语义的不同语法形式归并到同一个词项下：</p>
+</li>
+<li>
+<p><span class="arithmatex">\(\text{Process, processing, processes, processed} \implies \text{\textbf{process}}\)</span></p>
+</li>
 <li><span class="arithmatex">\(\text{says, said, saying} \implies \text{\textbf{say}}\)</span></li>
 <li><strong>优缺点权衡</strong>：能够显著缩减词典规模并提高召回率（Recall）；但基于简单规则的词干提取可能把本义不同的词错误归并（Over-stemming），降低查准率（Precision）。</li>
-<li><strong>停用词消除（Stop Words Removal）</strong>：
-   像 <code>"a"</code>, <code>"the"</code>, <code>"it"</code>, <code>"of"</code>, <code>"in"</code> 这类词在几乎所有文档中都高频出现，其倒排表极长但对区分文档主题毫无帮助。这类词称为<strong>停用词</strong>（Stop words），通常在建索引前直接从原文档流中滤除。</li>
-<li><em>位置索引中的细节</em>：即使滤除了停用词，<strong>其余正常词项仍应保留其在原文中的真实位置编号</strong>（例如 <code>"silver a truck"</code> 中 <code>silver</code> 在 1、<code>truck</code> 在 3，不能重编号为 1 和 2，否则会被误判为连续短语 <code>"silver truck"</code>）；若系统需支持 <code>"to be or not to be"</code> 等完全由停用词构成的短语查询，则不能简单丢弃停用词。</li>
+<li>
+<p><strong>停用词消除（Stop Words Removal）</strong>：
+   像 <code>"a"</code>, <code>"the"</code>, <code>"it"</code>, <code>"of"</code>, <code>"in"</code> 这类词在几乎所有文档中都高频出现，其倒排表极长但对区分文档主题毫无帮助。这类词称为<strong>停用词</strong>（Stop words），通常在建索引前直接从原文档流中滤除。</p>
+</li>
+<li>
+<p><em>位置索引中的细节</em>：即使滤除了停用词，<strong>其余正常词项仍应保留其在原文中的真实位置编号</strong>（例如 <code>"silver a truck"</code> 中 <code>silver</code> 在 1、<code>truck</code> 在 3，不能重编号为 1 和 2，否则会被误判为连续短语 <code>"silver truck"</code>）；若系统需支持 <code>"to be or not to be"</code> 等完全由停用词构成的短语查询，则不能简单丢弃停用词。</p>
+</li>
 </ol>
 <h3 id="23-vs">2.3 词典的数据结构选型：搜索树 vs. 哈希表<a class="headerlink" href="#23-vs" title="Permanent link">&para;</a></h3>
 <p>在访问词典（Vocabulary Scanner &amp; Insertor：执行 <code>Find(Dictionary, T)</code> 与 <code>Insert(Dictionary, T)</code>）时，主要有两类数据结构可选：</p>
@@ -3597,24 +3847,34 @@
 <h3 id="34-index-compression">3.4 索引压缩技术 (Index Compression)<a class="headerlink" href="#34-index-compression" title="Permanent link">&para;</a></h3>
 <p>压缩索引不仅能节省磁盘空间，还能让更多索引常驻内存并加快磁盘向内存的 I/O 传输速度：</p>
 <ol>
-<li><strong>词典压缩（单一长字符串表示 Dictionary-as-a-String）</strong>：
+<li>
+<p><strong>词典压缩（单一长字符串表示 Dictionary-as-a-String）</strong>：
    如果用定长字符数组存储每个词项（如每项分配 20 字节），短词会浪费大量空间，而超长词又装不下。改进方案是：先剔除停用词，再<strong>将词典中的所有词项首尾相连拼接成一个无分隔符的连续长字符串</strong>：
    <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>arrivedamagedeliverfiregoldshipmentsilvertruck...
 <a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>^     ^     ^      ^   ^   ^       ^     ^
 </code></pre></div>
-   词典表项中只需用定长整数指针指向每个词在该长字符串中的起始偏移位置（下一个词的起点即为当前词的终点）。</li>
-<li><strong>倒排表压缩：差值编码 / 间距编码（Gap Encoding）</strong>：
-   倒排表中的文档编号是严格递增的正整数序列（如高频词 <code>computer</code> 的文档号序列可能跨度很大）。我们不直接存储原始的绝对文档号（如每个 ID 占 20 bits 或 32 bits），而是存储<strong>相邻两个文档号之间的差值（Gaps）</strong>：</li>
-<li><strong>原始文档 ID 序列</strong>：<code>2, 15, 47, ..., 58879, 58890, ...</code></li>
+   词典表项中只需用定长整数指针指向每个词在该长字符串中的起始偏移位置（下一个词的起点即为当前词的终点）。</p>
+</li>
+<li>
+<p><strong>倒排表压缩：差值编码 / 间距编码（Gap Encoding）</strong>：
+   倒排表中的文档编号是严格递增的正整数序列（如高频词 <code>computer</code> 的文档号序列可能跨度很大）。我们不直接存储原始的绝对文档号（如每个 ID 占 20 bits 或 32 bits），而是存储<strong>相邻两个文档号之间的差值（Gaps）</strong>：</p>
+</li>
+<li>
+<p><strong>原始文档 ID 序列</strong>：<code>2, 15, 47, ..., 58879, 58890, ...</code></p>
+</li>
 <li><strong>差值（Gap）序列</strong>：<code>2, 13, 32, ..., 11, ...</code>（其中 <span class="arithmatex">\(13 = 15 - 2, \ 32 = 47 - 15, \ 11 = 58890 - 58879\)</span>）
    对于高频词，绝大多数相邻文档号的间距（Gap）都是极小的整数，配合<strong>变长字节编码</strong>（Variable-Byte encoding）或 <span class="arithmatex">\(\gamma\)</span> 编码，可以用远少于 20 bits 的位数表示每个间距；解码时只需从头累加差值即可还原全部文档 ID（为支持快速跳跃，可将倒排表分块并在块头记录绝对起始 ID）。</li>
 </ol>
 <h3 id="35-thresholding">3.5 阈值截断优化 (Thresholding)<a class="headerlink" href="#35-thresholding" title="Permanent link">&para;</a></h3>
 <p>为了在海量候选集中进一步提升响应速度并控制返回规模，在文档端和查询端均可设置阈值（Thresholding）：</p>
 <ol>
-<li><strong>文档端截断（Document Thresholding）</strong>：
-   根据相关性权重（Weight）对文档排序，<strong>仅检索并返回得分最高的前 <span class="arithmatex">\(x\)</span> 篇文档（Top-<span class="arithmatex">\(x\)</span> retrieval）</strong>。</li>
-<li><em>局限性</em>：① <strong>不适用于布尔查询</strong>（Not feasible for Boolean queries，因为布尔查询只有满足与不满足，无权重等级之分）；② 由于提前截断（Truncation），可能会漏掉排在 <span class="arithmatex">\(x\)</span> 名之后的部分相关文档。</li>
+<li>
+<p><strong>文档端截断（Document Thresholding）</strong>：
+   根据相关性权重（Weight）对文档排序，<strong>仅检索并返回得分最高的前 <span class="arithmatex">\(x\)</span> 篇文档（Top-<span class="arithmatex">\(x\)</span> retrieval）</strong>。</p>
+</li>
+<li>
+<p><em>局限性</em>：① <strong>不适用于布尔查询</strong>（Not feasible for Boolean queries，因为布尔查询只有满足与不满足，无权重等级之分）；② 由于提前截断（Truncation），可能会漏掉排在 <span class="arithmatex">\(x\)</span> 名之后的部分相关文档。</p>
+</li>
 <li><strong>查询词端截断（Query Thresholding）</strong>：
    当用户输入的查询包含较多词项（如长句查询 <span class="arithmatex">\(T_1, T_2, \dots, T_{10}\)</span>）时，先将所有查询词按其<strong>文档频率 <span class="arithmatex">\(df\)</span> 从小到大升序排列</strong>（越靠前的词越稀有、信息量越大）。然后根据性能需求，<strong>仅截取前 <span class="arithmatex">\(p\%\)</span>（如前 <span class="arithmatex">\(20\%, 40\%, 80\%\)</span>）最稀有的查询词进行检索</strong>，忽略后面高频低区分度的词项。</li>
 </ol>

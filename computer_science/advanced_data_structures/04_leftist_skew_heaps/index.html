@@ -500,6 +500,22 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -567,6 +583,34 @@
     
   
     01 AVL树和Splay树,摊还分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_red_black_and_b_plus_trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 红黑树与B+树
   
 
     
@@ -960,6 +1004,202 @@
     
   
     09 贪心算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_np_completeness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 NP完全性理论
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_approximation_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 近似算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_local_search/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 局部搜索
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../13_randomized_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 随机算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_parallel_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 并行算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../15_external_sorting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15 外部排序
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../16_final_review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期末总复习与易错陷阱
   
 
     
@@ -3131,10 +3371,10 @@
 <div class="arithmatex">\[\text{Npl}(X.\text{Left}) \ge \text{Npl}(X.\text{Right}), \qquad \forall X\]</div>
 <ul>
 <li><strong>判别陷阱</strong>：判断一棵二叉树是否满足左偏性质时，不仅要看整棵树的根，必须检查<strong>每一个内部节点</strong>是否都满足左孩子 <span class="arithmatex">\(\text{Npl} \ge\)</span> 右孩子 <span class="arithmatex">\(\text{Npl}\)</span>！</li>
-<li><strong>直接推论</strong>：在满足左偏性质的树中，由于 <span class="arithmatex">\(\min\{\text{Npl}(X.\text{Left}), \text{Npl}(X.\text{Right})\} = \text{Npl}(X.\text{Right})\)</span>，任意节点 <span class="arithmatex">\(X\)</span> 的零路径长直接由其<strong>右孩子</strong>决定：
-  $<span class="arithmatex">\(\text{Npl}(X) = \text{Npl}(X.\text{Right}) + 1\)</span>$
-  设从节点 <span class="arithmatex">\(X\)</span> 出发一路沿着右孩子指针走到 <code>NULL</code> 的路径为 <span class="arithmatex">\(X\)</span> 的<strong>右路径</strong>（Right path）。若右路径上共有 <span class="arithmatex">\(r\)</span> 个非空节点，则根节点 <span class="arithmatex">\(X\)</span> 的零路径长恰为 <span class="arithmatex">\(\text{Npl}(X) = r - 1\)</span>（即右路径的边数）。</li>
+<li><strong>直接推论</strong>：在满足左偏性质的树中，由于 <span class="arithmatex">\(\min\{\text{Npl}(X.\text{Left}), \text{Npl}(X.\text{Right})\} = \text{Npl}(X.\text{Right})\)</span>，任意节点 <span class="arithmatex">\(X\)</span> 的零路径长直接由其<strong>右孩子</strong>决定：</li>
 </ul>
+<div class="arithmatex">\[\text{Npl}(X) = \text{Npl}(X.\text{Right}) + 1\]</div>
+<p>设从节点 <span class="arithmatex">\(X\)</span> 出发一路沿着右孩子指针走到 <code>NULL</code> 的路径为 <span class="arithmatex">\(X\)</span> 的<strong>右路径</strong>（Right path）。若右路径上共有 <span class="arithmatex">\(r\)</span> 个非空节点，则根节点 <span class="arithmatex">\(X\)</span> 的零路径长恰为 <span class="arithmatex">\(\text{Npl}(X) = r - 1\)</span>（即右路径的边数）。</p>
 <h3 id="13">1.3 右路径长度定理与对数上界证明<a class="headerlink" href="#13" title="Permanent link">&para;</a></h3>
 <p>为什么要把树设计成向左侧倾斜？下面的核心定理揭示了左偏性质的威力：</p>
 <p><strong>定理 1.1（左偏树节点数下界定理）</strong>：若一棵左偏树的<strong>右路径（Right path）上有 <span class="arithmatex">\(r\)</span> 个节点</strong>，则这棵左偏树<strong>至少包含 <span class="arithmatex">\(2^r - 1\)</span> 个节点</strong>。</p>
@@ -3142,19 +3382,27 @@
 <summary>点击展开：定理 1.1 的数学归纳法严格证明（板书与讲义双视角）</summary>
 <p><strong>证明（对右路径上的节点个数 <span class="arithmatex">\(r\)</span> 进行数学归纳）</strong>：</p>
 <ol>
-<li><strong>归纳基（Base Case）</strong>：
-   当 <span class="arithmatex">\(r = 0\)</span>（空树）时，节点数为 <span class="arithmatex">\(0 = 2^0 - 1\)</span>；当 <span class="arithmatex">\(r = 1\)</span> 时，树至少包含根节点自身，节点数 <span class="arithmatex">\(\ge 1 = 2^1 - 1\)</span>，结论显然成立。</li>
-<li><strong>归纳假设（Inductive Hypothesis）</strong>：
-   假设对于所有右路径节点数不超过 <span class="arithmatex">\(k \ (k \ge 1)\)</span> 的左偏树，其总节点数均至少为 <span class="arithmatex">\(2^k - 1\)</span>。</li>
-<li><strong>归纳步（Inductive Step）</strong>：
-   考察一棵右路径上有 <span class="arithmatex">\(r = k + 1\)</span> 个节点的左偏树 <span class="arithmatex">\(T\)</span>（根节点为 <span class="arithmatex">\(u\)</span>，左子树为 <span class="arithmatex">\(A\)</span>，右子树为 <span class="arithmatex">\(B\)</span>）：</li>
-<li>由于整棵树 <span class="arithmatex">\(T\)</span> 的右路径上有 <span class="arithmatex">\(k + 1\)</span> 个节点，去掉根节点 <span class="arithmatex">\(u\)</span> 后，其<strong>右子树 <span class="arithmatex">\(B\)</span> 的右路径上恰好有 <span class="arithmatex">\(k\)</span> 个节点</strong>（即 <span class="arithmatex">\(\text{Npl}(B) = k - 1\)</span>）；</li>
+<li>
+<p><strong>归纳基（Base Case）</strong>：
+   当 <span class="arithmatex">\(r = 0\)</span>（空树）时，节点数为 <span class="arithmatex">\(0 = 2^0 - 1\)</span>；当 <span class="arithmatex">\(r = 1\)</span> 时，树至少包含根节点自身，节点数 <span class="arithmatex">\(\ge 1 = 2^1 - 1\)</span>，结论显然成立。</p>
+</li>
+<li>
+<p><strong>归纳假设（Inductive Hypothesis）</strong>：
+   假设对于所有右路径节点数不超过 <span class="arithmatex">\(k \ (k \ge 1)\)</span> 的左偏树，其总节点数均至少为 <span class="arithmatex">\(2^k - 1\)</span>。</p>
+</li>
+<li>
+<p><strong>归纳步（Inductive Step）</strong>：
+   考察一棵右路径上有 <span class="arithmatex">\(r = k + 1\)</span> 个节点的左偏树 <span class="arithmatex">\(T\)</span>（根节点为 <span class="arithmatex">\(u\)</span>，左子树为 <span class="arithmatex">\(A\)</span>，右子树为 <span class="arithmatex">\(B\)</span>）：</p>
+</li>
+<li>
+<p>由于整棵树 <span class="arithmatex">\(T\)</span> 的右路径上有 <span class="arithmatex">\(k + 1\)</span> 个节点，去掉根节点 <span class="arithmatex">\(u\)</span> 后，其<strong>右子树 <span class="arithmatex">\(B\)</span> 的右路径上恰好有 <span class="arithmatex">\(k\)</span> 个节点</strong>（即 <span class="arithmatex">\(\text{Npl}(B) = k - 1\)</span>）；</p>
+</li>
 <li>根据左偏堆性质 <span class="arithmatex">\(\text{Npl}(A) \ge \text{Npl}(B) = k - 1\)</span>，可知<strong>左子树 <span class="arithmatex">\(A\)</span> 的右路径上至少也有 <span class="arithmatex">\(k\)</span> 个节点</strong>！</li>
 <li>对左子树 <span class="arithmatex">\(A\)</span>（右路径 <span class="arithmatex">\(\ge k\)</span> 个节点）和右子树 <span class="arithmatex">\(B\)</span>（右路径 <span class="arithmatex">\(= k\)</span> 个节点）分别应用归纳假设，可知 <span class="arithmatex">\(\vert{}A\vert{} \ge 2^k - 1\)</span> 且 <span class="arithmatex">\(\vert{}B\vert{} \ge 2^k - 1\)</span>。</li>
-<li>因此，整棵树 <span class="arithmatex">\(T\)</span> 的总节点数满足：
-     $<span class="arithmatex">\(\vert{}T\vert{} = 1 + \vert{}A\vert{} + \vert{}B\vert{} \ge 1 + (2^k - 1) + (2^k - 1) = 2^{k+1} - 1 = 2^r - 1\)</span>$
-   由数学归纳法，定理对任意整数 <span class="arithmatex">\(r \ge 0\)</span> 均成立。（注：等号仅当该左偏树是一棵高度为 <span class="arithmatex">\(r - 1\)</span> 的完美满二叉树时取到）。</li>
+<li>因此，整棵树 <span class="arithmatex">\(T\)</span> 的总节点数满足：</li>
 </ol>
+<div class="arithmatex">\[\vert{}T\vert{} = 1 + \vert{}A\vert{} + \vert{}B\vert{} \ge 1 + (2^k - 1) + (2^k - 1) = 2^{k+1} - 1 = 2^r - 1\]</div>
+<p>由数学归纳法，定理对任意整数 <span class="arithmatex">\(r \ge 0\)</span> 均成立。（注：等号仅当该左偏树是一棵高度为 <span class="arithmatex">\(r - 1\)</span> 的完美满二叉树时取到）。</p>
 </details>
 <p><strong>重要推论（Discussion 6：右路径长度的对数上界）</strong>：
 对于一棵含有 <span class="arithmatex">\(N\)</span> 个节点的左偏树，设其右路径上有 <span class="arithmatex">\(r\)</span> 个节点。由定理 1.1 知：</p>
@@ -3163,9 +3411,11 @@
 因为二叉堆不支持查找任意元素（无需访问左子树深处的节点），而左偏树的<strong>右路径长度永远不超过 <span class="arithmatex">\(\lfloor\log_2(N+1)\rfloor\)</span></strong>，所以我们只需<strong>将所有核心操作（<code>Merge</code>、<code>Insert</code>、<code>DeleteMin</code>）的全部工作都限制在极短的右路径上进行</strong>，即可轻松实现 <span class="arithmatex">\(O(\log N)\)</span> 的最坏时间复杂度！</p>
 <hr />
 <h2 id="2-operations-on-leftist-heaps">2 左偏堆的核心操作与实现 (Operations on Leftist Heaps)<a class="headerlink" href="#2-operations-on-leftist-heaps" title="Permanent link">&para;</a></h2>
-<p>在左偏堆中，<strong>合并（<code>Merge</code>）是最核心的基石操作</strong>：
-- <strong>插入（<code>Insert</code>）</strong>：仅是合并操作的特例——将待插入元素视为一个单节点左偏堆，与原堆执行 <code>Merge</code>；
-- <strong>删除最小值（<code>DeleteMin</code>）</strong>：直接删去根节点（最小元），然后将根节点的左子树和右子树执行 <code>Merge</code>。</p>
+<p>在左偏堆中，<strong>合并（<code>Merge</code>）是最核心的基石操作</strong>：</p>
+<ul>
+<li><strong>插入（<code>Insert</code>）</strong>：仅是合并操作的特例——将待插入元素视为一个单节点左偏堆，与原堆执行 <code>Merge</code>；</li>
+<li><strong>删除最小值（<code>DeleteMin</code>）</strong>：直接删去根节点（最小元），然后将根节点的左子树和右子树执行 <code>Merge</code>。</li>
+</ul>
 <h3 id="21-merge-recursive-version">2.1 节点声明与递归合并算法 (<code>Merge</code> - Recursive Version)<a class="headerlink" href="#21-merge-recursive-version" title="Permanent link">&para;</a></h3>
 <p>左偏堆的节点结构体声明如下（相比普通二叉树，仅多了一个 <code>int Npl</code> 字段）：</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">struct</span><span class="w"> </span><span class="nc">TreeNode</span><span class="w"> </span><span class="p">{</span>
@@ -3213,24 +3463,34 @@
 <li><strong>Step 1（右路径归并排序）</strong>：将 <span class="arithmatex">\(H_1\)</span> 和 <span class="arithmatex">\(H_2\)</span> 的两条<strong>右路径</strong>（Right paths）抽出来，在不改变各节点原有左子树的前提下，按节点键值从小到大归并连接成一条新的右路径；</li>
 <li><strong>Step 2（自底向上回溯交换与更新 <code>Npl</code>）</strong>：从新右路径的最底端节点开始，沿着右路径向上逐个检查：若某节点的左孩子 <code>Npl</code> 小于右孩子 <code>Npl</code>，则交换其左、右孩子，并更新该节点的 <code>Npl</code> 为新右孩子的 <code>Npl + 1</code>。</li>
 </ol>
-<p><strong>经典实例追踪（PPT Slides 5 &amp; 7：合并 <span class="arithmatex">\(H_1\)</span> 与 <span class="arithmatex">\(H_2\)</span>）</strong>：
-- <strong>输入堆 <span class="arithmatex">\(H_1\)</span></strong>：右路径为 <code>3 -&gt; 8 -&gt; 17 -&gt; 26</code>（其中 <code>3</code> 的左子树根为 <code>10</code>，<code>8</code> 的左孩子为 <code>17</code> 但 <code>8</code> 无右孩子，严格来说 <code>3</code> 的右路径是 <code>3 -&gt; 8</code>：<code>3</code> 的左孩子 <code>10</code> [<span class="arithmatex">\(\text{Npl}=1\)</span>]，右孩子 <code>8</code> [<span class="arithmatex">\(\text{Npl}=0\)</span>，仅有左孩子 <code>17</code> 挂左孩子 <code>26</code>]）；
-- <strong>输入堆 <span class="arithmatex">\(H_2\)</span></strong>：右路径为 <code>6 -&gt; 7 -&gt; 18</code>（其中 <code>6</code> 的左孩子为 <code>12</code> [<span class="arithmatex">\(\text{Npl}=1\)</span>]，<code>7</code> 的左孩子为 <code>37</code> [<span class="arithmatex">\(\text{Npl}=0\)</span>]，右孩子为 <code>18</code> [<span class="arithmatex">\(\text{Npl}=0\)</span>]）。
-- <strong>合并过程</strong>：
-  1. <strong>归并两条右路径</strong>（<code>3 -&gt; 8</code> 与 <code>6 -&gt; 7 -&gt; 18</code>）：按大小排序拼成新右路径 <code>3 -&gt; 6 -&gt; 7 -&gt; 8 -&gt; 18</code>（最后一个节点 <code>18</code> 成为 <code>8</code> 的右孩子，而 <code>8</code> 原有的左孩子 <code>17 -&gt; 26</code> 保持在 <code>8</code> 的左侧不变）；
-  2. <strong>自底向上检查并更新 <code>Npl</code></strong>：
-     - 节点 <code>8</code>：左孩子 <code>17</code>（<span class="arithmatex">\(\text{Npl}=0\)</span>），右孩子 <code>18</code>（<span class="arithmatex">\(\text{Npl}=0\)</span>），左 <span class="arithmatex">\(\ge\)</span> 右无需交换，<span class="arithmatex">\(\text{Npl}(8)\)</span> 更新为 <span class="arithmatex">\(0 + 1 = 1\)</span>；
-     - 节点 <code>7</code>：左孩子 <code>37</code>（<span class="arithmatex">\(\text{Npl}=0\)</span>）<span class="arithmatex">\(&lt;\)</span> 新右孩子 <code>8</code>（<span class="arithmatex">\(\text{Npl}=1\)</span>），<strong>违反左偏性质，在节点 <code>7</code> 处交换左右孩子</strong>（<code>8</code> 变左孩子，<code>37</code> 变右孩子），<span class="arithmatex">\(\text{Npl}(7)\)</span> 更新为 <span class="arithmatex">\(\text{Npl}(37) + 1 = 1\)</span>；
-     - 节点 <code>6</code>：左孩子 <code>12</code>（<span class="arithmatex">\(\text{Npl}=1\)</span>）<span class="arithmatex">\(\ge\)</span> 右孩子 <code>7</code>（<span class="arithmatex">\(\text{Npl}=1\)</span>），无需交换，<span class="arithmatex">\(\text{Npl}(6)\)</span> 更新为 <span class="arithmatex">\(1 + 1 = 2\)</span>；
-     - 根节点 <code>3</code>：左孩子 <code>10</code>（<span class="arithmatex">\(\text{Npl}=1\)</span>）<span class="arithmatex">\(&lt;\)</span> 新右孩子 <code>6</code>（<span class="arithmatex">\(\text{Npl}=2\)</span>），<strong>违反左偏性质，在根节点 <code>3</code> 处交换左右孩子</strong>（<code>6</code> 变左孩子，<code>10</code> 变右孩子），<span class="arithmatex">\(\text{Npl}(3)\)</span> 更新为 <span class="arithmatex">\(\text{Npl}(10) + 1 = 2\)</span>。合并完成！</p>
+<p><strong>经典实例追踪（PPT Slides 5 &amp; 7：合并 <span class="arithmatex">\(H_1\)</span> 与 <span class="arithmatex">\(H_2\)</span>）</strong>：</p>
+<ul>
+<li><strong>输入堆 <span class="arithmatex">\(H_1\)</span></strong>：右路径为 <code>3 -&gt; 8 -&gt; 17 -&gt; 26</code>（其中 <code>3</code> 的左子树根为 <code>10</code>，<code>8</code> 的左孩子为 <code>17</code> 但 <code>8</code> 无右孩子，严格来说 <code>3</code> 的右路径是 <code>3 -&gt; 8</code>：<code>3</code> 的左孩子 <code>10</code> [<span class="arithmatex">\(\text{Npl}=1\)</span>]，右孩子 <code>8</code> [<span class="arithmatex">\(\text{Npl}=0\)</span>，仅有左孩子 <code>17</code> 挂左孩子 <code>26</code>]）；</li>
+<li><strong>输入堆 <span class="arithmatex">\(H_2\)</span></strong>：右路径为 <code>6 -&gt; 7 -&gt; 18</code>（其中 <code>6</code> 的左孩子为 <code>12</code> [<span class="arithmatex">\(\text{Npl}=1\)</span>]，<code>7</code> 的左孩子为 <code>37</code> [<span class="arithmatex">\(\text{Npl}=0\)</span>]，右孩子为 <code>18</code> [<span class="arithmatex">\(\text{Npl}=0\)</span>]）。</li>
+<li><strong>合并过程</strong>：</li>
+<li><strong>归并两条右路径</strong>（<code>3 -&gt; 8</code> 与 <code>6 -&gt; 7 -&gt; 18</code>）：按大小排序拼成新右路径 <code>3 -&gt; 6 -&gt; 7 -&gt; 8 -&gt; 18</code>（最后一个节点 <code>18</code> 成为 <code>8</code> 的右孩子，而 <code>8</code> 原有的左孩子 <code>17 -&gt; 26</code> 保持在 <code>8</code> 的左侧不变）；</li>
+<li><strong>自底向上检查并更新 <code>Npl</code></strong>：<ul>
+<li>节点 <code>8</code>：左孩子 <code>17</code>（<span class="arithmatex">\(\text{Npl}=0\)</span>），右孩子 <code>18</code>（<span class="arithmatex">\(\text{Npl}=0\)</span>），左 <span class="arithmatex">\(\ge\)</span> 右无需交换，<span class="arithmatex">\(\text{Npl}(8)\)</span> 更新为 <span class="arithmatex">\(0 + 1 = 1\)</span>；</li>
+<li>节点 <code>7</code>：左孩子 <code>37</code>（<span class="arithmatex">\(\text{Npl}=0\)</span>）<span class="arithmatex">\(&lt;\)</span> 新右孩子 <code>8</code>（<span class="arithmatex">\(\text{Npl}=1\)</span>），<strong>违反左偏性质，在节点 <code>7</code> 处交换左右孩子</strong>（<code>8</code> 变左孩子，<code>37</code> 变右孩子），<span class="arithmatex">\(\text{Npl}(7)\)</span> 更新为 <span class="arithmatex">\(\text{Npl}(37) + 1 = 1\)</span>；</li>
+<li>节点 <code>6</code>：左孩子 <code>12</code>（<span class="arithmatex">\(\text{Npl}=1\)</span>）<span class="arithmatex">\(\ge\)</span> 右孩子 <code>7</code>（<span class="arithmatex">\(\text{Npl}=1\)</span>），无需交换，<span class="arithmatex">\(\text{Npl}(6)\)</span> 更新为 <span class="arithmatex">\(1 + 1 = 2\)</span>；</li>
+<li>根节点 <code>3</code>：左孩子 <code>10</code>（<span class="arithmatex">\(\text{Npl}=1\)</span>）<span class="arithmatex">\(&lt;\)</span> 新右孩子 <code>6</code>（<span class="arithmatex">\(\text{Npl}=2\)</span>），<strong>违反左偏性质，在根节点 <code>3</code> 处交换左右孩子</strong>（<code>6</code> 变左孩子，<code>10</code> 变右孩子），<span class="arithmatex">\(\text{Npl}(3)\)</span> 更新为 <span class="arithmatex">\(\text{Npl}(10) + 1 = 2\)</span>。合并完成！</li>
+</ul>
+</li>
+</ul>
 <h3 id="23-delete-decreasekey">2.3 任意给定节点的删除 (<code>Delete</code>) 与降键 (<code>DecreaseKey</code>)<a class="headerlink" href="#23-delete-decreasekey" title="Permanent link">&para;</a></h3>
 <p>在老师的手写板书（<code>ADS26W4.pdf</code> Pages 4–5）与讲义（§4.1.4）中，特别补充了左偏堆<strong>删除任意给定位置节点 <span class="arithmatex">\(u\)</span></strong>（以及降低节点 <span class="arithmatex">\(u\)</span> 的键值 <code>DecreaseKey</code>）的算法：</p>
 <ol>
-<li><strong>拆分与合并框架</strong>：
-   设要删除堆 <span class="arithmatex">\(H\)</span> 中的内部节点 <span class="arithmatex">\(u\)</span>（其左、右子树分别为 <span class="arithmatex">\(A, B\)</span>）。我们先将整棵以 <span class="arithmatex">\(u\)</span> 为根的子树从其父节点 <span class="arithmatex">\(u_1\)</span> 处摘下（位置替换为 <code>NULL</code>），对剩余的堆 <span class="arithmatex">\(H'\)</span> 向上修复左偏性质与 <code>Npl</code>；然后删去节点 <span class="arithmatex">\(u\)</span>，最后执行两次 <code>Merge</code>：将 <span class="arithmatex">\(A\)</span>、<span class="arithmatex">\(B\)</span> 与修复后的 <span class="arithmatex">\(H'\)</span> 合并（<code>H = Merge(H', Merge(A, B))</code>）。</li>
-<li><strong>从父节点 <span class="arithmatex">\(u_1\)</span> 向上回溯修复 <span class="arithmatex">\(H'\)</span> 的两类情况（板书推导）</strong>：
-   设从 <span class="arithmatex">\(u\)</span> 的祖先链 <span class="arithmatex">\(u_1, u_2, \dots\)</span> 依次向上检查。在当前祖先 <span class="arithmatex">\(u_i\)</span> 处，记刚被修改（<code>Npl</code> 减小）的那棵子树为 <span class="arithmatex">\(u_{i-1}\)</span>，另一侧未变的兄弟子树为 <span class="arithmatex">\(v\)</span>：</li>
-<li><strong>Case 1（<span class="arithmatex">\(u_{i-1}\)</span> 是 <span class="arithmatex">\(u_i\)</span> 的右孩子）</strong>：由于原本就有 <span class="arithmatex">\(\text{Npl}(v) \ge \text{Npl}_{\text{old}}(u_{i-1})\)</span>，现在右孩子 <span class="arithmatex">\(u_{i-1}\)</span> 的 <code>Npl</code> 减小了，左孩子 <span class="arithmatex">\(v\)</span> 的 <code>Npl</code> 依然严格大于右孩子 <span class="arithmatex">\(u_{i-1}\)</span>，<strong>无需交换左右孩子</strong>，直接将 <span class="arithmatex">\(\text{Npl}(u_i)\)</span> 更新为 <span class="arithmatex">\(\text{Npl}(u_{i-1}) + 1\)</span> 并继续向上检查 <span class="arithmatex">\(u_{i+1}\)</span>；</li>
+<li>
+<p><strong>拆分与合并框架</strong>：
+   设要删除堆 <span class="arithmatex">\(H\)</span> 中的内部节点 <span class="arithmatex">\(u\)</span>（其左、右子树分别为 <span class="arithmatex">\(A, B\)</span>）。我们先将整棵以 <span class="arithmatex">\(u\)</span> 为根的子树从其父节点 <span class="arithmatex">\(u_1\)</span> 处摘下（位置替换为 <code>NULL</code>），对剩余的堆 <span class="arithmatex">\(H'\)</span> 向上修复左偏性质与 <code>Npl</code>；然后删去节点 <span class="arithmatex">\(u\)</span>，最后执行两次 <code>Merge</code>：将 <span class="arithmatex">\(A\)</span>、<span class="arithmatex">\(B\)</span> 与修复后的 <span class="arithmatex">\(H'\)</span> 合并（<code>H = Merge(H', Merge(A, B))</code>）。</p>
+</li>
+<li>
+<p><strong>从父节点 <span class="arithmatex">\(u_1\)</span> 向上回溯修复 <span class="arithmatex">\(H'\)</span> 的两类情况（板书推导）</strong>：
+   设从 <span class="arithmatex">\(u\)</span> 的祖先链 <span class="arithmatex">\(u_1, u_2, \dots\)</span> 依次向上检查。在当前祖先 <span class="arithmatex">\(u_i\)</span> 处，记刚被修改（<code>Npl</code> 减小）的那棵子树为 <span class="arithmatex">\(u_{i-1}\)</span>，另一侧未变的兄弟子树为 <span class="arithmatex">\(v\)</span>：</p>
+</li>
+<li>
+<p><strong>Case 1（<span class="arithmatex">\(u_{i-1}\)</span> 是 <span class="arithmatex">\(u_i\)</span> 的右孩子）</strong>：由于原本就有 <span class="arithmatex">\(\text{Npl}(v) \ge \text{Npl}_{\text{old}}(u_{i-1})\)</span>，现在右孩子 <span class="arithmatex">\(u_{i-1}\)</span> 的 <code>Npl</code> 减小了，左孩子 <span class="arithmatex">\(v\)</span> 的 <code>Npl</code> 依然严格大于右孩子 <span class="arithmatex">\(u_{i-1}\)</span>，<strong>无需交换左右孩子</strong>，直接将 <span class="arithmatex">\(\text{Npl}(u_i)\)</span> 更新为 <span class="arithmatex">\(\text{Npl}(u_{i-1}) + 1\)</span> 并继续向上检查 <span class="arithmatex">\(u_{i+1}\)</span>；</p>
+</li>
 <li><strong>Case 2（<span class="arithmatex">\(u_{i-1}\)</span> 是 <span class="arithmatex">\(u_i\)</span> 的左孩子）</strong>：左孩子 <span class="arithmatex">\(u_{i-1}\)</span> 的 <code>Npl</code> 减小后，比较 <span class="arithmatex">\(\text{Npl}(u_{i-1})\)</span> 与右孩子 <span class="arithmatex">\(\text{Npl}(v)\)</span>：<ul>
 <li>若 <span class="arithmatex">\(\text{Npl}(u_{i-1}) &lt; \text{Npl}(v)\)</span>：<strong>交换 <span class="arithmatex">\(u_{i-1}\)</span> 与 <span class="arithmatex">\(v\)</span></strong>（使 <span class="arithmatex">\(u_{i-1}\)</span> 换到右侧），并将 <span class="arithmatex">\(\text{Npl}(u_i)\)</span> 更新为 <span class="arithmatex">\(\text{Npl}(u_{i-1}) + 1\)</span>，继续向上检查 <span class="arithmatex">\(u_{i+1}\)</span>；</li>
 <li>若 <span class="arithmatex">\(\text{Npl}(u_{i-1}) \ge \text{Npl}(v)\)</span>：此时左偏性质未破坏，且右孩子 <span class="arithmatex">\(v\)</span> 的 <code>Npl</code> 没变，故 <strong><span class="arithmatex">\(\text{Npl}(u_i) = \text{Npl}(v) + 1\)</span> 与修改前完全相同！直接 <code>break</code> 终止向上回溯</strong>（更高层祖先的 <code>Npl</code> 均不会改变）！</li>
@@ -3294,45 +3554,59 @@ p \text{ is heavy} \iff \text{size}(p.\text{right}) \ge \frac{1}{2}\text{size}(p
 \]</div>
 <p>显然，空堆的势能为 <span class="arithmatex">\(\Phi_0 = 0\)</span>，且任意时刻 <span class="arithmatex">\(\Phi(D_i) \ge 0\)</span>。现在考察合并两个斜堆 <span class="arithmatex">\(H_1\)</span>（含 <span class="arithmatex">\(N_1\)</span> 个节点）和 <span class="arithmatex">\(H_2\)</span>（含 <span class="arithmatex">\(N_2\)</span> 个节点，记 <span class="arithmatex">\(N = N_1 + N_2\)</span>）得到新堆 <span class="arithmatex">\(H_3\)</span> 的过程：</p>
 <ol>
-<li><strong>合并前的状态与最坏实际代价 <span class="arithmatex">\(T_{\text{worst}}\)</span></strong>：
-   设合并前 <span class="arithmatex">\(H_i \ (i = 1, 2)\)</span> 的右路径上有 <span class="arithmatex">\(l_i\)</span> 个轻节点和 <span class="arithmatex">\(h_i\)</span> 个重节点，且不在两条右路径上的其余所有重节点总数为 <span class="arithmatex">\(h\)</span>。</li>
-<li>合并前的初始总势能为：
-     $$
-     \Phi_0 = h_1 + h_2 + h
-     $$</li>
-<li>合并操作只需遍历两条右路径上的所有节点，故最坏实际耗时为：
-     $$
-     T_{\text{worst}} = l_1 + h_1 + l_2 + h_2
-     $$</li>
+<li>
+<p><strong>合并前的状态与最坏实际代价 <span class="arithmatex">\(T_{\text{worst}}\)</span></strong>：
+   设合并前 <span class="arithmatex">\(H_i \ (i = 1, 2)\)</span> 的右路径上有 <span class="arithmatex">\(l_i\)</span> 个轻节点和 <span class="arithmatex">\(h_i\)</span> 个重节点，且不在两条右路径上的其余所有重节点总数为 <span class="arithmatex">\(h\)</span>。</p>
+</li>
+<li>
+<p>合并前的初始总势能为：</p>
+</li>
+</ol>
+<div class="arithmatex">\[
+\Phi_0 = h_1 + h_2 + h
+\]</div>
+<ul>
+<li>合并操作只需遍历两条右路径上的所有节点，故最坏实际耗时为：</li>
+</ul>
+<div class="arithmatex">\[
+T_{\text{worst}} = l_1 + h_1 + l_2 + h_2
+\]</div>
+<ol>
 <li><strong>合并后的状态变化（两条核心性质）</strong>：</li>
 <li><strong>性质 A（非右路径节点状态不变）</strong>：只有在初始右路径上的节点，其子树节点总数和左右孩子位置才会在合并中发生改变；不在初始右路径上的任何节点，其左右子树在合并前后原封不动，因此那 <span class="arithmatex">\(h\)</span> 个非右路径重节点在合并后依然是重节点！</li>
-<li><strong>性质 B（右路径上的重节点必定全部变轻！）</strong>：对于初始右路径上的每一个<strong>重节点</strong> <span class="arithmatex">\(p\)</span>（原本右子树 <span class="arithmatex">\(\ge \frac{1}{2}\text{size}_{\text{old}}(p)\)</span>，从而左子树 <span class="arithmatex">\(&lt; \frac{1}{2}\text{size}_{\text{old}}(p)\)</span>），在合并时：
+<li>
+<p><strong>性质 B（右路径上的重节点必定全部变轻！）</strong>：对于初始右路径上的每一个<strong>重节点</strong> <span class="arithmatex">\(p\)</span>（原本右子树 <span class="arithmatex">\(\ge \frac{1}{2}\text{size}_{\text{old}}(p)\)</span>，从而左子树 <span class="arithmatex">\(&lt; \frac{1}{2}\text{size}_{\text{old}}(p)\)</span>），在合并时：
      ① 它的左、右孩子被交换（原本较小的左子树换到了右边，成为新右子树）；
      ② 新合并进来的其他节点又被挂接到了它的新左子树上（使 <span class="arithmatex">\(\text{size}_{\text{new}}(p) \ge \text{size}_{\text{old}}(p)\)</span> 进一步变大）。
-     因此，交换后它的新右子树大小满足 <span class="arithmatex">\(\text{size}_{\text{new}}(p.\text{right}) = \text{size}_{\text{old}}(p.\text{left}) &lt; \frac{1}{2}\text{size}_{\text{old}}(p) \le \frac{1}{2}\text{size}_{\text{new}}(p)\)</span>，即<strong>右路径上的全部 <span class="arithmatex">\(h_1 + h_2\)</span> 个重节点在合并后百分之百变成了轻节点</strong>！（注：右路径最末端的那个不交换节点原本就没有右孩子，本来就是轻节点，绝不可能是重节点）。</li>
-<li>同时，原本右路径上的 <span class="arithmatex">\(l_1 + l_2\)</span> 个轻节点在交换孩子后，至多全部变成重节点。</li>
+     因此，交换后它的新右子树大小满足 <span class="arithmatex">\(\text{size}_{\text{new}}(p.\text{right}) = \text{size}_{\text{old}}(p.\text{left}) &lt; \frac{1}{2}\text{size}_{\text{old}}(p) \le \frac{1}{2}\text{size}_{\text{new}}(p)\)</span>，即<strong>右路径上的全部 <span class="arithmatex">\(h_1 + h_2\)</span> 个重节点在合并后百分之百变成了轻节点</strong>！（注：右路径最末端的那个不交换节点原本就没有右孩子，本来就是轻节点，绝不可能是重节点）。</p>
+</li>
+<li>
+<p>同时，原本右路径上的 <span class="arithmatex">\(l_1 + l_2\)</span> 个轻节点在交换孩子后，至多全部变成重节点。</p>
+</li>
 <li><strong>计算合并后的势能 <span class="arithmatex">\(\Phi_N\)</span> 与摊还代价 <span class="arithmatex">\(T_{\text{amortized}}\)</span></strong>：
-   由上述两条性质，合并后新堆中的重节点总数至多为：
-   $$
-   \Phi_N \le l_1 + l_2 + h
-   $$
-   因此势能变化量为 <span class="arithmatex">\(\Delta\Phi = \Phi_N - \Phi_0 \le (l_1 + l_2 + h) - (h_1 + h_2 + h) = l_1 + l_2 - h_1 - h_2\)</span>。代入摊还代价公式，<strong>昂贵的重节点项 <span class="arithmatex">\(h_1 + h_2\)</span> 被完美抵消</strong>：
-   $$
-   \begin{aligned}
-   T_{\text{amortized}} &amp;= T_{\text{worst}} + \Phi_N - \Phi_0 \
-   &amp;\le (l_1 + h_1 + l_2 + h_2) + (l_1 + l_2 - h_1 - h_2) \
-   &amp;= 2(l_1 + l_2)
-   \end{aligned}
-   $$
-   由引理 3.1 知 <span class="arithmatex">\(l_1 \le \log_2(N_1 + 1)\)</span> 且 <span class="arithmatex">\(l_2 \le \log_2(N_2 + 1)\)</span>，故 <span class="arithmatex">\(2(l_1 + l_2) = O(\log N)\)</span>，证毕！</li>
+   由上述两条性质，合并后新堆中的重节点总数至多为：</li>
 </ol>
+<div class="arithmatex">\[
+\Phi_N \le l_1 + l_2 + h
+\]</div>
+<p>因此势能变化量为 <span class="arithmatex">\(\Delta\Phi = \Phi_N - \Phi_0 \le (l_1 + l_2 + h) - (h_1 + h_2 + h) = l_1 + l_2 - h_1 - h_2\)</span>。代入摊还代价公式，<strong>昂贵的重节点项 <span class="arithmatex">\(h_1 + h_2\)</span> 被完美抵消</strong>：</p>
+<div class="arithmatex">\[
+\begin{aligned}
+T_{\text{amortized}} &amp;= T_{\text{worst}} + \Phi_N - \Phi_0 \\
+&amp;\le (l_1 + h_1 + l_2 + h_2) + (l_1 + l_2 - h_1 - h_2) \\
+&amp;= 2(l_1 + l_2)
+\end{aligned}
+\]</div>
+<p>由引理 3.1 知 <span class="arithmatex">\(l_1 \le \log_2(N_1 + 1)\)</span> 且 <span class="arithmatex">\(l_2 \le \log_2(N_2 + 1)\)</span>，故 <span class="arithmatex">\(2(l_1 + l_2) = O(\log N)\)</span>，证毕！</p>
 <hr />
 <h2 id="4-chapter-4-selected-exercises">4 Chapter 4 核心习题精解 (Selected Exercises)<a class="headerlink" href="#4-chapter-4-selected-exercises" title="Permanent link">&para;</a></h2>
 <details>
 <summary>Exercise 4.1 &amp; 4.2: Root NPL Properties &amp; Maximum Root NPL Increase After Merge（根 NPL 性质与合并后根 NPL 增幅反例）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 4.1</strong>: 非空左偏堆根节点的 <span class="arithmatex">\(\text{Npl}\)</span> 是否恒等于其右路径的长度（长度按边数计算）？
-- <strong>Ex 4.2</strong>: 两棵左偏堆的根 <span class="arithmatex">\(\text{Npl}\)</span> 不相同，合并后的新根 <span class="arithmatex">\(\text{Npl}\)</span> 是否一定不超过两者的较大值？是否一定不超过两者的较小值加一？请用同一个反例回答。</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 4.1</strong>: 非空左偏堆根节点的 <span class="arithmatex">\(\text{Npl}\)</span> 是否恒等于其右路径的长度（长度按边数计算）？</li>
+<li><strong>Ex 4.2</strong>: 两棵左偏堆的根 <span class="arithmatex">\(\text{Npl}\)</span> 不相同，合并后的新根 <span class="arithmatex">\(\text{Npl}\)</span> 是否一定不超过两者的较大值？是否一定不超过两者的较小值加一？请用同一个反例回答。</li>
+</ul>
 <hr />
 <p><strong>解答与解析：</strong></p>
 <p><strong>1. 根节点的 <span class="arithmatex">\(\text{Npl}\)</span> 与右路径边数关系（Exercise 4.1）</strong>：
@@ -3340,38 +3614,48 @@ p \text{ is heavy} \iff \text{size}(p.\text{right}) \ge \frac{1}{2}\text{size}(p
 <hr />
 <p><strong>2. 合并后根 <span class="arithmatex">\(\text{Npl}\)</span> 增长幅度的经典反例（Exercise 4.2，高频判断题陷阱）</strong>：
 两个说法<strong>均错误</strong>！（即合并后的根 <span class="arithmatex">\(\text{Npl}\)</span> 既可能超过原两堆根 <span class="arithmatex">\(\text{Npl}\)</span> 的较大值，也可能超过较小值加一）。
-<strong>统一反例构造</strong>：
-- <strong>左偏堆 <span class="arithmatex">\(A\)</span>（单节点堆）</strong>：仅含根节点 <code>1</code>，其 <span class="arithmatex">\(\text{Npl}(A) = 0\)</span>；
-- <strong>左偏堆 <span class="arithmatex">\(B\)</span>（含 6 个节点）</strong>：根为 <code>2</code>，左子树为满二叉树 <code>3(4, 5)</code>（<span class="arithmatex">\(\text{Npl}(3) = 1\)</span>），右子树为链 <code>6(7, _)</code>（即 <code>6</code> 的左孩子为 <code>7</code>、右孩子为空，故 <span class="arithmatex">\(\text{Npl}(6) = 0\)</span>）。此时根 <code>2</code> 的左孩子 <span class="arithmatex">\(\text{Npl}=1 \ge\)</span> 右孩子 <span class="arithmatex">\(\text{Npl}=0\)</span>，合法且 <strong><span class="arithmatex">\(\text{Npl}(B) = 0 + 1 = 1\)</span></strong>。
-- <strong>执行 <code>Merge(A, B)</code></strong>：
+<strong>统一反例构造</strong>：</p>
+<ul>
+<li><strong>左偏堆 <span class="arithmatex">\(A\)</span>（单节点堆）</strong>：仅含根节点 <code>1</code>，其 <span class="arithmatex">\(\text{Npl}(A) = 0\)</span>；</li>
+<li><strong>左偏堆 <span class="arithmatex">\(B\)</span>（含 6 个节点）</strong>：根为 <code>2</code>，左子树为满二叉树 <code>3(4, 5)</code>（<span class="arithmatex">\(\text{Npl}(3) = 1\)</span>），右子树为链 <code>6(7, _)</code>（即 <code>6</code> 的左孩子为 <code>7</code>、右孩子为空，故 <span class="arithmatex">\(\text{Npl}(6) = 0\)</span>）。此时根 <code>2</code> 的左孩子 <span class="arithmatex">\(\text{Npl}=1 \ge\)</span> 右孩子 <span class="arithmatex">\(\text{Npl}=0\)</span>，合法且 <strong><span class="arithmatex">\(\text{Npl}(B) = 0 + 1 = 1\)</span></strong>。</li>
+<li><strong>执行 <code>Merge(A, B)</code></strong>：
   由于 <span class="arithmatex">\(A\)</span> 是单节点 <code>1</code> 且键值最小，原堆 <span class="arithmatex">\(B\)</span> 直接挂接在 <code>1</code> 的右侧（随后交换到左侧）；或者反过来，若令堆 <span class="arithmatex">\(A\)</span> 为单节点 <strong><code>7</code></strong>（<span class="arithmatex">\(\text{Npl}(A) = 0\)</span>），堆 <span class="arithmatex">\(B\)</span> 为含 6 个节点的左偏堆：根为 <code>1</code>，左子树为满二叉树 <code>2(4, 5)</code>（<span class="arithmatex">\(\text{Npl}(2) = 1\)</span>），右子树为 <code>3(6, _)</code>（<code>3</code> 只有左孩子 <code>6</code>，<span class="arithmatex">\(\text{Npl}(3) = 0\)</span>），故 <strong><span class="arithmatex">\(\text{Npl}(B) = 1\)</span></strong>。
   现将 <span class="arithmatex">\(A\)</span>（单节点 <code>7</code>）与 <span class="arithmatex">\(B\)</span> 合并：
   <code>7</code> 沿着 <span class="arithmatex">\(B\)</span> 的右路径 <code>1 -&gt; 3</code> 向下合并，成为 <code>3</code> 的右孩子！此时节点 <code>3</code> 同时拥有了左孩子 <code>6</code> 和右孩子 <code>7</code>，变成了满二叉树（<span class="arithmatex">\(\text{Npl}(3)\)</span> 从 <span class="arithmatex">\(0\)</span> 跃升为 <span class="arithmatex">\(1\)</span>），进而整棵合并后的树变成了一棵包含 <span class="arithmatex">\(7\)</span> 个节点的 3 层完美满二叉树，<strong>合并后新根 <code>1</code> 的 <span class="arithmatex">\(\text{Npl}\)</span> 变成了 <span class="arithmatex">\(2\)</span></strong>！
-  对比合并前的 <span class="arithmatex">\(\text{Npl}(A) = 0\)</span> 与 <span class="arithmatex">\(\text{Npl}(B) = 1\)</span>：合并后的 <span class="arithmatex">\(\text{Npl} = 2\)</span>，既大于较大值 <span class="arithmatex">\(\max(0, 1) = 1\)</span>，也大于较小值加一 <span class="arithmatex">\(\min(0, 1) + 1 = 1\)</span>！</p>
+  对比合并前的 <span class="arithmatex">\(\text{Npl}(A) = 0\)</span> 与 <span class="arithmatex">\(\text{Npl}(B) = 1\)</span>：合并后的 <span class="arithmatex">\(\text{Npl} = 2\)</span>，既大于较大值 <span class="arithmatex">\(\max(0, 1) = 1\)</span>，也大于较小值加一 <span class="arithmatex">\(\min(0, 1) + 1 = 1\)</span>！</li>
+</ul>
 </details>
 <details>
 <summary>Exercise 4.3 &amp; 4.4: Skew Heap Bad Potential Counterexample &amp; Sequential Insertion（斜堆错误势函数反例与顺序插入完美二叉树性质）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 4.3</strong>: 构造由两棵非空斜堆组成的输入，使一次合并需要线性时间 <span class="arithmatex">\(\Theta(n)\)</span>，并且“右孩子总数”这一候选势能函数在合并过程中完全不下降（从而证明不能用“右孩子总数”作为斜堆的势函数）。
-- <strong>Ex 4.4</strong>: 设 <span class="arithmatex">\(k \ge 1\)</span>，从空堆开始按键值从小到大依次插入 <span class="arithmatex">\(1, 2, \dots, 2^k - 1\)</span>。判断：① 对左偏堆执行上述操作，结果是否是一棵有 <span class="arithmatex">\(k\)</span> 层的完美满二叉树？② 对斜堆执行上述操作，结果是否也是一棵有 <span class="arithmatex">\(k\)</span> 层的完美满二叉树？</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 4.3</strong>: 构造由两棵非空斜堆组成的输入，使一次合并需要线性时间 <span class="arithmatex">\(\Theta(n)\)</span>，并且“右孩子总数”这一候选势能函数在合并过程中完全不下降（从而证明不能用“右孩子总数”作为斜堆的势函数）。</li>
+<li><strong>Ex 4.4</strong>: 设 <span class="arithmatex">\(k \ge 1\)</span>，从空堆开始按键值从小到大依次插入 <span class="arithmatex">\(1, 2, \dots, 2^k - 1\)</span>。判断：① 对左偏堆执行上述操作，结果是否是一棵有 <span class="arithmatex">\(k\)</span> 层的完美满二叉树？② 对斜堆执行上述操作，结果是否也是一棵有 <span class="arithmatex">\(k\)</span> 层的完美满二叉树？</li>
+</ul>
 <hr />
 <p><strong>解答与解析：</strong></p>
 <p><strong>1. 为什么“右孩子总数”不能作为斜堆的势能函数？（Exercise 4.3）</strong>：
-如果将势能定义为“是其父节点的右孩子的节点总数”，我们可以构造如下包含 <span class="arithmatex">\(n = 4q - 2\)</span> 个节点的两棵斜堆 <span class="arithmatex">\(H_1, H_2\)</span>（每棵各含 <span class="arithmatex">\(2q - 1\)</span> 个节点）：
-- <strong>斜堆 <span class="arithmatex">\(H_1\)</span></strong>：右路径上有 <span class="arithmatex">\(q\)</span> 个节点，键值依次为 <span class="arithmatex">\(1, 5, 9, \dots, 4q - 3\)</span>；给前 <span class="arithmatex">\(q - 1\)</span> 个右路径节点（<span class="arithmatex">\(4i + 1\)</span>）各自挂一个<strong>左叶子</strong> <span class="arithmatex">\(4i + 2\)</span>。此时 <span class="arithmatex">\(H_1\)</span> 共有 <span class="arithmatex">\(q - 1\)</span> 个右孩子；
-- <strong>斜堆 <span class="arithmatex">\(H_2\)</span></strong>：右路径上有 <span class="arithmatex">\(q\)</span> 个节点，键值依次为 <span class="arithmatex">\(3, 7, 11, \dots, 4q - 1\)</span>；给前 <span class="arithmatex">\(q - 1\)</span> 个右路径节点（<span class="arithmatex">\(4i + 3\)</span>）各自挂一个<strong>左叶子</strong> <span class="arithmatex">\(4i + 4\)</span>。此时 <span class="arithmatex">\(H_2\)</span> 也有 <span class="arithmatex">\(q - 1\)</span> 个右孩子。
-- <strong>合并分析</strong>：
-  1. <strong>实际成本为 <span class="arithmatex">\(\Theta(n)\)</span></strong>：两条右路径交错归并为长度为 <span class="arithmatex">\(2q\)</span> 的路径 <span class="arithmatex">\(1 \to 3 \to 5 \to 7 \to \dots \to 4q - 1\)</span>，遍历整条路径耗时 <span class="arithmatex">\(2q = \frac{n + 2}{2} = \Theta(n)\)</span>；
-  2. <strong>“右孩子总数”势能变化 <span class="arithmatex">\(\Delta\Phi = 0\)</span></strong>：合并前两堆共有 <span class="arithmatex">\((q - 1) + (q - 1) = 2q - 2\)</span> 个右孩子。合并后，归并路径上的 <span class="arithmatex">\(2q - 1\)</span> 个右孩子边全部被翻转到左侧成为了<strong>左孩子</strong>；<strong>但是</strong>，原本挂在前 <span class="arithmatex">\(2q - 2\)</span> 个右路径节点左侧的那 <span class="arithmatex">\(2q - 2\)</span> 个左叶子，在交换左右孩子后<strong>全部被翻转到了右侧，变成了新的右孩子</strong>！
-  因此，合并后全堆依然有 <span class="arithmatex">\(2q - 2\)</span> 个右孩子（<span class="arithmatex">\(\Delta\Phi = 0\)</span>），无法抵消 <span class="arithmatex">\(\Theta(n)\)</span> 的实际合并成本！而如果使用正确的<strong>重节点势能函数</strong>，合并前两条右路径上几乎全是重节点，合并后它们全部变成轻节点，势能大幅下降 <span class="arithmatex">\(\Theta(n)\)</span>，完美抵消实际耗时。</p>
+如果将势能定义为“是其父节点的右孩子的节点总数”，我们可以构造如下包含 <span class="arithmatex">\(n = 4q - 2\)</span> 个节点的两棵斜堆 <span class="arithmatex">\(H_1, H_2\)</span>（每棵各含 <span class="arithmatex">\(2q - 1\)</span> 个节点）：</p>
+<ul>
+<li><strong>斜堆 <span class="arithmatex">\(H_1\)</span></strong>：右路径上有 <span class="arithmatex">\(q\)</span> 个节点，键值依次为 <span class="arithmatex">\(1, 5, 9, \dots, 4q - 3\)</span>；给前 <span class="arithmatex">\(q - 1\)</span> 个右路径节点（<span class="arithmatex">\(4i + 1\)</span>）各自挂一个<strong>左叶子</strong> <span class="arithmatex">\(4i + 2\)</span>。此时 <span class="arithmatex">\(H_1\)</span> 共有 <span class="arithmatex">\(q - 1\)</span> 个右孩子；</li>
+<li><strong>斜堆 <span class="arithmatex">\(H_2\)</span></strong>：右路径上有 <span class="arithmatex">\(q\)</span> 个节点，键值依次为 <span class="arithmatex">\(3, 7, 11, \dots, 4q - 1\)</span>；给前 <span class="arithmatex">\(q - 1\)</span> 个右路径节点（<span class="arithmatex">\(4i + 3\)</span>）各自挂一个<strong>左叶子</strong> <span class="arithmatex">\(4i + 4\)</span>。此时 <span class="arithmatex">\(H_2\)</span> 也有 <span class="arithmatex">\(q - 1\)</span> 个右孩子。</li>
+<li><strong>合并分析</strong>：</li>
+<li><strong>实际成本为 <span class="arithmatex">\(\Theta(n)\)</span></strong>：两条右路径交错归并为长度为 <span class="arithmatex">\(2q\)</span> 的路径 <span class="arithmatex">\(1 \to 3 \to 5 \to 7 \to \dots \to 4q - 1\)</span>，遍历整条路径耗时 <span class="arithmatex">\(2q = \frac{n + 2}{2} = \Theta(n)\)</span>；</li>
+<li><strong>“右孩子总数”势能变化 <span class="arithmatex">\(\Delta\Phi = 0\)</span></strong>：合并前两堆共有 <span class="arithmatex">\((q - 1) + (q - 1) = 2q - 2\)</span> 个右孩子。合并后，归并路径上的 <span class="arithmatex">\(2q - 1\)</span> 个右孩子边全部被翻转到左侧成为了<strong>左孩子</strong>；<strong>但是</strong>，原本挂在前 <span class="arithmatex">\(2q - 2\)</span> 个右路径节点左侧的那 <span class="arithmatex">\(2q - 2\)</span> 个左叶子，在交换左右孩子后<strong>全部被翻转到了右侧，变成了新的右孩子</strong>！
+  因此，合并后全堆依然有 <span class="arithmatex">\(2q - 2\)</span> 个右孩子（<span class="arithmatex">\(\Delta\Phi = 0\)</span>），无法抵消 <span class="arithmatex">\(\Theta(n)\)</span> 的实际合并成本！而如果使用正确的<strong>重节点势能函数</strong>，合并前两条右路径上几乎全是重节点，合并后它们全部变成轻节点，势能大幅下降 <span class="arithmatex">\(\Theta(n)\)</span>，完美抵消实际耗时。</li>
+</ul>
 <hr />
 <p><strong>2. 从小到大依次插入 <span class="arithmatex">\(1, 2, \dots, 2^k - 1\)</span> 的树形结构（Exercise 4.4）</strong>：
 <strong>两个说法均正确</strong>（无论左偏堆还是斜堆，最终都会生成一棵有 <span class="arithmatex">\(k\)</span> 层的完美满二叉树 Perfect binary tree）！</p>
 <ul>
-<li><strong>对左偏堆的归纳证明</strong>：
-  当按递增顺序插入新最大键值时，新元素总是沿着当前堆的<strong>最右侧路径</strong>一直走到末端插入。对于完美满二叉树，每个节点的左右子树同构且 <span class="arithmatex">\(\text{Npl}\)</span> 相等，插入在最右端后会导致沿途祖先的右孩子 <span class="arithmatex">\(\text{Npl}\)</span> 比左孩子大 <span class="arithmatex">\(1\)</span>，从而触发交换将填满的分支换到左侧，归纳可知每当节点数达到 <span class="arithmatex">\(2^k - 1\)</span> 时恰好填满 <span class="arithmatex">\(k\)</span> 层完美二叉树。</li>
-<li><strong>对斜堆的归纳证明</strong>：
-  斜堆每次插入最大键值时，沿着右路径一直走到末端挂接，并在回溯时将沿途所有祖先的左右子树交替翻转（左变右、右变左）。这相当于在一棵满二叉树下按二进制位反转顺序（Bit-reversal permutation）轮流向左右子树均匀分配新节点：每插入 <span class="arithmatex">\(2^{k-1}\)</span> 个新节点，恰好将第 <span class="arithmatex">\(k\)</span> 层的 <span class="arithmatex">\(2^{k-1}\)</span> 个叶子位置全部填满，故插入 <span class="arithmatex">\(2^k - 1\)</span> 个元素后必然形成一棵 <span class="arithmatex">\(k\)</span> 层完美满二叉树。</li>
+<li>
+<p><strong>对左偏堆的归纳证明</strong>：
+  当按递增顺序插入新最大键值时，新元素总是沿着当前堆的<strong>最右侧路径</strong>一直走到末端插入。对于完美满二叉树，每个节点的左右子树同构且 <span class="arithmatex">\(\text{Npl}\)</span> 相等，插入在最右端后会导致沿途祖先的右孩子 <span class="arithmatex">\(\text{Npl}\)</span> 比左孩子大 <span class="arithmatex">\(1\)</span>，从而触发交换将填满的分支换到左侧，归纳可知每当节点数达到 <span class="arithmatex">\(2^k - 1\)</span> 时恰好填满 <span class="arithmatex">\(k\)</span> 层完美二叉树。</p>
+</li>
+<li>
+<p><strong>对斜堆的归纳证明</strong>：
+  斜堆每次插入最大键值时，沿着右路径一直走到末端挂接，并在回溯时将沿途所有祖先的左右子树交替翻转（左变右、右变左）。这相当于在一棵满二叉树下按二进制位反转顺序（Bit-reversal permutation）轮流向左右子树均匀分配新节点：每插入 <span class="arithmatex">\(2^{k-1}\)</span> 个新节点，恰好将第 <span class="arithmatex">\(k\)</span> 层的 <span class="arithmatex">\(2^{k-1}\)</span> 个叶子位置全部填满，故插入 <span class="arithmatex">\(2^k - 1\)</span> 个元素后必然形成一棵 <span class="arithmatex">\(k\)</span> 层完美满二叉树。</p>
+</li>
 </ul>
 </details>
 

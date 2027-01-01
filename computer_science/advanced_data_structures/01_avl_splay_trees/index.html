@@ -14,7 +14,7 @@
         <link rel="prev" href="../">
       
       
-        <link rel="next" href="../03_inverted_file_index/">
+        <link rel="next" href="../02_red_black_and_b_plus_trees/">
       
       
         
@@ -500,6 +500,22 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -845,6 +861,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../02_red_black_and_b_plus_trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 红黑树与B+树
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../03_inverted_file_index/" class="md-nav__link">
         
   
@@ -1021,6 +1065,202 @@
     
   
     09 贪心算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_np_completeness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 NP完全性理论
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11_approximation_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 近似算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_local_search/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 局部搜索
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../13_randomized_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 随机算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_parallel_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 并行算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../15_external_sorting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15 外部排序
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../16_final_review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期末总复习与易错陷阱
   
 
     
@@ -3243,20 +3483,24 @@
 <p><strong>证明思路（逆向极值法）</strong>：直接讨论固定节点数 <span class="arithmatex">\(n\)</span> 下的最大高度较为困难，我们反过来考虑：<strong>给定高度为 <span class="arithmatex">\(h\)</span> 的 AVL 树，最少需要多少个节点？</strong> 记这一最小节点数为 <span class="arithmatex">\(n_h\)</span>（板书记为 <span class="arithmatex">\(\vert{}T_h\vert{}\)</span>，讲义记为 <span class="arithmatex">\(N(h)\)</span>）。</p>
 <ol>
 <li><strong>建立递推关系</strong>：
-   要使高度为 <span class="arithmatex">\(h\)</span> 的 AVL 树节点数最少，其根节点的左、右子树中必须有一棵高度为 <span class="arithmatex">\(h - 1\)</span>，而另一棵为了满足平衡条件 <span class="arithmatex">\(\vert{}h_L - h_R\vert{} \le 1\)</span> 且节点数尽可能少，高度必须取 <span class="arithmatex">\(h - 2\)</span>。同时这两棵子树也应当是各自高度下节点数最少的 AVL 树。因此得递推方程：
-   $<span class="arithmatex">\(n_{-1} = 0, \qquad n_0 = 1, \qquad n_1 = 2, \qquad n_h = n_{h-1} + n_{h-2} + 1 \quad (h \ge 1)\)</span>$</li>
+   要使高度为 <span class="arithmatex">\(h\)</span> 的 AVL 树节点数最少，其根节点的左、右子树中必须有一棵高度为 <span class="arithmatex">\(h - 1\)</span>，而另一棵为了满足平衡条件 <span class="arithmatex">\(\vert{}h_L - h_R\vert{} \le 1\)</span> 且节点数尽可能少，高度必须取 <span class="arithmatex">\(h - 2\)</span>。同时这两棵子树也应当是各自高度下节点数最少的 AVL 树。因此得递推方程：</li>
+</ol>
+<div class="arithmatex">\[n_{-1} = 0, \qquad n_0 = 1, \qquad n_1 = 2, \qquad n_h = n_{h-1} + n_{h-2} + 1 \quad (h \ge 1)\]</div>
+<ol>
 <li><strong>方法一：利用斐波那契数列（Fibonacci Numbers，课程组 PPT 与板书证法）</strong>：
    回顾斐波那契数列定义：<span class="arithmatex">\(F_0 = 0, \ F_1 = 1, \ F_2 = 1, \ F_3 = 2, \ F_i = F_{i-1} + F_{i-2} \ (i &gt; 1)\)</span>。
-   对比递推式可知，令 <span class="arithmatex">\(M(h) = n_h + 1\)</span>，则 <span class="arithmatex">\(M(h) = M(h-1) + M(h-2)\)</span>，且 <span class="arithmatex">\(M(-1) = 1 = F_1, \ M(0) = 2 = F_2\)</span>。由归纳法立得：
-   $<span class="arithmatex">\(n_h = F_{h+2} - 1 \qquad (h \ge 0)\)</span>$
-   由斐波那契数列通项公式 <span class="arithmatex">\(F_i \approx \frac{1}{\sqrt{5}}\left(\frac{1 + \sqrt{5}}{2}\right)^i = \frac{\varphi^i}{\sqrt{5}}\)</span>（其中黄金分割率 <span class="arithmatex">\(\varphi = \frac{1+\sqrt{5}}{2} \approx 1.618\)</span>），对于含 <span class="arithmatex">\(n\)</span> 个节点、高度为 <span class="arithmatex">\(h\)</span> 的 AVL 树，必有：
-   $<span class="arithmatex">\(n \ge n_h \approx \frac{1}{\sqrt{5}}\left(\frac{1 + \sqrt{5}}{2}\right)^{h+2} - 1 \implies h \le \log_{\varphi}\big(\sqrt{5}(n + 1)\big) - 2 \approx 1.44\log_2(n + 1) = O(\log n)\)</span>$</li>
-<li><strong>方法二：初等奇偶步放缩法（讲义证法，无需斐波那契通项）</strong>：
-   对 <span class="arithmatex">\(M(h) = n_h + 1\)</span>，利用 <span class="arithmatex">\(M(h-1) &gt; M(h-2)\)</span> 可得每降两阶至少减半：
-   $<span class="arithmatex">\(M(h) = M(h-1) + M(h-2) \ge 2M(h-2)\)</span>$
-   結合初值 <span class="arithmatex">\(M(-1) = 1 = 2^0, \ M(0) = 2 = 2^{1/2}\cdot\sqrt{2} \ge 2^{1/2}\)</span> 归纳可得 <span class="arithmatex">\(M(h) \ge 2^{(h+1)/2}\)</span>。因此：
-   $<span class="arithmatex">\(n + 1 \ge n_h + 1 = M(h) \ge 2^{(h+1)/2} \implies \frac{h + 1}{2} \le \log_2(n + 1) \implies h \le 2\log_2(n + 1) - 1 = O(\log n)\)</span>$</li>
+   对比递推式可知，令 <span class="arithmatex">\(M(h) = n_h + 1\)</span>，则 <span class="arithmatex">\(M(h) = M(h-1) + M(h-2)\)</span>，且 <span class="arithmatex">\(M(-1) = 1 = F_1, \ M(0) = 2 = F_2\)</span>。由归纳法立得：</li>
 </ol>
+<div class="arithmatex">\[n_h = F_{h+2} - 1 \qquad (h \ge 0)\]</div>
+<p>由斐波那契数列通项公式 <span class="arithmatex">\(F_i \approx \frac{1}{\sqrt{5}}\left(\frac{1 + \sqrt{5}}{2}\right)^i = \frac{\varphi^i}{\sqrt{5}}\)</span>（其中黄金分割率 <span class="arithmatex">\(\varphi = \frac{1+\sqrt{5}}{2} \approx 1.618\)</span>），对于含 <span class="arithmatex">\(n\)</span> 个节点、高度为 <span class="arithmatex">\(h\)</span> 的 AVL 树，必有：</p>
+<div class="arithmatex">\[n \ge n_h \approx \frac{1}{\sqrt{5}}\left(\frac{1 + \sqrt{5}}{2}\right)^{h+2} - 1 \implies h \le \log_{\varphi}\big(\sqrt{5}(n + 1)\big) - 2 \approx 1.44\log_2(n + 1) = O(\log n)\]</div>
+<ol>
+<li><strong>方法二：初等奇偶步放缩法（讲义证法，无需斐波那契通项）</strong>：
+   对 <span class="arithmatex">\(M(h) = n_h + 1\)</span>，利用 <span class="arithmatex">\(M(h-1) &gt; M(h-2)\)</span> 可得每降两阶至少减半：</li>
+</ol>
+<div class="arithmatex">\[M(h) = M(h-1) + M(h-2) \ge 2M(h-2)\]</div>
+<p>結合初值 <span class="arithmatex">\(M(-1) = 1 = 2^0, \ M(0) = 2 = 2^{1/2}\cdot\sqrt{2} \ge 2^{1/2}\)</span> 归纳可得 <span class="arithmatex">\(M(h) \ge 2^{(h+1)/2}\)</span>。因此：</p>
+<div class="arithmatex">\[n + 1 \ge n_h + 1 = M(h) \ge 2^{(h+1)/2} \implies \frac{h + 1}{2} \le \log_2(n + 1) \implies h \le 2\log_2(n + 1) - 1 = O(\log n)\]</div>
 </details>
 <h3 id="13-avl-rotations-and-insertion">1.3 基本旋转与 AVL 树的插入操作 (Rotations and Insertion)<a class="headerlink" href="#13-avl-rotations-and-insertion" title="Permanent link">&para;</a></h3>
 <p>当向 AVL 树中按普通 BST 规则插入一个新节点后，只有<strong>从新插入节点到根节点的路径上的祖先节点</strong>的子树高度可能增加 <span class="arithmatex">\(1\)</span>，因此失衡节点只可能出现在这条路径上。</p>
@@ -3476,29 +3720,33 @@ T_{\text{amortized}} = \frac{T(n)}{n}
 栈 <span class="arithmatex">\(S\)</span> 支持三种操作：<code>Push(S, x)</code>（实际代价 <span class="arithmatex">\(1\)</span>）、<code>Pop(S)</code>（实际代价 <span class="arithmatex">\(1\)</span>）以及批量弹出栈顶至多 <span class="arithmatex">\(k\)</span> 个元素的 <code>MultiPop(k, S)</code>（实际代价为 <span class="arithmatex">\(\min(\text{sizeof}(S), k)\)</span>）。</p>
 <ul>
 <li><strong>粗略最坏界</strong>：单次 <code>MultiPop</code> 最坏耗时 <span class="arithmatex">\(O(n)\)</span>，故 <span class="arithmatex">\(n\)</span> 次操作的最坏界看似为 <span class="arithmatex">\(O(n^2)\)</span>。</li>
-<li><strong>聚合分析</strong>：从空栈出发的 <span class="arithmatex">\(n\)</span> 次操作中，设共有 <span class="arithmatex">\(p \le n\)</span> 次 <code>Push</code>。由于<strong>每个元素只有先入栈才能被出栈，且至多被弹出一次</strong>，所有 <code>Pop</code> 和 <code>MultiPop</code> 弹出的元素总数不可能超过总入栈次数 <span class="arithmatex">\(p\)</span>！因此总实际代价满足：
-  $$
-  T(n) = \sum_{i=1}^n c_i \le p + p \le 2n = O(n) \implies T_{\text{amortized}} = \frac{O(n)}{n} = O(1)
-  $$</li>
+<li><strong>聚合分析</strong>：从空栈出发的 <span class="arithmatex">\(n\)</span> 次操作中，设共有 <span class="arithmatex">\(p \le n\)</span> 次 <code>Push</code>。由于<strong>每个元素只有先入栈才能被出栈，且至多被弹出一次</strong>，所有 <code>Pop</code> 和 <code>MultiPop</code> 弹出的元素总数不可能超过总入栈次数 <span class="arithmatex">\(p\)</span>！因此总实际代价满足：</li>
 </ul>
+<div class="arithmatex">\[
+T(n) = \sum_{i=1}^n c_i \le p + p \le 2n = O(n) \implies T_{\text{amortized}} = \frac{O(n)}{n} = O(1)
+\]</div>
 <h4 id="accounting-method">方法二：核算法 / 记账法 (Accounting Method)<a class="headerlink" href="#accounting-method" title="Permanent link">&para;</a></h4>
 <p>为每种不同操作人为设定一个<strong>摊还代价</strong>（Amortized cost / 收费标准）<span class="arithmatex">\(\hat{c}_i\)</span>：</p>
 <ul>
 <li>当某次廉价操作的 <span class="arithmatex">\(\hat{c}_i &gt; c_i\)</span> 时，我们将多收的差额 <span class="arithmatex">\(\hat{c}_i - c_i &gt; 0\)</span> 作为<strong>信用存款</strong>（Credit / Savings）绑定存储在数据结构的特定元素上；</li>
 <li>当后续遇到昂贵操作（<span class="arithmatex">\(\hat{c}_i &lt; c_i\)</span>）时，直接动用之前积攒在相关元素上的信用存款来支付差额 <span class="arithmatex">\(c_i - \hat{c}_i\)</span>。</li>
-<li><strong>合法性铁律</strong>：银行账户余额绝不能透支为负！即对于任意长度 <span class="arithmatex">\(n\)</span> 的操作序列，<strong>总摊还收费必须始终大于等于总实际开销</strong>：
-  $$
-  \sum_{i=1}^n \hat{c}<em i="1">i \ge \sum</em>_i - c_i) \ge 0 \quad (\forall n)
-  $$}^n c_i \iff \text{Total Credit} = \sum_{i=1}^n (\hat{c</li>
+<li><strong>合法性铁律</strong>：银行账户余额绝不能透支为负！即对于任意长度 <span class="arithmatex">\(n\)</span> 的操作序列，<strong>总摊还收费必须始终大于等于总实际开销</strong>：</li>
 </ul>
+<div class="arithmatex">\[
+\sum_{i=1}^n \hat{c}_i \ge \sum_{i=1}^n c_i \iff \text{Total Credit} = \sum_{i=1}^n (\hat{c}_i - c_i) \ge 0 \quad (\forall n)
+\]</div>
 <p><strong>经典案例 2：用核算法分析 <code>MultiPop</code> 栈与支持缩容的动态数组（老师板书 <code>W2-3C</code> 重点）</strong></p>
 <ol>
 <li><strong><code>MultiPop</code> 栈的账本设计</strong>：</li>
 <li><code>Push</code>：实际代价 <span class="arithmatex">\(c_i = 1\)</span>，规定收费 <strong><span class="arithmatex">\(\hat{c}_i = 2\)</span></strong>（其中 <span class="arithmatex">\(1\)</span> 单位支付本次入栈，剩下 <span class="arithmatex">\(+1\)</span> 单位作为 Credit 存在该入栈元素上）；</li>
 <li><code>Pop</code> 与 <code>MultiPop</code>：实际代价分别为 <span class="arithmatex">\(1\)</span> 和 <span class="arithmatex">\(k' = \min(|S|, k)\)</span>，规定收费均为 <strong><span class="arithmatex">\(\hat{c}_i = 0\)</span></strong>（弹出任何元素时，直接消耗该元素入栈时自带的 <span class="arithmatex">\(1\)</span> 单位 Credit）。由于栈中每个在册元素都带有 <span class="arithmatex">\(1\)</span> 单位存款，总存款恒等于 <span class="arithmatex">\(|S| \ge 0\)</span>，永不透支，故 <span class="arithmatex">\(T_{\text{amortized}} = O(1)\)</span>。</li>
-<li><strong>动态数组的扩容与缩容（Dynamic Array with Insertion &amp; Deletion，老师板书精讲）</strong>：
-   设每次写入或搬移一个元素的成本为 <span class="arithmatex">\(c\)</span>（设初始容量为 <span class="arithmatex">\(1\)</span>）：</li>
-<li><strong>仅支持插入（满时倍增扩容 <span class="arithmatex">\(n \to 2n\)</span>）</strong>：每次插入除支付自身写入成本 <span class="arithmatex">\(c\)</span> 外，额外预存 <strong><span class="arithmatex">\(2c\)</span></strong> 的信用（故摊还代价为 <span class="arithmatex">\(3c = O(1)\)</span>）。为什么存 <span class="arithmatex">\(2c\)</span> 够用？因为从上一次刚扩容完（容量为 <span class="arithmatex">\(n\)</span>，已有 <span class="arithmatex">\(n/2\)</span> 个旧元素）到下一次满容触发扩容（达到 <span class="arithmatex">\(n\)</span> 个元素），中间恰好新插入了 <span class="arithmatex">\(n/2\)</span> 个元素；每个新元素存下 <span class="arithmatex">\(2c\)</span>（<span class="arithmatex">\(1c\)</span> 给自己，另外 <span class="arithmatex">\(1c\)</span> 帮扶一个旧元素），合计攒下 <span class="arithmatex">\(\frac{n}{2} \times 2c = nc\)</span> 的信用，恰好够支付把全部 <span class="arithmatex">\(n\)</span> 个元素搬移到 <span class="arithmatex">\(2n\)</span> 新数组所需的 <span class="arithmatex">\(nc\)</span> 成本！</li>
+<li>
+<p><strong>动态数组的扩容与缩容（Dynamic Array with Insertion &amp; Deletion，老师板书精讲）</strong>：
+   设每次写入或搬移一个元素的成本为 <span class="arithmatex">\(c\)</span>（设初始容量为 <span class="arithmatex">\(1\)</span>）：</p>
+</li>
+<li>
+<p><strong>仅支持插入（满时倍增扩容 <span class="arithmatex">\(n \to 2n\)</span>）</strong>：每次插入除支付自身写入成本 <span class="arithmatex">\(c\)</span> 外，额外预存 <strong><span class="arithmatex">\(2c\)</span></strong> 的信用（故摊还代价为 <span class="arithmatex">\(3c = O(1)\)</span>）。为什么存 <span class="arithmatex">\(2c\)</span> 够用？因为从上一次刚扩容完（容量为 <span class="arithmatex">\(n\)</span>，已有 <span class="arithmatex">\(n/2\)</span> 个旧元素）到下一次满容触发扩容（达到 <span class="arithmatex">\(n\)</span> 个元素），中间恰好新插入了 <span class="arithmatex">\(n/2\)</span> 个元素；每个新元素存下 <span class="arithmatex">\(2c\)</span>（<span class="arithmatex">\(1c\)</span> 给自己，另外 <span class="arithmatex">\(1c\)</span> 帮扶一个旧元素），合计攒下 <span class="arithmatex">\(\frac{n}{2} \times 2c = nc\)</span> 的信用，恰好够支付把全部 <span class="arithmatex">\(n\)</span> 个元素搬移到 <span class="arithmatex">\(2n\)</span> 新数组所需的 <span class="arithmatex">\(nc\)</span> 成本！</p>
+</li>
 <li><strong>同时支持插入与删除（满时倍增 <span class="arithmatex">\(n \to 2n\)</span>，何时缩容？）</strong>：
      如果一旦元素个数降到半满（<span class="arithmatex">\(n/2\)</span>）就立刻减半缩容，那么在半满边界处交替执行 <code>ins, del, ins, del...</code> 会导致每次操作都触发全表搬移，单次摊还代价退化为 <span class="arithmatex">\(\Theta(n)\)</span>！
      <strong>正确策略（板书 <code>W2-3C</code> Page 11）</strong>：<strong>满时（<span class="arithmatex">\(n\)</span>）扩为 <span class="arithmatex">\(2n\)</span>；仅当元素个数降至容量的 <span class="arithmatex">\(\dfrac{1}{4}\)</span>（即 <span class="arithmatex">\(n/4\)</span>）时，才将容量减半缩容为 <span class="arithmatex">\(n/2\)</span></strong>！
@@ -3564,12 +3812,12 @@ T_{\text{amortized}} = \frac{T(n)}{n}
 <ol>
 <li>从空树开始依次插入 <span class="arithmatex">\(1, 2, \dots, N\)</span>，每次插入后单旋到根，得到以 <span class="arithmatex">\(N\)</span> 为根、沿左孩子一路挂接到 <span class="arithmatex">\(1\)</span> 的退化左斜链；</li>
 <li>随后依次执行 <span class="arithmatex">\(N\)</span> 次查找：<code>Find(1), Find(2), ..., Find(N)</code>。
-   当执行 <code>Find(1)</code> 时，节点 <span class="arithmatex">\(1\)</span> 与父节点 <span class="arithmatex">\(2, 3, \dots, N\)</span> 依次发生 <span class="arithmatex">\(N-1\)</span> 次右单旋到达根，<strong>但旋转完成后，节点 <span class="arithmatex">\(N, N-1, \dots, 2\)</span> 在 <span class="arithmatex">\(1\)</span> 的右下方重新恢复成了一条深度为 <span class="arithmatex">\(N-1\)</span> 的退化链</strong>！接下来 <code>Find(2)</code> 又要旋转 <span class="arithmatex">\(N-1\)</span> 次，<code>Find(j)</code> 要旋转 <span class="arithmatex">\(N-j+1\)</span> 次，仅这 <span class="arithmatex">\(N\)</span> 次查找的总旋转次数就高达：
-   $$
-   (N - 1) + \sum_{j=2}^N (N - j + 1) = \frac{(N - 1)(N + 2)}{2} = \Theta(N^2)
-   $$
-   平均每次操作耗时 <span class="arithmatex">\(\Theta(N)\)</span>，彻底失败！</li>
+   当执行 <code>Find(1)</code> 时，节点 <span class="arithmatex">\(1\)</span> 与父节点 <span class="arithmatex">\(2, 3, \dots, N\)</span> 依次发生 <span class="arithmatex">\(N-1\)</span> 次右单旋到达根，<strong>但旋转完成后，节点 <span class="arithmatex">\(N, N-1, \dots, 2\)</span> 在 <span class="arithmatex">\(1\)</span> 的右下方重新恢复成了一条深度为 <span class="arithmatex">\(N-1\)</span> 的退化链</strong>！接下来 <code>Find(2)</code> 又要旋转 <span class="arithmatex">\(N-1\)</span> 次，<code>Find(j)</code> 要旋转 <span class="arithmatex">\(N-j+1\)</span> 次，仅这 <span class="arithmatex">\(N\)</span> 次查找的总旋转次数就高达：</li>
 </ol>
+<div class="arithmatex">\[
+(N - 1) + \sum_{j=2}^N (N - j + 1) = \frac{(N - 1)(N + 2)}{2} = \Theta(N^2)
+\]</div>
+<p>平均每次操作耗时 <span class="arithmatex">\(\Theta(N)\)</span>，彻底失败！</p>
 <h3 id="32-splay-zig-zig-zag-zig-zig">3.2 Splay 树的展开旋转策略：Zig, Zig-Zag 与 Zig-Zig<a class="headerlink" href="#32-splay-zig-zig-zag-zig-zig" title="Permanent link">&para;</a></h3>
 <p>为了解决单旋无法改善整条访问路径深度的问题，Splay 树在将非根节点 <span class="arithmatex">\(X\)</span>（记其父节点为 <span class="arithmatex">\(P\)</span>，祖父节点为 <span class="arithmatex">\(G\)</span>，板书中分别记为 <span class="arithmatex">\(u, v, w\)</span>）向上旋转推向树根（这一过程称为 <strong>Splaying / 展开</strong>）时，每次考察两层关系，分三种情况处理：</p>
 <p><strong>1. Case 1: Zig（单步旋转，当父节点 <span class="arithmatex">\(P\)</span> 已经是整棵树的根时）</strong>
@@ -3606,11 +3854,17 @@ Move-to-Root 会先转 <span class="arithmatex">\(X\)</span> 和 <span class="ar
 </ul>
 <h3 id="33-splay-find-insert-delete">3.3 Splay 树的三大基本操作 (<code>Find</code>, <code>Insert</code>, <code>Delete</code>)<a class="headerlink" href="#33-splay-find-insert-delete" title="Permanent link">&para;</a></h3>
 <ol>
-<li><strong>查找 <code>Find(X)</code></strong>：
-   按普通 BST 从根向下搜索键值 <span class="arithmatex">\(X\)</span>。若找到节点 <span class="arithmatex">\(u\)</span>，则调用 <code>Splay(u)</code> 将其旋转至根；<strong>若查找失败（遇到 <code>NULL</code>），必须将搜索路径上访问的最后一个非空节点伸展到根</strong>！（如果不伸展失败路径的末端节点，连续查找不存在的键就会退化为单次 <span class="arithmatex">\(\Theta(N)\)</span>，见习题 1.6）。</li>
-<li><strong>插入 <code>Insert(X)</code></strong>：
-   先按普通 BST 规则将新节点 <span class="arithmatex">\(u\)</span> 作为叶节点插入，随后立即调用 <code>Splay(u)</code> 将新节点伸展成为树根（若遇到重复键，则直接伸展已存在的那个节点）。</li>
-<li><strong>删除 <code>Delete(X)</code>（四步拼接法，板书与 PPT 核心流程）</strong>：</li>
+<li>
+<p><strong>查找 <code>Find(X)</code></strong>：
+   按普通 BST 从根向下搜索键值 <span class="arithmatex">\(X\)</span>。若找到节点 <span class="arithmatex">\(u\)</span>，则调用 <code>Splay(u)</code> 将其旋转至根；<strong>若查找失败（遇到 <code>NULL</code>），必须将搜索路径上访问的最后一个非空节点伸展到根</strong>！（如果不伸展失败路径的末端节点，连续查找不存在的键就会退化为单次 <span class="arithmatex">\(\Theta(N)\)</span>，见习题 1.6）。</p>
+</li>
+<li>
+<p><strong>插入 <code>Insert(X)</code></strong>：
+   先按普通 BST 规则将新节点 <span class="arithmatex">\(u\)</span> 作为叶节点插入，随后立即调用 <code>Splay(u)</code> 将新节点伸展成为树根（若遇到重复键，则直接伸展已存在的那个节点）。</p>
+</li>
+<li>
+<p><strong>删除 <code>Delete(X)</code>（四步拼接法，板书与 PPT 核心流程）</strong>：</p>
+</li>
 <li><strong>Step 1</strong>：执行 <code>Find(X)</code>。这一步会将目标节点 <span class="arithmatex">\(X\)</span> 伸展到整棵树的<strong>根节点</strong>位置；</li>
 <li><strong>Step 2</strong>：直接删除根节点 <span class="arithmatex">\(X\)</span>，此时整棵树分裂为左子树 <span class="arithmatex">\(T_L\)</span>（所有键值 <span class="arithmatex">\(&lt; X\)</span>）和右子树 <span class="arithmatex">\(T_R\)</span>（所有键值 <span class="arithmatex">\(&gt; X\)</span>）；</li>
 <li><strong>Step 3</strong>：若 <span class="arithmatex">\(T_L\)</span> 为空，直接返回 <span class="arithmatex">\(T_R\)</span> 作为新树；若 <span class="arithmatex">\(T_L\)</span> 非空，在左子树中执行 <strong><code>FindMax(T_L)</code></strong>——这会将 <span class="arithmatex">\(T_L\)</span> 中键值最大的节点 <span class="arithmatex">\(v\)</span> 伸展到 <span class="arithmatex">\(T_L\)</span> 的根，且由于 <span class="arithmatex">\(v\)</span> 是 <span class="arithmatex">\(T_L\)</span> 的最大值，<strong>此时新根 <span class="arithmatex">\(v\)</span> 必然没有右孩子</strong>（<span class="arithmatex">\(v.\text{right} = \text{NULL}\)</span>）！</li>
@@ -3633,44 +3887,48 @@ R(i) = \log_2 S(i), \qquad \Phi(T) = \sum_{i \in T} R(i) = \sum_{i \in T} \log_2
 <p>记单步旋转操作前各节点的秩为 <span class="arithmatex">\(R_1(\cdot)\)</span>（或 <span class="arithmatex">\(r(\cdot)\)</span>），旋转操作后各节点的秩为 <span class="arithmatex">\(R_2(\cdot)\)</span>（或 <span class="arithmatex">\(r'(\cdot)\)</span>），目标伸展节点为 <span class="arithmatex">\(X\)</span>，父节点为 <span class="arithmatex">\(P\)</span>，祖父节点为 <span class="arithmatex">\(G\)</span>。以基本旋转次数作为单步的实际成本 <span class="arithmatex">\(c_i\)</span>（Zig 为 <span class="arithmatex">\(1\)</span>，Zig-Zag 和 Zig-Zig 均为 <span class="arithmatex">\(2\)</span>）：</p>
 <ul>
 <li><strong>情形 1：Zig（单旋，只有 <span class="arithmatex">\(X\)</span> 和 <span class="arithmatex">\(P\)</span> 的子树大小改变）</strong>：
-  注意到旋转后 <span class="arithmatex">\(X\)</span> 接替了原来 <span class="arithmatex">\(P\)</span> 的根位置，故 <span class="arithmatex">\(R_2(X) = R_1(P)\)</span>；同时 <span class="arithmatex">\(P\)</span> 降为 <span class="arithmatex">\(X\)</span> 的孩子，子树变小，故 <span class="arithmatex">\(R_2(P) - R_1(P) \le 0\)</span>，且 <span class="arithmatex">\(R_2(X) \ge R_1(X)\)</span>：
-  $$
-  \begin{aligned}
-  \hat{c}_i &amp;= 1 + \big[R_2(X) - R_1(X)\big] + \big[R_2(P) - R_1(P)\big] \
-  &amp;\le 1 + R_2(X) - R_1(X) \le 1 + 3\big(R_2(X) - R_1(X)\big)
-  \end{aligned}
-  $$</li>
-<li><strong>情形 2：Zig-Zag（双旋，只有 <span class="arithmatex">\(X, P, G\)</span> 三个节点的子树大小改变）</strong>：
-  注意到旋转后 <span class="arithmatex">\(X\)</span> 接替了原来祖父 <span class="arithmatex">\(G\)</span> 的位置，故 <strong><span class="arithmatex">\(R_2(X) = R_1(G)\)</span></strong>；同时旋转前 <span class="arithmatex">\(X\)</span> 是 <span class="arithmatex">\(P\)</span> 的孩子，故 <span class="arithmatex">\(R_1(P) \ge R_1(X) \implies -R_1(P) \le -R_1(X)\)</span>。代入摊还代价：
-  $$
-  \begin{aligned}
-  \hat{c}_i &amp;= 2 + \big[R_2(X) - R_1(X)\big] + \big[R_2(P) - R_1(P)\big] + \big[R_2(G) - R_1(G)\big] \
-  &amp;= 2 + R_2(P) + R_2(G) - R_1(X) - R_1(P) \le 2 + R_2(P) + R_2(G) - 2R_1(X)
-  \end{aligned}
-  $$
-  观察 Zig-Zag 旋转后的树形（<span class="arithmatex">\(P\)</span> 和 <span class="arithmatex">\(G\)</span> 分别是新根 <span class="arithmatex">\(X\)</span> 的左、右孩子）：<strong>旋转后以 <span class="arithmatex">\(P\)</span> 为根的子树与以 <span class="arithmatex">\(G\)</span> 为根的子树互不相交</strong>，且两者之和等于 <span class="arithmatex">\(S_2(X) - 1 &lt; S_2(X)\)</span>！
-  应用引理 3.1（取 <span class="arithmatex">\(a = S_2(P), \ b = S_2(G), \ c = S_2(X)\)</span>），有 <span class="arithmatex">\(R_2(P) + R_2(G) \le 2R_2(X) - 2\)</span>。代回上式，<strong>常数 <span class="arithmatex">\(+2\)</span> 与 <span class="arithmatex">\(-2\)</span> 完美抵消</strong>：
-  $$
-  \hat{c}_i \le 2 + \big(2R_2(X) - 2\big) - 2R_1(X) = 2\big(R_2(X) - R_1(X)\big) \le 3\big(R_2(X) - R_1(X)\big)
-  $$</li>
-<li><strong>情形 3：Zig-Zig（跷跷板双旋，只有 <span class="arithmatex">\(X, P, G\)</span> 三个节点的子树大小改变）</strong>：
-  同样有 <span class="arithmatex">\(R_2(X) = R_1(G)\)</span>，旋转前 <span class="arithmatex">\(R_1(X) \le R_1(P)\)</span>，且旋转后 <span class="arithmatex">\(P\)</span> 是新根 <span class="arithmatex">\(X\)</span> 的孩子故 <span class="arithmatex">\(R_2(P) \le R_2(X)\)</span>。因此：
-  $$
-  \begin{aligned}
-  \hat{c}_i &amp;= 2 + R_2(X) - R_1(X) + R_2(P) - R_1(P) + R_2(G) - R_1(G) \
-  &amp;= 2 + R_2(P) + R_2(G) - R_1(X) - R_1(P) \le 2 + R_2(X) + R_2(G) - 2R_1(X)
-  \end{aligned}
-  $$
-  这里旋转后的 <span class="arithmatex">\(P\)</span> 包含 <span class="arithmatex">\(G\)</span>，不能对 <span class="arithmatex">\(R_2(P) + R_2(G)\)</span> 用引理。但观察 Zig-Zig 旋转前后的四棵外围子树 <span class="arithmatex">\(A, B, C, D\)</span>：<strong>旋转前以 <span class="arithmatex">\(X\)</span> 为根的子树（含 <span class="arithmatex">\(\{X, A, B\}\)</span>）与旋转后以 <span class="arithmatex">\(G\)</span> 为根的子树（含 <span class="arithmatex">\(\{G, C, D\}\)</span>）完全互不相交</strong>，且它们都包含在旋转后以 <span class="arithmatex">\(X\)</span> 为根的整棵子树（含 <span class="arithmatex">\(\{X, P, G, A, B, C, D\}\)</span>）之中！
-  因此必有 <span class="arithmatex">\(S_1(X) + S_2(G) &lt; S_2(X)\)</span>。应用引理 3.1（取 <span class="arithmatex">\(a = S_1(X), \ b = S_2(G), \ c = S_2(X)\)</span>），得：
-  $$
-  R<strong>(X) + R_2(G) \le 2R_2(X) - 2 \iff R_2(G) </strong>e 2R_2(X) - R_1(X) - 2
-  $$
-  将其代回 <span class="arithmatex">\(\hat{c}_i\)</span>，<strong>常数 <span class="arithmatex">\(+2\)</span> 与 <span class="arithmatex">\(-2\)</span> 再次完美抵消</strong>（这也正是为什么系数必须取 <span class="arithmatex">\(3\)</span> 的原因）：
-  $$
-  \hat{c}_i \le 2 + R_2(X) + \big(2R_2(X) - R_1(X) - 2\big) - 2R_1(X) = 3\big(R_2(X) - R_1(X)\big)
-  $$</li>
+  注意到旋转后 <span class="arithmatex">\(X\)</span> 接替了原来 <span class="arithmatex">\(P\)</span> 的根位置，故 <span class="arithmatex">\(R_2(X) = R_1(P)\)</span>；同时 <span class="arithmatex">\(P\)</span> 降为 <span class="arithmatex">\(X\)</span> 的孩子，子树变小，故 <span class="arithmatex">\(R_2(P) - R_1(P) \le 0\)</span>，且 <span class="arithmatex">\(R_2(X) \ge R_1(X)\)</span>：</li>
 </ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\hat{c}_i &amp;= 1 + \big[R_2(X) - R_1(X)\big] + \big[R_2(P) - R_1(P)\big] \\
+&amp;\le 1 + R_2(X) - R_1(X) \le 1 + 3\big(R_2(X) - R_1(X)\big)
+\end{aligned}
+\]</div>
+<ul>
+<li><strong>情形 2：Zig-Zag（双旋，只有 <span class="arithmatex">\(X, P, G\)</span> 三个节点的子树大小改变）</strong>：
+  注意到旋转后 <span class="arithmatex">\(X\)</span> 接替了原来祖父 <span class="arithmatex">\(G\)</span> 的位置，故 <strong><span class="arithmatex">\(R_2(X) = R_1(G)\)</span></strong>；同时旋转前 <span class="arithmatex">\(X\)</span> 是 <span class="arithmatex">\(P\)</span> 的孩子，故 <span class="arithmatex">\(R_1(P) \ge R_1(X) \implies -R_1(P) \le -R_1(X)\)</span>。代入摊还代价：</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\hat{c}_i &amp;= 2 + \big[R_2(X) - R_1(X)\big] + \big[R_2(P) - R_1(P)\big] + \big[R_2(G) - R_1(G)\big] \\
+&amp;= 2 + R_2(P) + R_2(G) - R_1(X) - R_1(P) \le 2 + R_2(P) + R_2(G) - 2R_1(X)
+\end{aligned}
+\]</div>
+<p>观察 Zig-Zag 旋转后的树形（<span class="arithmatex">\(P\)</span> 和 <span class="arithmatex">\(G\)</span> 分别是新根 <span class="arithmatex">\(X\)</span> 的左、右孩子）：<strong>旋转后以 <span class="arithmatex">\(P\)</span> 为根的子树与以 <span class="arithmatex">\(G\)</span> 为根的子树互不相交</strong>，且两者之和等于 <span class="arithmatex">\(S_2(X) - 1 &lt; S_2(X)\)</span>！
+  应用引理 3.1（取 <span class="arithmatex">\(a = S_2(P), \ b = S_2(G), \ c = S_2(X)\)</span>），有 <span class="arithmatex">\(R_2(P) + R_2(G) \le 2R_2(X) - 2\)</span>。代回上式，<strong>常数 <span class="arithmatex">\(+2\)</span> 与 <span class="arithmatex">\(-2\)</span> 完美抵消</strong>：</p>
+<div class="arithmatex">\[
+\hat{c}_i \le 2 + \big(2R_2(X) - 2\big) - 2R_1(X) = 2\big(R_2(X) - R_1(X)\big) \le 3\big(R_2(X) - R_1(X)\big)
+\]</div>
+<ul>
+<li><strong>情形 3：Zig-Zig（跷跷板双旋，只有 <span class="arithmatex">\(X, P, G\)</span> 三个节点的子树大小改变）</strong>：
+  同样有 <span class="arithmatex">\(R_2(X) = R_1(G)\)</span>，旋转前 <span class="arithmatex">\(R_1(X) \le R_1(P)\)</span>，且旋转后 <span class="arithmatex">\(P\)</span> 是新根 <span class="arithmatex">\(X\)</span> 的孩子故 <span class="arithmatex">\(R_2(P) \le R_2(X)\)</span>。因此：</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\hat{c}_i &amp;= 2 + R_2(X) - R_1(X) + R_2(P) - R_1(P) + R_2(G) - R_1(G) \\
+&amp;= 2 + R_2(P) + R_2(G) - R_1(X) - R_1(P) \le 2 + R_2(X) + R_2(G) - 2R_1(X)
+\end{aligned}
+\]</div>
+<p>这里旋转后的 <span class="arithmatex">\(P\)</span> 包含 <span class="arithmatex">\(G\)</span>，不能对 <span class="arithmatex">\(R_2(P) + R_2(G)\)</span> 用引理。但观察 Zig-Zig 旋转前后的四棵外围子树 <span class="arithmatex">\(A, B, C, D\)</span>：<strong>旋转前以 <span class="arithmatex">\(X\)</span> 为根的子树（含 <span class="arithmatex">\(\{X, A, B\}\)</span>）与旋转后以 <span class="arithmatex">\(G\)</span> 为根的子树（含 <span class="arithmatex">\(\{G, C, D\}\)</span>）完全互不相交</strong>，且它们都包含在旋转后以 <span class="arithmatex">\(X\)</span> 为根的整棵子树（含 <span class="arithmatex">\(\{X, P, G, A, B, C, D\}\)</span>）之中！
+  因此必有 <span class="arithmatex">\(S_1(X) + S_2(G) &lt; S_2(X)\)</span>。应用引理 3.1（取 <span class="arithmatex">\(a = S_1(X), \ b = S_2(G), \ c = S_2(X)\)</span>），得：</p>
+<div class="arithmatex">\[
+R_1(X) + R_2(G) \le 2R_2(X) - 2 \iff R_2(G) \le 2R_2(X) - R_1(X) - 2
+\]</div>
+<p>将其代回 <span class="arithmatex">\(\hat{c}_i\)</span>，<strong>常数 <span class="arithmatex">\(+2\)</span> 与 <span class="arithmatex">\(-2\)</span> 再次完美抵消</strong>（这也正是为什么系数必须取 <span class="arithmatex">\(3\)</span> 的原因）：</p>
+<div class="arithmatex">\[
+\hat{c}_i \le 2 + R_2(X) + \big(2R_2(X) - R_1(X) - 2\big) - 2R_1(X) = 3\big(R_2(X) - R_1(X)\big)
+\]</div>
 <p><strong>3. 访问引理（Access Lemma）与全套操作复杂度汇总</strong></p>
 <p><strong>定理 3.2（Splay 树访问引理）</strong>：将一棵以 <span class="arithmatex">\(T\)</span> 为根（含 <span class="arithmatex">\(N\)</span> 个节点）的 Splay 树在目标节点 <span class="arithmatex">\(X\)</span> 处展开到根，其总摊还时间为：</p>
 <div class="arithmatex">\[
@@ -3690,44 +3948,57 @@ T_{\text{amortized}} \le 3\big(R(T) - R(X)\big) + 1 \le 3\log_2 N + 1 = O(\log N
 <p>由此可以直接写出板书上三大操作的摊还代价上界：</p>
 <ol>
 <li><strong><code>find(u)</code></strong>：
-   查找与旋转的实际成本为 <span class="arithmatex">\(c \cdot (\#\text{rotations})\)</span>，加上 <span class="arithmatex">\(\Delta\Phi \le 3c\log n - 2c(\#\text{rotations}) + 2c\)</span>，旋转项相消后得：
-   $$
-   \text{Amortized Cost} \le 3c\log n + 2c = O(\log n)
-   $$</li>
+   查找与旋转的实际成本为 <span class="arithmatex">\(c \cdot (\#\text{rotations})\)</span>，加上 <span class="arithmatex">\(\Delta\Phi \le 3c\log n - 2c(\#\text{rotations}) + 2c\)</span>，旋转项相消后得：</li>
+</ol>
+<div class="arithmatex">\[
+\text{Amortized Cost} \le 3c\log n + 2c = O(\log n)
+\]</div>
+<ol>
 <li><strong><code>ins(u)</code></strong>：</li>
-<li>第一步（作为叶子插入 BST，记新节点深度为 <span class="arithmatex">\(d = \#\text{rotations}\)</span>）：新叶子的祖先子树规模依次从 <span class="arithmatex">\(s_j\)</span> 变为 <span class="arithmatex">\(s_j + 1\)</span>。如讲义 §1.4.3 证明，由于 <span class="arithmatex">\(1 \le s_1 &lt; s_2 &lt; \dots &lt; s_d \le n\)</span>，接入叶子引起的势能增加至多为：
-     $$
-     \Delta_{\text{leaf}}\Phi = c\sum_{j=1}^d \log_2\left(\frac{s_j + 1}{s_j}\right) \le c\sum_{s=1}^n \log_2\left(\frac{s + 1}{s}\right) = c\log_2(n + 1)
-     $$
-     （板书中也可直接粗略放缩为 <span class="arithmatex">\(\Delta_1 \le c \cdot \text{depth}(u) = c \cdot (\#\text{rotations})\)</span>，随后被 Splay 过程中的 <span class="arithmatex">\(-2c(\#\text{rotations})\)</span> 抵消！）；</li>
+<li>第一步（作为叶子插入 BST，记新节点深度为 <span class="arithmatex">\(d = \#\text{rotations}\)</span>）：新叶子的祖先子树规模依次从 <span class="arithmatex">\(s_j\)</span> 变为 <span class="arithmatex">\(s_j + 1\)</span>。如讲义 §1.4.3 证明，由于 <span class="arithmatex">\(1 \le s_1 &lt; s_2 &lt; \dots &lt; s_d \le n\)</span>，接入叶子引起的势能增加至多为：</li>
+</ol>
+<div class="arithmatex">\[
+\Delta_{\text{leaf}}\Phi = c\sum_{j=1}^d \log_2\left(\frac{s_j + 1}{s_j}\right) \le c\sum_{s=1}^n \log_2\left(\frac{s + 1}{s}\right) = c\log_2(n + 1)
+\]</div>
+<div class="highlight"><pre><span></span><code> （板书中也可直接粗略放缩为 $\Delta_1 \le c \cdot \text{depth}(u) = c \cdot (\#\text{rotations})$，随后被 Splay 过程中的 $-2c(\#\text{rotations})$ 抵消！）；
+</code></pre></div>
+<ul>
 <li>第二步（执行 <code>splay(u)</code>）：叠加 <span class="arithmatex">\(\Delta_{\text{splay}}\Phi\)</span> 后，总摊还代价仍为 <span class="arithmatex">\(O(\log n)\)</span>。</li>
-<li><strong><code>del(u)</code></strong>：
-   分解为四个阶段的势能变化之和 <span class="arithmatex">\(\Delta_1 + \Delta_2 + \Delta_3 + \Delta_4\)</span>：</li>
-<li><span class="arithmatex">\(\Delta_1\)</span>（<code>splay(u)</code> 到根）：<span class="arithmatex">\(\Delta_1 \le 3c\log n - 2c(\#\text{rot}_1 - 1)\)</span>；</li>
+<li>
+<p><strong><code>del(u)</code></strong>：
+   分解为四个阶段的势能变化之和 <span class="arithmatex">\(\Delta_1 + \Delta_2 + \Delta_3 + \Delta_4\)</span>：</p>
+</li>
+<li>
+<p><span class="arithmatex">\(\Delta_1\)</span>（<code>splay(u)</code> 到根）：<span class="arithmatex">\(\Delta_1 \le 3c\log n - 2c(\#\text{rot}_1 - 1)\)</span>；</p>
+</li>
 <li><span class="arithmatex">\(\Delta_2\)</span>（删去根 <span class="arithmatex">\(u\)</span>，分为左子树 <span class="arithmatex">\(A\)</span> 和右子树 <span class="arithmatex">\(B\)</span>）：去掉了根的秩，势能<strong>减少</strong> <span class="arithmatex">\(\Delta_2 = -c\log_2(|A| + |B| + 1) &lt; 0\)</span>；</li>
 <li><span class="arithmatex">\(\Delta_3\)</span>（在左子树 <span class="arithmatex">\(A\)</span> 中把最大元 <span class="arithmatex">\(v\)</span> 伸展到根 <code>splay(v)</code>）：<span class="arithmatex">\(\Delta_3 \le 3c\log n - 2c(\#\text{rot}_2 - 1)\)</span>；</li>
 <li><span class="arithmatex">\(\Delta_4\)</span>（把右子树 <span class="arithmatex">\(B\)</span> 挂接到 <span class="arithmatex">\(v\)</span> 右侧）：只有新根 <span class="arithmatex">\(v\)</span> 的子树规模从 <span class="arithmatex">\(|A|\)</span> 变为 <span class="arithmatex">\(|A| + |B|\)</span>，势能增加 <span class="arithmatex">\(\Delta_4 = c\log_2(|A| + |B|) - c\log_2|A|\)</span>。
    注意到 <strong><span class="arithmatex">\(\Delta_2 + \Delta_4 = -c\log_2(|A|+|B|+1) + c\log_2(|A|+|B|) - c\log_2|A| &lt; 0\)</span></strong>（两项合并恒为负！），因此总势能变化 <span class="arithmatex">\(\sum_{k=1}^4 \Delta_k \le \Delta_1 + \Delta_3 \le 6c\log n - 2c(\#\text{total rotations}) + 4c\)</span>，加上实际旋转成本后得删除的摊还代价 <span class="arithmatex">\(\le 6c\log n + 4c = O(\log n)\)</span>！</li>
-</ol>
+</ul>
 </details>
 <hr />
 <h2 id="4-chapter-1-selected-exercises">4 Chapter 1 核心习题精解 (Selected Exercises)<a class="headerlink" href="#4-chapter-1-selected-exercises" title="Permanent link">&para;</a></h2>
 <details>
 <summary>Exercise 1.1, 1.2 &amp; 1.3: AVL Tree Height Bound, Insertion Trace &amp; Deletion Propagation（AVL 高度判别、插入旋转追踪与删除连续旋转）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 1.1</strong>: 一棵 AVL 树有 <span class="arithmatex">\(12\)</span> 个节点，它的高度是否可能超过 <span class="arithmatex">\(4\)</span>？（按边数定义高度）。如果只要求根节点的左右子树高度差不超过 <span class="arithmatex">\(1\)</span>，而不对其他节点作要求，是否仍能保证全树高度为对数级别？
-- <strong>Ex 1.2</strong>: 从空树开始依次插入 <code>88, 70, 61, 96, 120, 90, 65</code>。说明每次旋转的类型与最终树结构，并判断：① <span class="arithmatex">\(88\)</span> 是否为根；② <span class="arithmatex">\(70\)</span> 是否为 <span class="arithmatex">\(65\)</span> 的父节点；③ <span class="arithmatex">\(65\)</span> 是否为 <span class="arithmatex">\(88\)</span> 的左孩子；④ <span class="arithmatex">\(96\)</span> 与 <span class="arithmatex">\(70\)</span> 是否为兄弟；⑤ <span class="arithmatex">\(61\)</span> 是否为 <span class="arithmatex">\(70\)</span> 的父节点。
-- <strong>Ex 1.3</strong>: 对给定 AVL 树（根为 <code>12</code>，左子树根 <code>5</code> 含左支 <code>2(1, 3(_, 4))</code> 与右支 <code>8(6(_, 7), 10(9, 11))</code>；右子树根 <code>14</code> 含左支 <code>13</code> 与右支 <code>16(15, _)</code>）依次删除 <code>12</code> 和 <code>1</code>，写出两次删除并恢复平衡的过程。</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 1.1</strong>: 一棵 AVL 树有 <span class="arithmatex">\(12\)</span> 个节点，它的高度是否可能超过 <span class="arithmatex">\(4\)</span>？（按边数定义高度）。如果只要求根节点的左右子树高度差不超过 <span class="arithmatex">\(1\)</span>，而不对其他节点作要求，是否仍能保证全树高度为对数级别？</li>
+<li><strong>Ex 1.2</strong>: 从空树开始依次插入 <code>88, 70, 61, 96, 120, 90, 65</code>。说明每次旋转的类型与最终树结构，并判断：① <span class="arithmatex">\(88\)</span> 是否为根；② <span class="arithmatex">\(70\)</span> 是否为 <span class="arithmatex">\(65\)</span> 的父节点；③ <span class="arithmatex">\(65\)</span> 是否为 <span class="arithmatex">\(88\)</span> 的左孩子；④ <span class="arithmatex">\(96\)</span> 与 <span class="arithmatex">\(70\)</span> 是否为兄弟；⑤ <span class="arithmatex">\(61\)</span> 是否为 <span class="arithmatex">\(70\)</span> 的父节点。</li>
+<li><strong>Ex 1.3</strong>: 对给定 AVL 树（根为 <code>12</code>，左子树根 <code>5</code> 含左支 <code>2(1, 3(_, 4))</code> 与右支 <code>8(6(_, 7), 10(9, 11))</code>；右子树根 <code>14</code> 含左支 <code>13</code> 与右支 <code>16(15, _)</code>）依次删除 <code>12</code> 和 <code>1</code>，写出两次删除并恢复平衡的过程。</li>
+</ul>
 <hr />
 <p><strong>解答与解析：</strong></p>
 <p><strong>1. 12 节点 AVL 树的最大高度与全局平衡约束的必要性（Exercise 1.1）</strong>：</p>
 <ul>
 <li><strong>第一问（不可能超过 4）</strong>：
-  由高度为 <span class="arithmatex">\(h\)</span> 的 AVL 树最少节点数递推式 <span class="arithmatex">\(N(-1)=0, \ N(0)=1, \ N(h) = 1 + N(h-1) + N(h-2)\)</span> 依次计算：
-  $$
-  N(0) = 1, \quad N(1) = 2, \quad N(2) = 4, \quad N(3) = 7, \quad N(4) = 12, \quad N(5) = 20
-  $$
-  可以看到，构造高度为 <span class="arithmatex">\(4\)</span> 的 AVL 树最少需要 <span class="arithmatex">\(12\)</span> 个节点，而构造高度为 <span class="arithmatex">\(5\)</span> 的 AVL 树至少需要 <span class="arithmatex">\(20\)</span> 个节点！因此含 <span class="arithmatex">\(12\)</span> 个节点的 AVL 树最大可能高度恰为 <span class="arithmatex">\(4\)</span>，绝不可能超过 <span class="arithmatex">\(4\)</span>。</li>
+  由高度为 <span class="arithmatex">\(h\)</span> 的 AVL 树最少节点数递推式 <span class="arithmatex">\(N(-1)=0, \ N(0)=1, \ N(h) = 1 + N(h-1) + N(h-2)\)</span> 依次计算：</li>
+</ul>
+<div class="arithmatex">\[
+N(0) = 1, \quad N(1) = 2, \quad N(2) = 4, \quad N(3) = 7, \quad N(4) = 12, \quad N(5) = 20
+\]</div>
+<p>可以看到，构造高度为 <span class="arithmatex">\(4\)</span> 的 AVL 树最少需要 <span class="arithmatex">\(12\)</span> 个节点，而构造高度为 <span class="arithmatex">\(5\)</span> 的 AVL 树至少需要 <span class="arithmatex">\(20\)</span> 个节点！因此含 <span class="arithmatex">\(12\)</span> 个节点的 AVL 树最大可能高度恰为 <span class="arithmatex">\(4\)</span>，绝不可能超过 <span class="arithmatex">\(4\)</span>。</p>
+<ul>
 <li><strong>第二问（仅约束根节点无法保证对数高度）</strong>：
   若只要求根的 <span class="arithmatex">\(|\text{BF}(\text{root})| \le 1\)</span>，可令根的左、右子树各自是一条长度为 <span class="arithmatex">\(h-1\)</span>（含 <span class="arithmatex">\(h\)</span> 个节点）的退化单链。此时左、右子树高度均为 <span class="arithmatex">\(h-1\)</span>，根的平衡因子为 <span class="arithmatex">\(0\)</span>，但整棵树仅有 <span class="arithmatex">\(n = 2h + 1\)</span> 个节点，树高却达到了 <span class="arithmatex">\(h = \frac{n-1}{2} = \Theta(n)\)</span>（线性高度）。</li>
 </ul>
@@ -3744,22 +4015,32 @@ T_{\text{amortized}} \le 3\big(R(T) - R(X)\big) + 1 \le 3\log_2 N + 1 = O(\log N
 <hr />
 <p><strong>3. AVL 树删除触发的连续多级旋转（Exercise 1.3）</strong>：</p>
 <ul>
-<li><strong>第一次删除（删除根 <code>12</code>）</strong>：
-  用右子树最小键 <code>13</code> 替换根的键值，然后删去原来 <code>14</code> 左下方的叶子 <code>13</code>。</li>
-<li>此时节点 <code>14</code> 首先失衡（<span class="arithmatex">\(\text{BF}(14) = -2\)</span>），其较高右孩子 <code>16</code> 的 <span class="arithmatex">\(\text{BF}(16) = +1\)</span>（左偏 <code>15</code>），属于 <strong>RL 型失衡</strong>。先对 <code>16</code> 右旋、再对 <code>14</code> 左旋，使 <code>15</code>（带左右孩子 <code>14, 16</code>）成为右子树新根；</li>
+<li>
+<p><strong>第一次删除（删除根 <code>12</code>）</strong>：
+  用右子树最小键 <code>13</code> 替换根的键值，然后删去原来 <code>14</code> 左下方的叶子 <code>13</code>。</p>
+</li>
+<li>
+<p>此时节点 <code>14</code> 首先失衡（<span class="arithmatex">\(\text{BF}(14) = -2\)</span>），其较高右孩子 <code>16</code> 的 <span class="arithmatex">\(\text{BF}(16) = +1\)</span>（左偏 <code>15</code>），属于 <strong>RL 型失衡</strong>。先对 <code>16</code> 右旋、再对 <code>14</code> 左旋，使 <code>15</code>（带左右孩子 <code>14, 16</code>）成为右子树新根；</p>
+</li>
 <li>这次旋转使整棵右子树的高度从 <span class="arithmatex">\(2\)</span> 降为了 <span class="arithmatex">\(1\)</span>！向上回溯到整棵树的根 <code>13</code> 时，<code>13</code> 也发生失衡（左子树 <code>5</code> 高为 <span class="arithmatex">\(3\)</span>，右子树 <code>15</code> 高为 <span class="arithmatex">\(1\)</span>，<span class="arithmatex">\(\text{BF}(13) = +2\)</span>）。由于较高左孩子 <code>5</code> 的左右子树（<code>2</code> 和 <code>8</code>）高度均为 <span class="arithmatex">\(2\)</span>（即 <span class="arithmatex">\(\text{BF}(5) = 0\)</span>），只需对根 <code>13</code> 执行一次<strong>右单旋</strong>，使 <code>5</code> 成为全树新根，<code>13</code> 降为其右孩子（<code>13</code> 的左孩子接管原 <code>5</code> 的右子树 <code>8</code>，右孩子为 <code>15(14, 16)</code>）。</li>
-<li><strong>第二次删除（继续删除叶子 <code>1</code>）</strong>：
-  删去最左下角的叶子 <code>1</code> 后：</li>
-<li>父节点 <code>2</code> 首先失衡（<span class="arithmatex">\(\text{BF}(2) = -2\)</span>，右孩子 <code>3</code> 的 <span class="arithmatex">\(\text{BF}(3) = -1\)</span>），对 <code>2</code> 执行一次<strong>左单旋</strong>，使 <code>3(2, 4)</code> 成为局部新根，该子树高度从 <span class="arithmatex">\(2\)</span> 降为 <span class="arithmatex">\(1\)</span>；</li>
+<li>
+<p><strong>第二次删除（继续删除叶子 <code>1</code>）</strong>：
+  删去最左下角的叶子 <code>1</code> 后：</p>
+</li>
+<li>
+<p>父节点 <code>2</code> 首先失衡（<span class="arithmatex">\(\text{BF}(2) = -2\)</span>，右孩子 <code>3</code> 的 <span class="arithmatex">\(\text{BF}(3) = -1\)</span>），对 <code>2</code> 执行一次<strong>左单旋</strong>，使 <code>3(2, 4)</code> 成为局部新根，该子树高度从 <span class="arithmatex">\(2\)</span> 降为 <span class="arithmatex">\(1\)</span>；</p>
+</li>
 <li>高度下降导致全树根 <code>5</code> 再次失衡（左子树 <code>3</code> 高 <span class="arithmatex">\(1\)</span>，右子树 <code>13</code> 高 <span class="arithmatex">\(3\)</span>，<span class="arithmatex">\(\text{BF}(5) = -2\)</span>）。考察较高右孩子 <code>13</code>：其左子树 <code>8</code> 高 <span class="arithmatex">\(2\)</span>、右子树 <code>15</code> 高 <span class="arithmatex">\(1\)</span>（<span class="arithmatex">\(\text{BF}(13) = +1 &gt; 0\)</span>），属于 <strong>RL 型失衡</strong>！先对 <code>13</code> 右旋、再对 <code>5</code> 左旋，使 <code>8</code> 最终成为全树的新根（左孩子为 <code>5(3(2,4), 6(_,7))</code>，右孩子为 <code>13(10(9,11), 15(14,16))</code>）。</li>
 </ul>
 </details>
 <details>
 <summary>Exercise 1.4, 1.5 &amp; 1.6: Arbitrary Counter Init, Dynamic Array Proof &amp; Splay Unsuccessful Search（非零初态计数器、动态数组双证法与 Splay 失败查找）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 1.4</strong>: 对一个 <span class="arithmatex">\(k \ge 1\)</span> 位的二进制计数器按模 <span class="arithmatex">\(2^k\)</span> 执行加一操作，以翻转位数作为实际成本。证明：从任意初始值开始，连续 <span class="arithmatex">\(m\)</span> 次加一的总成本不超过 <span class="arithmatex">\(2m + k\)</span>。为什么对任意的 <span class="arithmatex">\(m\)</span> 不能直接省去上界中的 <span class="arithmatex">\(k\)</span>？
-- <strong>Ex 1.5</strong>: 动态数组初始为空（容量 <span class="arithmatex">\(C=0\)</span>），满时扩容为 <span class="arithmatex">\(2C\)</span>（首次分配 <span class="arithmatex">\(1\)</span>）。每次写入或复制一个元素的成本为 <span class="arithmatex">\(1\)</span>。请分别用聚合分析与势能法证明从空数组开始追加 <span class="arithmatex">\(m\)</span> 个元素的总成本为 <span class="arithmatex">\(O(m)\)</span>。
-- <strong>Ex 1.6</strong>: 在 Splay 树上如果每次失败查找（Unsuccessful search）后都不做伸展，是否仍能保证任意操作序列的对数摊还时间？请给出证明或反例。</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 1.4</strong>: 对一个 <span class="arithmatex">\(k \ge 1\)</span> 位的二进制计数器按模 <span class="arithmatex">\(2^k\)</span> 执行加一操作，以翻转位数作为实际成本。证明：从任意初始值开始，连续 <span class="arithmatex">\(m\)</span> 次加一的总成本不超过 <span class="arithmatex">\(2m + k\)</span>。为什么对任意的 <span class="arithmatex">\(m\)</span> 不能直接省去上界中的 <span class="arithmatex">\(k\)</span>？</li>
+<li><strong>Ex 1.5</strong>: 动态数组初始为空（容量 <span class="arithmatex">\(C=0\)</span>），满时扩容为 <span class="arithmatex">\(2C\)</span>（首次分配 <span class="arithmatex">\(1\)</span>）。每次写入或复制一个元素的成本为 <span class="arithmatex">\(1\)</span>。请分别用聚合分析与势能法证明从空数组开始追加 <span class="arithmatex">\(m\)</span> 个元素的总成本为 <span class="arithmatex">\(O(m)\)</span>。</li>
+<li><strong>Ex 1.6</strong>: 在 Splay 树上如果每次失败查找（Unsuccessful search）后都不做伸展，是否仍能保证任意操作序列的对数摊还时间？请给出证明或反例。</li>
+</ul>
 <hr />
 <p><strong>解答与解析：</strong></p>
 <p><strong>1. 任意初态下的 <span class="arithmatex">\(k\)</span> 位二进制计数器势能分析（Exercise 1.4）</strong>：
@@ -3774,28 +4055,36 @@ T_{\text{amortized}} \le 3\big(R(T) - R(X)\big) + 1 \le 3\log_2 N + 1 = O(\log N
 <ul>
 <li><strong>聚合分析（Aggregate Analysis）</strong>：
   <span class="arithmatex">\(m\)</span> 次追加操作中，首先每次写入新元素本身各耗时 <span class="arithmatex">\(1\)</span>，合计 <span class="arithmatex">\(m\)</span>。
-  此外，仅当元素个数越过 <span class="arithmatex">\(1, 2, 4, 8, \dots, 2^{t}\)</span> 时触发扩容复制，各次扩容复制的旧元素个数依次为 <span class="arithmatex">\(1, 2, 4, \dots, 2^{\lceil\log_2 m\rceil - 1}\)</span>。由等比数列求和，所有复制成本之和严格小于 <span class="arithmatex">\(2m\)</span>：
-  $$
-  \sum_{i=1}^m c_i = m + \sum_{j=0}^{\lceil\log_2 m\rceil - 1} 2^j &lt; m + 2m = 3m = O(m)
-  $$</li>
-<li><strong>势能法（Potential Method）</strong>：
-  定义势能函数为 <span class="arithmatex">\(\Phi(n, C) = 2n - C\)</span>，其中 <span class="arithmatex">\(n\)</span> 为当前元素个数，<span class="arithmatex">\(C\)</span> 为当前数组容量。
-  初始空数组 <span class="arithmatex">\(n=0, C=0 \implies \Phi_0 = 0\)</span>；每次扩容后至少处于半满状态（<span class="arithmatex">\(n \ge C/2\)</span>），故任意时刻恒有 <span class="arithmatex">\(\Phi = 2n - C \ge 0\)</span>。</li>
-<li>第 1 次追加（<span class="arithmatex">\(n: 0\to 1, \ C: 0\to 1\)</span>）：<span class="arithmatex">\(c_1 = 1, \ \Delta\Phi = (2\times 1 - 1) - 0 = 1 \implies \hat{c}_1 = 2\)</span>；</li>
-<li>未满不扩容追加（<span class="arithmatex">\(n \to n+1, \ C\)</span> 不变）：<span class="arithmatex">\(c_i = 1, \ \Delta\Phi = 2(n+1)-C - (2n-C) = 2 \implies \hat{c}_i = 1 + 2 = 3\)</span>；</li>
-<li>满容倍增追加（操作前 <span class="arithmatex">\(n = C\)</span>，<span class="arithmatex">\(\Phi_{i-1} = 2C - C = C\)</span>；操作后容量变为 <span class="arithmatex">\(2C\)</span>，元素数变为 <span class="arithmatex">\(n' = C + 1\)</span>，末势能 <span class="arithmatex">\(\Phi_i = 2(C+1) - 2C = 2\)</span>）：实际成本为复制 <span class="arithmatex">\(C\)</span> 个旧元素加写入 <span class="arithmatex">\(1\)</span> 个新元素 <span class="arithmatex">\(c_i = C + 1\)</span>，势能变化 <span class="arithmatex">\(\Delta\Phi = 2 - C\)</span>，故摊还成本为：
-    $$
-    \hat{c}_i = c_i + \Delta\Phi = (C + 1) + (2 - C) = 3 = O(1)
-    $$
-  所有情况的单步摊还成本均不超过 <span class="arithmatex">\(3\)</span>，故 <span class="arithmatex">\(m\)</span> 次追加总成本 <span class="arithmatex">\(\le 3m = O(m)\)</span>。</li>
+  此外，仅当元素个数越过 <span class="arithmatex">\(1, 2, 4, 8, \dots, 2^{t}\)</span> 时触发扩容复制，各次扩容复制的旧元素个数依次为 <span class="arithmatex">\(1, 2, 4, \dots, 2^{\lceil\log_2 m\rceil - 1}\)</span>。由等比数列求和，所有复制成本之和严格小于 <span class="arithmatex">\(2m\)</span>：</li>
 </ul>
+<div class="arithmatex">\[
+\sum_{i=1}^m c_i = m + \sum_{j=0}^{\lceil\log_2 m\rceil - 1} 2^j &lt; m + 2m = 3m = O(m)
+\]</div>
+<ul>
+<li>
+<p><strong>势能法（Potential Method）</strong>：
+  定义势能函数为 <span class="arithmatex">\(\Phi(n, C) = 2n - C\)</span>，其中 <span class="arithmatex">\(n\)</span> 为当前元素个数，<span class="arithmatex">\(C\)</span> 为当前数组容量。
+  初始空数组 <span class="arithmatex">\(n=0, C=0 \implies \Phi_0 = 0\)</span>；每次扩容后至少处于半满状态（<span class="arithmatex">\(n \ge C/2\)</span>），故任意时刻恒有 <span class="arithmatex">\(\Phi = 2n - C \ge 0\)</span>。</p>
+</li>
+<li>
+<p>第 1 次追加（<span class="arithmatex">\(n: 0\to 1, \ C: 0\to 1\)</span>）：<span class="arithmatex">\(c_1 = 1, \ \Delta\Phi = (2\times 1 - 1) - 0 = 1 \implies \hat{c}_1 = 2\)</span>；</p>
+</li>
+<li>未满不扩容追加（<span class="arithmatex">\(n \to n+1, \ C\)</span> 不变）：<span class="arithmatex">\(c_i = 1, \ \Delta\Phi = 2(n+1)-C - (2n-C) = 2 \implies \hat{c}_i = 1 + 2 = 3\)</span>；</li>
+<li>满容倍增追加（操作前 <span class="arithmatex">\(n = C\)</span>，<span class="arithmatex">\(\Phi_{i-1} = 2C - C = C\)</span>；操作后容量变为 <span class="arithmatex">\(2C\)</span>，元素数变为 <span class="arithmatex">\(n' = C + 1\)</span>，末势能 <span class="arithmatex">\(\Phi_i = 2(C+1) - 2C = 2\)</span>）：实际成本为复制 <span class="arithmatex">\(C\)</span> 个旧元素加写入 <span class="arithmatex">\(1\)</span> 个新元素 <span class="arithmatex">\(c_i = C + 1\)</span>，势能变化 <span class="arithmatex">\(\Delta\Phi = 2 - C\)</span>，故摊还成本为：</li>
+</ul>
+<div class="arithmatex">\[
+\hat{c}_i = c_i + \Delta\Phi = (C + 1) + (2 - C) = 3 = O(1)
+\]</div>
+<p>所有情况的单步摊还成本均不超过 <span class="arithmatex">\(3\)</span>，故 <span class="arithmatex">\(m\)</span> 次追加总成本 <span class="arithmatex">\(\le 3m = O(m)\)</span>。</p>
 <hr />
 <p><strong>3. 为什么 Splay 树在失败查找后也必须执行伸展？（Exercise 1.6）</strong>：
 如果失败查找（Unsuccessful search）后不把最后访问的非空节点伸展到根，则<strong>无法保证对数摊还时间</strong>！
-<strong>反例构造</strong>：
-1. 先从空树开始依次插入 <span class="arithmatex">\(1, 2, \dots, N\)</span>，每次插入后正常伸展到根，耗时 <span class="arithmatex">\(O(N)\)</span>，此时得到以 <span class="arithmatex">\(N\)</span> 为根、沿左孩子一路挂接到 <span class="arithmatex">\(1\)</span> 的退化左斜树（高度为 <span class="arithmatex">\(N-1\)</span>，节点 <span class="arithmatex">\(1\)</span> 在最底层）；
-2. 接着连续执行 <span class="arithmatex">\(N\)</span> 次针对不存在的键 <span class="arithmatex">\(0\)</span> 的查找：<code>Find(0), Find(0), ..., Find(0)</code>。
-   每次查找 <span class="arithmatex">\(0\)</span> 都必须从根 <span class="arithmatex">\(N\)</span> 沿着左链走到底层的节点 <span class="arithmatex">\(1\)</span> 左下方才会遇到空指针失败，单次查找耗时 <span class="arithmatex">\(\Theta(N)\)</span>；由于失败查找后不做伸展，<strong>树形结构丝毫没有改变（始终保持为退化链）</strong>！因此这 <span class="arithmatex">\(N\)</span> 次失败查找的总耗时高达 <span class="arithmatex">\(N \times \Theta(N) = \Theta(N^2)\)</span>，连同前面的 <span class="arithmatex">\(N\)</span> 次插入，总共 <span class="arithmatex">\(2N\)</span> 次操作却耗费了 <span class="arithmatex">\(\Theta(N^2)\)</span> 时间，单次摊还时间退化为 <span class="arithmatex">\(\Theta(N)\)</span>。</p>
+<strong>反例构造</strong>：</p>
+<ol>
+<li>先从空树开始依次插入 <span class="arithmatex">\(1, 2, \dots, N\)</span>，每次插入后正常伸展到根，耗时 <span class="arithmatex">\(O(N)\)</span>，此时得到以 <span class="arithmatex">\(N\)</span> 为根、沿左孩子一路挂接到 <span class="arithmatex">\(1\)</span> 的退化左斜树（高度为 <span class="arithmatex">\(N-1\)</span>，节点 <span class="arithmatex">\(1\)</span> 在最底层）；</li>
+<li>接着连续执行 <span class="arithmatex">\(N\)</span> 次针对不存在的键 <span class="arithmatex">\(0\)</span> 的查找：<code>Find(0), Find(0), ..., Find(0)</code>。
+   每次查找 <span class="arithmatex">\(0\)</span> 都必须从根 <span class="arithmatex">\(N\)</span> 沿着左链走到底层的节点 <span class="arithmatex">\(1\)</span> 左下方才会遇到空指针失败，单次查找耗时 <span class="arithmatex">\(\Theta(N)\)</span>；由于失败查找后不做伸展，<strong>树形结构丝毫没有改变（始终保持为退化链）</strong>！因此这 <span class="arithmatex">\(N\)</span> 次失败查找的总耗时高达 <span class="arithmatex">\(N \times \Theta(N) = \Theta(N^2)\)</span>，连同前面的 <span class="arithmatex">\(N\)</span> 次插入，总共 <span class="arithmatex">\(2N\)</span> 次操作却耗费了 <span class="arithmatex">\(\Theta(N^2)\)</span> 时间，单次摊还时间退化为 <span class="arithmatex">\(\Theta(N)\)</span>。</li>
+</ol>
 </details>
 
 

@@ -1,0 +1,3618 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://SIN-1-chang.github.io/csc_notes/computer_science/advanced_data_structures/11_approximation_algorithms/">
+      
+      
+        <link rel="prev" href="../10_np_completeness/">
+      
+      
+        <link rel="next" href="../12_local_search/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>11 近似算法 - csc_notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+SC:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans SC";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#chapter-11-approximation-algorithms" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../../.." title="csc_notes" class="md-header__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            csc_notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              11 近似算法
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到科幻深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到科幻深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到清新浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到清新浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  计算机科学
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../mathematical_sciences/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  数理基础
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../artificial_intelligence/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  人工智能
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../misc/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  其他与杂项
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  关于
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="csc_notes" class="md-nav__button md-logo" aria-label="csc_notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    csc_notes
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算机科学
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    计算机科学
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    高级数据结构
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    高级数据结构
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01_avl_splay_trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 AVL树和Splay树,摊还分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_red_black_and_b_plus_trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 红黑树与B+树
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03_inverted_file_index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 倒排索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_leftist_skew_heaps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 左势堆与斜堆
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05_binomial_queue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 二项队列
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06_backtracking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 回溯法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07_divide_and_conquer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 分治算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08_dynamic_programing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 动态规划
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09_greedy_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 贪心算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10_np_completeness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 NP完全性理论
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 近似算法
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 近似算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1 基本概念：权衡三要素与近似比
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1 基本概念：权衡三要素与近似比">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 绝对近似比与渐近近似比
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-ptaseptas-fptas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 近似方案：PTAS、EPTAS 与 FPTAS
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-load-balancing-makespan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 负载均衡 / 最小化工时调度 (Load Balancing / Makespan)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2 负载均衡 / 最小化工时调度 (Load Balancing / Makespan)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-graham-greedy-list-scheduling2-frac1m" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Graham 列表调度算法（Greedy List Scheduling）：\(2 - \frac{1}{m}\) 近似
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-lpt-32-frac43-frac13m" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 LPT 算法（最长作业优先）：\(3/2\)（紧界 \(\frac{4}{3} - \frac{1}{3m}\)）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-bin-packing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3 装箱问题 (Bin Packing)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3 装箱问题 (Bin Packing)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 常见算法近似比汇总（期末选择题最高频！）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 在线算法下界定理（必背经典构造！）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-0-1-2-fptas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4 0-1 背包问题的 2-近似与 FPTAS
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-k-center-selection-k-center" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5 \(k\)-中心点选择问题 (Center Selection / \(k\)-Center)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-tsp-metric-tsp-set-cover" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6 度量 TSP 与集合覆盖 (Metric TSP &amp; Set Cover)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12_local_search/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 局部搜索
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../13_randomized_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 随机算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14_parallel_algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 并行算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../15_external_sorting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15 外部排序
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../16_final_review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期末总复习与易错陷阱
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../mathematical_sciences/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数理基础
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数理基础
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../mathematical_sciences/general_physics/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    普通物理
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    普通物理
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/01_coulombs_law_and_electric_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 库仑定律与电场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/02_continuous_charge_and_gauss_law/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 连续电荷与高斯定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/03_electric_potential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 电势
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/04_electrostatics_triangle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 静电学三角关系
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/05_electrical_properties_of_conductors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 导体的电学性质
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/06_resistance_and_capacitance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 电阻与电容
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/07_DC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 直流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/08_magnetic_field/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/09_magnetic_field_of_current/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 电流的磁场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/10_magnetism_of_materials/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 物质的磁性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/11_faraday_law_of_induction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 法拉第电磁感应定律
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/12_inductors_and_inductance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 电感器与电感
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/13_AC_circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13 交流电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/14_maxwell_equations_and_EW_waves/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14 麦克斯韦方程组与电磁波
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/15_em_waves_and_light/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15 作为电磁波的光
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/16_geometrical_optics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    16 几何光学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/17_interference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    17 光的干涉
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/18_diffraction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    18 光的衍射
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/19_grating_spectra/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 光栅与光谱
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/20_polarization_birefringence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    20 光的偏振与双折射
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/21_quantum_light/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    21 光的量子本性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/22_matter_waves/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    22 物质波与波粒二象性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/23_schrodinger_eq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    23 薛定谔方程与量子隧穿
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/24_quantum_wells/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    24 量子阱与束缚态
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/25_hydrogen_atom/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    25 氢原子
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/26_angular_momentum_and_spin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 角动量与电子自旋
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/27_helium_and_periodic_table/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    27 从氦原子到元素周期表
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/general_physics/28_final_review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期末总复习与速查
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../mathematical_sciences/probability_theory_and_statistics/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    概率论与数理统计
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    概率论与数理统计
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/probability_theory_and_statistics/1_basic_concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 基本概念
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/probability_theory_and_statistics/2_random_variables_and_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/probability_theory_and_statistics/3_multivariate_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 多维随机变量及其分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/probability_theory_and_statistics/4_numerical_characteristics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4 随机变量的数字特征
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/probability_theory_and_statistics/5_laws_of_large_numbers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5 大数定律与中心极限定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/probability_theory_and_statistics/6_sampling_distributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6 样本及抽样分布
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/probability_theory_and_statistics/7_point_estimation_and_evaluation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7 点估计与估计量评价标准
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../mathematical_sciences/numerical_analysis/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值分析
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数值分析
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/numerical_analysis/01_numerical_errors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 数学基础与误差分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/numerical_analysis/02_nonlinear_equations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 单变量方程求根
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/numerical_analysis/03_direct_linear_solvers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 线性方程组直接解法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/numerical_analysis/04_iterative_linear_solvers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 线性方程组迭代解法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/numerical_analysis/05_eigenvalues/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 特征值与特征向量近似
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/numerical_analysis/06_interpolation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 插值与多项式逼近
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/numerical_analysis/07_approximation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 逼近论与最小二乘法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/numerical_analysis/08_diff_and_integration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 数值微分与积分
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/numerical_analysis/09_ode_ivp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 常微分方程初值问题
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/numerical_analysis/10_optimization_supplement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 选讲：数值优化基础
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mathematical_sciences/numerical_analysis/11_final_review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期末总复习与作业题号总表
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../artificial_intelligence/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    人工智能
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    人工智能
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../misc/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    其他与杂项
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    其他与杂项
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1 基本概念：权衡三要素与近似比
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1 基本概念：权衡三要素与近似比">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 绝对近似比与渐近近似比
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-ptaseptas-fptas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 近似方案：PTAS、EPTAS 与 FPTAS
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-load-balancing-makespan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2 负载均衡 / 最小化工时调度 (Load Balancing / Makespan)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2 负载均衡 / 最小化工时调度 (Load Balancing / Makespan)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-graham-greedy-list-scheduling2-frac1m" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Graham 列表调度算法（Greedy List Scheduling）：\(2 - \frac{1}{m}\) 近似
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-lpt-32-frac43-frac13m" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 LPT 算法（最长作业优先）：\(3/2\)（紧界 \(\frac{4}{3} - \frac{1}{3m}\)）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-bin-packing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3 装箱问题 (Bin Packing)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3 装箱问题 (Bin Packing)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 常见算法近似比汇总（期末选择题最高频！）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 在线算法下界定理（必背经典构造！）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-0-1-2-fptas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4 0-1 背包问题的 2-近似与 FPTAS
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-k-center-selection-k-center" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5 \(k\)-中心点选择问题 (Center Selection / \(k\)-Center)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-tsp-metric-tsp-set-cover" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6 度量 TSP 与集合覆盖 (Metric TSP &amp; Set Cover)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="导航栏" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    首页
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    计算机科学
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    高级数据结构
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="chapter-11-approximation-algorithms">Chapter 11: Approximation Algorithms（近似算法）<a class="headerlink" href="#chapter-11-approximation-algorithms" title="Permanent link">&para;</a></h1>
+<div class="admonition abstract">
+<p class="admonition-title">Abstract</p>
+<p>Advanced Data Structures and Algorithm Analysis (ADS) | 第十一章综合笔记</p>
+<p>参考：</p>
+<ul>
+<li>Course Slides <code>ADS11Approximation_Stu.ppt</code>: <em>Approximation</em></li>
+<li>学长讲义 <code>wyy讲义/近似算法.pdf</code></li>
+<li>课堂手写板书 <code>ADS26W11.pdf</code>（含 Load Balancing 简洁证法！）</li>
+<li><em>CLRS</em> (3rd Ed.), Ch. 35; <em>Algorithm Design</em> (Kleinberg &amp; Tardos), Ch. 11</li>
+</ul>
+</div>
+<h2 id="1">1 基本概念：权衡三要素与近似比<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
+<p>对于 NP-Hard 优化问题，我们希望同时满足三件事：① <strong>最优性（Optimality）</strong>、② <strong>高效性（Efficiency，多项式时间）</strong>、③ <strong>普适性（All instances）</strong>。除非 <span class="arithmatex">\(P = NP\)</span>，三者不可兼得——<strong>近似算法</strong>放弃严格最优性，换取多项式时间内<strong>有理论保证的近优解</strong>。</p>
+<h3 id="11">1.1 绝对近似比与渐近近似比<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
+<p>设算法 <span class="arithmatex">\(A\)</span> 在合法实例 <span class="arithmatex">\(I\)</span> 上的目标值为 <span class="arithmatex">\(A(I)\)</span>，最优解目标值为 <span class="arithmatex">\(\text{OPT}(I)\)</span>：</p>
+<ul>
+<li><strong>最小化问题</strong>：若对任意 <span class="arithmatex">\(I\)</span> 有 <span class="arithmatex">\(A(I) \le r \cdot \text{OPT}(I)\)</span>（<span class="arithmatex">\(r \ge 1\)</span>），称 <span class="arithmatex">\(A\)</span> 是 <strong><span class="arithmatex">\(r\)</span>-近似算法</strong>；最紧界 <span class="arithmatex">\(\rho = \sup_I \frac{A(I)}{\text{OPT}(I)}\)</span>。</li>
+<li><strong>最大化问题</strong>：若对任意 <span class="arithmatex">\(I\)</span> 有 <span class="arithmatex">\(\text{OPT}(I) \le r \cdot A(I)\)</span>（<span class="arithmatex">\(r \ge 1\)</span>），称 <span class="arithmatex">\(A\)</span> 是 <strong><span class="arithmatex">\(r\)</span>-近似算法</strong>；最紧界 <span class="arithmatex">\(\rho = \sup_I \frac{\text{OPT}(I)}{A(I)}\)</span>。</li>
+<li><strong>统一写法</strong>：<span class="arithmatex">\(\rho = \sup_I \max\!\left(\dfrac{\text{OPT}(I)}{A(I)},\; \dfrac{A(I)}{\text{OPT}(I)}\right) \ge 1\)</span>。</li>
+<li><strong>渐近近似比（Asymptotic Approximation Ratio）</strong>：允许多出与实例无关的常数 <span class="arithmatex">\(K \ge 0\)</span>，满足 <span class="arithmatex">\(A(I) \le \alpha\,\text{OPT}(I) + K\)</span>（最小化），此时 <span class="arithmatex">\(\alpha\)</span> 的下确界记为 <span class="arithmatex">\(R_A^\infty\)</span>。<em>(典型例子：FFD 绝对近似比 <span class="arithmatex">\(3/2\)</span>，渐近近似比 <span class="arithmatex">\(11/9\)</span>！)</em></li>
+</ul>
+<blockquote>
+<p><strong>证明近似比的标准两步</strong>：</p>
+<ol>
+<li>找 <span class="arithmatex">\(\text{OPT}(I)\)</span> 的一个可计算界（最小化找下界 <span class="arithmatex">\(\text{LB} \le \text{OPT}\)</span>），证明 <span class="arithmatex">\(A(I) \le r\cdot\text{LB} \le r\cdot\text{OPT}\)</span>；</li>
+<li><strong>紧性证明（Tightness）</strong>：构造一族实例使比值达到 <span class="arithmatex">\(r\)</span>（或任意逼近 <span class="arithmatex">\(r\)</span>），证明 <span class="arithmatex">\(r\)</span> 无法再改进。</li>
+</ol>
+</blockquote>
+<h3 id="12-ptaseptas-fptas">1.2 近似方案：PTAS、EPTAS 与 FPTAS<a class="headerlink" href="#12-ptaseptas-fptas" title="Permanent link">&para;</a></h3>
+<p>输入除了实例 <span class="arithmatex">\(I\)</span>，还包含精度参数 <span class="arithmatex">\(\varepsilon &gt; 0\)</span>，返回解满足 <span class="arithmatex">\((1+\varepsilon)\)</span>-近似：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">类别</th>
+<th style="text-align: left;">运行时间要求（<span class="arithmatex">\(n\)</span> 为输入编码长度）</th>
+<th style="text-align: left;">示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>PTAS</strong>（多项式时间近似方案）</td>
+<td style="text-align: left;">对<strong>每个固定 <span class="arithmatex">\(\varepsilon &gt; 0\)</span></strong>，时间关于 <span class="arithmatex">\(n\)</span> 多项式</td>
+<td style="text-align: left;"><span class="arithmatex">\(O(n^{1/\varepsilon})\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>EPTAS</strong>（高效 PTAS）</td>
+<td style="text-align: left;"><span class="arithmatex">\(O(f(1/\varepsilon)\,n^c)\)</span>，<span class="arithmatex">\(c\)</span> 与 <span class="arithmatex">\(\varepsilon\)</span> 无关</td>
+<td style="text-align: left;"><span class="arithmatex">\(O(2^{1/\varepsilon} n^3)\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>FPTAS</strong>（完全多项式时间近似方案）</td>
+<td style="text-align: left;"><strong>关于 <span class="arithmatex">\(n\)</span> 和 <span class="arithmatex">\(1/\varepsilon\)</span> 均为多项式</strong></td>
+<td style="text-align: left;"><span class="arithmatex">\(O(n^3/\varepsilon)\)</span>（0-1 背包！）</td>
+</tr>
+</tbody>
+</table>
+<p>包含关系：</p>
+<div class="arithmatex">\[
+\text{PO} \subseteq \text{FPTAS} \subseteq \text{EPTAS} \subseteq \text{PTAS} \subseteq \text{APX} \subseteq \text{NPO}
+\]</div>
+<p><em>(注：若某 NP-Hard 优化问题的目标值恒为整数且 <span class="arithmatex">\(\text{OPT} \le \text{poly}(n)\)</span>，则除非 <span class="arithmatex">\(P = NP\)</span>，<strong>不可能存在 FPTAS</strong>——只需取 <span class="arithmatex">\(\varepsilon = \frac{1}{2B(n)}\)</span> 即可把误差压到 <span class="arithmatex">\(&lt; 1/2\)</span>，迫使整数输出精确等于最优解！如装箱问题。)</em></p>
+<hr />
+<h2 id="2-load-balancing-makespan">2 负载均衡 / 最小化工时调度 (Load Balancing / Makespan)<a class="headerlink" href="#2-load-balancing-makespan" title="Permanent link">&para;</a></h2>
+<p><strong>问题</strong>（课堂手写板书 <code>ADS26W11.pdf</code> 重点！）：<span class="arithmatex">\(n\)</span> 个作业，运行时间 <span class="arithmatex">\(p_1, \dots, p_n &gt; 0\)</span>，分配给 <span class="arithmatex">\(m \ge 1\)</span> 台相同机器 <span class="arithmatex">\(\sigma: \{1,\dots,n\}\to\{1,\dots,m\}\)</span>。定义机器 <span class="arithmatex">\(i\)</span> 负载 <span class="arithmatex">\(L[i] = \sum_{j:\sigma(j)=i} p_j\)</span>，目标最小化最大工时（<strong>makespan</strong>）<span class="arithmatex">\(\max_i L[i]\)</span>。</p>
+<p>两个<strong>天然下界</strong>（必背！）：</p>
+<div class="arithmatex">\[
+\text{OPT} \ge \max_j p_j, \qquad \text{OPT} \ge \frac{1}{m}\sum_{j=1}^{n} p_j
+\]</div>
+<p><em>(该问题在 <span class="arithmatex">\(m=2\)</span> 时即可由 <strong>Partition 问题</strong>归约证为 NP-Complete：将整数 <span class="arithmatex">\(c_1,\dots,c_n\)</span> 转为作业长度 <span class="arithmatex">\(2c_i\)</span>，阈值 <span class="arithmatex">\(T = \sum c_i\)</span>。)</em></p>
+<h3 id="21-graham-greedy-list-scheduling2-frac1m">2.1 Graham 列表调度算法（Greedy List Scheduling）：<span class="arithmatex">\(2 - \frac{1}{m}\)</span> 近似<a class="headerlink" href="#21-graham-greedy-list-scheduling2-frac1m" title="Permanent link">&para;</a></h3>
+<p>依次处理每个作业，每次分配给<strong>当前负载最小</strong>的机器。</p>
+<p><strong>定理 11.1</strong>：Graham 列表调度满足 <span class="arithmatex">\(\text{Greedy}(I) \le \left(2 - \dfrac{1}{m}\right)\text{OPT}(I)\)</span>（紧界！）。</p>
+<details>
+<summary>点击展开：完整证明 + 紧例（含板书 `2OPT − 1` 图解）</summary>
+<ol>
+<li><strong>上界证明</strong>：设最终达到最大工时 <span class="arithmatex">\(M = \text{Greedy}\)</span> 的机器为 <span class="arithmatex">\(i^*\)</span>，<strong>最后</strong>分配给 <span class="arithmatex">\(i^*\)</span> 的作业为 <span class="arithmatex">\(j\)</span>。就在放入 <span class="arithmatex">\(j\)</span> 之前，<span class="arithmatex">\(i^*\)</span> 是当时负载最小的机器，故其负载 <span class="arithmatex">\(M - p_j\)</span> 不超过当时所有机器平均负载：</li>
+</ol>
+<div class="arithmatex">\[
+M - p_j \le \frac{1}{m}\sum_{k=1}^{j-1} p_k \le \frac{1}{m}\sum_{k\neq j} p_k = \frac{1}{m}\sum_{k=1}^{n} p_k - \frac{p_j}{m}
+\]</div>
+<p>移项得 <span class="arithmatex">\(M \le \left(1 - \frac{1}{m}\right)p_j + \frac{1}{m}\sum p_k \le \left(1 - \frac{1}{m}\right)\text{OPT} + \text{OPT} = \left(2 - \dfrac{1}{m}\right)\text{OPT}\)</span>。（板书简化放缩得 <span class="arithmatex">\(M \le 2\,\text{OPT}\)</span>。）</p>
+<ol>
+<li><strong>紧性实例</strong>：<span class="arithmatex">\(m\)</span> 台机器，输入 <strong><span class="arithmatex">\(m(m-1)\)</span> 个长为 <code>1</code> 的小作业 + 最后 1 个长为 <code>m</code> 的大作业</strong>。</li>
+<li>最优解：1 台机器独享大作业，其余 <span class="arithmatex">\(m-1\)</span> 台各分 <span class="arithmatex">\(m\)</span> 个小作业 <span class="arithmatex">\(\implies \text{OPT} = m\)</span>；</li>
+<li>贪心解：前 <span class="arithmatex">\(m(m-1)\)</span> 个小作业均匀铺满每台机器各 <span class="arithmatex">\(m-1\)</span>，最后大作业随便落一台 <span class="arithmatex">\(\implies \text{Greedy} = 2m - 1 = \left(2 - \frac{1}{m}\right)\text{OPT}\)</span>！</li>
+</ol>
+</details>
+<p><img alt="Graham 列表调度紧界示例" src="../assets/11/load_balancing_tight.svg" /></p>
+<p><em>图 11.1　Graham 列表调度紧界构造（<span class="arithmatex">\(m=3\)</span>）：大作业放在最后导致工时达 <span class="arithmatex">\(2m-1\)</span>，而 <span class="arithmatex">\(\text{OPT}=m\)</span></em></p>
+<h3 id="22-lpt-32-frac43-frac13m">2.2 LPT 算法（最长作业优先）：<span class="arithmatex">\(3/2\)</span>（紧界 <span class="arithmatex">\(\frac{4}{3} - \frac{1}{3m}\)</span>）<a class="headerlink" href="#22-lpt-32-frac43-frac13m" title="Permanent link">&para;</a></h3>
+<p>先将作业按 <span class="arithmatex">\(p_1 \ge p_2 \ge \cdots \ge p_n\)</span> <strong>降序排序</strong>，再执行列表调度。</p>
+<ul>
+<li><strong>板书简洁 <span class="arithmatex">\(3/2\)</span>-近似证明</strong>（<code>ADS26W11.pdf</code> S3）：设最后放入最重机器的作业是 <span class="arithmatex">\(j\)</span>：</li>
+<li>若 <span class="arithmatex">\(n \le m\)</span>，每台最多 1 个作业，已最优；</li>
+<li>若 <span class="arithmatex">\(n &gt; m\)</span> 且作业排在 <span class="arithmatex">\(j &gt; m\)</span> 位置，由于前 <span class="arithmatex">\(m+1\)</span> 个作业按鸽巢原理必有两个落入同一台机器，它们每个长度都 <span class="arithmatex">\(\ge p_j\)</span>，故 <strong><span class="arithmatex">\(2p_j \le \text{OPT} \implies p_j \le \frac{1}{2}\text{OPT}\)</span></strong>！</li>
+<li>代入前面的不等式立得：<span class="arithmatex">\(M \le \text{OPT} + p_j \le \mathbf{\frac{3}{2}\text{OPT}}\)</span>！</li>
+<li><strong>精确紧界（定理 11.2）</strong>：LPT 实际近似比为 <strong><span class="arithmatex">\(\dfrac{4}{3} - \dfrac{1}{3m}\)</span></strong>（紧例：<span class="arithmatex">\(m&gt;1\)</span> 时取长度 <span class="arithmatex">\(m+1,\dots,2m-1\)</span> 各 2 个及长度为 <span class="arithmatex">\(m\)</span> 的 3 个，<span class="arithmatex">\(\text{OPT}=3m\)</span> 而 <span class="arithmatex">\(\text{LPT}=4m-1\)</span>）。</li>
+</ul>
+<hr />
+<h2 id="3-bin-packing">3 装箱问题 (Bin Packing)<a class="headerlink" href="#3-bin-packing" title="Permanent link">&para;</a></h2>
+<p>给定 <span class="arithmatex">\(n\)</span> 个物品，大小 <span class="arithmatex">\(s_i \in (0, 1]\)</span>，用<strong>最少数量</strong>的单位容量箱子全部装下（判定能否装入 2 箱即可由 Partition 归约证为 NPC）。</p>
+<h3 id="31">3.1 常见算法近似比汇总（期末选择题最高频！）<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">算法</th>
+<th style="text-align: center;">在线 / 离线</th>
+<th style="text-align: center;">时间复杂度</th>
+<th style="text-align: left;">上界公式</th>
+<th style="text-align: center;">渐近 / 绝对近似比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Next Fit (NF)</strong></td>
+<td style="text-align: center;">在线</td>
+<td style="text-align: center;"><span class="arithmatex">\(O(N)\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(\le 2M - 1\)</span></td>
+<td style="text-align: center;">绝对 <strong><span class="arithmatex">\(2\)</span></strong> / 渐近 <strong><span class="arithmatex">\(2\)</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Worst Fit (WF)</strong></td>
+<td style="text-align: center;">在线</td>
+<td style="text-align: center;"><span class="arithmatex">\(O(N\log N)\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(\le 2M - 1\)</span></td>
+<td style="text-align: center;">渐近 <strong><span class="arithmatex">\(2\)</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>First Fit (FF)</strong></td>
+<td style="text-align: center;">在线</td>
+<td style="text-align: center;"><span class="arithmatex">\(O(N\log N)\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(\le \frac{17}{10}M + \frac{4}{5}\)</span>（PPT 写 <span class="arithmatex">\(\le 1.7M\)</span>）</td>
+<td style="text-align: center;">渐近 <strong><span class="arithmatex">\(1.7\)</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Best Fit (BF)</strong></td>
+<td style="text-align: center;">在线</td>
+<td style="text-align: center;"><span class="arithmatex">\(O(N\log N)\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(\le 1.7M\)</span>（与 FF <strong>互有胜负</strong>）</td>
+<td style="text-align: center;">渐近 <strong><span class="arithmatex">\(1.7\)</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Almost Worst Fit (AWF)</strong></td>
+<td style="text-align: center;">在线</td>
+<td style="text-align: center;"><span class="arithmatex">\(O(N\log N)\)</span></td>
+<td style="text-align: left;">属 Almost Any Fit</td>
+<td style="text-align: center;">渐近 <strong><span class="arithmatex">\(\le 1.7\)</span></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>First Fit Decreasing (FFD)</strong></td>
+<td style="text-align: center;"><strong>离线</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(O(N\log N)\)</span></td>
+<td style="text-align: left;"><strong><span class="arithmatex">\(\le \frac{11}{9}M + \frac{6}{9}\)</span></strong></td>
+<td style="text-align: center;">绝对 <strong><span class="arithmatex">\(3/2\)</span></strong> / 渐近 <strong><span class="arithmatex">\(11/9\)</span></strong></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="同一输入下 NF/FF/BF/FFD 装箱对比" src="../assets/11/bin_packing_comparison.svg" /></p>
+<p><em>图 11.2　输入 <code>0.2, 0.5, 0.4, 0.7, 0.1, 0.3, 0.8</code> 时，NF 用 5 箱，FF/BF 用 4 箱，FFD 降序后仅用 3 箱（最优）</em></p>
+<ul>
+<li><strong>NF 证明要点</strong>：相邻两箱装载量之和 <span class="arithmatex">\(s(B_i) + s(B_{i+1}) &gt; 1\)</span>（否则后箱第一件本可塞进前箱）。若用了 <span class="arithmatex">\(2M\)</span> 箱，则总物品体积 <span class="arithmatex">\(&gt; M\)</span>，矛盾！</li>
+<li><strong>FF vs. BF 互有胜负例子</strong>：</li>
+<li>输入 <code>0.5, 0.7, 0.1, 0.4, 0.3</code>：FF 用 <strong>2 箱</strong> <code>(0.5,0.1,0.4),(0.7,0.3)</code>，BF 用 <strong>3 箱</strong> <code>(0.5,0.4),(0.7,0.1),(0.3)</code>；</li>
+<li>输入 <code>0.5, 0.7, 0.3, 0.5</code>：FF 用 <strong>3 箱</strong>，BF 用 <strong>2 箱</strong>。</li>
+<li><strong>FFD 绝对近似比 <span class="arithmatex">\(3/2\)</span> 证明关键例</strong>：输入 <code>1/2, 1/4, 1/4, 1/3, 1/3, 1/3</code>，FFD 装出 3 箱，最优仅 2 箱！</li>
+</ul>
+<h3 id="32">3.2 在线算法下界定理（必背经典构造！）<a class="headerlink" href="#32" title="Permanent link">&para;</a></h3>
+<p><strong>定理 11.3（在线装箱下界）</strong>：任何确定性在线装箱算法的绝对竞争比<strong>至少为 <span class="arithmatex">\(5/3\)</span></strong>；并且除非 <span class="arithmatex">\(P = NP\)</span>，<strong>任何多项式时间装箱算法</strong>的绝对近似比都不能小于 <strong><span class="arithmatex">\(3/2\)</span></strong>（由 Partition 归约：若 <span class="arithmatex">\(\text{OPT}=2\)</span> 则 <span class="arithmatex">\(r\cdot 2 &lt; 3\)</span> 迫使返回 2）。</p>
+<p><strong><span class="arithmatex">\(5/3\)</span> 对抗构造（<code>ADS11Approximation_Stu.ppt</code> Slide 8–9，取 <span class="arithmatex">\(\varepsilon = 0.001\)</span>）</strong>：</p>
+<ul>
+<li>依次送入 6 个 <span class="arithmatex">\(\frac{1}{7}+\varepsilon\)</span>、6 个 <span class="arithmatex">\(\frac{1}{3}+\varepsilon\)</span>、6 个 <span class="arithmatex">\(\frac{1}{2}+\varepsilon\)</span>；</li>
+<li>在线算法（NF/FF/BF 均如此）分别开 <code>1 + 3 + 6 = 10</code> 个箱子；</li>
+<li>最优离线方案把每组各取一个装一箱，仅需 <strong><code>6</code> 个箱子</strong>，比值 <strong><span class="arithmatex">\(10/6 = 5/3\)</span></strong>！</li>
+</ul>
+<hr />
+<h2 id="4-0-1-2-fptas">4 0-1 背包问题的 2-近似与 FPTAS<a class="headerlink" href="#4-0-1-2-fptas" title="Permanent link">&para;</a></h2>
+<ol>
+<li>
+<p><strong>为什么纯贪心（按价值密度 <span class="arithmatex">\(v_i/w_i\)</span>）不行？</strong>
+   取容量 <span class="arithmatex">\(C\)</span>，两物品 <span class="arithmatex">\((1, 1)\)</span> 与 <span class="arithmatex">\((C, C-1)\)</span>：贪心只拿价值 <code>1</code>，最优拿 <code>C-1</code>，近似比<strong>无界</strong>！</p>
+</li>
+<li>
+<p><strong>改进的 2-近似算法</strong>：分别跑一次“按 <span class="arithmatex">\(v_i/w_i\)</span> 贪心（到第一件装不下停止）”得价值 <span class="arithmatex">\(v(P)\)</span>，再取能单独装下的最大单件价值 <span class="arithmatex">\(v_{\max}\)</span>，返回 <strong><span class="arithmatex">\(\max\{v(P), v_{\max}\}\)</span></strong>。</p>
+</li>
+<li><strong>证明</strong>：<span class="arithmatex">\(\text{OPT} \le P_{\text{frac}} \le v(P) + v_j \le v(P) + v_{\max} \le 2\max\{v(P), v_{\max}\}\)</span>！</li>
+<li><strong>FPTAS（<span class="arithmatex">\(O(n^3/\varepsilon)\)</span>）</strong>：</li>
+<li>先做<strong>价值作下标的 DP</strong>：<span class="arithmatex">\(D[i, p]\)</span> 表示前 <span class="arithmatex">\(i\)</span> 件凑出<strong>恰好价值 <span class="arithmatex">\(p\)</span></strong> 所需的最小重量，时间 <span class="arithmatex">\(O(n^2 v_{\max})\)</span>；</li>
+<li>定义缩放因子 <strong><span class="arithmatex">\(b = \dfrac{\varepsilon v_{\max}}{n}\)</span></strong>，将价值缩放取整为 <span class="arithmatex">\(q_i = \lceil v_i / b \rceil\)</span>（PPT 版）后跑 DP 得集合 <span class="arithmatex">\(S\)</span>，再与最大单件比较取大者；</li>
+<li><strong>误差界</strong>：因 <span class="arithmatex">\(v_i \le b q_i &lt; v_i + b\)</span>，总误差 <span class="arithmatex">\(&lt; nb = \varepsilon v_{\max}\)</span>，故 <span class="arithmatex">\(\text{OPT} \le v(S) + \varepsilon v_{\max} \le (1+\varepsilon)A\)</span>；</li>
+<li><strong>时间</strong>：<span class="arithmatex">\(q_i \le \lceil n/\varepsilon \rceil \implies Q = \sum q_i \le n^2/\varepsilon + n \implies\)</span> 总时间 <strong><span class="arithmatex">\(O(n^3/\varepsilon)\)</span></strong>！</li>
+</ol>
+<hr />
+<h2 id="5-k-center-selection-k-center">5 <span class="arithmatex">\(k\)</span>-中心点选择问题 (Center Selection / <span class="arithmatex">\(k\)</span>-Center)<a class="headerlink" href="#5-k-center-selection-k-center" title="Permanent link">&para;</a></h2>
+<p>在满足<strong>三角不等式</strong>的度量空间中，给定 <span class="arithmatex">\(n\)</span> 个点 <span class="arithmatex">\(S\)</span>，选最多 <span class="arithmatex">\(k\)</span> 个中心 <span class="arithmatex">\(C\)</span> 使覆盖半径 <span class="arithmatex">\(r(C) = \max_{s\in S} d(s, C)\)</span> 最小。</p>
+<ul>
+<li><strong>朴素逐个选最佳单中心</strong>：<strong>无常数近似比</strong>（如直线上 <span class="arithmatex">\(\{-D, -D+1, D-1, D\}\)</span>，先选 0 后半径为 <span class="arithmatex">\(D\)</span>，最优为 <span class="arithmatex">\(0.5\)</span>）。</li>
+<li><strong>思维实验 <code>Greedy-2r</code>（配合二分半径 <span class="arithmatex">\(r\)</span>）</strong>：每次任取一未覆盖点 <span class="arithmatex">\(s\)</span> 作中心，删掉距离 <span class="arithmatex">\(\le 2r\)</span> 的所有点。若此时选出 <span class="arithmatex">\(&gt; k\)</span> 个中心，则必有 <span class="arithmatex">\(r(C^*) &gt; r\)</span>！</li>
+</ul>
+<p><img alt="三角不等式证明 2r 覆盖圆" src="../assets/11/kcenter_2r_proof.svg" /></p>
+<p><em>图 11.3　用点 <span class="arithmatex">\(s\)</span> 替代其所属最优中心 <span class="arithmatex">\(c^*\)</span>，以 <span class="arithmatex">\(2r^*\)</span> 为半径的圆必然覆盖原 <span class="arithmatex">\(c^*\)</span> 服务的全部点</em></p>
+<ul>
+<li><strong>最远点优先算法（<code>Greedy-Kcenter</code>，无需二分）</strong>：任选第 1 个中心，此后每次把<strong>距当前中心集 <span class="arithmatex">\(C\)</span> 最远</strong>的点加入 <span class="arithmatex">\(C\)</span>，直到 <span class="arithmatex">\(|C| = k\)</span>。</li>
+<li><strong>2-近似证明</strong>：设最终最远未覆盖点 <span class="arithmatex">\(x\)</span> 的距离为 <span class="arithmatex">\(R\)</span>，则 <span class="arithmatex">\(\{k\text{ 个中心}\} \cup \{x\}\)</span> 共 <strong><span class="arithmatex">\(k+1\)</span> 个点两两距离 <span class="arithmatex">\(\ge R\)</span></strong>；由抽屉原理必有两点归属同一最优中心，据三角不等式 <span class="arithmatex">\(R \le 2r^*\)</span>！</li>
+<li><strong>不可近似性下界</strong>：除非 <span class="arithmatex">\(P = NP\)</span>，一般度量空间 <span class="arithmatex">\(k\)</span>-中心问题<strong>不存在 <span class="arithmatex">\(\rho &lt; 2\)</span> 的多项式近似算法</strong>（由 <strong>Dominating Set</strong> 归约：邻接边距离 1、非邻接距离 2，则有 <span class="arithmatex">\(k\)</span>-支配集 <span class="arithmatex">\(\iff r^* = 1\)</span>，否则 <span class="arithmatex">\(r^* = 2\)</span>）。</li>
+</ul>
+<hr />
+<h2 id="6-tsp-metric-tsp-set-cover">6 度量 TSP 与集合覆盖 (Metric TSP &amp; Set Cover)<a class="headerlink" href="#6-tsp-metric-tsp-set-cover" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>一般 TSP 不可近似</strong>：除非 <span class="arithmatex">\(P = NP\)</span>，不存在任何常数 <span class="arithmatex">\(k\)</span>-近似算法（由 HC 归约：原边权 <span class="arithmatex">\(1\)</span>，非原边权 <span class="arithmatex">\(2 + (k-1)n\)</span>）。</li>
+<li><strong>度量 TSP（满足三角不等式）— 倍树算法 2-近似</strong>：</li>
+<li>求最小生成树 <span class="arithmatex">\(T\)</span>（显然 <span class="arithmatex">\(w(T) \le \text{OPT}\)</span>）；</li>
+<li>从根做 DFS 绕树一圈（每条边走两次，总长 <span class="arithmatex">\(2w(T)\)</span>）；</li>
+<li>
+<p>按<strong>顶点首次访问次序</strong>直连跳过重复点（由三角不等式总长只减不增），得哈密顿回路代价 <span class="arithmatex">\(\le 2w(T) \le \mathbf{2\,\text{OPT}}\)</span>。
+   <em>(进阶：Christofides 算法仅对奇度顶点做最小权完美匹配，可达 <strong><span class="arithmatex">\(3/2\)</span>-近似</strong>。)</em></p>
+</li>
+<li>
+<p><strong>带权集合覆盖（Set Cover）— 贪心 <span class="arithmatex">\(H_d\)</span>-近似</strong>：</p>
+</li>
+<li>每次选择单位新覆盖元素代价 <span class="arithmatex">\(\dfrac{c_i}{|S_i \cap R|}\)</span> 最小的集合 <span class="arithmatex">\(S_i\)</span>；</li>
+<li>总代价 <span class="arithmatex">\(\le H_d \cdot \text{OPT}\)</span>，其中 <span class="arithmatex">\(d = \max_i |S_i|\)</span>，<span class="arithmatex">\(H_d = 1 + \frac{1}{2} + \cdots + \frac{1}{d} \le 1 + \ln d\)</span>。
+   <em>(特例：边集作为全集、顶点作为集合即为顶点覆盖；若改用“每次任选一条未覆盖边并把<strong>两个端点都加入</strong>”，可得顶点覆盖更紧的 <strong>2-近似</strong>。)</em></li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.instant", "navigation.tracking", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+        <script src="../../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
