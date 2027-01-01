@@ -3323,12 +3323,12 @@
 <p>在矢量微积分中，对于任意光滑矢量场 <span class="arithmatex">\(\vec{A}\)</span>，<strong>旋度的散度恒等于零</strong>：<span class="arithmatex">\(\nabla \cdot (\nabla \times \vec{A}) \equiv 0\)</span>。用这一数学恒等式分别检验上述两个旋度方程：</p>
 <ol>
 <li><strong>检验法拉第定律</strong>：对 <span class="arithmatex">\(\nabla \times \vec{E} = -\frac{\partial\vec{B}}{\partial t}\)</span> 两边取散度，得 <span class="arithmatex">\(\nabla \cdot (\nabla \times \vec{E}) = -\frac{\partial}{\partial t}(\nabla \cdot \vec{B}) = 0\)</span>，这与磁场高斯定理 <span class="arithmatex">\(\nabla \cdot \vec{B} = 0\)</span> 完全自洽。</li>
-<li><strong>检验安培环路定理（致命矛盾 Fatal Inconsistency）</strong>：对 <span class="arithmatex">\(\nabla \times \vec{B} = \mu_0 \vec{j}\)</span> 两边取散度，结合第六章的电荷守恒连续性方程 <span class="arithmatex">\(\nabla \cdot \vec{j} = -\frac{\partial\rho}{\partial t}\)</span> 与电场高斯定理 <span class="arithmatex">\(\rho = \epsilon_0(\nabla \cdot \vec{E})\)</span>：
-   $$
-   \nabla \cdot (\nabla \times \vec{B}) = \mu_0(\nabla \cdot \vec{j}) = -\mu_0 \frac{\partial\rho}{\partial t} = -\mu_0 \epsilon_0 \frac{\partial}{\partial t}(\nabla \cdot \vec{E}) = -\nabla \cdot \left(\mu_0 \epsilon_0 \frac{\partial\vec{E}}{\partial t}\right)
-   $$
-   当电流非稳恒、空间电荷分布随时间变化（<span class="arithmatex">\(\frac{\partial\rho}{\partial t} \neq 0\)</span>）时，上式右侧不为零，直接违背了数学恒等式 <span class="arithmatex">\(\nabla \cdot (\nabla \times \vec{B}) \equiv 0\)</span>！</li>
+<li><strong>检验安培环路定理（致命矛盾 Fatal Inconsistency）</strong>：对 <span class="arithmatex">\(\nabla \times \vec{B} = \mu_0 \vec{j}\)</span> 两边取散度，结合第六章的电荷守恒连续性方程 <span class="arithmatex">\(\nabla \cdot \vec{j} = -\frac{\partial\rho}{\partial t}\)</span> 与电场高斯定理 <span class="arithmatex">\(\rho = \epsilon_0(\nabla \cdot \vec{E})\)</span>：</li>
 </ol>
+<div class="arithmatex">\[
+\nabla \cdot (\nabla \times \vec{B}) = \mu_0(\nabla \cdot \vec{j}) = -\mu_0 \frac{\partial\rho}{\partial t} = -\mu_0 \epsilon_0 \frac{\partial}{\partial t}(\nabla \cdot \vec{E}) = -\nabla \cdot \left(\mu_0 \epsilon_0 \frac{\partial\vec{E}}{\partial t}\right)
+\]</div>
+<p>当电流非稳恒、空间电荷分布随时间变化（<span class="arithmatex">\(\frac{\partial\rho}{\partial t} \neq 0\)</span>）时，上式右侧不为零，直接违背了数学恒等式 <span class="arithmatex">\(\nabla \cdot (\nabla \times \vec{B}) \equiv 0\)</span>！</p>
 <p><strong>麦克斯韦的修正（Maxwell's Fix）</strong>：
 麦克斯韦敏锐地指出，只需在安培环路定理右侧补上一项由变化电场产生的等效电流密度——<strong>位移电流密度</strong>（Displacement Current Density，记作 <span class="arithmatex">\(\vec{j}_d\)</span> 或 <span class="arithmatex">\(\vec{J}_d\)</span>）：</p>
 <div class="arithmatex">\[
@@ -3345,12 +3345,12 @@
 <p>考察正在通过直导线以电流 <span class="arithmatex">\(i = \frac{dq}{dt}\)</span> 充电的平行板电容器（极板面积为 <span class="arithmatex">\(A\)</span>，忽略边缘效应）。围绕左端输电导线取一个闭合安培环路 <span class="arithmatex">\(C\)</span>，并根据斯托克斯定理任选以 <span class="arithmatex">\(C\)</span> 为边界的张成曲面：</p>
 <ul>
 <li><strong>选取平坦圆盘面 <span class="arithmatex">\(S_1\)</span>（直接切割导线）</strong>：穿过 <span class="arithmatex">\(S_1\)</span> 的传导电流为 <span class="arithmatex">\(i_{\text{enc}} = i\)</span>，而导线外无电场（<span class="arithmatex">\(\Phi_E = 0 \implies i_d = 0\)</span>），安培环路积分给出 <span class="arithmatex">\(\oint_C \vec{B}\cdot d\vec{l} = \mu_0 i\)</span>。</li>
-<li><strong>选取袋状曲面 <span class="arithmatex">\(S_2\)</span>（从两极板之间的空隙穿过，不接触任何导线）</strong>：穿过 <span class="arithmatex">\(S_2\)</span> 的真实传导电流为零（<span class="arithmatex">\(i_{\text{enc}} = 0\)</span>）！但极板间存在随时间增强的匀强电场 <span class="arithmatex">\(E = \frac{q}{\epsilon_0 A}\)</span>，穿过 <span class="arithmatex">\(S_2\)</span> 的位移电流恰好为：
-  $$
-  i_d = \epsilon_0 \frac{d}{dt}(EA) = \epsilon_0 A \frac{d}{dt}\left(\frac{q}{\epsilon_0 A}\right) = \frac{dq}{dt} = i
-  $$
-  因此，在计入位移电流项后，曲面 <span class="arithmatex">\(S_2\)</span> 同样给出 <span class="arithmatex">\(\oint_C \vec{B}\cdot d\vec{l} = \mu_0(0 + i_d) = \mu_0 i\)</span>！</li>
+<li><strong>选取袋状曲面 <span class="arithmatex">\(S_2\)</span>（从两极板之间的空隙穿过，不接触任何导线）</strong>：穿过 <span class="arithmatex">\(S_2\)</span> 的真实传导电流为零（<span class="arithmatex">\(i_{\text{enc}} = 0\)</span>）！但极板间存在随时间增强的匀强电场 <span class="arithmatex">\(E = \frac{q}{\epsilon_0 A}\)</span>，穿过 <span class="arithmatex">\(S_2\)</span> 的位移电流恰好为：</li>
 </ul>
+<div class="arithmatex">\[
+i_d = \epsilon_0 \frac{d}{dt}(EA) = \epsilon_0 A \frac{d}{dt}\left(\frac{q}{\epsilon_0 A}\right) = \frac{dq}{dt} = i
+\]</div>
+<p>因此，在计入位移电流项后，曲面 <span class="arithmatex">\(S_2\)</span> 同样给出 <span class="arithmatex">\(\oint_C \vec{B}\cdot d\vec{l} = \mu_0(0 + i_d) = \mu_0 i\)</span>！</p>
 <p><strong>深刻的物理对称性</strong>：位移电流 <span class="arithmatex">\(i_d\)</span> 在形式上将导线中的传导电流 <span class="arithmatex">\(i\)</span> 连续地“接力延续”穿过了电容器极板间隙。更重要的是，在电容器两极板之间虽无任何传导电流（<span class="arithmatex">\(j = 0\)</span>），但变化的电场 <span class="arithmatex">\(\frac{\partial\vec{E}}{\partial t}\)</span> 依然在极板间激发出了环绕轴线的真实磁场 <span class="arithmatex">\(\vec{B}\)</span>。<strong>正如法拉第定律指出“变化的磁场激发电场”，麦克斯韦位移电流揭示了其逆过程——“变化的电场激发磁场”</strong>！</p>
 <h3 id="13">1.3 麦克斯韦方程组汇总与磁单极子讨论<a class="headerlink" href="#13" title="Permanent link">&para;</a></h3>
 <p>至此，经典电动力学的全部理论大厦由<strong>麦克斯韦方程组</strong>（Maxwell's Equations）与<strong>洛伦兹力定律</strong>（Lorentz Force Law）完整概括：</p>
@@ -3436,24 +3436,28 @@ c = \frac{1}{\sqrt{\mu_0 \epsilon_0}} = \frac{1}{\sqrt{(4\pi \times 10^{-7}\text
 <p>虽然波动方程允许任意方向的常矢量 <span class="arithmatex">\(\vec{E}_0, \vec{B}_0\)</span>，但一阶<strong>麦克斯韦方程组对 <span class="arithmatex">\(\vec{E}\)</span> 和 <span class="arithmatex">\(\vec{B}\)</span> 施加了三条严格的附加几何与代数约束</strong>：</p>
 <ol>
 <li><strong>横波性（Transverse Wave Property）</strong>：
-   计算散度得 <span class="arithmatex">\(\nabla \cdot \vec{E} = -k(\hat{x}\cdot\vec{E}_0)\sin(kx - \omega t + \phi) = 0\)</span>，以及 <span class="arithmatex">\(\nabla \cdot \vec{B} = -k'(\hat{x}\cdot\vec{B}_0)\sin(k'x - \omega' t + \phi') = 0\)</span>。这要求在任意时刻和位置必有：
-   $$
-   \hat{k} \cdot \vec{E} = 0, \qquad \hat{k} \cdot \vec{B} = 0 \iff E_x = B_x = 0
-   $$
-   即<strong>电场矢量 <span class="arithmatex">\(\vec{E}\)</span> 与磁场矢量 <span class="arithmatex">\(\vec{B}\)</span> 均垂直于波的传播方向 <span class="arithmatex">\(\hat{k}\)</span>，真空中的电磁波是严格的横波</strong>！</li>
-<li><strong>同频同相性（Identical Frequency and In-Phase Oscillation）</strong>：
-   将 <span class="arithmatex">\(\nabla \times \vec{E} = -k(\hat{x} \times \vec{E}_0)\sin(kx - \omega t + \phi)\)</span> 与 <span class="arithmatex">\(-\frac{\partial\vec{B}}{\partial t} = -k'c\vec{B}_0\sin(k'x - \omega' t + \phi')\)</span> 代入法拉第定律 <span class="arithmatex">\(\nabla \times \vec{E} = -\frac{\partial\vec{B}}{\partial t}\)</span>。要使该式在所有 <span class="arithmatex">\((x, t)\)</span> 处恒成立，两正弦函数必须完全同步：
-   $$
-   k' = k \quad (\omega' = \omega), \qquad \phi' = \phi
-   $$
-   即<strong>电场 <span class="arithmatex">\(\vec{E}\)</span> 与磁场 <span class="arithmatex">\(\vec{B}\)</span> 具有相同的频率和完全相同的相位</strong>（在同一时刻、同一空间位置同时达到波峰、波谷或零点）。</li>
-<li><strong>正交右手螺旋与振幅锁定关系（Mutual Orthogonality and Amplitude Ratio）</strong>：
-   由法拉第定律的系数相等，直接得到 <span class="arithmatex">\(\vec{E}\)</span> 与 <span class="arithmatex">\(\vec{B}\)</span> 的矢量叉乘锁定关系（推广至任意传播方向 <span class="arithmatex">\(\hat{k}\)</span>）：
-   $$
-   \vec{k} \times \vec{E}_0 = \omega \vec{B}_0 \iff \vec{B} = \frac{1}{c}\left(\hat{k} \times \vec{E}\right), \qquad E_0 = c B_0 \quad (E = cB)
-   $$
-   这表明：<strong><span class="arithmatex">\(\vec{E}\)</span> 与 <span class="arithmatex">\(\vec{B}\)</span> 处处相互垂直（<span class="arithmatex">\(\vec{E} \perp \vec{B}\)</span>）</strong>，且 <span class="arithmatex">\((\vec{E}, \vec{B}, \hat{k})\)</span> 严格构成<strong>右手正交螺旋系</strong>（<span class="arithmatex">\(\vec{E} \times \vec{B}\)</span> 指向波的传播方向 <span class="arithmatex">\(\hat{k}\)</span>）。</li>
+   计算散度得 <span class="arithmatex">\(\nabla \cdot \vec{E} = -k(\hat{x}\cdot\vec{E}_0)\sin(kx - \omega t + \phi) = 0\)</span>，以及 <span class="arithmatex">\(\nabla \cdot \vec{B} = -k'(\hat{x}\cdot\vec{B}_0)\sin(k'x - \omega' t + \phi') = 0\)</span>。这要求在任意时刻和位置必有：</li>
 </ol>
+<div class="arithmatex">\[
+\hat{k} \cdot \vec{E} = 0, \qquad \hat{k} \cdot \vec{B} = 0 \iff E_x = B_x = 0
+\]</div>
+<p>即<strong>电场矢量 <span class="arithmatex">\(\vec{E}\)</span> 与磁场矢量 <span class="arithmatex">\(\vec{B}\)</span> 均垂直于波的传播方向 <span class="arithmatex">\(\hat{k}\)</span>，真空中的电磁波是严格的横波</strong>！</p>
+<ol>
+<li><strong>同频同相性（Identical Frequency and In-Phase Oscillation）</strong>：
+   将 <span class="arithmatex">\(\nabla \times \vec{E} = -k(\hat{x} \times \vec{E}_0)\sin(kx - \omega t + \phi)\)</span> 与 <span class="arithmatex">\(-\frac{\partial\vec{B}}{\partial t} = -k'c\vec{B}_0\sin(k'x - \omega' t + \phi')\)</span> 代入法拉第定律 <span class="arithmatex">\(\nabla \times \vec{E} = -\frac{\partial\vec{B}}{\partial t}\)</span>。要使该式在所有 <span class="arithmatex">\((x, t)\)</span> 处恒成立，两正弦函数必须完全同步：</li>
+</ol>
+<div class="arithmatex">\[
+k' = k \quad (\omega' = \omega), \qquad \phi' = \phi
+\]</div>
+<p>即<strong>电场 <span class="arithmatex">\(\vec{E}\)</span> 与磁场 <span class="arithmatex">\(\vec{B}\)</span> 具有相同的频率和完全相同的相位</strong>（在同一时刻、同一空间位置同时达到波峰、波谷或零点）。</p>
+<ol>
+<li><strong>正交右手螺旋与振幅锁定关系（Mutual Orthogonality and Amplitude Ratio）</strong>：
+   由法拉第定律的系数相等，直接得到 <span class="arithmatex">\(\vec{E}\)</span> 与 <span class="arithmatex">\(\vec{B}\)</span> 的矢量叉乘锁定关系（推广至任意传播方向 <span class="arithmatex">\(\hat{k}\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+\vec{k} \times \vec{E}_0 = \omega \vec{B}_0 \iff \vec{B} = \frac{1}{c}\left(\hat{k} \times \vec{E}\right), \qquad E_0 = c B_0 \quad (E = cB)
+\]</div>
+<p>这表明：<strong><span class="arithmatex">\(\vec{E}\)</span> 与 <span class="arithmatex">\(\vec{B}\)</span> 处处相互垂直（<span class="arithmatex">\(\vec{E} \perp \vec{B}\)</span>）</strong>，且 <span class="arithmatex">\((\vec{E}, \vec{B}, \hat{k})\)</span> 严格构成<strong>右手正交螺旋系</strong>（<span class="arithmatex">\(\vec{E} \times \vec{B}\)</span> 指向波的传播方向 <span class="arithmatex">\(\hat{k}\)</span>）。</p>
 <hr />
 <h2 id="3-energy-transport-poynting-vector-radiation-pressure">3 电磁波的能量传输与动量光压 (Energy Transport, Poynting Vector &amp; Radiation Pressure)<a class="headerlink" href="#3-energy-transport-poynting-vector-radiation-pressure" title="Permanent link">&para;</a></h2>
 <h3 id="31-poyntings-theorem-and-poynting-vector">3.1 坡印廷定理与坡印廷矢量 (Poynting's Theorem and Poynting Vector)<a class="headerlink" href="#31-poyntings-theorem-and-poynting-vector" title="Permanent link">&para;</a></h3>
@@ -3530,82 +3534,107 @@ I(r) = \frac{P_s}{4\pi r^2}
 <h2 id="4-chapter-14-selected-exercises">4 Chapter 14 核心课后习题精解 (Selected Exercises)<a class="headerlink" href="#4-chapter-14-selected-exercises" title="Permanent link">&para;</a></h2>
 <details>
 <summary>Exercise 14.1, 14.2 &amp; 14.3: Capacitor Displacement Current, Plane Wave Parameters &amp; Wire Poynting Vector（电容器位移电流、平面波参数与载流导线内坡印廷矢量）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 14.1</strong>: A capacitor consists of two parallel circular plates, each of radius <span class="arithmatex">\(a\)</span>. We connect the capacitor to an AC emf such that the charge on the capacitor follows <span class="arithmatex">\(Q = Q_0\sin\omega t\)</span>. Calculate the displacement current density <span class="arithmatex">\(j_d\)</span>, the total displacement current <span class="arithmatex">\(i_d\)</span>, and the magnetic field <span class="arithmatex">\(B\)</span> at a distance <span class="arithmatex">\(r &lt; a\)</span> from the axis, assuming <span class="arithmatex">\(\omega a \ll c\)</span> and ignoring boundary effects.
-- <strong>Ex 14.2</strong>: An electromagnetic wave is traveling in vacuum, where the electric field part is given by <span class="arithmatex">\(E_x = 0, \ E_y = 0.30\cos[\omega(t - x/c)]\text{ V/m}, \ E_z = 0\)</span>, where <span class="arithmatex">\(\omega = 2\pi \times 10^8\text{ s}^{-1}\)</span>. Calculate: (a) The wavelength; (b) The propagation direction; (c) The magnitude and direction of the magnetic field.
-- <strong>Ex 14.3</strong>: A steady current <span class="arithmatex">\(i\)</span> is flowing through a long cylindrical lead of radius <span class="arithmatex">\(a\)</span> and resistivity <span class="arithmatex">\(\rho_e\)</span> (uniform current and electric field). (a) Calculate the magnitudes and directions of <span class="arithmatex">\(\vec{E}, \vec{B}\)</span> and the Poynting vector <span class="arithmatex">\(\vec{S}\)</span> at a distance <span class="arithmatex">\(r &lt; a\)</span> from the central axis. (b) Verify the continuity equation <span class="arithmatex">\(\nabla\cdot\vec{S} + \frac{\partial u}{\partial t} = -\rho_e J^2 = -\vec{j}\cdot\vec{E}\)</span> inside the lead.</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 14.1</strong>: A capacitor consists of two parallel circular plates, each of radius <span class="arithmatex">\(a\)</span>. We connect the capacitor to an AC emf such that the charge on the capacitor follows <span class="arithmatex">\(Q = Q_0\sin\omega t\)</span>. Calculate the displacement current density <span class="arithmatex">\(j_d\)</span>, the total displacement current <span class="arithmatex">\(i_d\)</span>, and the magnetic field <span class="arithmatex">\(B\)</span> at a distance <span class="arithmatex">\(r &lt; a\)</span> from the axis, assuming <span class="arithmatex">\(\omega a \ll c\)</span> and ignoring boundary effects.</li>
+<li><strong>Ex 14.2</strong>: An electromagnetic wave is traveling in vacuum, where the electric field part is given by <span class="arithmatex">\(E_x = 0, \ E_y = 0.30\cos[\omega(t - x/c)]\text{ V/m}, \ E_z = 0\)</span>, where <span class="arithmatex">\(\omega = 2\pi \times 10^8\text{ s}^{-1}\)</span>. Calculate: (a) The wavelength; (b) The propagation direction; (c) The magnitude and direction of the magnetic field.</li>
+<li><strong>Ex 14.3</strong>: A steady current <span class="arithmatex">\(i\)</span> is flowing through a long cylindrical lead of radius <span class="arithmatex">\(a\)</span> and resistivity <span class="arithmatex">\(\rho_e\)</span> (uniform current and electric field). (a) Calculate the magnitudes and directions of <span class="arithmatex">\(\vec{E}, \vec{B}\)</span> and the Poynting vector <span class="arithmatex">\(\vec{S}\)</span> at a distance <span class="arithmatex">\(r &lt; a\)</span> from the central axis. (b) Verify the continuity equation <span class="arithmatex">\(\nabla\cdot\vec{S} + \frac{\partial u}{\partial t} = -\rho_e J^2 = -\vec{j}\cdot\vec{E}\)</span> inside the lead.</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 圆形平行板电容器内的位移电流与感生磁场（Exercise 14.1）</strong>：
 极板面积为 <span class="arithmatex">\(A = \pi a^2\)</span>，极板间匀强电场大小为 <span class="arithmatex">\(E(t) = \frac{Q(t)}{\epsilon_0 \pi a^2} = \frac{Q_0}{\epsilon_0 \pi a^2}\sin(\omega t)\)</span>。</p>
 <ul>
-<li><strong>位移电流密度 <span class="arithmatex">\(j_d\)</span></strong>：
-  $$
-  j_d = \epsilon_0 \frac{\partial E}{\partial t} = \frac{Q_0 \omega}{\pi a^2}\cos(\omega t)
-  $$</li>
-<li><strong>总位移电流 <span class="arithmatex">\(i_d\)</span></strong>：
-  $$
-  i_d = j_d (\pi a^2) = Q_0 \omega \cos(\omega t) \qquad \left(\text{恰好等于传导电流 } i = \frac{dQ}{dt}\right)
-  $$</li>
-<li><strong>极板间距离轴线 <span class="arithmatex">\(r &lt; a\)</span> 处的磁感应强度 <span class="arithmatex">\(B(r, t)\)</span></strong>：
-  由轴对称性，取半径为 <span class="arithmatex">\(r &lt; a\)</span> 的同心圆作为安培环路（穿过该圆面的传导电流为 <span class="arithmatex">\(0\)</span>，位移电流为 <span class="arithmatex">\(\pi r^2 j_d\)</span>），应用安培-麦克斯韦定律 <span class="arithmatex">\(2\pi r B = \mu_0(\pi r^2 j_d)\)</span>：
-  $$
-  B(r, t) = \frac{1}{2}\mu_0 j_d r = \frac{\mu_0 Q_0 \omega r}{2\pi a^2}\cos(\omega t) \qquad (r &lt; a)
-  $$</li>
+<li><strong>位移电流密度 <span class="arithmatex">\(j_d\)</span></strong>：</li>
 </ul>
+<div class="arithmatex">\[
+j_d = \epsilon_0 \frac{\partial E}{\partial t} = \frac{Q_0 \omega}{\pi a^2}\cos(\omega t)
+\]</div>
+<ul>
+<li><strong>总位移电流 <span class="arithmatex">\(i_d\)</span></strong>：</li>
+</ul>
+<div class="arithmatex">\[
+i_d = j_d (\pi a^2) = Q_0 \omega \cos(\omega t) \qquad \left(\text{恰好等于传导电流 } i = \frac{dQ}{dt}\right)
+\]</div>
+<ul>
+<li><strong>极板间距离轴线 <span class="arithmatex">\(r &lt; a\)</span> 处的磁感应强度 <span class="arithmatex">\(B(r, t)\)</span></strong>：
+  由轴对称性，取半径为 <span class="arithmatex">\(r &lt; a\)</span> 的同心圆作为安培环路（穿过该圆面的传导电流为 <span class="arithmatex">\(0\)</span>，位移电流为 <span class="arithmatex">\(\pi r^2 j_d\)</span>），应用安培-麦克斯韦定律 <span class="arithmatex">\(2\pi r B = \mu_0(\pi r^2 j_d)\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+B(r, t) = \frac{1}{2}\mu_0 j_d r = \frac{\mu_0 Q_0 \omega r}{2\pi a^2}\cos(\omega t) \qquad (r &lt; a)
+\]</div>
 <hr />
 <p><strong>2. 真空平面电磁波的波长、传播方向与伴随磁场（Exercise 14.2）</strong>：</p>
 <ul>
 <li><strong>(a) 波长 <span class="arithmatex">\(\lambda\)</span></strong>：
-  由 <span class="arithmatex">\(\omega = 2\pi f = 2\pi \times 10^8\text{ rad/s}\)</span> 得频率 <span class="arithmatex">\(f = 10^8\text{ Hz}\)</span>。故波长为：
-  $$
-  \lambda = \frac{c}{f} = \frac{2\pi c}{\omega} = \frac{3.00 \times 10^8\text{ m/s}}{10^8\text{ s}^{-1}} = 3.0\text{ m}
-  $$</li>
-<li><strong>(b) 传播方向</strong>：
-  相位因子为 <span class="arithmatex">\(\omega\left(t - \frac{x}{c}\right) = \omega t - kx\)</span>，等相面满足 <span class="arithmatex">\(x - ct = \text{const}\)</span>，故电磁波沿 <strong><span class="arithmatex">\(+x\)</span> 轴正方向</strong>（<span class="arithmatex">\(\hat{k} = +\hat{x}\)</span>）传播。</li>
-<li><strong>(c) 磁场的方向与大小</strong>：
-  由平面波正交关系 <span class="arithmatex">\(\vec{B} = \frac{1}{c}(\hat{k}\times\vec{E})\)</span>，因 <span class="arithmatex">\(\hat{k} = \hat{x}\)</span> 且 <span class="arithmatex">\(\vec{E} = E_y\hat{y}\)</span>，故 <span class="arithmatex">\(\vec{B}\)</span> 沿 <strong><span class="arithmatex">\(+z\)</span> 轴方向</strong>（<span class="arithmatex">\(\hat{x}\times\hat{y} = \hat{z}\)</span>）。
-  磁场振幅为 <span class="arithmatex">\(B_0 = \frac{E_0}{c} = \frac{0.30\text{ V/m}}{3.00 \times 10^8\text{ m/s}} = 1.0 \times 10^{-9}\text{ T} = 1.0\text{ nT}\)</span>，完整表达式为：
-  $$
-  \vec{B}(x, t) = \left(1.0 \times 10^{-9}\text{ T}\right)\cos\left[\omega\left(t - \frac{x}{c}\right)\right]\hat{z}
-  $$</li>
+  由 <span class="arithmatex">\(\omega = 2\pi f = 2\pi \times 10^8\text{ rad/s}\)</span> 得频率 <span class="arithmatex">\(f = 10^8\text{ Hz}\)</span>。故波长为：</li>
 </ul>
+<div class="arithmatex">\[
+\lambda = \frac{c}{f} = \frac{2\pi c}{\omega} = \frac{3.00 \times 10^8\text{ m/s}}{10^8\text{ s}^{-1}} = 3.0\text{ m}
+\]</div>
+<ul>
+<li>
+<p><strong>(b) 传播方向</strong>：
+  相位因子为 <span class="arithmatex">\(\omega\left(t - \frac{x}{c}\right) = \omega t - kx\)</span>，等相面满足 <span class="arithmatex">\(x - ct = \text{const}\)</span>，故电磁波沿 <strong><span class="arithmatex">\(+x\)</span> 轴正方向</strong>（<span class="arithmatex">\(\hat{k} = +\hat{x}\)</span>）传播。</p>
+</li>
+<li>
+<p><strong>(c) 磁场的方向与大小</strong>：
+  由平面波正交关系 <span class="arithmatex">\(\vec{B} = \frac{1}{c}(\hat{k}\times\vec{E})\)</span>，因 <span class="arithmatex">\(\hat{k} = \hat{x}\)</span> 且 <span class="arithmatex">\(\vec{E} = E_y\hat{y}\)</span>，故 <span class="arithmatex">\(\vec{B}\)</span> 沿 <strong><span class="arithmatex">\(+z\)</span> 轴方向</strong>（<span class="arithmatex">\(\hat{x}\times\hat{y} = \hat{z}\)</span>）。
+  磁场振幅为 <span class="arithmatex">\(B_0 = \frac{E_0}{c} = \frac{0.30\text{ V/m}}{3.00 \times 10^8\text{ m/s}} = 1.0 \times 10^{-9}\text{ T} = 1.0\text{ nT}\)</span>，完整表达式为：</p>
+</li>
+</ul>
+<div class="arithmatex">\[
+\vec{B}(x, t) = \left(1.0 \times 10^{-9}\text{ T}\right)\cos\left[\omega\left(t - \frac{x}{c}\right)\right]\hat{z}
+\]</div>
 <hr />
 <p><strong>3. 稳恒载流圆柱导线内部的坡印廷矢量与焦耳热能量流守恒（Exercise 14.3，深刻物理图像题）</strong>：</p>
 <ul>
-<li><strong>(a) 求导线内部 <span class="arithmatex">\(r &lt; a\)</span> 处的 <span class="arithmatex">\(\vec{E}, \vec{B}\)</span> 与 <span class="arithmatex">\(\vec{S}\)</span></strong>：
-  设圆柱导线轴线沿 <span class="arithmatex">\(+z\)</span> 方向，电流 <span class="arithmatex">\(i\)</span> 沿 <span class="arithmatex">\(+\hat{z}\)</span> 均匀分布，电流密度大小为 <span class="arithmatex">\(J = \frac{i}{\pi a^2}\)</span>：</li>
-<li><strong>电场 <span class="arithmatex">\(\vec{E}\)</span></strong>：由欧姆定律 <span class="arithmatex">\(\vec{E} = \rho_e \vec{j}\)</span>，方向<strong>沿轴向 <span class="arithmatex">\(+\hat{z}\)</span>（平行于电流方向）</strong>，大小为：
-     $$
-     E = \rho_e J = \frac{\rho_e i}{\pi a^2}
-     $$</li>
-<li><strong>磁场 <span class="arithmatex">\(\vec{B}\)</span></strong>：由安培环路定理 <span class="arithmatex">\(2\pi r B = \mu_0(\pi r^2 J)\)</span>，方向<strong>沿方位角 <span class="arithmatex">\(+\hat{\phi}\)</span>（右手螺旋环绕轴线）</strong>，大小为：
-     $$
-     B(r) = \frac{1}{2}\mu_0 J r = \frac{\mu_0 i r}{2\pi a^2}
-     $$</li>
-<li><strong>坡印廷矢量 <span class="arithmatex">\(\vec{S}\)</span></strong>：利用柱坐标基矢叉乘 <span class="arithmatex">\(\hat{z}\times\hat{\phi} = -\hat{r}\)</span>：
-     $$
-     \vec{S}(r) = \frac{1}{\mu_0}\vec{E} \times \vec{B} = \frac{1}{\mu_0}(\rho_e J\hat{z}) \times \left(\frac{1}{2}\mu_0 J r\hat{\phi}\right) = -\frac{1}{2}\rho_e J^2 r\,\hat{r} = -\frac{\rho_e i^2 r}{2\pi^2 a^4}\hat{r}
-     $$
-     即坡印廷矢量大小为 <span class="arithmatex">\(S(r) = \frac{1}{2}\rho_e J^2 r = \dfrac{\rho_e i^2 r}{2\pi^2 a^4}\)</span>，方向<strong>沿径向垂直指向导线中心轴线（<span class="arithmatex">\(-\hat{r}\)</span>，Radially inward）</strong>！
-     <em>（物理图像：导线发热所需的能量并不是顺着导线内部轴向流动的，而是由周围空间的电磁场通过导线侧面沿径向源源不断地流入导线内部并转化为焦耳热的！）。</em></li>
+<li>
+<p><strong>(a) 求导线内部 <span class="arithmatex">\(r &lt; a\)</span> 处的 <span class="arithmatex">\(\vec{E}, \vec{B}\)</span> 与 <span class="arithmatex">\(\vec{S}\)</span></strong>：
+  设圆柱导线轴线沿 <span class="arithmatex">\(+z\)</span> 方向，电流 <span class="arithmatex">\(i\)</span> 沿 <span class="arithmatex">\(+\hat{z}\)</span> 均匀分布，电流密度大小为 <span class="arithmatex">\(J = \frac{i}{\pi a^2}\)</span>：</p>
+</li>
+<li>
+<p><strong>电场 <span class="arithmatex">\(\vec{E}\)</span></strong>：由欧姆定律 <span class="arithmatex">\(\vec{E} = \rho_e \vec{j}\)</span>，方向<strong>沿轴向 <span class="arithmatex">\(+\hat{z}\)</span>（平行于电流方向）</strong>，大小为：</p>
+</li>
+</ul>
+<div class="arithmatex">\[
+E = \rho_e J = \frac{\rho_e i}{\pi a^2}
+\]</div>
+<ol>
+<li><strong>磁场 <span class="arithmatex">\(\vec{B}\)</span></strong>：由安培环路定理 <span class="arithmatex">\(2\pi r B = \mu_0(\pi r^2 J)\)</span>，方向<strong>沿方位角 <span class="arithmatex">\(+\hat{\phi}\)</span>（右手螺旋环绕轴线）</strong>，大小为：</li>
+</ol>
+<div class="arithmatex">\[
+B(r) = \frac{1}{2}\mu_0 J r = \frac{\mu_0 i r}{2\pi a^2}
+\]</div>
+<ol>
+<li><strong>坡印廷矢量 <span class="arithmatex">\(\vec{S}\)</span></strong>：利用柱坐标基矢叉乘 <span class="arithmatex">\(\hat{z}\times\hat{\phi} = -\hat{r}\)</span>：</li>
+</ol>
+<div class="arithmatex">\[
+\vec{S}(r) = \frac{1}{\mu_0}\vec{E} \times \vec{B} = \frac{1}{\mu_0}(\rho_e J\hat{z}) \times \left(\frac{1}{2}\mu_0 J r\hat{\phi}\right) = -\frac{1}{2}\rho_e J^2 r\,\hat{r} = -\frac{\rho_e i^2 r}{2\pi^2 a^4}\hat{r}
+\]</div>
+<div class="highlight"><pre><span></span><code> 即坡印廷矢量大小为 $S(r) = \frac{1}{2}\rho_e J^2 r = \dfrac{\rho_e i^2 r}{2\pi^2 a^4}$，方向**沿径向垂直指向导线中心轴线（$-\hat{r}$，Radially inward）**！
+ *（物理图像：导线发热所需的能量并不是顺着导线内部轴向流动的，而是由周围空间的电磁场通过导线侧面沿径向源源不断地流入导线内部并转化为焦耳热的！）。*
+</code></pre></div>
+<ul>
 <li><strong>(b) 验证能量连续性方程</strong>：
   由于是稳恒电流，<span class="arithmatex">\(\vec{E}\)</span> 与 <span class="arithmatex">\(\vec{B}\)</span> 不随时间变化，故能量密度的时间导数 <span class="arithmatex">\(\frac{\partial u}{\partial t} = 0\)</span>。
-  在柱坐标系下计算径向矢量场 <span class="arithmatex">\(\vec{S} = S_r(r)\hat{r}\)</span> 的散度（其中 <span class="arithmatex">\(S_r(r) = -\frac{1}{2}\rho_e J^2 r\)</span>）：
-  $$
-  \nabla \cdot \vec{S} + \frac{\partial u}{\partial t} = \frac{1}{r}\frac{d}{dr}\big(r S_r(r)\big) + 0 = \frac{1}{r}\frac{d}{dr}\left(-\frac{1}{2}\rho_e J^2 r^2\right) = -\rho_e J^2 = -\vec{j} \cdot \vec{E}
-  $$
-  方程两端严格相等，证毕。</li>
+  在柱坐标系下计算径向矢量场 <span class="arithmatex">\(\vec{S} = S_r(r)\hat{r}\)</span> 的散度（其中 <span class="arithmatex">\(S_r(r) = -\frac{1}{2}\rho_e J^2 r\)</span>）：</li>
 </ul>
+<div class="arithmatex">\[
+\nabla \cdot \vec{S} + \frac{\partial u}{\partial t} = \frac{1}{r}\frac{d}{dr}\big(r S_r(r)\big) + 0 = \frac{1}{r}\frac{d}{dr}\left(-\frac{1}{2}\rho_e J^2 r^2\right) = -\rho_e J^2 = -\vec{j} \cdot \vec{E}
+\]</div>
+<p>方程两端严格相等，证毕。</p>
 </details>
 <details>
 <summary>Exercise 14.4, 14.5 &amp; 14.6: Feynman's Angular Momentum Paradox, Leaky Capacitor &amp; Magnetic Monopoles（球形电容器电磁角动量、漏电电容器与磁单极子超导环）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 14.4</strong>: A spherical capacitor has inner shell radius <span class="arithmatex">\(r_1\)</span> (charge <span class="arithmatex">\(+Q\)</span>) and outer shell radius <span class="arithmatex">\(r_2\)</span> (charge <span class="arithmatex">\(-Q\)</span>). Initially it is at rest in a uniform field <span class="arithmatex">\(\vec{B} = B\hat{z}\)</span>, which is later slowly removed. The two insulating shells are rigidly joined and can turn freely about the <span class="arithmatex">\(z\)</span> axis with moment of inertia <span class="arithmatex">\(I\)</span>. Find the final angular velocity <span class="arithmatex">\(\vec{\omega}\)</span>, with its sense relative to <span class="arithmatex">\(+z\)</span>.
-- <strong>Ex 14.5</strong>: A circular parallel-plate capacitor (radius <span class="arithmatex">\(a\)</span>, separation <span class="arithmatex">\(d \ll a\)</span>) is filled with a weakly conducting material (<span class="arithmatex">\(\sigma, \epsilon_0\)</span>). At <span class="arithmatex">\(t = 0\)</span> the isolated plates carry <span class="arithmatex">\(\pm Q_0\)</span>. (a) Find <span class="arithmatex">\(Q(t)\)</span> for <span class="arithmatex">\(t &gt; 0\)</span>. (b) Find the conduction current density <span class="arithmatex">\(\vec{j}_c\)</span>, displacement current density <span class="arithmatex">\(\vec{j}_d\)</span>, and magnetic field <span class="arithmatex">\(\vec{B}\)</span> between the plates. (c) Find the total heat produced, compare with initial stored energy, and explain using <span class="arithmatex">\(\vec{S}\)</span> where that heat comes from.
-- <strong>Ex 14.6</strong>: Suppose magnetic charge existed (<span class="arithmatex">\(\rho_m, \vec{j}_m\)</span>) with <span class="arithmatex">\(\nabla\cdot\vec{B} = \mu_0\rho_m\)</span> and <span class="arithmatex">\(\nabla\cdot\vec{j}_m + \partial\rho_m/\partial t = 0\)</span>, where a point magnetic charge <span class="arithmatex">\(q_m\)</span> produces <span class="arithmatex">\(\vec{B} = \frac{\mu_0 q_m \hat{r}}{4\pi r^2}\)</span>.
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 14.4</strong>: A spherical capacitor has inner shell radius <span class="arithmatex">\(r_1\)</span> (charge <span class="arithmatex">\(+Q\)</span>) and outer shell radius <span class="arithmatex">\(r_2\)</span> (charge <span class="arithmatex">\(-Q\)</span>). Initially it is at rest in a uniform field <span class="arithmatex">\(\vec{B} = B\hat{z}\)</span>, which is later slowly removed. The two insulating shells are rigidly joined and can turn freely about the <span class="arithmatex">\(z\)</span> axis with moment of inertia <span class="arithmatex">\(I\)</span>. Find the final angular velocity <span class="arithmatex">\(\vec{\omega}\)</span>, with its sense relative to <span class="arithmatex">\(+z\)</span>.</li>
+<li><strong>Ex 14.5</strong>: A circular parallel-plate capacitor (radius <span class="arithmatex">\(a\)</span>, separation <span class="arithmatex">\(d \ll a\)</span>) is filled with a weakly conducting material (<span class="arithmatex">\(\sigma, \epsilon_0\)</span>). At <span class="arithmatex">\(t = 0\)</span> the isolated plates carry <span class="arithmatex">\(\pm Q_0\)</span>. (a) Find <span class="arithmatex">\(Q(t)\)</span> for <span class="arithmatex">\(t &gt; 0\)</span>. (b) Find the conduction current density <span class="arithmatex">\(\vec{j}_c\)</span>, displacement current density <span class="arithmatex">\(\vec{j}_d\)</span>, and magnetic field <span class="arithmatex">\(\vec{B}\)</span> between the plates. (c) Find the total heat produced, compare with initial stored energy, and explain using <span class="arithmatex">\(\vec{S}\)</span> where that heat comes from.</li>
+<li><strong>Ex 14.6</strong>: Suppose magnetic charge existed (<span class="arithmatex">\(\rho_m, \vec{j}_m\)</span>) with <span class="arithmatex">\(\nabla\cdot\vec{B} = \mu_0\rho_m\)</span> and <span class="arithmatex">\(\nabla\cdot\vec{j}_m + \partial\rho_m/\partial t = 0\)</span>, where a point magnetic charge <span class="arithmatex">\(q_m\)</span> produces <span class="arithmatex">\(\vec{B} = \frac{\mu_0 q_m \hat{r}}{4\pi r^2}\)</span>.
   (a) Show that Faraday's law requires adding <span class="arithmatex">\(-\mu_0\vec{j}_m\)</span> to its right-hand side to satisfy <span class="arithmatex">\(\nabla\cdot(\nabla\times\vec{E}) = 0\)</span>, and write the integral form.
-  (b) A superconducting ring (<span class="arithmatex">\(R = 0\)</span>, self-inductance <span class="arithmatex">\(L\)</span>) lies in the plane <span class="arithmatex">\(z = 0\)</span> with no initial current. A magnetic charge <span class="arithmatex">\(q_m &gt; 0\)</span> moves along the <span class="arithmatex">\(z\)</span> axis from <span class="arithmatex">\(-\infty\)</span> to <span class="arithmatex">\(+\infty\)</span>. Find the final current in the ring and its sense seen from above (<span class="arithmatex">\(+z\)</span>).</p>
+  (b) A superconducting ring (<span class="arithmatex">\(R = 0\)</span>, self-inductance <span class="arithmatex">\(L\)</span>) lies in the plane <span class="arithmatex">\(z = 0\)</span> with no initial current. A magnetic charge <span class="arithmatex">\(q_m &gt; 0\)</span> moves along the <span class="arithmatex">\(z\)</span> axis from <span class="arithmatex">\(-\infty\)</span> to <span class="arithmatex">\(+\infty\)</span>. Find the final current in the ring and its sense seen from above (<span class="arithmatex">\(+z\)</span>).</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 球形电容器在撤去外磁场时的旋转效应——费曼角动量佯谬（Exercise 14.4，经典压轴名题）</strong>：
@@ -3633,109 +3662,143 @@ I\frac{d\omega_z}{dt} = -\frac{1}{3}Q r_1^2 \frac{dB_z}{dt} - \frac{1}{3}(-Q) r_
 <ul>
 <li><strong>(a) 正极板电荷量 <span class="arithmatex">\(Q(t)\)</span> 的衰减规律</strong>：
   设极板面积为 <span class="arithmatex">\(A = \pi a^2\)</span>。任意时刻极板间电场为 <span class="arithmatex">\(E(t) = \frac{Q(t)}{\epsilon_0 A}\)</span>，弱导电介质中的传导电流密度为 <span class="arithmatex">\(j_c(t) = \sigma E(t) = \frac{\sigma}{\epsilon_0 A}Q(t)\)</span>。
-  由电荷守恒，正极板电荷减少率等于流过介质的传导电流 <span class="arithmatex">\(I_c = j_c A\)</span>：
-  $$
-  -\frac{dQ}{dt} = j_c A = \frac{\sigma}{\epsilon_0}Q(t) \implies Q(t) = Q_0 \exp\left(-\frac{\sigma}{\epsilon_0}t\right) \qquad (t &gt; 0)
-  $$</li>
-<li><strong>(b) 传导电流密度 <span class="arithmatex">\(\vec{j}_c\)</span>、位移电流密度 <span class="arithmatex">\(\vec{j}_d\)</span> 与极板间磁场 <span class="arithmatex">\(\vec{B}\)</span></strong>：
-  设从正极板指向负极板的方向为 <span class="arithmatex">\(\hat{z}\)</span>。则电场为 <span class="arithmatex">\(\vec{E}(t) = \frac{Q(t)}{\epsilon_0 \pi a^2}\hat{z}\)</span>：</li>
-<li><strong>传导电流密度</strong>：
-    $$
-    \vec{j}_c(t) = \sigma\vec{E}(t) = +\frac{\sigma Q_0}{\epsilon_0 \pi a^2}\exp\left(-\frac{\sigma}{\epsilon_0}t\right)\hat{z}
-    $$</li>
-<li><strong>位移电流密度</strong>：
-    $$
-    \vec{j}_d(t) = \epsilon_0\frac{\partial\vec{E}}{\partial t} = \frac{1}{\pi a^2}\frac{dQ}{dt}\hat{z} = -\frac{\sigma Q_0}{\epsilon_0 \pi a^2}\exp\left(-\frac{\sigma}{\epsilon_0}t\right)\hat{z} = -\vec{j}_c(t)
-    $$</li>
-<li><strong>极板间磁场 <span class="arithmatex">\(\vec{B}\)</span></strong>：
-    由于在极板间每一点处，传导电流密度与位移电流密度都等大反向（<strong><span class="arithmatex">\(\vec{j}_c + \vec{j}_d \equiv \vec{0}\)</span></strong>），代入安培-麦克斯韦定律 <span class="arithmatex">\(2\pi r B_\phi = \mu_0 \int (\vec{j}_c + \vec{j}_d)\cdot d\vec{S} = 0\)</span>，结合轴对称性可知<strong>极板间的磁场处处恒等于零（<span class="arithmatex">\(\vec{B} = \vec{0}\)</span>）</strong>！</li>
-<li><strong>(c) 产生的总焦耳热与坡印廷矢量解释</strong>：
-  整个介质体积为 <span class="arithmatex">\(V = A d\)</span>，耗散的总焦耳热为：
-  $$
-  H = \int_0^\infty (j_c E)(A d)\,dt = A d \sigma \int_0^\infty \frac{Q_0^2}{\epsilon_0^2 A^2}\exp\left(-\frac{2\sigma}{\epsilon_0}t\right)dt = \frac{Q_0^2 d}{2\epsilon_0 A} = \frac{Q_0^2}{2C} = U_E(0)
-  $$
-  即产生的总热量精确等于初始储存在电容器中的全部静电能！
-  <strong>坡印廷矢量解释</strong>：因为极板间磁场处处为零（<span class="arithmatex">\(\vec{B} = \vec{0}\)</span>），所以<strong>坡印廷矢量处处为零（<span class="arithmatex">\(\vec{S} = \frac{1}{\mu_0}\vec{E}\times\vec{B} = \vec{0}\)</span>）</strong>！这意味着没有任何能量需要从其他地方流入或流出，每一小块体积元内的静电能密度 <span class="arithmatex">\(u_E = \frac{1}{2}\epsilon_0 E^2\)</span> 直接<strong>就地（Locally）</strong>转化为该体积元内的焦耳热（<span class="arithmatex">\(\frac{\partial u_E}{\partial t} = -\vec{j}_c\cdot\vec{E}\)</span>）。</li>
+  由电荷守恒，正极板电荷减少率等于流过介质的传导电流 <span class="arithmatex">\(I_c = j_c A\)</span>：</li>
 </ul>
+<div class="arithmatex">\[
+-\frac{dQ}{dt} = j_c A = \frac{\sigma}{\epsilon_0}Q(t) \implies Q(t) = Q_0 \exp\left(-\frac{\sigma}{\epsilon_0}t\right) \qquad (t &gt; 0)
+\]</div>
+<ul>
+<li>
+<p><strong>(b) 传导电流密度 <span class="arithmatex">\(\vec{j}_c\)</span>、位移电流密度 <span class="arithmatex">\(\vec{j}_d\)</span> 与极板间磁场 <span class="arithmatex">\(\vec{B}\)</span></strong>：
+  设从正极板指向负极板的方向为 <span class="arithmatex">\(\hat{z}\)</span>。则电场为 <span class="arithmatex">\(\vec{E}(t) = \frac{Q(t)}{\epsilon_0 \pi a^2}\hat{z}\)</span>：</p>
+</li>
+<li>
+<p><strong>传导电流密度</strong>：</p>
+</li>
+</ul>
+<div class="arithmatex">\[
+\vec{j}_c(t) = \sigma\vec{E}(t) = +\frac{\sigma Q_0}{\epsilon_0 \pi a^2}\exp\left(-\frac{\sigma}{\epsilon_0}t\right)\hat{z}
+\]</div>
+<ul>
+<li><strong>位移电流密度</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+\vec{j}_d(t) = \epsilon_0\frac{\partial\vec{E}}{\partial t} = \frac{1}{\pi a^2}\frac{dQ}{dt}\hat{z} = -\frac{\sigma Q_0}{\epsilon_0 \pi a^2}\exp\left(-\frac{\sigma}{\epsilon_0}t\right)\hat{z} = -\vec{j}_c(t)
+\]</div>
+<ul>
+<li>
+<p><strong>极板间磁场 <span class="arithmatex">\(\vec{B}\)</span></strong>：
+    由于在极板间每一点处，传导电流密度与位移电流密度都等大反向（<strong><span class="arithmatex">\(\vec{j}_c + \vec{j}_d \equiv \vec{0}\)</span></strong>），代入安培-麦克斯韦定律 <span class="arithmatex">\(2\pi r B_\phi = \mu_0 \int (\vec{j}_c + \vec{j}_d)\cdot d\vec{S} = 0\)</span>，结合轴对称性可知<strong>极板间的磁场处处恒等于零（<span class="arithmatex">\(\vec{B} = \vec{0}\)</span>）</strong>！</p>
+</li>
+<li>
+<p><strong>(c) 产生的总焦耳热与坡印廷矢量解释</strong>：
+  整个介质体积为 <span class="arithmatex">\(V = A d\)</span>，耗散的总焦耳热为：</p>
+</li>
+</ul>
+<div class="arithmatex">\[
+H = \int_0^\infty (j_c E)(A d)\,dt = A d \sigma \int_0^\infty \frac{Q_0^2}{\epsilon_0^2 A^2}\exp\left(-\frac{2\sigma}{\epsilon_0}t\right)dt = \frac{Q_0^2 d}{2\epsilon_0 A} = \frac{Q_0^2}{2C} = U_E(0)
+\]</div>
+<p>即产生的总热量精确等于初始储存在电容器中的全部静电能！
+  <strong>坡印廷矢量解释</strong>：因为极板间磁场处处为零（<span class="arithmatex">\(\vec{B} = \vec{0}\)</span>），所以<strong>坡印廷矢量处处为零（<span class="arithmatex">\(\vec{S} = \frac{1}{\mu_0}\vec{E}\times\vec{B} = \vec{0}\)</span>）</strong>！这意味着没有任何能量需要从其他地方流入或流出，每一小块体积元内的静电能密度 <span class="arithmatex">\(u_E = \frac{1}{2}\epsilon_0 E^2\)</span> 直接<strong>就地（Locally）</strong>转化为该体积元内的焦耳热（<span class="arithmatex">\(\frac{\partial u_E}{\partial t} = -\vec{j}_c\cdot\vec{E}\)</span>）。</p>
 <hr />
 <p><strong>3. 含磁单极子的广义法拉第定律与超导环俘获磁荷电流（Exercise 14.6）</strong>：</p>
 <ul>
 <li><strong>(a) 修正法拉第定律</strong>：
   若 <span class="arithmatex">\(\nabla\cdot\vec{B} = \mu_0\rho_m \neq 0\)</span>，则原法拉第定律取散度会给出 <span class="arithmatex">\(\nabla\cdot(\nabla\times\vec{E}) = -\frac{\partial}{\partial t}(\nabla\cdot\vec{B}) = -\mu_0\frac{\partial\rho_m}{\partial t} = +\mu_0(\nabla\cdot\vec{j}_m) \neq 0\)</span>，违背恒等式 <span class="arithmatex">\(\nabla\cdot(\nabla\times\vec{E}) \equiv 0\)</span>。
-  在法拉第定律右侧加上 <span class="arithmatex">\(-\mu_0\vec{j}_m\)</span> 项：
-  $$
-  \nabla \times \vec{E} = -\frac{\partial\vec{B}}{\partial t} - \mu_0 \vec{j}_m
-  $$
-  此时取散度得 <span class="arithmatex">\(\nabla\cdot(\nabla\times\vec{E}) = -\mu_0\left(\frac{\partial\rho_m}{\partial t} + \nabla\cdot\vec{j}_m\right) = 0\)</span>，矛盾消除！
-  应用斯托克斯定理，对固定闭合回路 <span class="arithmatex">\(C\)</span> 及张成曲面 <span class="arithmatex">\(S\)</span> 的积分形式为：
-  $$
-  \oint_C \vec{E} \cdot d\vec{l} = -\frac{d}{dt}\int_S \vec{B} \cdot d\vec{S} - \mu_0 \int_S \vec{j}_m \cdot d\vec{S}
-  $$</li>
+  在法拉第定律右侧加上 <span class="arithmatex">\(-\mu_0\vec{j}_m\)</span> 项：</li>
+</ul>
+<div class="arithmatex">\[
+\nabla \times \vec{E} = -\frac{\partial\vec{B}}{\partial t} - \mu_0 \vec{j}_m
+\]</div>
+<p>此时取散度得 <span class="arithmatex">\(\nabla\cdot(\nabla\times\vec{E}) = -\mu_0\left(\frac{\partial\rho_m}{\partial t} + \nabla\cdot\vec{j}_m\right) = 0\)</span>，矛盾消除！
+  应用斯托克斯定理，对固定闭合回路 <span class="arithmatex">\(C\)</span> 及张成曲面 <span class="arithmatex">\(S\)</span> 的积分形式为：</p>
+<div class="arithmatex">\[
+\oint_C \vec{E} \cdot d\vec{l} = -\frac{d}{dt}\int_S \vec{B} \cdot d\vec{S} - \mu_0 \int_S \vec{j}_m \cdot d\vec{S}
+\]</div>
+<ul>
 <li><strong>(b) 磁单极子穿过超导环激发的持久电流</strong>：
   取固定闭合回路 <span class="arithmatex">\(C\)</span> 沿着超导环导线内部，张成曲面 <span class="arithmatex">\(S\)</span> 为环所围的平圆盘（法向沿 <span class="arithmatex">\(+\hat{z}\)</span>，逆时针为正）。
-  由于超导体电阻为零，导线内部电场恒为零（<span class="arithmatex">\(\vec{E} = \vec{0} \implies \oint_C \vec{E}\cdot d\vec{l} = 0\)</span>）。因此修正法拉第定律给出：
-  $$
-  \frac{d\Phi_B}{dt} + \mu_0 I_{m,\text{enc}}(t) = 0
-  $$
-  将上式对时间从 <span class="arithmatex">\(t = -\infty\)</span>（磁荷在极下方，环中无电流）积分至 <span class="arithmatex">\(t = +\infty\)</span>（磁荷已远去至极上方）：</li>
+  由于超导体电阻为零，导线内部电场恒为零（<span class="arithmatex">\(\vec{E} = \vec{0} \implies \oint_C \vec{E}\cdot d\vec{l} = 0\)</span>）。因此修正法拉第定律给出：</li>
+</ul>
+<div class="arithmatex">\[
+\frac{d\Phi_B}{dt} + \mu_0 I_{m,\text{enc}}(t) = 0
+\]</div>
+<p>将上式对时间从 <span class="arithmatex">\(t = -\infty\)</span>（磁荷在极下方，环中无电流）积分至 <span class="arithmatex">\(t = +\infty\)</span>（磁荷已远去至极上方）：</p>
+<ol>
 <li>磁单极子 <span class="arithmatex">\(q_m &gt; 0\)</span> 从下方穿过圆盘 <span class="arithmatex">\(S\)</span> 到上方，穿过曲面的总积分磁荷量为 <span class="arithmatex">\(\int_{-\infty}^{+\infty} I_{m,\text{enc}}(t)\,dt = +q_m\)</span>；</li>
 <li>因此穿过超导环的磁通量总改变量必为 <span class="arithmatex">\(\Delta\Phi_B = \Phi_B(+\infty) - \Phi_B(-\infty) = -\mu_0 q_m\)</span>；</li>
 <li>而在 <span class="arithmatex">\(t = \pm\infty\)</span> 时，磁单极子距环无穷远，其自身在环处产生的磁通为零，环的终态磁通完全由环自身的持久自感电流 <span class="arithmatex">\(I\)</span> 产生：<span class="arithmatex">\(\Phi_B(+\infty) = L I\)</span>（且初态 <span class="arithmatex">\(\Phi_B(-\infty) = 0\)</span>）。
-  联立立得：
-  $$
-  L I = -\mu_0 q_m \implies I = -\frac{\mu_0 q_m}{L}
-  $$
-  负号表示从上方（<span class="arithmatex">\(+z\)</span>）往下看，超导环中的终态持久电流方向为<strong>顺时针方向（Clockwise）</strong>，大小为 <span class="arithmatex">\(\dfrac{\mu_0 q_m}{L}\)</span>。</li>
-</ul>
+  联立立得：</li>
+</ol>
+<div class="arithmatex">\[
+L I = -\mu_0 q_m \implies I = -\frac{\mu_0 q_m}{L}
+\]</div>
+<p>负号表示从上方（<span class="arithmatex">\(+z\)</span>）往下看，超导环中的终态持久电流方向为<strong>顺时针方向（Clockwise）</strong>，大小为 <span class="arithmatex">\(\dfrac{\mu_0 q_m}{L}\)</span>。</p>
 </details>
 <details>
 <summary>Exercise 14.7, 14.8 &amp; 14.9: Standing EM Waves, Radiating Current Sheet &amp; Solar Sail Mechanics（电磁驻波、辐射电流薄板与全反射太阳帆力学）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 14.7</strong>: Two plane waves of amplitude <span class="arithmatex">\(E_0\)</span> and frequency <span class="arithmatex">\(\omega = ck\)</span> travel in opposite directions along <span class="arithmatex">\(x\)</span>: <span class="arithmatex">\(\vec{E}_1 = E_0\cos(kx - \omega t)\hat{y}\)</span> and <span class="arithmatex">\(\vec{E}_2 = E_0\cos(kx + \omega t)\hat{y}\)</span>.
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li>
+<p><strong>Ex 14.7</strong>: Two plane waves of amplitude <span class="arithmatex">\(E_0\)</span> and frequency <span class="arithmatex">\(\omega = ck\)</span> travel in opposite directions along <span class="arithmatex">\(x\)</span>: <span class="arithmatex">\(\vec{E}_1 = E_0\cos(kx - \omega t)\hat{y}\)</span> and <span class="arithmatex">\(\vec{E}_2 = E_0\cos(kx + \omega t)\hat{y}\)</span>.
   (a) Find the total fields <span class="arithmatex">\(\vec{E}\)</span> and <span class="arithmatex">\(\vec{B}\)</span>, the nodal positions where <span class="arithmatex">\(\vec{E} = \vec{0}\)</span> at all times and where <span class="arithmatex">\(\vec{B} = \vec{0}\)</span> at all times, and the time from a maximum of <span class="arithmatex">\(\vec{E}\)</span> to the next maximum of <span class="arithmatex">\(\vec{B}\)</span>.
   (b) Find the Poynting vector <span class="arithmatex">\(\vec{S}\)</span> of the total field, its time average at each <span class="arithmatex">\(x\)</span>, and verify <span class="arithmatex">\(\nabla\cdot\vec{S} + \partial u/\partial t = 0\)</span>.
-  (c) If the two waves traveled at an unknown speed <span class="arithmatex">\(v = \omega/k\)</span> with <span class="arithmatex">\(\vec{B} = (\hat{k}\times\vec{E})/v\)</span>, show that the total field satisfies Faraday's law for every <span class="arithmatex">\(v\)</span>, but Ampère-Maxwell in vacuum only if <span class="arithmatex">\(v = 1/\sqrt{\mu_0\epsilon_0}\)</span>.
-- <strong>Ex 14.8</strong>: An infinitely thin sheet at <span class="arithmatex">\(x = 0\)</span> carries a driven surface current <span class="arithmatex">\(\vec{K}(t) = K_0\cos(\omega t)\hat{y}\)</span>, radiating plane waves away on both sides (<span class="arithmatex">\(\vec{E}\)</span> along <span class="arithmatex">\(y\)</span>, <span class="arithmatex">\(\vec{B}\)</span> along <span class="arithmatex">\(z\)</span>).
+  (c) If the two waves traveled at an unknown speed <span class="arithmatex">\(v = \omega/k\)</span> with <span class="arithmatex">\(\vec{B} = (\hat{k}\times\vec{E})/v\)</span>, show that the total field satisfies Faraday's law for every <span class="arithmatex">\(v\)</span>, but Ampère-Maxwell in vacuum only if <span class="arithmatex">\(v = 1/\sqrt{\mu_0\epsilon_0}\)</span>.</p>
+</li>
+<li>
+<p><strong>Ex 14.8</strong>: An infinitely thin sheet at <span class="arithmatex">\(x = 0\)</span> carries a driven surface current <span class="arithmatex">\(\vec{K}(t) = K_0\cos(\omega t)\hat{y}\)</span>, radiating plane waves away on both sides (<span class="arithmatex">\(\vec{E}\)</span> along <span class="arithmatex">\(y\)</span>, <span class="arithmatex">\(\vec{B}\)</span> along <span class="arithmatex">\(z\)</span>).
   (a) Show that <span class="arithmatex">\(E_y\)</span> is continuous at <span class="arithmatex">\(x = 0\)</span> while <span class="arithmatex">\(B_z(0^+, t) - B_z(0^-, t) = -\mu_0 K_0\cos(\omega t)\)</span>.
   (b) Find <span class="arithmatex">\(\vec{E}\)</span> and <span class="arithmatex">\(\vec{B}\)</span> on both sides (<span class="arithmatex">\(x &gt; 0\)</span> and <span class="arithmatex">\(x &lt; 0\)</span>).
-  (c) Find the time-averaged power per unit area carried away on each side, and show that together they equal the time-averaged power per unit area spent by the source, <span class="arithmatex">\(\langle -\vec{K}\cdot\vec{E}(0, t) \rangle\)</span>.
-- <strong>Ex 14.9</strong>: A flat mirror sail of area <span class="arithmatex">\(A\)</span> reflects light specularly in a beam of intensity <span class="arithmatex">\(I\)</span>, with its normal at angle <span class="arithmatex">\(\theta \ (0 \le \theta &lt; \pi/2)\)</span> to the beam.
+  (c) Find the time-averaged power per unit area carried away on each side, and show that together they equal the time-averaged power per unit area spent by the source, <span class="arithmatex">\(\langle -\vec{K}\cdot\vec{E}(0, t) \rangle\)</span>.</p>
+</li>
+<li>
+<p><strong>Ex 14.9</strong>: A flat mirror sail of area <span class="arithmatex">\(A\)</span> reflects light specularly in a beam of intensity <span class="arithmatex">\(I\)</span>, with its normal at angle <span class="arithmatex">\(\theta \ (0 \le \theta &lt; \pi/2)\)</span> to the beam.
   (a) Find the time-averaged force on the sail (magnitude and direction), and check <span class="arithmatex">\(\theta = 0\)</span>.
   (b) Facing the Sun (<span class="arithmatex">\(\theta = 0\)</span>, <span class="arithmatex">\(L_\odot = 3.83 \times 10^{26}\text{ W}\)</span>, <span class="arithmatex">\(M_\odot = 1.99 \times 10^{30}\text{ kg}\)</span>), find the areal mass density <span class="arithmatex">\(m/A\)</span> for which light's force balances solar gravity, show it is independent of <span class="arithmatex">\(r\)</span>, and evaluate it.
   (c) Find the force component perpendicular to the beam, and the angle <span class="arithmatex">\(\theta\)</span> at which it is largest.</p>
+</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 电磁驻波（Standing Electromagnetic Wave）的节点、能流吞吐与波速唯一性（Exercise 14.7）</strong>：</p>
 <ul>
 <li><strong>(a) 总电场 <span class="arithmatex">\(\vec{E}\)</span>、总磁场 <span class="arithmatex">\(\vec{B}\)</span> 与波节位置</strong>：
   第一列波沿 <span class="arithmatex">\(+\hat{x}\)</span> 传播，<span class="arithmatex">\(\vec{B}_1 = \frac{1}{c}(\hat{x}\times\vec{E}_1) = +\frac{E_0}{c}\cos(kx - \omega t)\hat{z}\)</span>；第二列波沿 <span class="arithmatex">\(-\hat{x}\)</span> 传播，<span class="arithmatex">\(\vec{B}_2 = \frac{1}{c}(-\hat{x}\times\vec{E}_2) = -\frac{E_0}{c}\cos(kx + \omega t)\hat{z}\)</span>。
-  利用和差化积公式相加：
-  $$
-  \vec{E}(x, t) = \vec{E}_1 + \vec{E}_2 = 2E_0 \cos(kx)\cos(\omega t)\,\hat{y}
-  $$
-  $$
-  \vec{B}(x, t) = \vec{B}_1 + \vec{B}_2 = \frac{2E_0}{c}\sin(kx)\sin(\omega t)\,\hat{z}
-  $$</li>
+  利用和差化积公式相加：</li>
+</ul>
+<div class="arithmatex">\[
+\vec{E}(x, t) = \vec{E}_1 + \vec{E}_2 = 2E_0 \cos(kx)\cos(\omega t)\,\hat{y}
+\]</div>
+<div class="arithmatex">\[
+\vec{B}(x, t) = \vec{B}_1 + \vec{B}_2 = \frac{2E_0}{c}\sin(kx)\sin(\omega t)\,\hat{z}
+\]</div>
+<ul>
 <li><strong>电场波节（<span class="arithmatex">\(\vec{E} \equiv \vec{0}\)</span>）</strong>：令 <span class="arithmatex">\(\cos(kx) = 0 \implies x = \left(n + \dfrac{1}{2}\right)\dfrac{\pi}{k} = \left(n + \dfrac{1}{2}\right)\dfrac{\lambda}{2} \quad (n \in \mathbb{Z})\)</span>；</li>
 <li><strong>磁场波节（<span class="arithmatex">\(\vec{B} \equiv \vec{0}\)</span>）</strong>：令 <span class="arithmatex">\(\sin(kx) = 0 \implies x = \dfrac{n\pi}{k} = n\dfrac{\lambda}{2} \quad (n \in \mathbb{Z})\)</span>（注意电场的波节恰为磁场的波腹，反之亦然！）；</li>
 <li><strong>时间相位差</strong>：<span class="arithmatex">\(|\vec{E}| \propto |\cos(\omega t)|\)</span> 在 <span class="arithmatex">\(\omega t = m\pi\)</span> 时达到最大，而 <span class="arithmatex">\(|\vec{B}| \propto |\sin(\omega t)|\)</span> 在 <span class="arithmatex">\(\omega t = \left(m + \frac{1}{2}\right)\pi\)</span> 时达到最大，故从 <span class="arithmatex">\(\vec{E}\)</span> 最大到下一个 <span class="arithmatex">\(\vec{B}\)</span> 最大的间隔时间为 <span class="arithmatex">\(\Delta t = \dfrac{\pi}{2\omega} = \dfrac{T}{4}\)</span>。</li>
-<li><strong>(b) 驻波的坡印廷矢量与局域能量守恒验证</strong>：
-  $$
-  \vec{S}(x, t) = \frac{1}{\mu_0}\vec{E} \times \vec{B} = \frac{4E_0^2}{\mu_0 c}\sin(kx)\cos(kx)\sin(\omega t)\cos(\omega t)\,\hat{x} = \frac{E_0^2}{\mu_0 c}\sin(2kx)\sin(2\omega t)\,\hat{x}
-  $$
-  在一个周期内对时间求平均，因 <span class="arithmatex">\(\langle\sin(2\omega t)\rangle = 0\)</span>，故<strong>驻波在任何位置处的平均能流均为零（<span class="arithmatex">\(\langle\vec{S}\rangle = \vec{0}\)</span>）</strong>（能量仅在相邻的电场波腹与磁场波腹之间来回振荡吞吐，不向远处净传输）。
-  验证连续性方程：
-  $$
-  \nabla \cdot \vec{S} = \frac{\partial S_x}{\partial x} = \frac{2k E_0^2}{\mu_0 c}\cos(2kx)\sin(2\omega t) = 2\epsilon_0 \omega E_0^2 \cos(2kx)\sin(2\omega t)
-  $$
-  而总能量密度为 <span class="arithmatex">\(u = \frac{1}{2}\epsilon_0 E^2 + \frac{1}{2\mu_0}B^2 = 2\epsilon_0 E_0^2\left[\cos^2(kx)\cos^2(\omega t) + \sin^2(kx)\sin^2(\omega t)\right]\)</span>，求时间偏导数：
-  $$
-  \frac{\partial u}{\partial t} = 2\epsilon_0 \omega E_0^2 \sin(2\omega t)\left[-\cos^2(kx) + \sin^2(kx)\right] = -2\epsilon_0 \omega E_0^2 \cos(2kx)\sin(2\omega t) = -\nabla \cdot \vec{S}
-  $$
-  故 <span class="arithmatex">\(\nabla\cdot\vec{S} + \frac{\partial u}{\partial t} = 0\)</span> 恒成立。</li>
-<li><strong>(c) 任意假想波速 <span class="arithmatex">\(v = \omega/k\)</span> 的检验</strong>：
-  若将 <span class="arithmatex">\(c\)</span> 换为 <span class="arithmatex">\(v = \omega/k\)</span>，则 <span class="arithmatex">\(E_y = 2E_0\cos(kx)\cos(\omega t), \ B_z = \frac{2E_0}{v}\sin(kx)\sin(\omega t)\)</span>。</li>
-<li>检验法拉第定律：<span class="arithmatex">\((\nabla\times\vec{E})_z = \frac{\partial E_y}{\partial x} = -2kE_0\sin(kx)\cos(\omega t)\)</span>，而 <span class="arithmatex">\(-\frac{\partial B_z}{\partial t} = -\frac{2\omega E_0}{v}\sin(kx)\cos(\omega t)\)</span>。由于 <span class="arithmatex">\(\frac{\omega}{v} = k\)</span>，<strong>对任意 <span class="arithmatex">\(v\)</span> 法拉第定律均自动满足</strong>！</li>
+<li><strong>(b) 驻波的坡印廷矢量与局域能量守恒验证</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+\vec{S}(x, t) = \frac{1}{\mu_0}\vec{E} \times \vec{B} = \frac{4E_0^2}{\mu_0 c}\sin(kx)\cos(kx)\sin(\omega t)\cos(\omega t)\,\hat{x} = \frac{E_0^2}{\mu_0 c}\sin(2kx)\sin(2\omega t)\,\hat{x}
+\]</div>
+<p>在一个周期内对时间求平均，因 <span class="arithmatex">\(\langle\sin(2\omega t)\rangle = 0\)</span>，故<strong>驻波在任何位置处的平均能流均为零（<span class="arithmatex">\(\langle\vec{S}\rangle = \vec{0}\)</span>）</strong>（能量仅在相邻的电场波腹与磁场波腹之间来回振荡吞吐，不向远处净传输）。
+  验证连续性方程：</p>
+<div class="arithmatex">\[
+\nabla \cdot \vec{S} = \frac{\partial S_x}{\partial x} = \frac{2k E_0^2}{\mu_0 c}\cos(2kx)\sin(2\omega t) = 2\epsilon_0 \omega E_0^2 \cos(2kx)\sin(2\omega t)
+\]</div>
+<p>而总能量密度为 <span class="arithmatex">\(u = \frac{1}{2}\epsilon_0 E^2 + \frac{1}{2\mu_0}B^2 = 2\epsilon_0 E_0^2\left[\cos^2(kx)\cos^2(\omega t) + \sin^2(kx)\sin^2(\omega t)\right]\)</span>，求时间偏导数：</p>
+<div class="arithmatex">\[
+\frac{\partial u}{\partial t} = 2\epsilon_0 \omega E_0^2 \sin(2\omega t)\left[-\cos^2(kx) + \sin^2(kx)\right] = -2\epsilon_0 \omega E_0^2 \cos(2kx)\sin(2\omega t) = -\nabla \cdot \vec{S}
+\]</div>
+<p>故 <span class="arithmatex">\(\nabla\cdot\vec{S} + \frac{\partial u}{\partial t} = 0\)</span> 恒成立。</p>
+<ul>
+<li>
+<p><strong>(c) 任意假想波速 <span class="arithmatex">\(v = \omega/k\)</span> 的检验</strong>：
+  若将 <span class="arithmatex">\(c\)</span> 换为 <span class="arithmatex">\(v = \omega/k\)</span>，则 <span class="arithmatex">\(E_y = 2E_0\cos(kx)\cos(\omega t), \ B_z = \frac{2E_0}{v}\sin(kx)\sin(\omega t)\)</span>。</p>
+</li>
+<li>
+<p>检验法拉第定律：<span class="arithmatex">\((\nabla\times\vec{E})_z = \frac{\partial E_y}{\partial x} = -2kE_0\sin(kx)\cos(\omega t)\)</span>，而 <span class="arithmatex">\(-\frac{\partial B_z}{\partial t} = -\frac{2\omega E_0}{v}\sin(kx)\cos(\omega t)\)</span>。由于 <span class="arithmatex">\(\frac{\omega}{v} = k\)</span>，<strong>对任意 <span class="arithmatex">\(v\)</span> 法拉第定律均自动满足</strong>！</p>
+</li>
 <li>检验安培-麦克斯韦定律：<span class="arithmatex">\((\nabla\times\vec{B})_y = -\frac{\partial B_z}{\partial x} = -\frac{2kE_0}{v}\cos(kx)\sin(\omega t)\)</span>，而右侧 <span class="arithmatex">\(\mu_0\epsilon_0\frac{\partial E_y}{\partial t} = -2\mu_0\epsilon_0 \omega E_0\cos(kx)\sin(\omega t)\)</span>。要使两者相等，必须有 <span class="arithmatex">\(\frac{k}{v} = \mu_0\epsilon_0\omega = \mu_0\epsilon_0 k v \implies v^2 = \frac{1}{\mu_0\epsilon_0}\)</span>，即<strong>仅当 <span class="arithmatex">\(v = \dfrac{1}{\sqrt{\mu_0\epsilon_0}} = c\)</span> 时安培-麦克斯韦定律才成立</strong>！</li>
 </ul>
 <hr />
@@ -3743,70 +3806,82 @@ I\frac{d\omega_z}{dt} = -\frac{1}{3}Q r_1^2 \frac{dB_z}{dt} - \frac{1}{3}(-Q) r_
 <ul>
 <li><strong>(a) 跨接 <span class="arithmatex">\(x = 0\)</span> 薄板的边界条件推导</strong>：</li>
 <li>取位于 <span class="arithmatex">\(xy\)</span> 平面内、跨接 <span class="arithmatex">\(x = 0\)</span> 的扁矩形回路（两条平行于 <span class="arithmatex">\(y\)</span> 轴的长边位于 <span class="arithmatex">\(x = 0^\pm\)</span>，长为 <span class="arithmatex">\(l\)</span>；法向沿 <span class="arithmatex">\(+\hat{z}\)</span>）。当矩形宽度 <span class="arithmatex">\(\Delta x \to 0\)</span> 时，穿过矩形的磁通量 <span class="arithmatex">\(\Phi_B \to 0\)</span>，由法拉第定律 <span class="arithmatex">\(\oint \vec{E}\cdot d\vec{l} = \left[E_y(0^+, t) - E_y(0^-, t)\right]l = -\frac{d\Phi_B}{dt} = 0\)</span>，证得 <strong><span class="arithmatex">\(E_y\)</span> 在 <span class="arithmatex">\(x = 0\)</span> 处连续</strong>：<span class="arithmatex">\(E_y(0^+, t) = E_y(0^-, t)\)</span>。</li>
-<li>取位于 <span class="arithmatex">\(xz\)</span> 平面内、跨接 <span class="arithmatex">\(x = 0\)</span> 的扁矩形安培环路（两条平行于 <span class="arithmatex">\(z\)</span> 轴的长边位于 <span class="arithmatex">\(x = 0^\pm\)</span>，长为 <span class="arithmatex">\(l\)</span>；积分绕行方向使右手拇指指向 <span class="arithmatex">\(+\hat{y}\)</span>）。当宽度 <span class="arithmatex">\(\Delta x \to 0\)</span> 时，电通量变化率项为零，环路包围的净传导电流为 <span class="arithmatex">\(I_{\text{enc}} = K_y(t)l = K_0 l\cos(\omega t)\)</span>。由右手法则（在 <span class="arithmatex">\(x = 0^+\)</span> 边沿 <span class="arithmatex">\(-\hat{z}\)</span> 走，在 <span class="arithmatex">\(x = 0^-\)</span> 边沿 <span class="arithmatex">\(+\hat{z}\)</span> 走）：
-     $$
-     \oint \vec{B}\cdot d\vec{l} = \left[-B_z(0^+, t) + B_z(0^-, t)\right]l = \mu_0 K_0 l \cos(\omega t) \implies B_z(0^+, t) - B_z(0^-, t) = -\mu_0 K_0 \cos(\omega t)
-     $$</li>
+<li>取位于 <span class="arithmatex">\(xz\)</span> 平面内、跨接 <span class="arithmatex">\(x = 0\)</span> 的扁矩形安培环路（两条平行于 <span class="arithmatex">\(z\)</span> 轴的长边位于 <span class="arithmatex">\(x = 0^\pm\)</span>，长为 <span class="arithmatex">\(l\)</span>；积分绕行方向使右手拇指指向 <span class="arithmatex">\(+\hat{y}\)</span>）。当宽度 <span class="arithmatex">\(\Delta x \to 0\)</span> 时，电通量变化率项为零，环路包围的净传导电流为 <span class="arithmatex">\(I_{\text{enc}} = K_y(t)l = K_0 l\cos(\omega t)\)</span>。由右手法则（在 <span class="arithmatex">\(x = 0^+\)</span> 边沿 <span class="arithmatex">\(-\hat{z}\)</span> 走，在 <span class="arithmatex">\(x = 0^-\)</span> 边沿 <span class="arithmatex">\(+\hat{z}\)</span> 走）：</li>
+</ul>
+<div class="arithmatex">\[
+\oint \vec{B}\cdot d\vec{l} = \left[-B_z(0^+, t) + B_z(0^-, t)\right]l = \mu_0 K_0 l \cos(\omega t) \implies B_z(0^+, t) - B_z(0^-, t) = -\mu_0 K_0 \cos(\omega t)
+\]</div>
+<ul>
 <li><strong>(b) 两侧向外传播的辐射平面波 <span class="arithmatex">\(\vec{E}(x, t)\)</span> 与 <span class="arithmatex">\(\vec{B}(x, t)\)</span></strong>：
   薄板向右侧（<span class="arithmatex">\(x &gt; 0\)</span>，波矢 <span class="arithmatex">\(+\hat{x}\)</span>）和左侧（<span class="arithmatex">\(x &lt; 0\)</span>，波矢 <span class="arithmatex">\(-\hat{x}\)</span>）对称辐射外行平面波（含延迟相位 <span class="arithmatex">\(\omega(t - |x|/c) = \omega t - k|x|\)</span>）。
   由偶对称性知两侧 <span class="arithmatex">\(E_y\)</span> 相等；对向外辐射的波，在 <span class="arithmatex">\(x &gt; 0\)</span> 区有 <span class="arithmatex">\(B_z = +\frac{1}{c}E_y\)</span>，在 <span class="arithmatex">\(x &lt; 0\)</span> 区有 <span class="arithmatex">\(B_z = -\frac{1}{c}E_y\)</span>（故 <span class="arithmatex">\(B_z(0^+, t) = -B_z(0^-, t)\)</span>）。
   代入 (a) 的磁场跃变条件：<span class="arithmatex">\(2B_z(0^+, t) = -\mu_0 K_0\cos(\omega t) \implies B_z(0^+, t) = -\frac{1}{2}\mu_0 K_0\cos(\omega t)\)</span>，进而 <span class="arithmatex">\(E_y(0, t) = c B_z(0^+, t) = -\frac{1}{2}\mu_0 c K_0\cos(\omega t)\)</span>。
-  将 <span class="arithmatex">\(t\)</span> 替换为推迟时间 <span class="arithmatex">\(t - \frac{|x|}{c}\)</span>，即得两侧全空间的辐射电磁场：
-  $$
-  \vec{E}(x, t) = -\frac{1}{2}\mu_0 c K_0 \cos\left[\omega\left(t - \frac{|x|}{c}\right)\right]\hat{y} \qquad (\forall x \neq 0)
-  $$
-  $$
-  \vec{B}(x, t) = -\frac{1}{2}\mu_0 K_0 \operatorname{sgn}(x) \cos\left[\omega\left(t - \frac{|x|}{c}\right)\right]\hat{z} = \begin{cases}
-  -\dfrac{1}{2}\mu_0 K_0 \cos\left[\omega\left(t - \dfrac{x}{c}\right)\right]\hat{z}, &amp; x &gt; 0, \[8pt]
-  +\dfrac{1}{2}\mu_0 K_0 \cos\left[\omega\left(t + \dfrac{x}{c}\right)\right]\hat{z}, &amp; x &lt; 0.
-  \end{cases}
-  $$</li>
-<li><strong>(c) 辐射功率与外源驱动功率守恒验证</strong>：
-  单侧辐射平面波的电场振幅为 <span class="arithmatex">\(E_0 = \frac{1}{2}\mu_0 c K_0\)</span>，磁场振幅为 <span class="arithmatex">\(B_0 = \frac{1}{2}\mu_0 K_0\)</span>。因此每侧单位面积带走的时间平均辐射功率（波强）为：
-  $$
-  \overline{S}<em _text_source="\text{source">{\text{each side}} = \frac{E_0 B_0}{2\mu_0} = \frac{1}{8}\mu_0 c K_0^2
-  $$
-  两侧合计辐射的总平均功率密度为 <span class="arithmatex">\(2\overline{S}_{\text{each side}} = \dfrac{1}{4}\mu_0 c K_0^2\)</span>。
-  另一方面，在 <span class="arithmatex">\(x = 0\)</span> 平面上，薄板自身产生的辐射电场 <span class="arithmatex">\(E_y(0, t) = -\frac{1}{2}\mu_0 c K_0\cos(\omega t)\)</span> 总是反抗面电流 <span class="arithmatex">\(K_y(t) = K_0\cos(\omega t)\)</span>（这就是<strong>辐射阻尼反作用力</strong>！）。外源为单位面积面电流克服该电场做功的平均功率为：
-  $$
-  P</em>
-  $$
-  外源消耗的功率一分不少地转化为了向两侧空间辐射出去的电磁波能量！}} = \big\langle -\vec{K}(t) \cdot \vec{E}(0, t) \big\rangle = \left\langle \frac{1}{2}\mu_0 c K_0^2 \cos^2(\omega t) \right\rangle = \frac{1}{4}\mu_0 c K_0^2 = 2\overline{S}_{\text{each side}</li>
+  将 <span class="arithmatex">\(t\)</span> 替换为推迟时间 <span class="arithmatex">\(t - \frac{|x|}{c}\)</span>，即得两侧全空间的辐射电磁场：</li>
 </ul>
+<div class="arithmatex">\[
+\vec{E}(x, t) = -\frac{1}{2}\mu_0 c K_0 \cos\left[\omega\left(t - \frac{|x|}{c}\right)\right]\hat{y} \qquad (\forall x \neq 0)
+\]</div>
+<div class="arithmatex">\[
+\vec{B}(x, t) = -\frac{1}{2}\mu_0 K_0 \operatorname{sgn}(x) \cos\left[\omega\left(t - \frac{|x|}{c}\right)\right]\hat{z} = \begin{cases}
+-\dfrac{1}{2}\mu_0 K_0 \cos\left[\omega\left(t - \dfrac{x}{c}\right)\right]\hat{z}, &amp; x &gt; 0, \\[8pt]
++\dfrac{1}{2}\mu_0 K_0 \cos\left[\omega\left(t + \dfrac{x}{c}\right)\right]\hat{z}, &amp; x &lt; 0.
+\end{cases}
+\]</div>
+<ul>
+<li><strong>(c) 辐射功率与外源驱动功率守恒验证</strong>：
+  单侧辐射平面波的电场振幅为 <span class="arithmatex">\(E_0 = \frac{1}{2}\mu_0 c K_0\)</span>，磁场振幅为 <span class="arithmatex">\(B_0 = \frac{1}{2}\mu_0 K_0\)</span>。因此每侧单位面积带走的时间平均辐射功率（波强）为：</li>
+</ul>
+<div class="arithmatex">\[
+\overline{S}_{\text{each side}} = \frac{E_0 B_0}{2\mu_0} = \frac{1}{8}\mu_0 c K_0^2
+\]</div>
+<p>两侧合计辐射的总平均功率密度为 <span class="arithmatex">\(2\overline{S}_{\text{each side}} = \dfrac{1}{4}\mu_0 c K_0^2\)</span>。
+  另一方面，在 <span class="arithmatex">\(x = 0\)</span> 平面上，薄板自身产生的辐射电场 <span class="arithmatex">\(E_y(0, t) = -\frac{1}{2}\mu_0 c K_0\cos(\omega t)\)</span> 总是反抗面电流 <span class="arithmatex">\(K_y(t) = K_0\cos(\omega t)\)</span>（这就是<strong>辐射阻尼反作用力</strong>！）。外源为单位面积面电流克服该电场做功的平均功率为：</p>
+<div class="arithmatex">\[
+P_{\text{source}} = \big\langle -\vec{K}(t) \cdot \vec{E}(0, t) \big\rangle = \left\langle \frac{1}{2}\mu_0 c K_0^2 \cos^2(\omega t) \right\rangle = \frac{1}{4}\mu_0 c K_0^2 = 2\overline{S}_{\text{each side}}
+\]</div>
+<p>外源消耗的功率一分不少地转化为了向两侧空间辐射出去的电磁波能量！</p>
 <hr />
 <p><strong>3. 镜面全反射太阳帆（Solar Sail）的斜入射光压力学与星际航行（Exercise 14.9）</strong>：</p>
 <ul>
-<li><strong>(a) 斜入射角 <span class="arithmatex">\(\theta\)</span> 下的平均光压力大小与方向</strong>：
-  设入射光束沿单位矢量 <span class="arithmatex">\(\hat{k}_{\text{in}}\)</span> 方向传播，太阳帆受光面的内法线（顺着受力方向背离光源一侧）单位矢量为 <span class="arithmatex">\(\hat{n}\)</span>，两者夹角为 <span class="arithmatex">\(\theta \ (0 \le \theta &lt; \pi/2)\)</span>。</li>
-<li><strong>有效截光面积</strong>：面积为 <span class="arithmatex">\(A\)</span> 的帆在垂直于入射光束平面上的投影截面积为 <span class="arithmatex">\(A_\perp = A\cos\theta\)</span>，故单位时间内拦截的入射光功率为 <span class="arithmatex">\(P_{\text{int}} = I A\cos\theta\)</span>；</li>
+<li>
+<p><strong>(a) 斜入射角 <span class="arithmatex">\(\theta\)</span> 下的平均光压力大小与方向</strong>：
+  设入射光束沿单位矢量 <span class="arithmatex">\(\hat{k}_{\text{in}}\)</span> 方向传播，太阳帆受光面的内法线（顺着受力方向背离光源一侧）单位矢量为 <span class="arithmatex">\(\hat{n}\)</span>，两者夹角为 <span class="arithmatex">\(\theta \ (0 \le \theta &lt; \pi/2)\)</span>。</p>
+</li>
+<li>
+<p><strong>有效截光面积</strong>：面积为 <span class="arithmatex">\(A\)</span> 的帆在垂直于入射光束平面上的投影截面积为 <span class="arithmatex">\(A_\perp = A\cos\theta\)</span>，故单位时间内拦截的入射光功率为 <span class="arithmatex">\(P_{\text{int}} = I A\cos\theta\)</span>；</p>
+</li>
 <li><strong>动量传递方向与大小</strong>：入射光束输入动量流率为 <span class="arithmatex">\(\vec{\Pi}_{\text{in}} = \frac{P_{\text{int}}}{c}\hat{k}_{\text{in}}\)</span>；根据镜面反射定律（Specular reflection），反射光束方向为 <span class="arithmatex">\(\hat{k}_{\text{ref}} = \hat{k}_{\text{in}} - 2(\hat{k}_{\text{in}}\cdot\hat{n})\hat{n} = \hat{k}_{\text{in}} - 2\cos\theta\,\hat{n}\)</span>，带走动量流率为 <span class="arithmatex">\(\vec{\Pi}_{\text{ref}} = \frac{P_{\text{int}}}{c}\hat{k}_{\text{ref}}\)</span>。
-  由动量守恒，光束对太阳帆施加的时间平均作用力为：
-  $$
-  \vec{F} = \vec{\Pi}<em _text_ref="\text{ref">{\text{in}} - \vec{\Pi}</em>}} = \frac{I A\cos\theta}{c}\left(\hat{k<em _text_ref="\text{ref">{\text{in}} - \hat{k}</em>
-  $$
-  即光压力}}\right) = \frac{2 I A \cos^2\theta}{c}\hat{n<strong>方向严格垂直于帆面（沿法向 <span class="arithmatex">\(\hat{n}\)</span>）</strong>，大小为 <span class="arithmatex">\(F = \dfrac{2IA\cos^2\theta}{c}\)</span>。当 <span class="arithmatex">\(\theta = 0\)</span>（正入射）时，<span class="arithmatex">\(F/A = \frac{2I}{c}\)</span>，与正文完全反射光压公式一致。</li>
+  由动量守恒，光束对太阳帆施加的时间平均作用力为：</li>
+</ul>
+<div class="arithmatex">\[
+\vec{F} = \vec{\Pi}_{\text{in}} - \vec{\Pi}_{\text{ref}} = \frac{I A\cos\theta}{c}\left(\hat{k}_{\text{in}} - \hat{k}_{\text{ref}}\right) = \frac{2 I A \cos^2\theta}{c}\hat{n}
+\]</div>
+<p>即光压力<strong>方向严格垂直于帆面（沿法向 <span class="arithmatex">\(\hat{n}\)</span>）</strong>，大小为 <span class="arithmatex">\(F = \dfrac{2IA\cos^2\theta}{c}\)</span>。当 <span class="arithmatex">\(\theta = 0\)</span>（正入射）时，<span class="arithmatex">\(F/A = \frac{2I}{c}\)</span>，与正文完全反射光压公式一致。</p>
+<ul>
 <li><strong>(b) 太阳光压平衡太阳万有引力的临界比面质量 <span class="arithmatex">\(m/A\)</span></strong>：
   在距太阳中心距离为 <span class="arithmatex">\(r\)</span> 处，太阳辐射强度为 <span class="arithmatex">\(I(r) = \frac{L_\odot}{4\pi r^2}\)</span>。当正对太阳（<span class="arithmatex">\(\theta = 0\)</span>）时，向外的光压力为 <span class="arithmatex">\(F_{\text{rad}} = \frac{2 I(r) A}{c} = \frac{L_\odot A}{2\pi c r^2}\)</span>；太阳对总质量 <span class="arithmatex">\(m\)</span> 的万有引力为 <span class="arithmatex">\(F_{\text{grav}} = \frac{G M_\odot m}{r^2}\)</span>。
-  注意到<strong>光压力与万有引力均严格按 <span class="arithmatex">\(1/r^2\)</span> 衰减</strong>！令二力平衡，距离 <span class="arithmatex">\(r^2\)</span> 直接消去：
-  $$
-  \frac{L_\odot A}{2\pi c r^2} = \frac{G M_\odot m}{r^2} \implies \frac{m}{A} = \frac{L_\odot}{2\pi c G M_\odot} \qquad (\text{与距太阳的距离 } r \text{ 完全无关！})
-  $$
-  代入数值 <span class="arithmatex">\(L_\odot = 3.83 \times 10^{26}\text{ W}, \ M_\odot = 1.99 \times 10^{30}\text{ kg}, \ G = 6.67 \times 10^{-11}\text{ N}\cdot\text{m}^2/\text{kg}^2, \ c = 3.00 \times 10^8\text{ m/s}\)</span>：
-  $$
-  \frac{m}{A} = \frac{3.83 \times 10^{26}}{2\pi \times (3.00 \times 10^8) \times (6.67 \times 10^{-11}) \times (1.99 \times 10^{30})} \approx 1.53 \times 10^{-3}\text{ kg/m}^2 = 1.53\text{ g/m}^2
-  $$</li>
-<li><strong>(c) 垂直于入射光束的横向升力分量 <span class="arithmatex">\(F_\perp\)</span> 及最佳倾角 <span class="arithmatex">\(\theta\)</span></strong>：
-  由于总力 <span class="arithmatex">\(\vec{F}\)</span> 沿法线 <span class="arithmatex">\(\hat{n}\)</span>（与光束夹角为 <span class="arithmatex">\(\theta\)</span>），其垂直于光束方向的横向分量大小为：
-  $$
-  F_\perp(\theta) = F \sin\theta = \frac{2IA}{c}\cos^2\theta \sin\theta
-  $$
-  对 <span class="arithmatex">\(\theta\)</span> 求导令其为零：<span class="arithmatex">\(\frac{d}{d\theta}(\cos^2\theta\sin\theta) = \cos\theta(-2\sin^2\theta + \cos^2\theta) = 0 \implies \tan^2\theta = \frac{1}{2}\)</span>。
-  因此当倾角为：
-  $$
-  \theta = \arctan\left(\frac{1}{\sqrt{2}}\right) = \arcsin\left(\frac{1}{\sqrt{3}}\right) \approx 35.26^\circ
-  $$
-  时，横向控制力达到最大值 <span class="arithmatex">\(F_{\perp,\max} = \dfrac{4}{3\sqrt{3}}\dfrac{IA}{c} \approx 0.770\,\dfrac{IA}{c}\)</span>（太阳帆正是利用这一横向分力来改变轨道角动量，实现星际变轨航行的！）。</li>
+  注意到<strong>光压力与万有引力均严格按 <span class="arithmatex">\(1/r^2\)</span> 衰减</strong>！令二力平衡，距离 <span class="arithmatex">\(r^2\)</span> 直接消去：</li>
 </ul>
+<div class="arithmatex">\[
+\frac{L_\odot A}{2\pi c r^2} = \frac{G M_\odot m}{r^2} \implies \frac{m}{A} = \frac{L_\odot}{2\pi c G M_\odot} \qquad (\text{与距太阳的距离 } r \text{ 完全无关！})
+\]</div>
+<p>代入数值 <span class="arithmatex">\(L_\odot = 3.83 \times 10^{26}\text{ W}, \ M_\odot = 1.99 \times 10^{30}\text{ kg}, \ G = 6.67 \times 10^{-11}\text{ N}\cdot\text{m}^2/\text{kg}^2, \ c = 3.00 \times 10^8\text{ m/s}\)</span>：</p>
+<div class="arithmatex">\[
+\frac{m}{A} = \frac{3.83 \times 10^{26}}{2\pi \times (3.00 \times 10^8) \times (6.67 \times 10^{-11}) \times (1.99 \times 10^{30})} \approx 1.53 \times 10^{-3}\text{ kg/m}^2 = 1.53\text{ g/m}^2
+\]</div>
+<ul>
+<li><strong>(c) 垂直于入射光束的横向升力分量 <span class="arithmatex">\(F_\perp\)</span> 及最佳倾角 <span class="arithmatex">\(\theta\)</span></strong>：
+  由于总力 <span class="arithmatex">\(\vec{F}\)</span> 沿法线 <span class="arithmatex">\(\hat{n}\)</span>（与光束夹角为 <span class="arithmatex">\(\theta\)</span>），其垂直于光束方向的横向分量大小为：</li>
+</ul>
+<div class="arithmatex">\[
+F_\perp(\theta) = F \sin\theta = \frac{2IA}{c}\cos^2\theta \sin\theta
+\]</div>
+<p>对 <span class="arithmatex">\(\theta\)</span> 求导令其为零：<span class="arithmatex">\(\frac{d}{d\theta}(\cos^2\theta\sin\theta) = \cos\theta(-2\sin^2\theta + \cos^2\theta) = 0 \implies \tan^2\theta = \frac{1}{2}\)</span>。
+  因此当倾角为：</p>
+<div class="arithmatex">\[
+\theta = \arctan\left(\frac{1}{\sqrt{2}}\right) = \arcsin\left(\frac{1}{\sqrt{3}}\right) \approx 35.26^\circ
+\]</div>
+<p>时，横向控制力达到最大值 <span class="arithmatex">\(F_{\perp,\max} = \dfrac{4}{3\sqrt{3}}\dfrac{IA}{c} \approx 0.770\,\dfrac{IA}{c}\)</span>（太阳帆正是利用这一横向分力来改变轨道角动量，实现星际变轨航行的！）。</p>
 </details>
 
 

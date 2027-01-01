@@ -3693,41 +3693,47 @@
 </div>
 <ul>
 <li><strong>数学空间推广</strong>：第 17 章的干涉叠加位于二维实空间 <span class="arithmatex">\(\mathbb{R}^2\)</span>（等价于 <span class="arithmatex">\(\mathbb{C}^1\)</span>）；引入偏振自由度后，态空间推广为由 <span class="arithmatex">\(\lvert H\rangle, \lvert V\rangle\)</span> 张成的<strong>二维复矢量空间 <span class="arithmatex">\(\mathbb{C}^2\)</span></strong>（即直和 <span class="arithmatex">\(\mathbb{C}^1 \oplus \mathbb{C}^1\)</span>；<em>注：原课件/讲义中误印为张量积 <span class="arithmatex">\(\mathbb{C}^1 \otimes \mathbb{C}^1\)</span></em>）。</li>
-<li><strong>复内积与正交性</strong>：定义 <span class="arithmatex">\(\langle A \vert B \rangle \equiv \tilde{A}^* \cdot \tilde{B}\)</span>。三组典型基底均满足正交归一关系：
-  $$
-  \langle H \vert V \rangle = \langle D \vert A \rangle = \langle L \vert R \rangle = 0
-  $$
-  任意偏振态均可表示为任一组正交基的复线性组合——这一数学结构直接预告了量子力学中的态矢量与叠加原理。</li>
+<li><strong>复内积与正交性</strong>：定义 <span class="arithmatex">\(\langle A \vert B \rangle \equiv \tilde{A}^* \cdot \tilde{B}\)</span>。三组典型基底均满足正交归一关系：</li>
 </ul>
+<div class="arithmatex">\[
+\langle H \vert V \rangle = \langle D \vert A \rangle = \langle L \vert R \rangle = 0
+\]</div>
+<p>任意偏振态均可表示为任一组正交基的复线性组合——这一数学结构直接预告了量子力学中的态矢量与叠加原理。</p>
 <details>
 <summary>展开推导：用对角基 $\lvert D\rangle, \lvert A\rangle$ 表示右旋圆偏振光 $\lvert R\rangle$（讲义 §6.1.1）</summary>
 <ol>
-<li>先反解 <span class="arithmatex">\(\lvert H\rangle, \lvert V\rangle\)</span>：
-   $$
-   \lvert H\rangle = \frac{1}{\sqrt{2}}(\lvert D\rangle + \lvert A\rangle), \qquad \lvert V\rangle = \frac{1}{\sqrt{2}}(\lvert D\rangle - \lvert A\rangle)
-   $$</li>
-<li>代入 <span class="arithmatex">\(\lvert R\rangle = \dfrac{1}{\sqrt{2}}(\lvert H\rangle - i\lvert V\rangle)\)</span>：
-   $$
-   \lvert R\rangle = \frac{1}{2}\big[(1 - i)\lvert D\rangle + (1 + i)\lvert A\rangle\big] = \frac{1}{\sqrt{2}}\left(e^{-i\pi/4}\lvert D\rangle + e^{i\pi/4}\lvert A\rangle\right)
-   $$</li>
-<li>展开为实电场检验（可见单独的整体相位常被忽略，但两分量之间的<strong>相对相位</strong>叠加时至关重要）：
-   $$
-   \begin{aligned}
-   \vec{E}_D &amp;= \frac{E_0}{\sqrt{2}}(\hat{i} + \hat{j})\cos!\left(kz - \omega t - \frac{\pi}{4}\right), \
-   \vec{E}_A &amp;= \frac{E_0}{\sqrt{2}}(\hat{i} - \hat{j})\cos!\left(kz - \omega t + \frac{\pi}{4}\right).
-   \end{aligned}
-   $$
-   利用和差化积相加即得 <span class="arithmatex">\(\vec{E}_D + \vec{E}_A = E_0\big[\hat{i}\cos(kz - \omega t) + \hat{j}\sin(kz - \omega t)\big]\)</span>，确为右旋圆偏振光。</li>
+<li>先反解 <span class="arithmatex">\(\lvert H\rangle, \lvert V\rangle\)</span>：</li>
 </ol>
+<div class="arithmatex">\[
+\lvert H\rangle = \frac{1}{\sqrt{2}}(\lvert D\rangle + \lvert A\rangle), \qquad \lvert V\rangle = \frac{1}{\sqrt{2}}(\lvert D\rangle - \lvert A\rangle)
+\]</div>
+<ol>
+<li>代入 <span class="arithmatex">\(\lvert R\rangle = \dfrac{1}{\sqrt{2}}(\lvert H\rangle - i\lvert V\rangle)\)</span>：</li>
+</ol>
+<div class="arithmatex">\[
+\lvert R\rangle = \frac{1}{2}\big[(1 - i)\lvert D\rangle + (1 + i)\lvert A\rangle\big] = \frac{1}{\sqrt{2}}\left(e^{-i\pi/4}\lvert D\rangle + e^{i\pi/4}\lvert A\rangle\right)
+\]</div>
+<ol>
+<li>展开为实电场检验（可见单独的整体相位常被忽略，但两分量之间的<strong>相对相位</strong>叠加时至关重要）：</li>
+</ol>
+<div class="arithmatex">\[
+\begin{aligned}
+\vec{E}_D &amp;= \frac{E_0}{\sqrt{2}}(\hat{i} + \hat{j})\cos\!\left(kz - \omega t - \frac{\pi}{4}\right), \\
+\vec{E}_A &amp;= \frac{E_0}{\sqrt{2}}(\hat{i} - \hat{j})\cos\!\left(kz - \omega t + \frac{\pi}{4}\right).
+\end{aligned}
+\]</div>
+<p>利用和差化积相加即得 <span class="arithmatex">\(\vec{E}_D + \vec{E}_A = E_0\big[\hat{i}\cos(kz - \omega t) + \hat{j}\sin(kz - \omega t)\big]\)</span>，确为右旋圆偏振光。</p>
 </details>
 <hr />
 <h2 id="2-light-trains-coherence-natural-light">2 光波列、相干性与自然光 (Light Trains, Coherence &amp; Natural Light)<a class="headerlink" href="#2-light-trains-coherence-natural-light" title="Permanent link">&para;</a></h2>
 <h3 id="21">2.1 准单色波列与理想单色光<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
 <ul>
-<li><strong>非激光光源（准单色波列，Quasimonochromatic light trains）</strong>：真实光源发射的是一系列相位随机衔接的有限长波列，其频谱振幅（或光强）大致呈钟形高斯分布（谱宽 <span class="arithmatex">\(\Delta\omega = 2\pi\Delta\nu\)</span>）。单段波列的平均持续时间称为<strong>相干时间（Coherence time）</strong>：
-  $$
-  \Delta t_c = \frac{1}{\Delta\nu}
-  $$</li>
+<li><strong>非激光光源（准单色波列，Quasimonochromatic light trains）</strong>：真实光源发射的是一系列相位随机衔接的有限长波列，其频谱振幅（或光强）大致呈钟形高斯分布（谱宽 <span class="arithmatex">\(\Delta\omega = 2\pi\Delta\nu\)</span>）。单段波列的平均持续时间称为<strong>相干时间（Coherence time）</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+\Delta t_c = \frac{1}{\Delta\nu}
+\]</div>
+<ul>
 <li><strong>理想单色平面波</strong>：对应无限长波列，分解为任意两个正交分量后必然同频且保持恒定相位差 <span class="arithmatex">\(\epsilon\)</span>，因此<strong>理想单色平面波必定是完全偏振光</strong>。</li>
 <li><strong>激光实例</strong>：在严格控温与减振条件下，连续波 He-Ne 气体激光器（<span class="arithmatex">\(\lambda_0 = 1153\)</span> nm）曾实现约 <span class="arithmatex">\(8 \times 10^{-14}\)</span> 的短期频率稳定度（Jaseja et al., <em>PRL</em> <strong>10</strong>, 165, 1963），对应极窄线宽约 <span class="arithmatex">\(\Delta\nu \approx 20\)</span> Hz。</li>
 </ul>
@@ -3744,14 +3750,18 @@
 <h3 id="31-maluss-law">3.1 偏振片与马吕斯定律 (Malus's Law)<a class="headerlink" href="#31-maluss-law" title="Permanent link">&para;</a></h3>
 <p>偏振片（Polaroid sheet，由 Edwin Land 于 1932 年在本科期间发明）通过在塑料基底中嵌入定向排列的长链分子，<strong>透射平行于偏振化方向（透光轴）的电场分量，吸收垂直分量</strong>。</p>
 <ol>
-<li><strong>自然光通过单个偏振片</strong>：因任意正交分解下两分量平均光强相等，出射光变为沿透光轴的线偏振光，光强减半：
-   $$
-   I = \frac{I_0}{2}
-   $$</li>
-<li><strong>线偏振光通过检偏器（马吕斯定律）</strong>：设入射偏振光偏振方向与透光轴夹角为 <span class="arithmatex">\(\theta\)</span>，仅分量 <span class="arithmatex">\(E_\parallel = E_0\cos\theta\)</span> 透过，故出射光强为：
-   $$
-   I = I_0\cos^2\theta
-   $$</li>
+<li><strong>自然光通过单个偏振片</strong>：因任意正交分解下两分量平均光强相等，出射光变为沿透光轴的线偏振光，光强减半：</li>
+</ol>
+<div class="arithmatex">\[
+I = \frac{I_0}{2}
+\]</div>
+<ol>
+<li><strong>线偏振光通过检偏器（马吕斯定律）</strong>：设入射偏振光偏振方向与透光轴夹角为 <span class="arithmatex">\(\theta\)</span>，仅分量 <span class="arithmatex">\(E_\parallel = E_0\cos\theta\)</span> 透过，故出射光强为：</li>
+</ol>
+<div class="arithmatex">\[
+I = I_0\cos^2\theta
+\]</div>
+<ol>
 <li><strong>起偏器 <span class="arithmatex">\(P_1\)</span> 与检偏器 <span class="arithmatex">\(P_2\)</span> 组合</strong>：</li>
 <li>透光轴<strong>平行</strong>（<span class="arithmatex">\(\theta = 0^\circ\)</span>）：透过 <span class="arithmatex">\(P_1\)</span> 的光全部透过 <span class="arithmatex">\(P_2\)</span>（<span class="arithmatex">\(I_2 = I_1 = I_0/2\)</span>）；</li>
 <li>透光轴<strong>正交（Crossed，<span class="arithmatex">\(\theta = 90^\circ\)</span>）</strong>：理想情况下无光透过（<span class="arithmatex">\(I_2 = 0\)</span>）。</li>
@@ -3782,19 +3792,25 @@
 <p><span class="arithmatex">\(\Delta\theta\)</span> 越小，透过光强比越大（<span class="arithmatex">\(\Delta\theta = 0^\circ\)</span> 最大为 <span class="arithmatex">\(1/2\)</span>，<span class="arithmatex">\(\Delta\theta = 90^\circ\)</span> 为 <span class="arithmatex">\(0\)</span>）。<em>（注：课件第 25 页图 <code>(a)–(d)</code> 中各虚线的顺/逆时针倾角及基准轴需直接对照原图读出 <span class="arithmatex">\(\theta_1, \theta_2\)</span> 后代入比较，避免误判方向。）</em></p>
 <h4 id="2">第 2 题：三偏振片系统（精确计算）<a class="headerlink" href="#2" title="Permanent link">&para;</a></h4>
 <p><strong>题意</strong>：自然光（光强 <span class="arithmatex">\(I_0\)</span>）依次穿过三片偏振片：<span class="arithmatex">\(P_1\)</span> 透光轴平行 <span class="arithmatex">\(y\)</span> 轴；<span class="arithmatex">\(P_2\)</span> 透光轴相对 <span class="arithmatex">\(y\)</span> 轴逆时针转过 60°；<span class="arithmatex">\(P_3\)</span> 透光轴平行 <span class="arithmatex">\(x\)</span> 轴。求出射光强占比 <span class="arithmatex">\(I_3 / I_0\)</span>。</p>
-<p><strong>解答</strong>：
-1. 穿过 <span class="arithmatex">\(P_1\)</span>（自然光起偏）：
-   $$
-   I_1 = \frac{1}{2}I_0
-   $$
-2. 穿过 <span class="arithmatex">\(P_2\)</span>（与 <span class="arithmatex">\(P_1\)</span> 夹角 <span class="arithmatex">\(\theta_1 = 60^\circ\)</span>）：
-   $$
-   I_2 = I_1\cos^2 60^\circ = \frac{1}{2}I_0 \cdot \left(\frac{1}{2}\right)^2 = \frac{1}{8}I_0
-   $$
-3. 穿过 <span class="arithmatex">\(P_3\)</span>（与 <span class="arithmatex">\(P_2\)</span> 夹角 <span class="arithmatex">\(\theta_2 = 90^\circ - 60^\circ = 30^\circ\)</span>）：
-   $$
-   I_3 = I_2\cos^2 30^\circ = \frac{1}{8}I_0 \cdot \left(\frac{\sqrt{3}}{2}\right)^2 = \frac{3}{32}I_0 \approx 0.0938\,I_0
-   $$</p>
+<p><strong>解答</strong>：</p>
+<ol>
+<li>穿过 <span class="arithmatex">\(P_1\)</span>（自然光起偏）：</li>
+</ol>
+<div class="arithmatex">\[
+I_1 = \frac{1}{2}I_0
+\]</div>
+<ol>
+<li>穿过 <span class="arithmatex">\(P_2\)</span>（与 <span class="arithmatex">\(P_1\)</span> 夹角 <span class="arithmatex">\(\theta_1 = 60^\circ\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+I_2 = I_1\cos^2 60^\circ = \frac{1}{2}I_0 \cdot \left(\frac{1}{2}\right)^2 = \frac{1}{8}I_0
+\]</div>
+<ol>
+<li>穿过 <span class="arithmatex">\(P_3\)</span>（与 <span class="arithmatex">\(P_2\)</span> 夹角 <span class="arithmatex">\(\theta_2 = 90^\circ - 60^\circ = 30^\circ\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+I_3 = I_2\cos^2 30^\circ = \frac{1}{8}I_0 \cdot \left(\frac{\sqrt{3}}{2}\right)^2 = \frac{3}{32}I_0 \approx 0.0938\,I_0
+\]</div>
 <p><em>(物理趣点：原本 <span class="arithmatex">\(P_1 \perp P_3\)</span> 会完全挡光，但夹入斜置的 <span class="arithmatex">\(P_2\)</span> 后透光率变为 3/32 ≈ 9.38%，这是因为 <span class="arithmatex">\(P_2\)</span> 对偏振态作了投影旋转。)</em></p>
 </details>
 <hr />
@@ -3877,9 +3893,11 @@
 </tbody>
 </table>
 <h3 id="43-nicol-prism">4.3 尼科耳棱镜 (Nicol Prism)<a class="headerlink" href="#43-nicol-prism" title="Permanent link">&para;</a></h3>
-<p>将两块按特定角度切割的方解石晶体用加拿大树胶粘合而成（双折射 + 全反射起偏）：
-* <strong>折射率参数</strong>：加拿大树胶 <span class="arithmatex">\(n = 1.55\)</span>；方解石 <span class="arithmatex">\(n_o = 1.658\)</span>，<span class="arithmatex">\(n_e = 1.486\)</span>。
-* <strong>工作原理</strong>：对 o 光而言是从光密射向光疏介质，临界角 <span class="arithmatex">\(\theta_c = \arcsin(1.55 / 1.658) \approx 69.2^\circ\)</span>。设计切角使 o 光以约 76°（大于临界角）射向树胶层而发生<strong>全内反射</strong>被旁路吸收；e 光（有效折射率低于树胶）直接透射而出，获得高质量的线偏振光。</p>
+<p>将两块按特定角度切割的方解石晶体用加拿大树胶粘合而成（双折射 + 全反射起偏）：</p>
+<ul>
+<li><strong>折射率参数</strong>：加拿大树胶 <span class="arithmatex">\(n = 1.55\)</span>；方解石 <span class="arithmatex">\(n_o = 1.658\)</span>，<span class="arithmatex">\(n_e = 1.486\)</span>。</li>
+<li><strong>工作原理</strong>：对 o 光而言是从光密射向光疏介质，临界角 <span class="arithmatex">\(\theta_c = \arcsin(1.55 / 1.658) \approx 69.2^\circ\)</span>。设计切角使 o 光以约 76°（大于临界角）射向树胶层而发生<strong>全内反射</strong>被旁路吸收；e 光（有效折射率低于树胶）直接透射而出，获得高质量的线偏振光。</li>
+</ul>
 <h3 id="44-waveplates-elliptical-polarization">4.4 波晶片与椭圆/圆偏振光 (Waveplates &amp; Elliptical Polarization)<a class="headerlink" href="#44-waveplates-elliptical-polarization" title="Permanent link">&para;</a></h3>
 <p><strong>波晶片（Waveplate）</strong>是光轴平行于表面的均匀双折射晶体薄片，厚度为 <span class="arithmatex">\(d\)</span>。单色光（真空波长 <span class="arithmatex">\(\lambda\)</span>）垂直入射后，分解为振动正交的 o 光与 e 光，两者同向行进并积累光程差 <span class="arithmatex">\(\delta\)</span> 与相位差 <span class="arithmatex">\(\Delta\varphi\)</span>：</p>
 <div class="arithmatex">\[
@@ -3968,20 +3986,22 @@
 <p><strong>解答</strong>：
 圆偏振光要求 <span class="arithmatex">\(\alpha = \pi/4\)</span>（即 <span class="arithmatex">\(A_{o1} = A_{e1} = \frac{\sqrt{2}}{2}A\)</span>），且 <span class="arithmatex">\(\Delta\varphi = k\pi + \pi/2\)</span>，故 <span class="arithmatex">\(\cos(\Delta\varphi + \pi) = \cos(\Delta\varphi) = 0\)</span>。</p>
 <ol>
-<li><strong><span class="arithmatex">\(P_1 \perp P_2\)</span> 时</strong>：<span class="arithmatex">\(A_{e2} = A_{o2} = A\sin\alpha\cos\alpha = \frac{1}{2}A\)</span>，由余弦叠加公式：
-   $$
-   A_2 = \sqrt{A_{e2}^2 + A_{o2}^2 + 2A_{e2}A_{o2}\cos(\Delta\varphi + \pi)} = \sqrt{2}A\sin\alpha\cos\alpha = \frac{\sqrt{2}}{2}A
-   $$</li>
-<li><strong><span class="arithmatex">\(P_1\)</span> 与 <span class="arithmatex">\(P_2\)</span> 不正交时</strong>（设 <span class="arithmatex">\(P_2\)</span> 与波晶片光轴夹角为任意 <span class="arithmatex">\(\beta\)</span>）：
-   $$
-   A_{e2} = A_{e1}\cos\beta = \frac{\sqrt{2}}{2}A\cos\beta, \qquad A_{o2} = A_{o1}\sin\beta = \frac{\sqrt{2}}{2}A\sin\beta
-   $$
-   仍因 <span class="arithmatex">\(\cos(\Delta\varphi + \pi) = 0\)</span>，交叉干涉项为零：
-   $$
-   A_2 = \sqrt{A_{e2}^2 + A_{o2}^2} = \sqrt{\frac{A^2}{2}(\cos^2\beta + \sin^2\beta)} = \frac{\sqrt{2}}{2}A
-   $$
-   <strong>结论</strong>：圆偏振光通过旋转的检偏器 <span class="arithmatex">\(P_2\)</span> 时，透射振幅与光强保持恒定（<span class="arithmatex">\(I_2 = I_1/2\)</span>），与 <span class="arithmatex">\(\beta\)</span> 无关。</li>
+<li><strong><span class="arithmatex">\(P_1 \perp P_2\)</span> 时</strong>：<span class="arithmatex">\(A_{e2} = A_{o2} = A\sin\alpha\cos\alpha = \frac{1}{2}A\)</span>，由余弦叠加公式：</li>
 </ol>
+<div class="arithmatex">\[
+A_2 = \sqrt{A_{e2}^2 + A_{o2}^2 + 2A_{e2}A_{o2}\cos(\Delta\varphi + \pi)} = \sqrt{2}A\sin\alpha\cos\alpha = \frac{\sqrt{2}}{2}A
+\]</div>
+<ol>
+<li><strong><span class="arithmatex">\(P_1\)</span> 与 <span class="arithmatex">\(P_2\)</span> 不正交时</strong>（设 <span class="arithmatex">\(P_2\)</span> 与波晶片光轴夹角为任意 <span class="arithmatex">\(\beta\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+A_{e2} = A_{e1}\cos\beta = \frac{\sqrt{2}}{2}A\cos\beta, \qquad A_{o2} = A_{o1}\sin\beta = \frac{\sqrt{2}}{2}A\sin\beta
+\]</div>
+<p>仍因 <span class="arithmatex">\(\cos(\Delta\varphi + \pi) = 0\)</span>，交叉干涉项为零：</p>
+<div class="arithmatex">\[
+A_2 = \sqrt{A_{e2}^2 + A_{o2}^2} = \sqrt{\frac{A^2}{2}(\cos^2\beta + \sin^2\beta)} = \frac{\sqrt{2}}{2}A
+\]</div>
+<p><strong>结论</strong>：圆偏振光通过旋转的检偏器 <span class="arithmatex">\(P_2\)</span> 时，透射振幅与光强保持恒定（<span class="arithmatex">\(I_2 = I_1/2\)</span>），与 <span class="arithmatex">\(\beta\)</span> 无关。</p>
 </details>
 <h3 id="52-artificial-birefringence">5.2 人为双折射 (Artificial Birefringence)<a class="headerlink" href="#52-artificial-birefringence" title="Permanent link">&para;</a></h3>
 <p>部分原本各向同性的非晶体或液体，在外场作用下可产生双折射：</p>
@@ -4014,51 +4034,97 @@
 <div class="arithmatex">\[
 \varphi = ad
 \]</div>
-<p>其中 <span class="arithmatex">\(a\)</span> 为旋光率（部分教材记作 <span class="arithmatex">\(\alpha\)</span>），<span class="arithmatex">\(d\)</span> 为介质厚度。
-* <strong>色散特征</strong>：沿光轴方向，1 mm 厚石英片对红光、黄光、紫光的旋光角分别约为 <strong>15°</strong>、<strong>21.7°</strong>、<strong>51°</strong>。
-* <strong>溶液浓度测定</strong>：对糖溶液等旋光溶液，旋转角还与溶液浓度成正比（可用于旋光仪测糖度）。</p>
+<p>其中 <span class="arithmatex">\(a\)</span> 为旋光率（部分教材记作 <span class="arithmatex">\(\alpha\)</span>），<span class="arithmatex">\(d\)</span> 为介质厚度。</p>
+<ul>
+<li><strong>色散特征</strong>：沿光轴方向，1 mm 厚石英片对红光、黄光、紫光的旋光角分别约为 <strong>15°</strong>、<strong>21.7°</strong>、<strong>51°</strong>。</li>
+<li><strong>溶液浓度测定</strong>：对糖溶液等旋光溶液，旋转角还与溶液浓度成正比（可用于旋光仪测糖度）。</li>
+</ul>
 <hr />
 <h2 id="6-homework-10-p10-1-p10-3">6 课后作业重点精解 (Homework 10: P10-1 ～ P10-3)<a class="headerlink" href="#6-homework-10-p10-1-p10-3" title="Permanent link">&para;</a></h2>
-<div class="admonition tip">
-<p class="admonition-title">题面核对说明</p>
-<p>当前上下文未附带 <code>homework10_25.pdf</code> 原件，仅保留此前记录的题型范围（P10-1、P10-3：偏振太阳镜与部分偏振光分量；P10-2：三偏振片马吕斯定律曲线读图）。下方提供通用解题框架，贴出原题数据或图像即可补算精确结果。</p>
-</div>
 <details>
-<summary>P10-1 &amp; P10-3: 部分偏振光分量分解与偏振太阳镜原理（通用公式）</summary>
-<p>将入射部分偏振光（总光强 <span class="arithmatex">\(I_0\)</span>）分解为<strong>非偏振（自然光）分量 <span class="arithmatex">\(I_u\)</span></strong> 与<strong>线偏振分量 <span class="arithmatex">\(I_p\)</span></strong>，满足 <span class="arithmatex">\(I_0 = I_u + I_p\)</span>。</p>
-<ol>
-<li><strong>透过偏振片的光强随角度 <span class="arithmatex">\(\theta\)</span>（相对 <span class="arithmatex">\(I_p\)</span> 振动方向）的变化</strong>：
-   $$
-   I(\theta) = \frac{1}{2}I_u + I_p\cos^2\theta
-   $$</li>
-<li><strong>由极大/极小透射光强反解两分量与偏振度</strong>：</li>
-<li>最大透射光强（<span class="arithmatex">\(\theta = 0^\circ\)</span>）：<span class="arithmatex">\(I_{\max} = \dfrac{1}{2}I_u + I_p\)</span>；</li>
-<li>最小透射光强（<span class="arithmatex">\(\theta = 90^\circ\)</span>）：<span class="arithmatex">\(I_{\min} = \dfrac{1}{2}I_u\)</span>；</li>
-<li>反解得：<span class="arithmatex">\(I_u = 2I_{\min}\)</span>，<span class="arithmatex">\(I_p = I_{\max} - I_{\min}\)</span>，总光强 <span class="arithmatex">\(I_0 = I_{\max} + I_{\min}\)</span>；</li>
-<li><strong>偏振度</strong>：<span class="arithmatex">\(P = \dfrac{I_p}{I_u + I_p} = \dfrac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}}\)</span>。</li>
-<li><strong>偏振太阳镜减弱眩光</strong>：太阳光经水平路面/水面掠射反射后主要变为<strong>水平线偏振光</strong>（近布儒斯特角时几乎完全水平偏振）；因此偏振太阳镜的透光轴应设为<strong>竖直方向</strong>，以最大程度阻挡水平眩光反射分量，同时透过约 50% 的环境自然光。</li>
-</ol>
+<summary>P10-1: 海滩部分偏振光与偏振太阳镜 `(a)` 站立 / `(b)` 侧躺</summary>
+<p><strong>题目（原题直译）</strong>：海滩上由于沙子和海面反射，光通常是部分偏振的。某日傍晚，电场矢量的<strong>水平分量振幅是竖直分量振幅的 <span class="arithmatex">\(2.3\)</span> 倍</strong>（<span class="arithmatex">\(E_h = 2.3 E_v\)</span>）。一位站立的游客戴上能<strong>完全消除水平分量</strong>的偏振太阳镜（即透光轴竖直）。求：</p>
+<ul>
+<li><strong>(a)</strong> 戴上太阳镜后进入眼睛的光强占原来的几分之几？</li>
+<li><strong>(b)</strong> 若游客仍戴着这副眼镜<strong>侧躺</strong>下来，进入眼睛的光强占原来的几分之几？</li>
+</ul>
+<p><strong>解题思路</strong>：光强正比于电场振幅的平方（<span class="arithmatex">\(I \propto E^2\)</span>），切忌误用振幅比 <span class="arithmatex">\(1 : 2.3\)</span> 直接当光强比！</p>
+<p><strong>详细解答</strong>：
+设竖直分量振幅为 <span class="arithmatex">\(E_v\)</span>，则水平分量振幅 <span class="arithmatex">\(E_h = 2.3 E_v\)</span>。未戴太阳镜时总光强为：</p>
+<div class="arithmatex">\[
+I_0 \propto E_v^2 + E_h^2 = E_v^2 + (2.3 E_v)^2 = (1 + 5.29)E_v^2 = 6.29\,E_v^2
+\]</div>
+<ul>
+<li><strong>(a) 站立（太阳镜透光轴竖直，仅透过 <span class="arithmatex">\(E_v\)</span>）</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+\frac{I_a}{I_0} = \frac{E_v^2}{E_v^2 + E_h^2} = \frac{1}{1 + 2.3^2} = \frac{1}{6.29} \approx \mathbf{0.159 \;(15.9\%)}
+\]</div>
+<ul>
+<li><strong>(b) 侧躺（太阳镜随之旋转 <span class="arithmatex">\(90^\circ\)</span>，透光轴变水平，仅透过 <span class="arithmatex">\(E_h\)</span>）</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+\frac{I_b}{I_0} = \frac{E_h^2}{E_v^2 + E_h^2} = \frac{5.29}{6.29} \approx \mathbf{0.841 \;(84.1\%)}
+\]</div>
+<blockquote>
+<p><strong>物理洞察</strong>：歪头看水面反光时偏振太阳镜反而会“失效”放进 84.1% 的强眩光，正是因为透光轴跟着头部转成水平方向了！（两结果之和恰好 <span class="arithmatex">\(15.9\% + 84.1\% = 100\%\)</span>，可快速验算。）</p>
+</blockquote>
 </details>
 <details>
-<summary>P10-2: 三偏振片马吕斯定律曲线读图（通用模板）</summary>
-<p>典型设置：自然光（光强 <span class="arithmatex">\(I_0\)</span>）依次经过 <span class="arithmatex">\(P_1, P_2, P_3\)</span> 三片偏振片，通常固定 <span class="arithmatex">\(P_1, P_3\)</span> 夹角（如正交 <span class="arithmatex">\(90^\circ\)</span> 或已知角 <span class="arithmatex">\(\phi\)</span>），连续旋转中间片 <span class="arithmatex">\(P_2\)</span>（设 <span class="arithmatex">\(P_2\)</span> 与 <span class="arithmatex">\(P_1\)</span> 夹角为 <span class="arithmatex">\(\theta\)</span>），读取透射光强曲线 <span class="arithmatex">\(I_3(\theta)\)</span>：</p>
+<summary>P10-2: 三偏振片马吕斯定律曲线读图（$\theta_2 = 90^\circ$ 透射比例）</summary>
+<p><strong>题目（原题直译，据 <code>homework10_25.pdf</code> p. 3 原图读取）</strong>：自然光（初始光强 <span class="arithmatex">\(I_0\)</span>）依次穿过三片偏振片 <span class="arithmatex">\(P_1, P_2, P_3\)</span>，它们的透光轴相对 <span class="arithmatex">\(+y\)</span> 轴逆时针转角为 <span class="arithmatex">\(\theta_1, \theta_2, \theta_3\)</span>。其中 <span class="arithmatex">\(\theta_1, \theta_3\)</span> 固定，<span class="arithmatex">\(\theta_2\)</span> 可变。右图给出出射光强 <span class="arithmatex">\(I\)</span> 随 <span class="arithmatex">\(\theta_2\)</span>（<span class="arithmatex">\(0^\circ \sim 180^\circ\)</span>，每格 <span class="arithmatex">\(20^\circ\)</span>）的变化曲线：曲线在 <strong><span class="arithmatex">\(\theta_2 = 60^\circ\)</span></strong> 与 <strong><span class="arithmatex">\(\theta_2 = 140^\circ\)</span></strong> 两处降为零，较大峰位于约 <span class="arithmatex">\(10^\circ\)</span> 处、较小峰位于约 <span class="arithmatex">\(100^\circ\)</span> 处（峰高比约 <span class="arithmatex">\(2:1\)</span>）。求当 <strong><span class="arithmatex">\(\theta_2 = 90^\circ\)</span></strong> 时，透射光强占初始光强 <span class="arithmatex">\(I_0\)</span> 的百分比。</p>
+<p><strong>解题思路</strong>：连续两次应用马吕斯定律得 <span class="arithmatex">\(I(\theta_2) = \frac{1}{2}I_0\cos^2(\theta_2 - \theta_1)\cos^2(\theta_3 - \theta_2)\)</span>；<strong>两个零点恰好对应 <span class="arithmatex">\(\theta_2\)</span> 分别垂直于 <span class="arithmatex">\(P_1\)</span> 与 <span class="arithmatex">\(P_3\)</span></strong>，立刻反解出 <span class="arithmatex">\(\theta_1\)</span> 与 <span class="arithmatex">\(\theta_3\)</span>！</p>
+<p><strong>详细解答</strong>：</p>
 <ol>
-<li><strong>透射光强函数</strong>：
-   $$
-   I_3(\theta) = \frac{1}{2}I_0\cos^2\theta\cos^2(\phi - \theta)
-   $$</li>
-<li>若 <span class="arithmatex">\(P_1 \perp P_3\)</span>（<span class="arithmatex">\(\phi = 90^\circ\)</span>），化简为：
-     $$
-     I_3(\theta) = \frac{1}{2}I_0\cos^2\theta\sin^2\theta = \frac{1}{8}I_0\sin^2(2\theta)
-     $$
-     最大值出现在 <span class="arithmatex">\(\theta = 45^\circ, 135^\circ, \dots\)</span>，为 <strong><span class="arithmatex">\(I_{3,\max} = \dfrac{1}{8}I_0\)</span></strong>（12.5%）；零点出现在 <span class="arithmatex">\(\theta = 0^\circ, 90^\circ, 180^\circ\)</span>。</li>
-<li>若 <span class="arithmatex">\(P_1, P_3\)</span> 夹角为一般值 <span class="arithmatex">\(\phi\)</span>，利用积化和差：
-     $$
-     \cos\theta\cos(\phi - \theta) = \frac{1}{2}\big[\cos\phi + \cos(2\theta - \phi)\big]
-     $$
-     最大值在 <span class="arithmatex">\(2\theta = \phi\)</span>（即 <span class="arithmatex">\(P_2\)</span> 平分 <span class="arithmatex">\(P_1, P_3\)</span> 夹角）处取得：<span class="arithmatex">\(I_{3,\max} = \dfrac{1}{2}I_0\cos^4(\phi/2)\)</span>；零点在 <span class="arithmatex">\(\theta = 90^\circ\)</span> 和 <span class="arithmatex">\(\theta = \phi - 90^\circ\)</span> 处。</li>
-<li><strong>读图步骤</strong>：从横轴零点读出 <span class="arithmatex">\(\theta_1\)</span>（与 <span class="arithmatex">\(P_1\)</span> 垂直）和 <span class="arithmatex">\(\theta_3\)</span>（与 <span class="arithmatex">\(P_3\)</span> 垂直）确定两偏振片相对角 <span class="arithmatex">\(\phi\)</span>；再从纵轴峰值 <span class="arithmatex">\(I_{3,\max}\)</span> 与对应角度反解入射光强 <span class="arithmatex">\(I_0\)</span> 或待定夹角。</li>
+<li><strong>由零点反解固定角度 <span class="arithmatex">\(\theta_1, \theta_3\)</span></strong>：
+   曲线在 <span class="arithmatex">\(\theta_2 = 60^\circ\)</span> 和 <span class="arithmatex">\(\theta_2 = 140^\circ\)</span> 处为零，因此两固定透光轴（取模 <span class="arithmatex">\(180^\circ\)</span>）必与它们各差 <span class="arithmatex">\(90^\circ\)</span>：</li>
 </ol>
+<div class="arithmatex">\[
+60^\circ + 90^\circ = \mathbf{150^\circ}, \qquad 140^\circ - 90^\circ = \mathbf{50^\circ}
+\]</div>
+<p><em>(注意：对称性使 <span class="arithmatex">\((\theta_1, \theta_3) = (50^\circ, 150^\circ)\)</span> 与 <span class="arithmatex">\((150^\circ, 50^\circ)\)</span> 给出完全相同的透射光强函数！)</em></p>
+<ol>
+<li><strong>用双峰比值校验读图无误</strong>：</li>
+<li>较小峰 <span class="arithmatex">\(\theta_2 = 100^\circ\)</span>（平分 <span class="arithmatex">\(50^\circ\)</span> 与 <span class="arithmatex">\(150^\circ\)</span>）：<span class="arithmatex">\(\frac{1}{2}\cos^2(50^\circ)\cos^2(50^\circ) = 0.5\cos^4(50^\circ) \approx 8.54\%\)</span>；</li>
+<li>较大峰 <span class="arithmatex">\(\theta_2 = 10^\circ\)</span>（平分 <span class="arithmatex">\(50^\circ\)</span> 与 <span class="arithmatex">\(-30^\circ\)</span>）：<span class="arithmatex">\(\frac{1}{2}\cos^2(-40^\circ)\cos^2(140^\circ) = 0.5\cos^4(40^\circ) \approx 17.22\%\)</span>；</li>
+<li>
+<p>两峰高度比 <span class="arithmatex">\(17.22 / 8.54 \approx \mathbf{2.02}\)</span>，与原图比例（约 <span class="arithmatex">\(2.7 : 1.35\)</span>）完全一致！</p>
+</li>
+<li>
+<p><strong>代入 <span class="arithmatex">\(\theta_2 = 90^\circ\)</span> 计算透射百分比</strong>：</p>
+</li>
+</ol>
+<div class="arithmatex">\[
+\frac{I(90^\circ)}{I_0} = \frac{1}{2}\cos^2(90^\circ - 50^\circ)\cos^2(150^\circ - 90^\circ) = \frac{1}{2}\cos^2(40^\circ)\cos^2(60^\circ)
+\]</div>
+<div class="arithmatex">\[
+= 0.5 \times (0.76604)^2 \times (0.5000)^2 = 0.5 \times 0.58682 \times 0.2500 \approx \mathbf{0.0734 = 7.34\%}
+\]</div>
+</details>
+<details>
+<summary>P10-3: 部分偏振光经旋转偏振片光强变化 5 倍，求偏振光占比</summary>
+<p><strong>题目（原题直译）</strong>：一束部分偏振光可视为<strong>线偏振光（光强 <span class="arithmatex">\(I_p\)</span>）与非偏振光（光强 <span class="arithmatex">\(I_u\)</span>）的混合</strong>。将其垂直射入偏振片并绕光束旋转 <span class="arithmatex">\(360^\circ\)</span>，若透射光强在旋转过程中<strong>变化了 <span class="arithmatex">\(5.0\)</span> 倍</strong>（即 <span class="arithmatex">\(I_{\max} / I_{\min} = 5.0\)</span>），求原光束中<strong>偏振光分量</strong>占总光强的比例。</p>
+<p><strong>解题思路</strong>：自然光过偏振片恒透一半（<span class="arithmatex">\(\frac{1}{2}I_u\)</span>），线偏振光按 <span class="arithmatex">\(\cos^2\theta\)</span> 变化（最大 <span class="arithmatex">\(I_p\)</span>、最小 <span class="arithmatex">\(0\)</span>）。</p>
+<p><strong>详细解答</strong>：</p>
+<ol>
+<li>写极值表达式：</li>
+</ol>
+<div class="arithmatex">\[
+I_{\max} = \frac{1}{2}I_u + I_p, \qquad I_{\min} = \frac{1}{2}I_u
+\]</div>
+<ol>
+<li>代入比值条件 <span class="arithmatex">\(I_{\max} / I_{\min} = 5.0\)</span>：</li>
+</ol>
+<div class="arithmatex">\[
+\frac{\frac{1}{2}I_u + I_p}{\frac{1}{2}I_u} = 1 + \frac{2I_p}{I_u} = 5.0 \implies \frac{2I_p}{I_u} = 4.0 \implies I_p = 2I_u
+\]</div>
+<ol>
+<li>计算偏振光分量占总光强 <span class="arithmatex">\(I_{\text{total}} = I_p + I_u\)</span> 的比例（即<strong>偏振度 <span class="arithmatex">\(P\)</span></strong>）：</li>
+</ol>
+<div class="arithmatex">\[
+\frac{I_p}{I_p + I_u} = \frac{2I_u}{2I_u + I_u} = \mathbf{\frac{2}{3} \approx 66.7\%}
+\]</div>
+<p><em>(快捷记忆公式：偏振度 <span class="arithmatex">\(P = \dfrac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}} = \dfrac{5 - 1}{5 + 1} = \dfrac{4}{6} = \dfrac{2}{3}\)</span>！)</em></p>
 </details>
 
 

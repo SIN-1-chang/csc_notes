@@ -3380,9 +3380,13 @@
 <p><img alt="空腔导体与静电屏蔽" src="../assets/05/conductor_cavity_shield.svg" /></p>
 <p><em>图 5.1　含电荷空腔导体的静电平衡与内外表面感应电荷分布</em></p>
 <ol>
-<li><strong>偏心放置时的对称性解耦（Lecture 5 Slides 17–19 重点辨析）</strong>：
-   若球形金属壳空腔内的点电荷偏离球心（Off-center，例如位于距球心 <span class="arithmatex">\(R/2\)</span> 处），则：</li>
-<li><strong>空腔内壁（Inner wall）</strong>：感应电荷虽然总量恒为 <span class="arithmatex">\(-Q\)</span>，但因点电荷偏心吸引，<strong>分布是不均匀的</strong>（靠近点电荷一侧更密集）；内壁感应电荷的作用是与腔内点电荷共同在金属壳实体及外部空间产生完全相消的零电场。</li>
+<li>
+<p><strong>偏心放置时的对称性解耦（Lecture 5 Slides 17–19 重点辨析）</strong>：
+   若球形金属壳空腔内的点电荷偏离球心（Off-center，例如位于距球心 <span class="arithmatex">\(R/2\)</span> 处），则：</p>
+</li>
+<li>
+<p><strong>空腔内壁（Inner wall）</strong>：感应电荷虽然总量恒为 <span class="arithmatex">\(-Q\)</span>，但因点电荷偏心吸引，<strong>分布是不均匀的</strong>（靠近点电荷一侧更密集）；内壁感应电荷的作用是与腔内点电荷共同在金属壳实体及外部空间产生完全相消的零电场。</p>
+</li>
 <li><strong>导体外壁（Outer wall）</strong>：由于金属实体内部 <span class="arithmatex">\(\vec{E} = \vec{0}\)</span> 彻底阻断了空腔内部与外部的电力联系，在外部无其他电荷时，外壁上的电荷 <span class="arithmatex">\(Q_c + Q\)</span> 完全不受腔内点电荷位置的影响，依然保持<strong>球对称均匀分布</strong>！</li>
 <li><strong>接地屏蔽（Grounding）</strong>：
    将导体与大地相连称为<strong>接地</strong>（Grounding）。地球是一个巨大的导体库，其电势固定为无穷远参考零电势 <span class="arithmatex">\(V = 0\)</span>。当包裹着腔内电荷 <span class="arithmatex">\(+Q\)</span> 的导体壳接地且外部无其他电荷时，导体壳电势变为 <span class="arithmatex">\(V = 0\)</span>（与无穷远处相同），故壳外空间处处 <span class="arithmatex">\(V = 0, \ \vec{E} = \vec{0}\)</span>，外表面上的电荷 <span class="arithmatex">\(+Q\)</span> 全部流入大地（<span class="arithmatex">\(q_{\text{outer}} = 0\)</span>），从而将空腔内部电荷的电场完全屏蔽在空腔之内。</li>
@@ -3431,73 +3435,90 @@
 <p>设无限大接地导体平面位于 <span class="arithmatex">\(z = 0\)</span>（边界条件 <span class="arithmatex">\(V(x, y, 0) = 0\)</span>，且下半空间 <span class="arithmatex">\(z &lt; 0\)</span> 在导体内恒有 <span class="arithmatex">\(\vec{E} = \vec{0}\)</span>），点电荷 <span class="arithmatex">\(+q\)</span> 位于上方 <span class="arithmatex">\((0, 0, d)\)</span> 处（Example 5.3）：</p>
 <ol>
 <li><strong>镜像系统构造与上半空间电势</strong>：
-   去掉导体平面，在下半空间对称位置 <span class="arithmatex">\((0, 0, -d)\)</span> 放置一个镜像电荷 <strong><span class="arithmatex">\(-q\)</span></strong>。该辅助系统在上半空间 <span class="arithmatex">\((z &gt; 0)\)</span> 的电荷分布与原系统完全相同，且在 <span class="arithmatex">\(z = 0\)</span> 平面及无穷远处均满足 <span class="arithmatex">\(V = 0\)</span>。由唯一性定理，上半空间的电势与电场唯一确定为：
-   $$
-   V(x, y, z &gt; 0) = \frac{q}{4\pi\epsilon_0}\left[ \frac{1}{\sqrt{x^2 + y^2 + (z - d)^2}} - \frac{1}{\sqrt{x^2 + y^2 + (z + d)^2}} \right]
-   $$</li>
-<li><strong>导体表面外侧电场与感应面电荷密度 <span class="arithmatex">\(\sigma(x, y)\)</span></strong>：
-   在紧贴导体平面上方 <span class="arithmatex">\(z = 0^+\)</span> 处，电场垂直于平面（只有 <span class="arithmatex">\(z\)</span> 分量）：
-   $$
-   \vec{E}(x, y, z = 0^+) = -\hat{z}\left.\frac{\partial V}{\partial z}\right|_{z=0} = -\hat{z}\frac{qd}{2\pi\epsilon_0(x^2 + y^2 + d^2)^{3/2}}
-   $$
-   由导体表面边界关系 <span class="arithmatex">\(\sigma = \epsilon_0 \hat{n}\cdot\vec{E}(z=0^+) = \epsilon_0 E_z(x, y, 0^+)\)</span>，立即得到导体平面上的<strong>感应面电荷密度</strong>：
-   $$
-   \sigma(x, y) = -\frac{qd}{2\pi(x^2 + y^2 + d^2)^{3/2}}
-   $$
-   在极坐标 <span class="arithmatex">\((r, \phi)\)</span> 下对整个平面积分：<span class="arithmatex">\(\int_0^\infty \sigma(r) 2\pi r\,dr = -qd\int_0^\infty (r^2+d^2)^{-3/2}r\,dr = -q\)</span>，即导体平面上感应出的总电荷恰好等于镜像电荷 <span class="arithmatex">\(-q\)</span>。</li>
-<li><strong>相互作用力与静电能减半机制（Lecture 5 Slide 25 &amp; Exercise 5.9）</strong>：</li>
-<li>点电荷 <span class="arithmatex">\(+q\)</span> 受到导体平面的吸引力等于位于 <span class="arithmatex">\((0, 0, -d)\)</span> 处的镜像电荷 <span class="arithmatex">\(-q\)</span> 对它的库仑引力（间距为 <span class="arithmatex">\(2d\)</span>）：
-     $$
-     \vec{F} = -\frac{1}{4\pi\epsilon_0}\frac{q^2}{(2d)^2}\hat{z} = -\frac{q^2}{16\pi\epsilon_0 d^2}\hat{z}
-     $$</li>
-<li>将 <span class="arithmatex">\(+q\)</span> 从无穷远移至 <span class="arithmatex">\(z = d\)</span> 处，系统的静电势能为：
-     $$
-     U = -\int_\infty^d F_z(z')\,dz' = \int_\infty^d \frac{q^2}{16\pi\epsilon_0 z'^2}\,dz' = -\frac{1}{4\pi\epsilon_0}\frac{q^2}{4d} = \frac{1}{2}\left(-\frac{1}{4\pi\epsilon_0}\frac{q^2}{2d}\right)
-     $$
-     该能量<strong>恰好是没有导体时将 <span class="arithmatex">\(+q\)</span> 与 <span class="arithmatex">\(-q\)</span> 移至相距 <span class="arithmatex">\(2d\)</span> 所需能量的一半</strong>！物理原因在于：双点电荷系统中上下整个全空间都存在电场；而在接地导体板系统中，电场仅存在于上半空间（<span class="arithmatex">\(z &gt; 0\)</span>），下半空间（<span class="arithmatex">\(z &lt; 0\)</span>）内部 <span class="arithmatex">\(\vec{E} = \vec{0}\)</span> 不储存任何电场能（从做功角度看，只移动了真实电荷 <span class="arithmatex">\(+q\)</span>，而导体上的感应电荷是在 <span class="arithmatex">\(V = 0\)</span> 的等势面上移动的，不做功）。</li>
+   去掉导体平面，在下半空间对称位置 <span class="arithmatex">\((0, 0, -d)\)</span> 放置一个镜像电荷 <strong><span class="arithmatex">\(-q\)</span></strong>。该辅助系统在上半空间 <span class="arithmatex">\((z &gt; 0)\)</span> 的电荷分布与原系统完全相同，且在 <span class="arithmatex">\(z = 0\)</span> 平面及无穷远处均满足 <span class="arithmatex">\(V = 0\)</span>。由唯一性定理，上半空间的电势与电场唯一确定为：</li>
 </ol>
+<div class="arithmatex">\[
+V(x, y, z &gt; 0) = \frac{q}{4\pi\epsilon_0}\left[ \frac{1}{\sqrt{x^2 + y^2 + (z - d)^2}} - \frac{1}{\sqrt{x^2 + y^2 + (z + d)^2}} \right]
+\]</div>
+<ol>
+<li><strong>导体表面外侧电场与感应面电荷密度 <span class="arithmatex">\(\sigma(x, y)\)</span></strong>：
+   在紧贴导体平面上方 <span class="arithmatex">\(z = 0^+\)</span> 处，电场垂直于平面（只有 <span class="arithmatex">\(z\)</span> 分量）：</li>
+</ol>
+<div class="arithmatex">\[
+\vec{E}(x, y, z = 0^+) = -\hat{z}\left.\frac{\partial V}{\partial z}\right|_{z=0} = -\hat{z}\frac{qd}{2\pi\epsilon_0(x^2 + y^2 + d^2)^{3/2}}
+\]</div>
+<p>由导体表面边界关系 <span class="arithmatex">\(\sigma = \epsilon_0 \hat{n}\cdot\vec{E}(z=0^+) = \epsilon_0 E_z(x, y, 0^+)\)</span>，立即得到导体平面上的<strong>感应面电荷密度</strong>：</p>
+<div class="arithmatex">\[
+\sigma(x, y) = -\frac{qd}{2\pi(x^2 + y^2 + d^2)^{3/2}}
+\]</div>
+<p>在极坐标 <span class="arithmatex">\((r, \phi)\)</span> 下对整个平面积分：<span class="arithmatex">\(\int_0^\infty \sigma(r) 2\pi r\,dr = -qd\int_0^\infty (r^2+d^2)^{-3/2}r\,dr = -q\)</span>，即导体平面上感应出的总电荷恰好等于镜像电荷 <span class="arithmatex">\(-q\)</span>。</p>
+<ol>
+<li><strong>相互作用力与静电能减半机制（Lecture 5 Slide 25 &amp; Exercise 5.9）</strong>：</li>
+<li>点电荷 <span class="arithmatex">\(+q\)</span> 受到导体平面的吸引力等于位于 <span class="arithmatex">\((0, 0, -d)\)</span> 处的镜像电荷 <span class="arithmatex">\(-q\)</span> 对它的库仑引力（间距为 <span class="arithmatex">\(2d\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+\vec{F} = -\frac{1}{4\pi\epsilon_0}\frac{q^2}{(2d)^2}\hat{z} = -\frac{q^2}{16\pi\epsilon_0 d^2}\hat{z}
+\]</div>
+<ul>
+<li>将 <span class="arithmatex">\(+q\)</span> 从无穷远移至 <span class="arithmatex">\(z = d\)</span> 处，系统的静电势能为：</li>
+</ul>
+<div class="arithmatex">\[
+U = -\int_\infty^d F_z(z')\,dz' = \int_\infty^d \frac{q^2}{16\pi\epsilon_0 z'^2}\,dz' = -\frac{1}{4\pi\epsilon_0}\frac{q^2}{4d} = \frac{1}{2}\left(-\frac{1}{4\pi\epsilon_0}\frac{q^2}{2d}\right)
+\]</div>
+<div class="highlight"><pre><span></span><code> 该能量**恰好是没有导体时将 $+q$ 与 $-q$ 移至相距 $2d$ 所需能量的一半**！物理原因在于：双点电荷系统中上下整个全空间都存在电场；而在接地导体板系统中，电场仅存在于上半空间（$z &gt; 0$），下半空间（$z &lt; 0$）内部 $\vec{E} = \vec{0}$ 不储存任何电场能（从做功角度看，只移动了真实电荷 $+q$，而导体上的感应电荷是在 $V = 0$ 的等势面上移动的，不做功）。
+</code></pre></div>
 <h3 id="33-point-charge-outside-a-grounded-sphere">3.3 模型二：接地导体球壳外的点电荷 (Point Charge Outside a Grounded Sphere)<a class="headerlink" href="#33-point-charge-outside-a-grounded-sphere" title="Permanent link">&para;</a></h3>
 <p>设半径为 <span class="arithmatex">\(R\)</span> 的接地导体球壳中心位于原点（球面边界条件 <span class="arithmatex">\(V(r = R) = 0\)</span>），点电荷 <span class="arithmatex">\(+Q\)</span> 位于球外 <span class="arithmatex">\((d, 0, 0)\)</span> 处，其中 <span class="arithmatex">\(d &gt; R\)</span>（Example 5.4）：</p>
 <ol>
 <li><strong>镜像电荷参数推导</strong>：
-   在球壳内部 <span class="arithmatex">\(x\)</span> 轴上 <span class="arithmatex">\((d', 0, 0) \ (d' &lt; R)\)</span> 放置一个镜像电荷 <span class="arithmatex">\(-q\)</span>。令球面 <span class="arithmatex">\(x^2 + y^2 + z^2 = R^2\)</span> 上处处满足 <span class="arithmatex">\(V = 0\)</span>：
-   $$
-   \frac{Q}{\sqrt{(x - d)^2 + y^2 + z^2}} - \frac{q}{\sqrt{(x - d')^2 + y^2 + z^2}} = 0
-   $$
-   两边平方移项并展开：
-   $$
-   (Q^2 - q^2)(x^2 + y^2 + z^2) + 2(q^2 d - Q^2 d')x = q^2 d^2 - Q^2 d'^2
-   $$
-   要使该方程与球面方程 <span class="arithmatex">\(x^2 + y^2 + z^2 = R^2\)</span>（不含 <span class="arithmatex">\(x\)</span> 一次项）完全重合，必须令 <span class="arithmatex">\(x\)</span> 的系数为零且常数项之比等于 <span class="arithmatex">\(R^2\)</span>：
-   $$
-   \begin{cases}
-   q^2 d - Q^2 d' = 0 \implies d' = \dfrac{q^2}{Q^2}d \
-   R^2(Q^2 - q^2) = q^2 d^2 - Q^2 d'^2
-   \end{cases}
-   $$
-   消去 <span class="arithmatex">\(d'\)</span> 并排除平凡解 <span class="arithmatex">\(q=Q, d'=d\)</span>（违背准则 1），解得<strong>球面镜像电荷的唯一参数</strong>：
-   $$
-   q = \frac{R}{d}Q \quad (\text{即镜像电荷为 } q' = -\frac{R}{d}Q), \qquad d' = \frac{R^2}{d} &lt; R
-   $$</li>
-<li><strong>推广：孤立不接地且带总电荷 <span class="arithmatex">\(Q_0\)</span> 的导体球（Exercise 5.3）</strong>：
-   若导体球不接地，而是孤立且携带总电荷 <span class="arithmatex">\(Q_0\)</span>，则由叠加原理（准则 2 与准则 3），需在球内放置<strong>两个镜像电荷</strong>：</li>
-<li>第一个镜像电荷 <span class="arithmatex">\(q_1' = -\frac{R}{d}Q\)</span> 位于 <span class="arithmatex">\((d', 0, 0) = \left(\frac{R^2}{d}, 0, 0\right)\)</span>，使球面保持为 <span class="arithmatex">\(V = 0\)</span> 的等势面；</li>
+   在球壳内部 <span class="arithmatex">\(x\)</span> 轴上 <span class="arithmatex">\((d', 0, 0) \ (d' &lt; R)\)</span> 放置一个镜像电荷 <span class="arithmatex">\(-q\)</span>。令球面 <span class="arithmatex">\(x^2 + y^2 + z^2 = R^2\)</span> 上处处满足 <span class="arithmatex">\(V = 0\)</span>：</li>
+</ol>
+<div class="arithmatex">\[
+\frac{Q}{\sqrt{(x - d)^2 + y^2 + z^2}} - \frac{q}{\sqrt{(x - d')^2 + y^2 + z^2}} = 0
+\]</div>
+<p>两边平方移项并展开：</p>
+<div class="arithmatex">\[
+(Q^2 - q^2)(x^2 + y^2 + z^2) + 2(q^2 d - Q^2 d')x = q^2 d^2 - Q^2 d'^2
+\]</div>
+<p>要使该方程与球面方程 <span class="arithmatex">\(x^2 + y^2 + z^2 = R^2\)</span>（不含 <span class="arithmatex">\(x\)</span> 一次项）完全重合，必须令 <span class="arithmatex">\(x\)</span> 的系数为零且常数项之比等于 <span class="arithmatex">\(R^2\)</span>：</p>
+<div class="arithmatex">\[
+\begin{cases}
+q^2 d - Q^2 d' = 0 \implies d' = \dfrac{q^2}{Q^2}d \\
+R^2(Q^2 - q^2) = q^2 d^2 - Q^2 d'^2
+\end{cases}
+\]</div>
+<p>消去 <span class="arithmatex">\(d'\)</span> 并排除平凡解 <span class="arithmatex">\(q=Q, d'=d\)</span>（违背准则 1），解得<strong>球面镜像电荷的唯一参数</strong>：</p>
+<div class="arithmatex">\[
+q = \frac{R}{d}Q \quad (\text{即镜像电荷为 } q' = -\frac{R}{d}Q), \qquad d' = \frac{R^2}{d} &lt; R
+\]</div>
+<ol>
+<li>
+<p><strong>推广：孤立不接地且带总电荷 <span class="arithmatex">\(Q_0\)</span> 的导体球（Exercise 5.3）</strong>：
+   若导体球不接地，而是孤立且携带总电荷 <span class="arithmatex">\(Q_0\)</span>，则由叠加原理（准则 2 与准则 3），需在球内放置<strong>两个镜像电荷</strong>：</p>
+</li>
+<li>
+<p>第一个镜像电荷 <span class="arithmatex">\(q_1' = -\frac{R}{d}Q\)</span> 位于 <span class="arithmatex">\((d', 0, 0) = \left(\frac{R^2}{d}, 0, 0\right)\)</span>，使球面保持为 <span class="arithmatex">\(V = 0\)</span> 的等势面；</p>
+</li>
 <li>第二个镜像电荷 <span class="arithmatex">\(q_2' = Q_0 - q_1' = Q_0 + \frac{R}{d}Q\)</span> 放置在<strong>球心 <span class="arithmatex">\((0, 0, 0)\)</span></strong> 处：由于它到球面各点距离均为 <span class="arithmatex">\(R\)</span>，它在球面上产生常电势（不破坏球面的等势性），且使高斯球面内包围的总镜像电荷 <span class="arithmatex">\(q_1' + q_2' = Q_0\)</span> 恰好等于原导体球的总电荷！</li>
 </ol>
 <hr />
 <h2 id="4-chapter-5-selected-exercises">4 Chapter 5 核心课后习题精解 (Selected Exercises)<a class="headerlink" href="#4-chapter-5-selected-exercises" title="Permanent link">&para;</a></h2>
 <details>
 <summary>Exercise 5.1 &amp; 5.2: Concentric Conducting Shells &amp; Two Parallel Metal Plates（同心导体球壳与双平行金属板四表面电荷分配）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 5.1</strong>: A conducting spherical ball of radius <span class="arithmatex">\(R_1\)</span> is placed concentrically inside a conducting spherical shell with inner radius <span class="arithmatex">\(R_2\)</span> and outer radius <span class="arithmatex">\(R_3 \ (R_1 &lt; R_2 &lt; R_3)\)</span>. The inner ball carries charge <span class="arithmatex">\(Q_1\)</span> and the outer shell carries total charge <span class="arithmatex">\(Q_2\)</span>. Find the electric field in all regions (<span class="arithmatex">\(r &lt; R_1\)</span>, <span class="arithmatex">\(R_1 &lt; r &lt; R_2\)</span>, <span class="arithmatex">\(R_2 &lt; r &lt; R_3\)</span>, <span class="arithmatex">\(r &gt; R_3\)</span>) and the surface charge density on each surface.
-- <strong>Ex 5.2</strong>: Two isolated parallel metal plates of the same area <span class="arithmatex">\(A\)</span> carry charges <span class="arithmatex">\(Q_1\)</span> and <span class="arithmatex">\(Q_2\)</span>. There are no other charges and no external field. Assume that the plates are large enough that edge effects can be neglected. (a) Prove that the charge surface densities on the two facing surfaces are equal in magnitude but opposite in sign, and the charge surface densities on the two outward-facing surfaces are equal in magnitude and same in sign. (b) Calculate the total charge of each surface.</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 5.1</strong>: A conducting spherical ball of radius <span class="arithmatex">\(R_1\)</span> is placed concentrically inside a conducting spherical shell with inner radius <span class="arithmatex">\(R_2\)</span> and outer radius <span class="arithmatex">\(R_3 \ (R_1 &lt; R_2 &lt; R_3)\)</span>. The inner ball carries charge <span class="arithmatex">\(Q_1\)</span> and the outer shell carries total charge <span class="arithmatex">\(Q_2\)</span>. Find the electric field in all regions (<span class="arithmatex">\(r &lt; R_1\)</span>, <span class="arithmatex">\(R_1 &lt; r &lt; R_2\)</span>, <span class="arithmatex">\(R_2 &lt; r &lt; R_3\)</span>, <span class="arithmatex">\(r &gt; R_3\)</span>) and the surface charge density on each surface.</li>
+<li><strong>Ex 5.2</strong>: Two isolated parallel metal plates of the same area <span class="arithmatex">\(A\)</span> carry charges <span class="arithmatex">\(Q_1\)</span> and <span class="arithmatex">\(Q_2\)</span>. There are no other charges and no external field. Assume that the plates are large enough that edge effects can be neglected. (a) Prove that the charge surface densities on the two facing surfaces are equal in magnitude but opposite in sign, and the charge surface densities on the two outward-facing surfaces are equal in magnitude and same in sign. (b) Calculate the total charge of each surface.</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 同心导体球与导体球壳的电荷及场强分布（Exercise 5.1）</strong>：
-由静电平衡条件与球对称性：
-- 内球 <span class="arithmatex">\(r = R_1\)</span> 表面带有电荷 <span class="arithmatex">\(q_1 = Q_1\)</span>；
-- 在外球壳实体内部 <span class="arithmatex">\(R_2 &lt; r &lt; R_3\)</span> 取同心球形高斯面，因导体内 <span class="arithmatex">\(\vec{E} = \vec{0}\)</span>，故外球壳内表面 <span class="arithmatex">\(r = R_2\)</span> 必感应出 <span class="arithmatex">\(q_2 = -Q_1\)</span>；
-- 由外球壳电荷守恒，外球壳外表面 <span class="arithmatex">\(r = R_3\)</span> 带有电荷 <span class="arithmatex">\(q_3 = Q_1 + Q_2\)</span>。</p>
+由静电平衡条件与球对称性：</p>
+<ul>
+<li>内球 <span class="arithmatex">\(r = R_1\)</span> 表面带有电荷 <span class="arithmatex">\(q_1 = Q_1\)</span>；</li>
+<li>在外球壳实体内部 <span class="arithmatex">\(R_2 &lt; r &lt; R_3\)</span> 取同心球形高斯面，因导体内 <span class="arithmatex">\(\vec{E} = \vec{0}\)</span>，故外球壳内表面 <span class="arithmatex">\(r = R_2\)</span> 必感应出 <span class="arithmatex">\(q_2 = -Q_1\)</span>；</li>
+<li>由外球壳电荷守恒，外球壳外表面 <span class="arithmatex">\(r = R_3\)</span> 带有电荷 <span class="arithmatex">\(q_3 = Q_1 + Q_2\)</span>。</li>
+</ul>
 <p>因此三个表面的面电荷密度分别为：</p>
 <div class="arithmatex">\[
 \sigma_1 = \frac{Q_1}{4\pi R_1^2}, \qquad \sigma_2 = -\frac{Q_1}{4\pi R_2^2}, \qquad \sigma_3 = \frac{Q_1 + Q_2}{4\pi R_3^2}
@@ -3515,51 +3536,66 @@
 设左板（带电 <span class="arithmatex">\(Q_1\)</span>）的左、右表面面电荷密度分别为 <span class="arithmatex">\(\sigma_L, \sigma_1\)</span>，右板（带电 <span class="arithmatex">\(Q_2\)</span>）的左、右表面面电荷密度分别为 <span class="arithmatex">\(\sigma_2, \sigma_R\)</span>（即 <span class="arithmatex">\(\sigma_1, \sigma_2\)</span> 为相对的内表面，<span class="arithmatex">\(\sigma_L, \sigma_R\)</span> 为朝外的外表面）。</p>
 <ul>
 <li><strong>(a) 证明内表面等大异号、外表面等大同号</strong>：</li>
-<li>作一个圆柱形高斯药盒，使其左右两个底面分别位于左金属板实体内部和右金属板实体内部（包围两个相对的内表面 <span class="arithmatex">\(\sigma_1\)</span> 与 <span class="arithmatex">\(\sigma_2\)</span>）。由于两金属板内部均有 <span class="arithmatex">\(\vec{E} = \vec{0}\)</span>，穿过该高斯面的总通量为零，故高斯面内净电荷为零：
-     $$
-     (\sigma_1 + \sigma_2)A = 0 \implies \sigma_2 = -\sigma_1
-     $$
-     即两个相对内表面的面电荷密度必等大异号！</li>
-<li>考察左金属板内部任意一点的合电场（由四个无限大均匀带电平面共同叠加产生，每个平面在两侧产生 <span class="arithmatex">\(\frac{\sigma_i}{2\epsilon_0}\)</span> 的场）。以向右为正方向，左板内部点位于 <span class="arithmatex">\(\sigma_L\)</span> 右侧、<span class="arithmatex">\(\sigma_1, \sigma_2, \sigma_R\)</span> 左侧，故合场强为：
-     $$
-     E_{\text{in, 1}} = \frac{\sigma_L}{2\epsilon_0} - \frac{\sigma_1}{2\epsilon_0} - \frac{\sigma_2}{2\epsilon_0} - \frac{\sigma_R}{2\epsilon_0} = 0
-     $$
-     将 <span class="arithmatex">\(\sigma_2 = -\sigma_1\)</span> 代入上式，中间两项抵消，立即得到：
-     $$
-     \sigma_L - \sigma_R = 0 \implies \sigma_L = \sigma_R
-     $$
-     即两个朝外的外表面的面电荷密度必等大同号！</li>
-<li><strong>(b) 计算四个表面的具体电荷量</strong>：
-  由两板各自的电荷守恒：<span class="arithmatex">\(q_L + q_1 = Q_1\)</span>，<span class="arithmatex">\(q_2 + q_R = Q_2\)</span>。结合 <span class="arithmatex">\(q_1 + q_2 = 0\)</span> 与 <span class="arithmatex">\(q_L = q_R\)</span>，将两式相加得 <span class="arithmatex">\(2q_L = Q_1 + Q_2\)</span>，故四个表面的总电荷分别为：
-  $$
-  q_L = q_R = \frac{Q_1 + Q_2}{2}, \qquad q_1 = -q_2 = \frac{Q_1 - Q_2}{2}
-  $$</li>
+<li>作一个圆柱形高斯药盒，使其左右两个底面分别位于左金属板实体内部和右金属板实体内部（包围两个相对的内表面 <span class="arithmatex">\(\sigma_1\)</span> 与 <span class="arithmatex">\(\sigma_2\)</span>）。由于两金属板内部均有 <span class="arithmatex">\(\vec{E} = \vec{0}\)</span>，穿过该高斯面的总通量为零，故高斯面内净电荷为零：</li>
 </ul>
+<div class="arithmatex">\[
+(\sigma_1 + \sigma_2)A = 0 \implies \sigma_2 = -\sigma_1
+\]</div>
+<div class="highlight"><pre><span></span><code> 即两个相对内表面的面电荷密度必等大异号！
+</code></pre></div>
+<ol>
+<li>考察左金属板内部任意一点的合电场（由四个无限大均匀带电平面共同叠加产生，每个平面在两侧产生 <span class="arithmatex">\(\frac{\sigma_i}{2\epsilon_0}\)</span> 的场）。以向右为正方向，左板内部点位于 <span class="arithmatex">\(\sigma_L\)</span> 右侧、<span class="arithmatex">\(\sigma_1, \sigma_2, \sigma_R\)</span> 左侧，故合场强为：</li>
+</ol>
+<div class="arithmatex">\[
+E_{\text{in, 1}} = \frac{\sigma_L}{2\epsilon_0} - \frac{\sigma_1}{2\epsilon_0} - \frac{\sigma_2}{2\epsilon_0} - \frac{\sigma_R}{2\epsilon_0} = 0
+\]</div>
+<div class="highlight"><pre><span></span><code> 将 $\sigma_2 = -\sigma_1$ 代入上式，中间两项抵消，立即得到：
+</code></pre></div>
+<div class="arithmatex">\[
+\sigma_L - \sigma_R = 0 \implies \sigma_L = \sigma_R
+\]</div>
+<div class="highlight"><pre><span></span><code> 即两个朝外的外表面的面电荷密度必等大同号！
+</code></pre></div>
+<ul>
+<li><strong>(b) 计算四个表面的具体电荷量</strong>：
+  由两板各自的电荷守恒：<span class="arithmatex">\(q_L + q_1 = Q_1\)</span>，<span class="arithmatex">\(q_2 + q_R = Q_2\)</span>。结合 <span class="arithmatex">\(q_1 + q_2 = 0\)</span> 与 <span class="arithmatex">\(q_L = q_R\)</span>，将两式相加得 <span class="arithmatex">\(2q_L = Q_1 + Q_2\)</span>，故四个表面的总电荷分别为：</li>
+</ul>
+<div class="arithmatex">\[
+q_L = q_R = \frac{Q_1 + Q_2}{2}, \qquad q_1 = -q_2 = \frac{Q_1 - Q_2}{2}
+\]</div>
 </details>
 <details>
 <summary>Exercise 5.3 &amp; 5.4: Isolated Sphere Image Method &amp; 90-Degree Corner Wall Images（孤立带电球双镜像法与直角导体墙三镜像法）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 5.3</strong>: Consider again the example of a point charge <span class="arithmatex">\(Q\)</span> located outside a thin spherical conducting shell of radius <span class="arithmatex">\(R\)</span> at distance <span class="arithmatex">\(d\)</span> from the center. This time, the spherical shell is not grounded, and instead it has a total charge of <span class="arithmatex">\(Q_0\)</span>. Calculate the force exerted on the point charge by the shell.
-- <strong>Ex 5.4</strong>: A point charge <span class="arithmatex">\(Q\)</span> is located at <span class="arithmatex">\((a, a, 0)\)</span>, where <span class="arithmatex">\(a &gt; 0\)</span>. A grounded conductor fills the whole region where <span class="arithmatex">\(x &lt; 0\)</span> or <span class="arithmatex">\(y &lt; 0\)</span> (or both), so that the charge lies in the empty region <span class="arithmatex">\(x &gt; 0, y &gt; 0\)</span>. Calculate the force exerted on the point charge by the conductor.</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 5.3</strong>: Consider again the example of a point charge <span class="arithmatex">\(Q\)</span> located outside a thin spherical conducting shell of radius <span class="arithmatex">\(R\)</span> at distance <span class="arithmatex">\(d\)</span> from the center. This time, the spherical shell is not grounded, and instead it has a total charge of <span class="arithmatex">\(Q_0\)</span>. Calculate the force exerted on the point charge by the shell.</li>
+<li><strong>Ex 5.4</strong>: A point charge <span class="arithmatex">\(Q\)</span> is located at <span class="arithmatex">\((a, a, 0)\)</span>, where <span class="arithmatex">\(a &gt; 0\)</span>. A grounded conductor fills the whole region where <span class="arithmatex">\(x &lt; 0\)</span> or <span class="arithmatex">\(y &lt; 0\)</span> (or both), so that the charge lies in the empty region <span class="arithmatex">\(x &gt; 0, y &gt; 0\)</span>. Calculate the force exerted on the point charge by the conductor.</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 孤立带电导体球壳对外部点电荷的作用力（Exercise 5.3）</strong>：
-如 §3.3 所述，为同时满足球面 <span class="arithmatex">\(r = R\)</span> 为等势面且球壳总电荷为 <span class="arithmatex">\(Q_0\)</span> 的边界条件，需在球内设置两个镜像电荷：
-1. 在 <span class="arithmatex">\((d', 0, 0) = \left(\frac{R^2}{d}, 0, 0\right)\)</span> 处放置 <span class="arithmatex">\(q_1' = -\frac{R}{d}Q\)</span>（该电荷与真实电荷 <span class="arithmatex">\(Q\)</span> 共同使 <span class="arithmatex">\(r = R\)</span> 球面电势处处为 <span class="arithmatex">\(0\)</span>）；
-2. 在球心 <span class="arithmatex">\((0, 0, 0)\)</span> 处放置 <span class="arithmatex">\(q_2' = Q_0 - q_1' = Q_0 + \frac{R}{d}Q\)</span>（使球面电势整体抬升至常数 <span class="arithmatex">\(V_0 = \frac{Q_0 + RQ/d}{4\pi\epsilon_0 R}\)</span>，且保证高斯球面内总电荷为 <span class="arithmatex">\(Q_0\)</span>）。</p>
+如 §3.3 所述，为同时满足球面 <span class="arithmatex">\(r = R\)</span> 为等势面且球壳总电荷为 <span class="arithmatex">\(Q_0\)</span> 的边界条件，需在球内设置两个镜像电荷：</p>
+<ol>
+<li>在 <span class="arithmatex">\((d', 0, 0) = \left(\frac{R^2}{d}, 0, 0\right)\)</span> 处放置 <span class="arithmatex">\(q_1' = -\frac{R}{d}Q\)</span>（该电荷与真实电荷 <span class="arithmatex">\(Q\)</span> 共同使 <span class="arithmatex">\(r = R\)</span> 球面电势处处为 <span class="arithmatex">\(0\)</span>）；</li>
+<li>在球心 <span class="arithmatex">\((0, 0, 0)\)</span> 处放置 <span class="arithmatex">\(q_2' = Q_0 - q_1' = Q_0 + \frac{R}{d}Q\)</span>（使球面电势整体抬升至常数 <span class="arithmatex">\(V_0 = \frac{Q_0 + RQ/d}{4\pi\epsilon_0 R}\)</span>，且保证高斯球面内总电荷为 <span class="arithmatex">\(Q_0\)</span>）。</li>
+</ol>
 <p>根据库仑定律，球壳对位于 <span class="arithmatex">\((d, 0, 0)\)</span> 处的点电荷 <span class="arithmatex">\(Q\)</span> 施加的静电力等于两个镜像电荷对 <span class="arithmatex">\(Q\)</span> 作用力的叠加（沿径向 <span class="arithmatex">\(\hat{r}\)</span> 向外为正）：</p>
 <div class="arithmatex">\[
 \vec{F} = \frac{Q}{4\pi\epsilon_0}\left[ \frac{q_2'}{d^2} + \frac{q_1'}{(d - d')^2} \right]\hat{r} = \frac{Q}{4\pi\epsilon_0}\left[ \frac{Q_0 + \frac{R}{d}Q}{d^2} - \frac{\frac{R}{d}Q}{\left(d - \frac{R^2}{d}\right)^2} \right]\hat{r} = \frac{Q}{4\pi\epsilon_0 d^2}\left[ Q_0 - \frac{QdR^3(2d^2 - R^2)}{(d^2 - R^2)^2} \right]\hat{r}
 \]</div>
 <hr />
 <p><strong>2. 直角相交接地导体墙（第一象限角域）的三镜像电荷法（Exercise 5.4）</strong>：
-真实电荷 <span class="arithmatex">\(+Q\)</span> 位于 <span class="arithmatex">\((a, a, 0)\)</span>。为了使半平面 <span class="arithmatex">\(x = 0 \ (y \ge 0)\)</span> 和 <span class="arithmatex">\(y = 0 \ (x \ge 0)\)</span> 上同时满足 <span class="arithmatex">\(V = 0\)</span>，仅靠两个镜像电荷是不够的（因为针对 <span class="arithmatex">\(x=0\)</span> 的镜像会破坏 <span class="arithmatex">\(y=0\)</span> 的零电势），必须按棋盘格对称放置在其余三个象限中设置<strong>三个镜像电荷</strong>：
-- 在第二象限 <span class="arithmatex">\((-a, a, 0)\)</span> 放置 <strong><span class="arithmatex">\(-Q\)</span></strong>（距离为 <span class="arithmatex">\(2a\)</span>，方向沿 <span class="arithmatex">\(-\hat{x}\)</span>）；
-- 在第四象限 <span class="arithmatex">\((a, -a, 0)\)</span> 放置 <strong><span class="arithmatex">\(-Q\)</span></strong>（距离为 <span class="arithmatex">\(2a\)</span>，方向沿 <span class="arithmatex">\(-\hat{y}\)</span>）；
-- 在第三象限 <span class="arithmatex">\((-a, -a, 0)\)</span> 放置 <strong><span class="arithmatex">\(+Q\)</span></strong>（对角距离为 <span class="arithmatex">\(2\sqrt{2}a\)</span>，斥力方向沿 <span class="arithmatex">\(\frac{\hat{x} + \hat{y}}{\sqrt{2}}\)</span>）。</p>
-<p>对位于 <span class="arithmatex">\((a, a, 0)\)</span> 的 <span class="arithmatex">\(+Q\)</span> 进行矢量力合成：
-- 两个 <span class="arithmatex">\(-Q\)</span> 的吸引力合力为：<span class="arithmatex">\(\vec{F}_{12} = -\frac{Q^2}{4\pi\epsilon_0 (2a)^2}(\hat{x} + \hat{y}) = -\frac{Q^2}{16\pi\epsilon_0 a^2}(\hat{x} + \hat{y})\)</span>；
-- 对角 <span class="arithmatex">\(+Q\)</span> 的排斥力为：<span class="arithmatex">\(\vec{F}_3 = +\frac{Q^2}{4\pi\epsilon_0 (2\sqrt{2}a)^2}\left(\frac{\hat{x} + \hat{y}}{\sqrt{2}}\right) = +\frac{Q^2}{32\sqrt{2}\pi\epsilon_0 a^2}(\hat{x} + \hat{y})\)</span>。</p>
+真实电荷 <span class="arithmatex">\(+Q\)</span> 位于 <span class="arithmatex">\((a, a, 0)\)</span>。为了使半平面 <span class="arithmatex">\(x = 0 \ (y \ge 0)\)</span> 和 <span class="arithmatex">\(y = 0 \ (x \ge 0)\)</span> 上同时满足 <span class="arithmatex">\(V = 0\)</span>，仅靠两个镜像电荷是不够的（因为针对 <span class="arithmatex">\(x=0\)</span> 的镜像会破坏 <span class="arithmatex">\(y=0\)</span> 的零电势），必须按棋盘格对称放置在其余三个象限中设置<strong>三个镜像电荷</strong>：</p>
+<ul>
+<li>在第二象限 <span class="arithmatex">\((-a, a, 0)\)</span> 放置 <strong><span class="arithmatex">\(-Q\)</span></strong>（距离为 <span class="arithmatex">\(2a\)</span>，方向沿 <span class="arithmatex">\(-\hat{x}\)</span>）；</li>
+<li>在第四象限 <span class="arithmatex">\((a, -a, 0)\)</span> 放置 <strong><span class="arithmatex">\(-Q\)</span></strong>（距离为 <span class="arithmatex">\(2a\)</span>，方向沿 <span class="arithmatex">\(-\hat{y}\)</span>）；</li>
+<li>在第三象限 <span class="arithmatex">\((-a, -a, 0)\)</span> 放置 <strong><span class="arithmatex">\(+Q\)</span></strong>（对角距离为 <span class="arithmatex">\(2\sqrt{2}a\)</span>，斥力方向沿 <span class="arithmatex">\(\frac{\hat{x} + \hat{y}}{\sqrt{2}}\)</span>）。</li>
+</ul>
+<p>对位于 <span class="arithmatex">\((a, a, 0)\)</span> 的 <span class="arithmatex">\(+Q\)</span> 进行矢量力合成：</p>
+<ul>
+<li>两个 <span class="arithmatex">\(-Q\)</span> 的吸引力合力为：<span class="arithmatex">\(\vec{F}_{12} = -\frac{Q^2}{4\pi\epsilon_0 (2a)^2}(\hat{x} + \hat{y}) = -\frac{Q^2}{16\pi\epsilon_0 a^2}(\hat{x} + \hat{y})\)</span>；</li>
+<li>对角 <span class="arithmatex">\(+Q\)</span> 的排斥力为：<span class="arithmatex">\(\vec{F}_3 = +\frac{Q^2}{4\pi\epsilon_0 (2\sqrt{2}a)^2}\left(\frac{\hat{x} + \hat{y}}{\sqrt{2}}\right) = +\frac{Q^2}{32\sqrt{2}\pi\epsilon_0 a^2}(\hat{x} + \hat{y})\)</span>。</li>
+</ul>
 <p>相加即得导体对点电荷 <span class="arithmatex">\(Q\)</span> 的总静电力：</p>
 <div class="arithmatex">\[
 \vec{F} = -\frac{(4 - \sqrt{2})Q^2}{64\pi\epsilon_0 a^2}(\hat{x} + \hat{y})
@@ -3567,106 +3603,122 @@
 </details>
 <details>
 <summary>Exercise 5.5 &amp; 5.6: Off-Center Cavity Charge &amp; Grounded Sphere Inside Charged Shell（偏心空腔电荷与带电绝缘球壳内的接地导体球）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 5.5</strong>: A neutral conducting spherical shell, centered at the origin, has inner radius <span class="arithmatex">\(a\)</span> and outer radius <span class="arithmatex">\(b\)</span> (<span class="arithmatex">\(0 &lt; a &lt; b\)</span>). A point charge <span class="arithmatex">\(q &gt; 0\)</span> is fixed inside the cavity at a distance <span class="arithmatex">\(s\)</span> from the center (<span class="arithmatex">\(0 &lt; s &lt; a\)</span>). (a) Find the total charge on the inner surface and on the outer surface of the shell. Is either of these charges spread uniformly over its surface? Find <span class="arithmatex">\(\vec{E}\)</span> for <span class="arithmatex">\(r &gt; b\)</span>. (b) The shell is now connected to the ground. Find the charge on the outer surface and <span class="arithmatex">\(\vec{E}\)</span> for <span class="arithmatex">\(r &gt; b\)</span>. Does the electric field inside the cavity change?
-- <strong>Ex 5.6</strong>: A conducting ball of radius <span class="arithmatex">\(a\)</span> is centered at the origin and connected to the ground (<span class="arithmatex">\(V = 0\)</span>). It is surrounded by a thin nonconducting spherical shell of radius <span class="arithmatex">\(b &gt; a\)</span>, also centered at the origin, which carries a fixed total charge <span class="arithmatex">\(Q &gt; 0\)</span> spread uniformly over its surface. (a) Find the total charge <span class="arithmatex">\(q_g\)</span> that flows onto the ball from the ground, and the surface charge density <span class="arithmatex">\(\sigma_g\)</span> on the ball. (b) Find the electric field <span class="arithmatex">\(\vec{E}\)</span> in the three regions <span class="arithmatex">\(r &lt; a\)</span>, <span class="arithmatex">\(a &lt; r &lt; b\)</span> and <span class="arithmatex">\(r &gt; b\)</span>.</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 5.5</strong>: A neutral conducting spherical shell, centered at the origin, has inner radius <span class="arithmatex">\(a\)</span> and outer radius <span class="arithmatex">\(b\)</span> (<span class="arithmatex">\(0 &lt; a &lt; b\)</span>). A point charge <span class="arithmatex">\(q &gt; 0\)</span> is fixed inside the cavity at a distance <span class="arithmatex">\(s\)</span> from the center (<span class="arithmatex">\(0 &lt; s &lt; a\)</span>). (a) Find the total charge on the inner surface and on the outer surface of the shell. Is either of these charges spread uniformly over its surface? Find <span class="arithmatex">\(\vec{E}\)</span> for <span class="arithmatex">\(r &gt; b\)</span>. (b) The shell is now connected to the ground. Find the charge on the outer surface and <span class="arithmatex">\(\vec{E}\)</span> for <span class="arithmatex">\(r &gt; b\)</span>. Does the electric field inside the cavity change?</li>
+<li><strong>Ex 5.6</strong>: A conducting ball of radius <span class="arithmatex">\(a\)</span> is centered at the origin and connected to the ground (<span class="arithmatex">\(V = 0\)</span>). It is surrounded by a thin nonconducting spherical shell of radius <span class="arithmatex">\(b &gt; a\)</span>, also centered at the origin, which carries a fixed total charge <span class="arithmatex">\(Q &gt; 0\)</span> spread uniformly over its surface. (a) Find the total charge <span class="arithmatex">\(q_g\)</span> that flows onto the ball from the ground, and the surface charge density <span class="arithmatex">\(\sigma_g\)</span> on the ball. (b) Find the electric field <span class="arithmatex">\(\vec{E}\)</span> in the three regions <span class="arithmatex">\(r &lt; a\)</span>, <span class="arithmatex">\(a &lt; r &lt; b\)</span> and <span class="arithmatex">\(r &gt; b\)</span>.</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 偏心空腔点电荷在球壳接地前后的对比（Exercise 5.5）</strong>：</p>
 <ul>
-<li><strong>(a) 球壳孤立中性时</strong>：
+<li>
+<p><strong>(a) 球壳孤立中性时</strong>：
   内表面总电荷为 <span class="arithmatex">\(q_{\text{inner}} = -q\)</span>（因点电荷偏离球心 <span class="arithmatex">\(s &gt; 0\)</span>，内表面电荷分布<strong>不均匀</strong>）；
   外表面总电荷为 <span class="arithmatex">\(q_{\text{outer}} = +q\)</span>（因金属壳内部 <span class="arithmatex">\(\vec{E} = \vec{0}\)</span> 屏蔽了内部非对称性，外表面电荷呈<strong>球对称均匀分布</strong>）。
-  故在球壳外部 <span class="arithmatex">\(r &gt; b\)</span> 处，电场等效于中心点电荷：<span class="arithmatex">\(\vec{E}(\vec{r}) = \dfrac{q}{4\pi\epsilon_0 r^2}\hat{r}\)</span>。</li>
-<li><strong>(b) 球壳接地后</strong>：
+  故在球壳外部 <span class="arithmatex">\(r &gt; b\)</span> 处，电场等效于中心点电荷：<span class="arithmatex">\(\vec{E}(\vec{r}) = \dfrac{q}{4\pi\epsilon_0 r^2}\hat{r}\)</span>。</p>
+</li>
+<li>
+<p><strong>(b) 球壳接地后</strong>：
   外表面电势变为 <span class="arithmatex">\(V = 0\)</span>，外表面电荷全部流入大地，故 <span class="arithmatex">\(q_{\text{outer}} = 0\)</span>，且球壳外部 <span class="arithmatex">\(r &gt; b\)</span> 处电场变为 <span class="arithmatex">\(\vec{E} = \vec{0}\)</span>。
-  <strong>空腔内部的电场完全不会改变</strong>！因为无论球壳是否接地，空腔内壁始终是同一个等势面（电势常数值的平移不影响 <span class="arithmatex">\(-\nabla V\)</span>），内壁感应电荷分布保持原样。</li>
+  <strong>空腔内部的电场完全不会改变</strong>！因为无论球壳是否接地，空腔内壁始终是同一个等势面（电势常数值的平移不影响 <span class="arithmatex">\(-\nabla V\)</span>），内壁感应电荷分布保持原样。</p>
+</li>
 </ul>
 <hr />
 <p><strong>2. 均匀带电绝缘球壳内部包裹接地导体球（Exercise 5.6，经典等势叠加法）</strong>：</p>
 <ul>
 <li><strong>(a) 求从大地流入导体球的电荷 <span class="arithmatex">\(q_g\)</span></strong>：
-  由球对称性，流入导体球的电荷 <span class="arithmatex">\(q_g\)</span> 均匀分布在半径为 <span class="arithmatex">\(a\)</span> 的球面上。利用球壳电势叠加公式（以无穷远为电势零点），中心导体球（半径 <span class="arithmatex">\(a\)</span>）的电势等于其自身电荷 <span class="arithmatex">\(q_g\)</span> 产生的表面电势 <span class="arithmatex">\(\frac{q_g}{4\pi\epsilon_0 a}\)</span> 与外部半径为 <span class="arithmatex">\(b\)</span> 的带电球壳 <span class="arithmatex">\(Q\)</span> 在其内部产生的常电势 <span class="arithmatex">\(\frac{Q}{4\pi\epsilon_0 b}\)</span> 之和。由于导体球接地（<span class="arithmatex">\(V(a) = 0\)</span>），必有：
-  $$
-  V(a) = \frac{1}{4\pi\epsilon_0}\left(\frac{q_g}{a} + \frac{Q}{b}\right) = 0 \implies q_g = -\frac{a}{b}Q
-  $$
-  导体球表面的面电荷密度为 <span class="arithmatex">\(\sigma_g = \dfrac{q_g}{4\pi a^2} = -\dfrac{Q}{4\pi a b}\)</span>。</li>
-<li><strong>(b) 三个区域的电场分布 <span class="arithmatex">\(\vec{E}\)</span></strong>：
-  由同心球形高斯面及高斯定理，直接写出各区域场强：
-  $$
-  \vec{E}(\vec{r}) = \begin{cases}
-  \vec{0}, &amp; r &lt; a \quad (\text{导体球内部}), \
-  -\dfrac{aQ}{4\pi\epsilon_0 b r^2}\hat{r}, &amp; a &lt; r &lt; b \quad (\text{仅包围 } q_g = -\frac{a}{b}Q), \
-  \dfrac{Q(1 - a/b)}{4\pi\epsilon_0 r^2}\hat{r}, &amp; r &gt; b \quad (\text{包围总电荷 } Q + q_g).
-  \end{cases}
-  $$</li>
+  由球对称性，流入导体球的电荷 <span class="arithmatex">\(q_g\)</span> 均匀分布在半径为 <span class="arithmatex">\(a\)</span> 的球面上。利用球壳电势叠加公式（以无穷远为电势零点），中心导体球（半径 <span class="arithmatex">\(a\)</span>）的电势等于其自身电荷 <span class="arithmatex">\(q_g\)</span> 产生的表面电势 <span class="arithmatex">\(\frac{q_g}{4\pi\epsilon_0 a}\)</span> 与外部半径为 <span class="arithmatex">\(b\)</span> 的带电球壳 <span class="arithmatex">\(Q\)</span> 在其内部产生的常电势 <span class="arithmatex">\(\frac{Q}{4\pi\epsilon_0 b}\)</span> 之和。由于导体球接地（<span class="arithmatex">\(V(a) = 0\)</span>），必有：</li>
 </ul>
+<div class="arithmatex">\[
+V(a) = \frac{1}{4\pi\epsilon_0}\left(\frac{q_g}{a} + \frac{Q}{b}\right) = 0 \implies q_g = -\frac{a}{b}Q
+\]</div>
+<p>导体球表面的面电荷密度为 <span class="arithmatex">\(\sigma_g = \dfrac{q_g}{4\pi a^2} = -\dfrac{Q}{4\pi a b}\)</span>。</p>
+<ul>
+<li><strong>(b) 三个区域的电场分布 <span class="arithmatex">\(\vec{E}\)</span></strong>：
+  由同心球形高斯面及高斯定理，直接写出各区域场强：</li>
+</ul>
+<div class="arithmatex">\[
+\vec{E}(\vec{r}) = \begin{cases}
+\vec{0}, &amp; r &lt; a \quad (\text{导体球内部}), \\
+-\dfrac{aQ}{4\pi\epsilon_0 b r^2}\hat{r}, &amp; a &lt; r &lt; b \quad (\text{仅包围 } q_g = -\frac{a}{b}Q), \\
+\dfrac{Q(1 - a/b)}{4\pi\epsilon_0 r^2}\hat{r}, &amp; r &gt; b \quad (\text{包围总电荷 } Q + q_g).
+\end{cases}
+\]</div>
 </details>
 <details>
 <summary>Exercise 5.7, 5.8 &amp; 5.9: Electrostatic Pressure, Connected Spheres &amp; Grounded Plane Energy（静电压强、双球相连尖端效应与接地平面能量分析）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 5.7</strong>: Just outside a conductor in equilibrium the electric field is <span class="arithmatex">\((\sigma/\epsilon_0)\hat{n}\)</span>; inside it is zero. (a) Treat a small patch of the surface, of area <span class="arithmatex">\(\Delta A\)</span>, as a flat, uniformly charged sheet. Find the field that all the <em>other</em> charges produce at the patch, and show that the electric force on the patch's charge is <span class="arithmatex">\(\sigma^2\Delta A/(2\epsilon_0)\hat{n}\)</span> whatever the sign of <span class="arithmatex">\(\sigma\)</span>. (b) An isolated conducting sphere of radius <span class="arithmatex">\(R\)</span> carries total charge <span class="arithmatex">\(Q\)</span>. Find the electric force on the charge of its upper half (<span class="arithmatex">\(z &gt; 0\)</span>).
-- <strong>Ex 5.8</strong>: Two conducting spheres of radii <span class="arithmatex">\(R_1 &gt; R_2\)</span>, far apart, are joined by a long thin conducting wire and carry total charge <span class="arithmatex">\(Q &gt; 0\)</span>. (a) Find the charges <span class="arithmatex">\(Q_1\)</span> and <span class="arithmatex">\(Q_2\)</span> on the two spheres. (b) Find the ratios <span class="arithmatex">\(\sigma_1/\sigma_2\)</span> and <span class="arithmatex">\(E_1/E_2\)</span>. On which sphere is the field stronger? What does this suggest about the field near a sharp point?
-- <strong>Ex 5.9</strong>: A point charge <span class="arithmatex">\(q &gt; 0\)</span> is held at <span class="arithmatex">\((0, 0, d)\)</span> above an infinite grounded conducting plane <span class="arithmatex">\(z = 0\)</span>. (a) Find <span class="arithmatex">\(\sigma(x, y)\)</span>, show the total induced charge is <span class="arithmatex">\(-q\)</span>, and find the radius <span class="arithmatex">\(r_0\)</span> of the circle <span class="arithmatex">\(x^2 + y^2 = r_0^2\)</span> that contains half of it. (b) Find the work an external agent must do to move the charge slowly from <span class="arithmatex">\(z = d\)</span> to infinity, compare with separating <span class="arithmatex">\(q\)</span> and <span class="arithmatex">\(-q\)</span> from <span class="arithmatex">\(2d\)</span> to infinity, and explain why they differ.</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 5.7</strong>: Just outside a conductor in equilibrium the electric field is <span class="arithmatex">\((\sigma/\epsilon_0)\hat{n}\)</span>; inside it is zero. (a) Treat a small patch of the surface, of area <span class="arithmatex">\(\Delta A\)</span>, as a flat, uniformly charged sheet. Find the field that all the <em>other</em> charges produce at the patch, and show that the electric force on the patch's charge is <span class="arithmatex">\(\sigma^2\Delta A/(2\epsilon_0)\hat{n}\)</span> whatever the sign of <span class="arithmatex">\(\sigma\)</span>. (b) An isolated conducting sphere of radius <span class="arithmatex">\(R\)</span> carries total charge <span class="arithmatex">\(Q\)</span>. Find the electric force on the charge of its upper half (<span class="arithmatex">\(z &gt; 0\)</span>).</li>
+<li><strong>Ex 5.8</strong>: Two conducting spheres of radii <span class="arithmatex">\(R_1 &gt; R_2\)</span>, far apart, are joined by a long thin conducting wire and carry total charge <span class="arithmatex">\(Q &gt; 0\)</span>. (a) Find the charges <span class="arithmatex">\(Q_1\)</span> and <span class="arithmatex">\(Q_2\)</span> on the two spheres. (b) Find the ratios <span class="arithmatex">\(\sigma_1/\sigma_2\)</span> and <span class="arithmatex">\(E_1/E_2\)</span>. On which sphere is the field stronger? What does this suggest about the field near a sharp point?</li>
+<li><strong>Ex 5.9</strong>: A point charge <span class="arithmatex">\(q &gt; 0\)</span> is held at <span class="arithmatex">\((0, 0, d)\)</span> above an infinite grounded conducting plane <span class="arithmatex">\(z = 0\)</span>. (a) Find <span class="arithmatex">\(\sigma(x, y)\)</span>, show the total induced charge is <span class="arithmatex">\(-q\)</span>, and find the radius <span class="arithmatex">\(r_0\)</span> of the circle <span class="arithmatex">\(x^2 + y^2 = r_0^2\)</span> that contains half of it. (b) Find the work an external agent must do to move the charge slowly from <span class="arithmatex">\(z = d\)</span> to infinity, compare with separating <span class="arithmatex">\(q\)</span> and <span class="arithmatex">\(-q\)</span> from <span class="arithmatex">\(2d\)</span> to infinity, and explain why they differ.</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 导体表面的静电压强（Electrostatic Pressure）与半球张力（Exercise 5.7，必考重点）</strong>：</p>
 <ul>
 <li><strong>(a) 为什么要扣除面元自身的电场？</strong>
   面元 <span class="arithmatex">\(\Delta A\)</span> 上的电荷不能对自己施力，作用于面元电荷 <span class="arithmatex">\(\Delta q = \sigma\Delta A\)</span> 上的电场只是<strong>除该面元以外的其余所有电荷</strong>产生的电场 <span class="arithmatex">\(\vec{E}_{\text{other}}\)</span>。
-  将无穷小面元视为无限大均匀带电薄板，它自身在紧贴外侧产生 <span class="arithmatex">\(+\frac{\sigma}{2\epsilon_0}\hat{n}\)</span> 的场，在紧贴内侧产生 <span class="arithmatex">\(-\frac{\sigma}{2\epsilon_0}\hat{n}\)</span> 的场。由叠加原理：
-  $$
-  \begin{cases}
-  \vec{E}<em _text_other="\text{other">{\text{out}} = \vec{E}</em> \
-  \vec{E}}} + \dfrac{\sigma}{2\epsilon_0}\hat{n} = \dfrac{\sigma}{\epsilon_0}\hat{n<em _text_other="\text{other">{\text{in}} = \vec{E}</em>
-  \end{cases} \implies \vec{E}}} - \dfrac{\sigma}{2\epsilon_0}\hat{n} = \vec{0<em _text_other="\text{other">{\text{other}} = \frac{\sigma}{2\epsilon_0}\hat{n}
-  $$
-  因此，面元所受的向外静电力（及单位面积所受的<strong>静电压强</strong> <span class="arithmatex">\(P = \Delta F/\Delta A\)</span>）为：
-  $$
-  \Delta\vec{F} = (\sigma\Delta A)\vec{E}</em>\epsilon_0 E^2
-  $$
-  由于 }} = \frac{\sigma^2}{2\epsilon_0}\Delta A\,\hat{n} \implies P = \frac{\sigma^2}{2\epsilon_0} = \frac{1}{2<span class="arithmatex">\(\sigma^2 &gt; 0\)</span>，无论表面带正电还是带负电，导体表面所受静电力<strong>永远沿外法线 <span class="arithmatex">\(\hat{n}\)</span> 向外拉伸表面</strong>！</li>
-<li><strong>(b) 带电导体球下半球对上半球的排斥力</strong>：
-  球面面电荷密度为 <span class="arithmatex">\(\sigma = \frac{Q}{4\pi R^2}\)</span>。由轴对称性，上半球（<span class="arithmatex">\(0 \le \theta \le \pi/2\)</span>）所受合力沿 <span class="arithmatex">\(+z\)</span> 方向。利用 <span class="arithmatex">\(\hat{n}\cdot\hat{z} = \cos\theta\)</span> 及球面面元 <span class="arithmatex">\(dA = 2\pi R^2\sin\theta\,d\theta\)</span> 积分：
-  $$
-  F_z = \int_{\text{upper}} \frac{\sigma^2}{2\epsilon_0}\cos\theta\,dA = \frac{\sigma^2}{2\epsilon_0}(2\pi R^2) \int_0^{\pi/2} \sin\theta\cos\theta\,d\theta = \frac{\pi R^2 \sigma^2}{2\epsilon_0} = \frac{Q^2}{32\pi\epsilon_0 R^2}
-  $$
-  因为上半球电荷内部之间的相互作用力内力之和为零，这一净力完全是由下半球的电荷对上半球施加的排斥力。</li>
+  将无穷小面元视为无限大均匀带电薄板，它自身在紧贴外侧产生 <span class="arithmatex">\(+\frac{\sigma}{2\epsilon_0}\hat{n}\)</span> 的场，在紧贴内侧产生 <span class="arithmatex">\(-\frac{\sigma}{2\epsilon_0}\hat{n}\)</span> 的场。由叠加原理：</li>
 </ul>
+<div class="arithmatex">\[
+\begin{cases}
+\vec{E}_{\text{out}} = \vec{E}_{\text{other}} + \dfrac{\sigma}{2\epsilon_0}\hat{n} = \dfrac{\sigma}{\epsilon_0}\hat{n} \\
+\vec{E}_{\text{in}} = \vec{E}_{\text{other}} - \dfrac{\sigma}{2\epsilon_0}\hat{n} = \vec{0}
+\end{cases} \implies \vec{E}_{\text{other}} = \frac{\sigma}{2\epsilon_0}\hat{n}
+\]</div>
+<p>因此，面元所受的向外静电力（及单位面积所受的<strong>静电压强</strong> <span class="arithmatex">\(P = \Delta F/\Delta A\)</span>）为：</p>
+<div class="arithmatex">\[
+\Delta\vec{F} = (\sigma\Delta A)\vec{E}_{\text{other}} = \frac{\sigma^2}{2\epsilon_0}\Delta A\,\hat{n} \implies P = \frac{\sigma^2}{2\epsilon_0} = \frac{1}{2}\epsilon_0 E^2
+\]</div>
+<p>由于 <span class="arithmatex">\(\sigma^2 &gt; 0\)</span>，无论表面带正电还是带负电，导体表面所受静电力<strong>永远沿外法线 <span class="arithmatex">\(\hat{n}\)</span> 向外拉伸表面</strong>！</p>
+<ul>
+<li><strong>(b) 带电导体球下半球对上半球的排斥力</strong>：
+  球面面电荷密度为 <span class="arithmatex">\(\sigma = \frac{Q}{4\pi R^2}\)</span>。由轴对称性，上半球（<span class="arithmatex">\(0 \le \theta \le \pi/2\)</span>）所受合力沿 <span class="arithmatex">\(+z\)</span> 方向。利用 <span class="arithmatex">\(\hat{n}\cdot\hat{z} = \cos\theta\)</span> 及球面面元 <span class="arithmatex">\(dA = 2\pi R^2\sin\theta\,d\theta\)</span> 积分：</li>
+</ul>
+<div class="arithmatex">\[
+F_z = \int_{\text{upper}} \frac{\sigma^2}{2\epsilon_0}\cos\theta\,dA = \frac{\sigma^2}{2\epsilon_0}(2\pi R^2) \int_0^{\pi/2} \sin\theta\cos\theta\,d\theta = \frac{\pi R^2 \sigma^2}{2\epsilon_0} = \frac{Q^2}{32\pi\epsilon_0 R^2}
+\]</div>
+<p>因为上半球电荷内部之间的相互作用力内力之和为零，这一净力完全是由下半球的电荷对上半球施加的排斥力。</p>
 <hr />
 <p><strong>2. 细导线连接的两个远距导体球与尖端效应模型（Exercise 5.8）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 两球通过导线相连构成同一个等势体，且相距极远互不影响，故两球表面电势相等：
-  $$
-  V_1 = V_2 \implies \frac{Q_1}{4\pi\epsilon_0 R_1} = \frac{Q_2}{4\pi\epsilon_0 R_2} \implies \frac{Q_1}{Q_2} = \frac{R_1}{R_2}
-  $$
-  结合总电荷守恒 <span class="arithmatex">\(Q_1 + Q_2 = Q\)</span>，解得：
-  $$
-  Q_1 = \frac{R_1}{R_1 + R_2}Q, \qquad Q_2 = \frac{R_2}{R_1 + R_2}Q
-  $$</li>
-<li><strong>(b)</strong> 计算面电荷密度之比与表面电场强度之比：
-  $$
-  \frac{\sigma_1}{\sigma_2} = \frac{Q_1 / (4\pi R_1^2)}{Q_2 / (4\pi R_2^2)} = \frac{R_1}{R_2} \cdot \frac{R_2^2}{R_1^2} = \frac{R_2}{R_1}, \qquad \frac{E_1}{E_2} = \frac{\sigma_1 / \epsilon_0}{\sigma_2 / \epsilon_0} = \frac{R_2}{R_1}
-  $$
-  由于 <span class="arithmatex">\(R_1 &gt; R_2\)</span>，故 <strong><span class="arithmatex">\(\sigma_2 &gt; \sigma_1\)</span> 且 <span class="arithmatex">\(E_2 &gt; E_1\)</span></strong>，即<strong>半径较小的小球表面电场更强</strong>！将不规则导体的尖端视为曲率半径 <span class="arithmatex">\(R_2\)</span> 极小的球面，这直观解释了为什么导体尖端处的面电荷密度和局部电场强度会变得极高（尖端放电原理）。</li>
+<li><strong>(a)</strong> 两球通过导线相连构成同一个等势体，且相距极远互不影响，故两球表面电势相等：</li>
 </ul>
+<div class="arithmatex">\[
+V_1 = V_2 \implies \frac{Q_1}{4\pi\epsilon_0 R_1} = \frac{Q_2}{4\pi\epsilon_0 R_2} \implies \frac{Q_1}{Q_2} = \frac{R_1}{R_2}
+\]</div>
+<p>结合总电荷守恒 <span class="arithmatex">\(Q_1 + Q_2 = Q\)</span>，解得：</p>
+<div class="arithmatex">\[
+Q_1 = \frac{R_1}{R_1 + R_2}Q, \qquad Q_2 = \frac{R_2}{R_1 + R_2}Q
+\]</div>
+<ul>
+<li><strong>(b)</strong> 计算面电荷密度之比与表面电场强度之比：</li>
+</ul>
+<div class="arithmatex">\[
+\frac{\sigma_1}{\sigma_2} = \frac{Q_1 / (4\pi R_1^2)}{Q_2 / (4\pi R_2^2)} = \frac{R_1}{R_2} \cdot \frac{R_2^2}{R_1^2} = \frac{R_2}{R_1}, \qquad \frac{E_1}{E_2} = \frac{\sigma_1 / \epsilon_0}{\sigma_2 / \epsilon_0} = \frac{R_2}{R_1}
+\]</div>
+<p>由于 <span class="arithmatex">\(R_1 &gt; R_2\)</span>，故 <strong><span class="arithmatex">\(\sigma_2 &gt; \sigma_1\)</span> 且 <span class="arithmatex">\(E_2 &gt; E_1\)</span></strong>，即<strong>半径较小的小球表面电场更强</strong>！将不规则导体的尖端视为曲率半径 <span class="arithmatex">\(R_2\)</span> 极小的球面，这直观解释了为什么导体尖端处的面电荷密度和局部电场强度会变得极高（尖端放电原理）。</p>
 <hr />
 <p><strong>3. 接地平面感应电荷半径与移走点电荷的外力功（Exercise 5.9）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 由 §3.2 知 <span class="arithmatex">\(\sigma(r) = -\frac{qd}{2\pi(r^2 + d^2)^{3/2}}\)</span>（其中 <span class="arithmatex">\(r = \sqrt{x^2 + y^2}\)</span>）。在半径为 <span class="arithmatex">\(r_0\)</span> 的圆盘内包含的感应电荷量为：
-  $$
-  q(r_0) = \int_0^{r_0} \sigma(r) 2\pi r\,dr = -qd \int_0^{r_0} \frac{r\,dr}{(r^2 + d^2)^{3/2}} = -qd\left[-\frac{1}{\sqrt{r^2 + d^2}}\right]_0^{r_0} = -q\left(1 - \frac{d}{\sqrt{r_0^2 + d^2}}\right)
-  $$
-  当 <span class="arithmatex">\(r_0 \to \infty\)</span> 时，<span class="arithmatex">\(q(\infty) = -q\)</span>。令 <span class="arithmatex">\(q(r_0) = -\frac{1}{2}q\)</span>，解得包含一半感应电荷的圆半径为：
-  $$
-  1 - \frac{d}{\sqrt{r_0^2 + d^2}} = \frac{1}{2} \implies \sqrt{r_0^2 + d^2} = 2d \implies r_0 = \sqrt{3}\,d
-  $$</li>
-<li><strong>(b)</strong> 当真实电荷位于 <span class="arithmatex">\((0, 0, z)\)</span> 时，其镜像电荷位于 <span class="arithmatex">\((0, 0, -z)\)</span>，两者间距为 <span class="arithmatex">\(2z\)</span>（随 <span class="arithmatex">\(z\)</span> 动态同步变化），真实电荷所受向下的吸引力为 <span class="arithmatex">\(F_{\text{elec}} = -\frac{q^2}{4\pi\epsilon_0(2z)^2} = -\frac{q^2}{16\pi\epsilon_0 z^2}\)</span>。因此外力将其从 <span class="arithmatex">\(z = d\)</span> 缓慢移至 <span class="arithmatex">\(\infty\)</span> 所需做的功为：
-  $$
-  W_{\text{ext}} = \int_d^\infty \frac{q^2}{16\pi\epsilon_0 z^2}\,dz = \frac{q^2}{16\pi\epsilon_0 d} = \frac{1}{4\pi\epsilon_0}\frac{q^2}{4d}
-  $$
-  而在无导体情况下将相距 <span class="arithmatex">\(2d\)</span> 的 <span class="arithmatex">\(+q\)</span> 与 <span class="arithmatex">\(-q\)</span> 拉开至无穷远所需的外力功为 <span class="arithmatex">\(W_{\text{two charges}} = \frac{1}{4\pi\epsilon_0}\frac{q^2}{2d} = 2W_{\text{ext}}\)</span>。两者相差一倍的原因在于：在双点电荷问题中，需要将 <span class="arithmatex">\(+q\)</span>（向上移 <span class="arithmatex">\(d \to \infty\)</span>）和 <span class="arithmatex">\(-q\)</span>（向下移 <span class="arithmatex">\(-d \to -\infty\)</span>）两个真实电荷都拉开做功（或者说全空间上下两半均储有电场能）；而在接地导体板问题中，只有上半空间 <span class="arithmatex">\(z &gt; 0\)</span> 存在真实电荷与电场，外力只需对上方的 <span class="arithmatex">\(+q\)</span> 做功，下方导体内的镜像电荷只是数学虚构。</li>
+<li><strong>(a)</strong> 由 §3.2 知 <span class="arithmatex">\(\sigma(r) = -\frac{qd}{2\pi(r^2 + d^2)^{3/2}}\)</span>（其中 <span class="arithmatex">\(r = \sqrt{x^2 + y^2}\)</span>）。在半径为 <span class="arithmatex">\(r_0\)</span> 的圆盘内包含的感应电荷量为：</li>
 </ul>
+<div class="arithmatex">\[
+q(r_0) = \int_0^{r_0} \sigma(r) 2\pi r\,dr = -qd \int_0^{r_0} \frac{r\,dr}{(r^2 + d^2)^{3/2}} = -qd\left[-\frac{1}{\sqrt{r^2 + d^2}}\right]_0^{r_0} = -q\left(1 - \frac{d}{\sqrt{r_0^2 + d^2}}\right)
+\]</div>
+<p>当 <span class="arithmatex">\(r_0 \to \infty\)</span> 时，<span class="arithmatex">\(q(\infty) = -q\)</span>。令 <span class="arithmatex">\(q(r_0) = -\frac{1}{2}q\)</span>，解得包含一半感应电荷的圆半径为：</p>
+<div class="arithmatex">\[
+1 - \frac{d}{\sqrt{r_0^2 + d^2}} = \frac{1}{2} \implies \sqrt{r_0^2 + d^2} = 2d \implies r_0 = \sqrt{3}\,d
+\]</div>
+<ul>
+<li><strong>(b)</strong> 当真实电荷位于 <span class="arithmatex">\((0, 0, z)\)</span> 时，其镜像电荷位于 <span class="arithmatex">\((0, 0, -z)\)</span>，两者间距为 <span class="arithmatex">\(2z\)</span>（随 <span class="arithmatex">\(z\)</span> 动态同步变化），真实电荷所受向下的吸引力为 <span class="arithmatex">\(F_{\text{elec}} = -\frac{q^2}{4\pi\epsilon_0(2z)^2} = -\frac{q^2}{16\pi\epsilon_0 z^2}\)</span>。因此外力将其从 <span class="arithmatex">\(z = d\)</span> 缓慢移至 <span class="arithmatex">\(\infty\)</span> 所需做的功为：</li>
+</ul>
+<div class="arithmatex">\[
+W_{\text{ext}} = \int_d^\infty \frac{q^2}{16\pi\epsilon_0 z^2}\,dz = \frac{q^2}{16\pi\epsilon_0 d} = \frac{1}{4\pi\epsilon_0}\frac{q^2}{4d}
+\]</div>
+<p>而在无导体情况下将相距 <span class="arithmatex">\(2d\)</span> 的 <span class="arithmatex">\(+q\)</span> 与 <span class="arithmatex">\(-q\)</span> 拉开至无穷远所需的外力功为 <span class="arithmatex">\(W_{\text{two charges}} = \frac{1}{4\pi\epsilon_0}\frac{q^2}{2d} = 2W_{\text{ext}}\)</span>。两者相差一倍的原因在于：在双点电荷问题中，需要将 <span class="arithmatex">\(+q\)</span>（向上移 <span class="arithmatex">\(d \to \infty\)</span>）和 <span class="arithmatex">\(-q\)</span>（向下移 <span class="arithmatex">\(-d \to -\infty\)</span>）两个真实电荷都拉开做功（或者说全空间上下两半均储有电场能）；而在接地导体板问题中，只有上半空间 <span class="arithmatex">\(z &gt; 0\)</span> 存在真实电荷与电场，外力只需对上方的 <span class="arithmatex">\(+q\)</span> 做功，下方导体内的镜像电荷只是数学虚构。</p>
 </details>
 
 

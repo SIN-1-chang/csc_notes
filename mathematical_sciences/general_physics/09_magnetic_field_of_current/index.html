@@ -3346,10 +3346,12 @@ d\vec{B} = \frac{\mu_0}{4\pi} \frac{i\,d\vec{l} \times \vec{r}}{r^3} = \frac{\mu
 <p>公式中各物理量的定义与方向准则如下：</p>
 <ul>
 <li><span class="arithmatex">\(\vec{r}\)</span>：从电流元 <span class="arithmatex">\(i\,d\vec{l}\)</span> 指向场点 <span class="arithmatex">\(P\)</span> 的位置矢量（<span class="arithmatex">\(\hat{r} = \vec{r}/r\)</span> 为对应的单位矢量）；若点 <span class="arithmatex">\(P\)</span> 恰位于电流元延长线上（<span class="arithmatex">\(\theta = 0\)</span> 或 <span class="arithmatex">\(\pi\)</span>），则 <span class="arithmatex">\(d\vec{l}\times\vec{r} = \vec{0}\)</span>，<span class="arithmatex">\(d\vec{B} = \vec{0}\)</span>；</li>
-<li><span class="arithmatex">\(\mu_0\)</span>：<strong>真空磁导率</strong>（Permeability constant / Vacuum permeability）：
-  $$
-  \mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A} = 4\pi \times 10^{-7}\text{ N/A}^2
-  $$</li>
+<li><span class="arithmatex">\(\mu_0\)</span>：<strong>真空磁导率</strong>（Permeability constant / Vacuum permeability）：</li>
+</ul>
+<div class="arithmatex">\[
+\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A} = 4\pi \times 10^{-7}\text{ N/A}^2
+\]</div>
+<ul>
 <li><strong>右手握线定则（Right-hand grip rule / Curled-straight right-hand rule）</strong>：用右手握住载流导线，伸直的大拇指指向电流 <span class="arithmatex">\(i\)</span> 的方向，四指自然弯曲的方向即为磁感线环绕的方向（对于弯曲导线，需对每一小段电流元分别应用叉乘 <span class="arithmatex">\(i\,d\vec{l}\times\vec{r}\)</span> 再积分叠加）。</li>
 </ul>
 <h3 id="12">1.2 两个基础积分模型：载流圆环与无限长直导线<a class="headerlink" href="#12" title="Permanent link">&para;</a></h3>
@@ -3358,39 +3360,43 @@ d\vec{B} = \frac{\mu_0}{4\pi} \frac{i\,d\vec{l} \times \vec{r}}{r^3} = \frac{\mu
 <p><strong>1. 载流圆环轴线上的磁场（Example 9.1: A Circular Ring Carrying Current <span class="arithmatex">\(i\)</span>）</strong></p>
 <p>设半径为 <span class="arithmatex">\(a\)</span> 的细圆环置于 <span class="arithmatex">\(xy\)</span> 平面内，圆心在原点，通有逆时针方向的稳恒电流 <span class="arithmatex">\(i\)</span>（从 <span class="arithmatex">\(+z\)</span> 轴往下看）。求 <span class="arithmatex">\(z\)</span> 轴上 <span class="arithmatex">\((0, 0, z)\)</span> 处的磁场 <span class="arithmatex">\(\vec{B}\)</span>：</p>
 <ol>
-<li><strong>取微元与叉乘</strong>：在柱坐标 <span class="arithmatex">\((r, \theta, z)\)</span> 下，取方位角 <span class="arithmatex">\(\theta \to \theta + d\theta\)</span> 处的电流元 <span class="arithmatex">\(d\vec{l} = \hat{\theta}\,a\,d\theta\)</span>。从电流元指向轴线点 <span class="arithmatex">\(P(0, 0, z)\)</span> 的矢量为 <span class="arithmatex">\(\vec{r} = -a\hat{r} + z\hat{z}\)</span>，距离为 <span class="arithmatex">\(r = \sqrt{a^2 + z^2}\)</span>。利用正交基矢叉乘关系 <span class="arithmatex">\(\hat{\theta}\times\hat{r} = -\hat{z}\)</span> 与 <span class="arithmatex">\(\hat{\theta}\times\hat{z} = +\hat{r}\)</span>：
-   $$
-   d\vec{B} = \frac{\mu_0}{4\pi} \frac{i\hat{\theta}\,a\,d\theta \times (-a\hat{r} + z\hat{z})}{(a^2 + z^2)^{3/2}} = \frac{\mu_0 i a\,d\theta}{4\pi(a^2 + z^2)^{3/2}}(a\hat{z} + z\hat{r})
-   $$</li>
-<li><strong>对称性抵消与积分</strong>：绕圆环积分一周（<span class="arithmatex">\(\theta \in [0, 2\pi]\)</span>），径向分量 <span class="arithmatex">\(z\hat{r}\)</span> 成对完全抵消，仅剩沿 <span class="arithmatex">\(+z\)</span> 轴的分量：
-   $$
-   \vec{B}(0, 0, z) = \hat{z} \frac{\mu_0 i a^2}{4\pi(a^2 + z^2)^{3/2}} \int_0^{2\pi} d\theta = \frac{\mu_0 i a^2}{2(a^2 + z^2)^{3/2}}\hat{z}
-   $$
-   （注：当 <span class="arithmatex">\(z = 0\)</span> 时，环心磁场为 <span class="arithmatex">\(B = \frac{\mu_0 i}{2a}\)</span>；当远场 <span class="arithmatex">\(z \gg a\)</span> 时，注意到圆环磁矩 <span class="arithmatex">\(\mu = i(\pi a^2)\)</span>，上式化为 <span class="arithmatex">\(\vec{B} \approx \frac{\mu_0}{2\pi}\frac{\vec{\mu}}{|z|^3}\)</span>，这与电偶极子在轴线上的远场 <span class="arithmatex">\(\vec{E} = \frac{1}{2\pi\epsilon_0}\frac{\vec{p}}{|z|^3}\)</span> 形式完全对应！）。</li>
+<li><strong>取微元与叉乘</strong>：在柱坐标 <span class="arithmatex">\((r, \theta, z)\)</span> 下，取方位角 <span class="arithmatex">\(\theta \to \theta + d\theta\)</span> 处的电流元 <span class="arithmatex">\(d\vec{l} = \hat{\theta}\,a\,d\theta\)</span>。从电流元指向轴线点 <span class="arithmatex">\(P(0, 0, z)\)</span> 的矢量为 <span class="arithmatex">\(\vec{r} = -a\hat{r} + z\hat{z}\)</span>，距离为 <span class="arithmatex">\(r = \sqrt{a^2 + z^2}\)</span>。利用正交基矢叉乘关系 <span class="arithmatex">\(\hat{\theta}\times\hat{r} = -\hat{z}\)</span> 与 <span class="arithmatex">\(\hat{\theta}\times\hat{z} = +\hat{r}\)</span>：</li>
 </ol>
+<div class="arithmatex">\[
+d\vec{B} = \frac{\mu_0}{4\pi} \frac{i\hat{\theta}\,a\,d\theta \times (-a\hat{r} + z\hat{z})}{(a^2 + z^2)^{3/2}} = \frac{\mu_0 i a\,d\theta}{4\pi(a^2 + z^2)^{3/2}}(a\hat{z} + z\hat{r})
+\]</div>
+<ol>
+<li><strong>对称性抵消与积分</strong>：绕圆环积分一周（<span class="arithmatex">\(\theta \in [0, 2\pi]\)</span>），径向分量 <span class="arithmatex">\(z\hat{r}\)</span> 成对完全抵消，仅剩沿 <span class="arithmatex">\(+z\)</span> 轴的分量：</li>
+</ol>
+<div class="arithmatex">\[
+\vec{B}(0, 0, z) = \hat{z} \frac{\mu_0 i a^2}{4\pi(a^2 + z^2)^{3/2}} \int_0^{2\pi} d\theta = \frac{\mu_0 i a^2}{2(a^2 + z^2)^{3/2}}\hat{z}
+\]</div>
+<p>（注：当 <span class="arithmatex">\(z = 0\)</span> 时，环心磁场为 <span class="arithmatex">\(B = \frac{\mu_0 i}{2a}\)</span>；当远场 <span class="arithmatex">\(z \gg a\)</span> 时，注意到圆环磁矩 <span class="arithmatex">\(\mu = i(\pi a^2)\)</span>，上式化为 <span class="arithmatex">\(\vec{B} \approx \frac{\mu_0}{2\pi}\frac{\vec{\mu}}{|z|^3}\)</span>，这与电偶极子在轴线上的远场 <span class="arithmatex">\(\vec{E} = \frac{1}{2\pi\epsilon_0}\frac{\vec{p}}{|z|^3}\)</span> 形式完全对应！）。</p>
 <p><strong>2. 无限长载流直导线的磁场（Example 9.2: Infinitely Long Straight Wire）</strong></p>
 <p>设无限长直导线沿 <span class="arithmatex">\(z\)</span> 轴放置，通有沿 <span class="arithmatex">\(+z\)</span> 方向的电流 <span class="arithmatex">\(i\)</span>。求距导线垂直距离为 <span class="arithmatex">\(R\)</span>（讲义记为 <span class="arithmatex">\(x\)</span>）的点 <span class="arithmatex">\(P(x, 0, 0)\)</span> 处的磁场：</p>
 <ol>
-<li><strong>取微元</strong>：在位置 <span class="arithmatex">\(z \to z+dz\)</span> 处取电流元 <span class="arithmatex">\(i\,d\vec{l} = i\,dz\,\hat{z}\)</span>，到点 <span class="arithmatex">\(P\)</span> 的位移矢量为 <span class="arithmatex">\(\vec{r} = x\hat{x} - z\hat{z}\)</span>，距离 <span class="arithmatex">\(r = \sqrt{x^2 + z^2}\)</span>。由于 <span class="arithmatex">\(\hat{z}\times\hat{x} = \hat{y}\)</span> 且 <span class="arithmatex">\(\hat{z}\times\hat{z} = \vec{0}\)</span>，所有微元在 <span class="arithmatex">\(P\)</span> 点产生的磁场均沿 <span class="arithmatex">\(+\hat{y}\)</span> 方向（切向环绕导线）：
-   $$
-   d\vec{B} = \frac{\mu_0}{4\pi} \frac{i\hat{z}\,dz \times (x\hat{x} - z\hat{z})}{(x^2 + z^2)^{3/2}} = \hat{y} \frac{\mu_0 i x\,dz}{4\pi(x^2 + z^2)^{3/2}}
-   $$</li>
-<li><strong>积分求解</strong>：令 <span class="arithmatex">\(z = x\tan\alpha \ (\alpha \in (-\pi/2, \pi/2))\)</span>，或利用课件中的角度换元 <span class="arithmatex">\(\sin\theta = x/r\)</span>（<span class="arithmatex">\(\int_{-\infty}^{+\infty} \frac{x\,dz}{(x^2+z^2)^{3/2}} = \frac{1}{x}\int_0^\pi \sin\theta\,d\theta = \frac{2}{x}\)</span>）：
-   $$
-   \vec{B} = \hat{y} \frac{\mu_0 i x}{4\pi} \int_{-\infty}^{+\infty} \frac{dz}{(x^2 + z^2)^{3/2}} = \frac{\mu_0 i}{2\pi x}\hat{y} \iff B = \frac{\mu_0 i}{2\pi R}
-   $$
-   （若为半无限长直导线，积分区间为 <span class="arithmatex">\([0, \infty)\)</span>，在端点垂线上的磁场大小减半为 <span class="arithmatex">\(B = \frac{\mu_0 i}{4\pi R}\)</span>）。</li>
+<li><strong>取微元</strong>：在位置 <span class="arithmatex">\(z \to z+dz\)</span> 处取电流元 <span class="arithmatex">\(i\,d\vec{l} = i\,dz\,\hat{z}\)</span>，到点 <span class="arithmatex">\(P\)</span> 的位移矢量为 <span class="arithmatex">\(\vec{r} = x\hat{x} - z\hat{z}\)</span>，距离 <span class="arithmatex">\(r = \sqrt{x^2 + z^2}\)</span>。由于 <span class="arithmatex">\(\hat{z}\times\hat{x} = \hat{y}\)</span> 且 <span class="arithmatex">\(\hat{z}\times\hat{z} = \vec{0}\)</span>，所有微元在 <span class="arithmatex">\(P\)</span> 点产生的磁场均沿 <span class="arithmatex">\(+\hat{y}\)</span> 方向（切向环绕导线）：</li>
 </ol>
+<div class="arithmatex">\[
+d\vec{B} = \frac{\mu_0}{4\pi} \frac{i\hat{z}\,dz \times (x\hat{x} - z\hat{z})}{(x^2 + z^2)^{3/2}} = \hat{y} \frac{\mu_0 i x\,dz}{4\pi(x^2 + z^2)^{3/2}}
+\]</div>
+<ol>
+<li><strong>积分求解</strong>：令 <span class="arithmatex">\(z = x\tan\alpha \ (\alpha \in (-\pi/2, \pi/2))\)</span>，或利用课件中的角度换元 <span class="arithmatex">\(\sin\theta = x/r\)</span>（<span class="arithmatex">\(\int_{-\infty}^{+\infty} \frac{x\,dz}{(x^2+z^2)^{3/2}} = \frac{1}{x}\int_0^\pi \sin\theta\,d\theta = \frac{2}{x}\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+\vec{B} = \hat{y} \frac{\mu_0 i x}{4\pi} \int_{-\infty}^{+\infty} \frac{dz}{(x^2 + z^2)^{3/2}} = \frac{\mu_0 i}{2\pi x}\hat{y} \iff B = \frac{\mu_0 i}{2\pi R}
+\]</div>
+<p>（若为半无限长直导线，积分区间为 <span class="arithmatex">\([0, \infty)\)</span>，在端点垂线上的磁场大小减半为 <span class="arithmatex">\(B = \frac{\mu_0 i}{4\pi R}\)</span>）。</p>
 <h3 id="13">1.3 两平行载流直导线间的相互作用力与“安培”的定义<a class="headerlink" href="#13" title="Permanent link">&para;</a></h3>
 <p>设两根无限长平行直导线 <span class="arithmatex">\(a\)</span> 和 <span class="arithmatex">\(b\)</span> 相距为 <span class="arithmatex">\(d\)</span>，分别通有稳恒电流 <span class="arithmatex">\(i_a\)</span> 和 <span class="arithmatex">\(i_b\)</span>。计算导线 <span class="arithmatex">\(a\)</span> 对导线 <span class="arithmatex">\(b\)</span>（取长度为 <span class="arithmatex">\(L\)</span> 的一段）所施加的磁场力，分为两步：</p>
 <ol>
 <li><strong>先求场</strong>：导线 <span class="arithmatex">\(a\)</span> 在导线 <span class="arithmatex">\(b\)</span> 所在位置产生的磁感应强度大小为 <span class="arithmatex">\(B_a = \frac{\mu_0 i_a}{2\pi d}\)</span>，方向垂直于两导线构成的平面；</li>
-<li><strong>再求力</strong>：通有电流 <span class="arithmatex">\(i_b\)</span> 的导线 <span class="arithmatex">\(b\)</span> 在磁场 <span class="arithmatex">\(\vec{B}_a\)</span> 中受到安培力 <span class="arithmatex">\(\vec{F}_{ba} = i_b\vec{L}\times\vec{B}_a\)</span>，单位长度所受磁力大小为：
-   $$
-   \frac{F_{ba}}{L} = \frac{\mu_0 i_a i_b}{2\pi d}
-   $$
-   由右手定则可知：<strong>同向平行电流相互吸引（Parallel currents attract），反向平行电流相互排斥（Antiparallel currents repel）</strong>。</li>
+<li><strong>再求力</strong>：通有电流 <span class="arithmatex">\(i_b\)</span> 的导线 <span class="arithmatex">\(b\)</span> 在磁场 <span class="arithmatex">\(\vec{B}_a\)</span> 中受到安培力 <span class="arithmatex">\(\vec{F}_{ba} = i_b\vec{L}\times\vec{B}_a\)</span>，单位长度所受磁力大小为：</li>
 </ol>
+<div class="arithmatex">\[
+\frac{F_{ba}}{L} = \frac{\mu_0 i_a i_b}{2\pi d}
+\]</div>
+<p>由右手定则可知：<strong>同向平行电流相互吸引（Parallel currents attract），反向平行电流相互排斥（Antiparallel currents repel）</strong>。</p>
 <div class="admonition note">
 <p class="admonition-title">计量学常识：SI 基本单位“安培（Ampere）”的定义演变</p>
 <ul>
@@ -3430,38 +3436,42 @@ d\vec{B} = \frac{\mu_0}{4\pi} \frac{i\,d\vec{l} \times \vec{r}}{r^3} = \frac{\mu
 <p>由柱对称性，磁感线为同心圆，取半径为 <span class="arithmatex">\(r\)</span> 的同心圆作为安培环路（<span class="arithmatex">\(\oint \vec{B}\cdot d\vec{l} = 2\pi r B\)</span>）：</p>
 <ul>
 <li><strong>导线外部（<span class="arithmatex">\(r \ge R\)</span>）</strong>：包围全部电流 <span class="arithmatex">\(i_{\text{enc}} = i\)</span>，故 <span class="arithmatex">\(2\pi r B = \mu_0 i \implies B(r) = \dfrac{\mu_0 i}{2\pi r}\)</span>（按 <span class="arithmatex">\(1/r\)</span> 衰减）。</li>
-<li><strong>导线内部（<span class="arithmatex">\(r &lt; R\)</span>）</strong>：电流密度均匀（<span class="arithmatex">\(j = \frac{i}{\pi R^2}\)</span>），安培环路包围的电流按截面积之比缩放为 <span class="arithmatex">\(i_{\text{enc}} = i\frac{\pi r^2}{\pi R^2} = i\frac{r^2}{R^2}\)</span>，故：
-  $$
-  2\pi r B = \mu_0 i \frac{r^2}{R^2} \implies B(r) = \frac{\mu_0 i}{2\pi R^2} r \qquad (\text{在导线内部随 } r \text{ 线性增长})
-  $$</li>
+<li><strong>导线内部（<span class="arithmatex">\(r &lt; R\)</span>）</strong>：电流密度均匀（<span class="arithmatex">\(j = \frac{i}{\pi R^2}\)</span>），安培环路包围的电流按截面积之比缩放为 <span class="arithmatex">\(i_{\text{enc}} = i\frac{\pi r^2}{\pi R^2} = i\frac{r^2}{R^2}\)</span>，故：</li>
 </ul>
+<div class="arithmatex">\[
+2\pi r B = \mu_0 i \frac{r^2}{R^2} \implies B(r) = \frac{\mu_0 i}{2\pi R^2} r \qquad (\text{在导线内部随 } r \text{ 线性增长})
+\]</div>
 <p><strong>2. 无限大均匀载流平板 / 运动电荷薄板（Example 9.5: A Sheet / Slab of Moving Charge）</strong></p>
 <p>设无限大平板厚度为 <span class="arithmatex">\(w \ (-w/2 \le y \le w/2)\)</span>，内部载流子浓度为 <span class="arithmatex">\(n\)</span>、电荷大小为 <span class="arithmatex">\(e\)</span>、定向漂移速率为 <span class="arithmatex">\(v\)</span>，形成沿 <span class="arithmatex">\(+z\)</span>（或垂直纸面向外）的均匀体电流密度 <span class="arithmatex">\(j = nev\)</span>（对应单位宽度的<strong>面电流密度</strong> Surface current density 为 <span class="arithmatex">\(J_s = jw = nevw\)</span>）。
 由平面对称性，磁场 <span class="arithmatex">\(\vec{B}\)</span> 平行于平板且垂直于电流方向，在平板上下两侧等大反向。跨接平板作长边为 <span class="arithmatex">\(a\)</span>（平行于 <span class="arithmatex">\(\vec{B}\)</span>）、短边垂直于平板的矩形安培环路：</p>
 <ul>
-<li><strong>平板外部（<span class="arithmatex">\(|y| \ge w/2\)</span>）</strong>：<span class="arithmatex">\(\oint \vec{B}\cdot d\vec{l} = 2Ba = \mu_0(jwa) = \mu_0 J_s a\)</span>，解得：
-  $$
-  B_{\text{outside}} = \frac{1}{2}\mu_0 J_s = \frac{1}{2}\mu_0 nevw \qquad (\text{处处恒定，与距平板的距离无关，类比于无限大带电平板 } E = \frac{\sigma}{2\epsilon_0})
-  $$</li>
+<li><strong>平板外部（<span class="arithmatex">\(|y| \ge w/2\)</span>）</strong>：<span class="arithmatex">\(\oint \vec{B}\cdot d\vec{l} = 2Ba = \mu_0(jwa) = \mu_0 J_s a\)</span>，解得：</li>
+</ul>
+<div class="arithmatex">\[
+B_{\text{outside}} = \frac{1}{2}\mu_0 J_s = \frac{1}{2}\mu_0 nevw \qquad (\text{处处恒定，与距平板的距离无关，类比于无限大带电平板 } E = \frac{\sigma}{2\epsilon_0})
+\]</div>
+<ul>
 <li><strong>平板内部（<span class="arithmatex">\(|y| &lt; w/2\)</span>）</strong>：取上下长边位于 <span class="arithmatex">\(\pm y\)</span> 处的对称矩形环路，包围厚度为 <span class="arithmatex">\(2|y|\)</span>，故 <span class="arithmatex">\(2Ba = \mu_0 j(2|y|a) \implies B_{\text{inside}}(y) = \mu_0 j |y| = \mu_0 nev|y|\)</span>。</li>
 </ul>
 <p><strong>3. 理想无限长螺线管（Example 9.6: Infinitely Long Solenoid）</strong></p>
 <p><strong>螺线管</strong>（Solenoid）是由导线紧密缠绕而成的长螺旋线圈（长度远大于直径）。在理想无限长密绕螺线管极限下，绕组可视为纯粹绕轴环流的圆柱面电流层：</p>
 <ul>
 <li><strong>管外磁场为零（<span class="arithmatex">\(\vec{B}_{\text{outside}} = \vec{0}\)</span>）</strong>：由于无轴向电流故无方位角分量 <span class="arithmatex">\(B_\phi\)</span>；由磁通连续性知无径向分量 <span class="arithmatex">\(B_r\)</span>；在管外取矩形安培环路知轴向分量 <span class="arithmatex">\(B_z\)</span> 为常数，结合无穷远处场强为零，可知<strong>理想长直螺线管外部磁场处处为零</strong>。</li>
-<li><strong>管内匀强磁场（<span class="arithmatex">\(\vec{B}_{\text{inside}}\)</span>）</strong>：取矩形安培环路 <span class="arithmatex">\(abcda\)</span>，使边 <span class="arithmatex">\(ab\)</span>（长为 <span class="arithmatex">\(h\)</span> 或 <span class="arithmatex">\(a\)</span>）位于管内平行于轴线，边 <span class="arithmatex">\(cd\)</span> 位于管外（<span class="arithmatex">\(B = 0\)</span>），两条垂直短边与管内轴向磁场垂直无贡献。设单位长度匝数为 <span class="arithmatex">\(n\)</span>，则环路包围 <span class="arithmatex">\(nh\)</span> 匝线圈，净电流为 <span class="arithmatex">\(i_{\text{enc}} = nih\)</span>：
-  $$
-  \oint_{abcda} \vec{B}\cdot d\vec{l} = Bh = \mu_0 (nih) \implies B = \mu_0 n i
-  $$
-  即<strong>理想螺线管内部是平行于轴线的匀强磁场</strong>（大小仅取决于单位长度匝数 <span class="arithmatex">\(n\)</span> 与电流 <span class="arithmatex">\(i\)</span>，与螺线管的直径、总长度及管内距轴线的位置均无关，其在磁学中的地位正如平行板电容器在电学中的地位）。</li>
+<li><strong>管内匀强磁场（<span class="arithmatex">\(\vec{B}_{\text{inside}}\)</span>）</strong>：取矩形安培环路 <span class="arithmatex">\(abcda\)</span>，使边 <span class="arithmatex">\(ab\)</span>（长为 <span class="arithmatex">\(h\)</span> 或 <span class="arithmatex">\(a\)</span>）位于管内平行于轴线，边 <span class="arithmatex">\(cd\)</span> 位于管外（<span class="arithmatex">\(B = 0\)</span>），两条垂直短边与管内轴向磁场垂直无贡献。设单位长度匝数为 <span class="arithmatex">\(n\)</span>，则环路包围 <span class="arithmatex">\(nh\)</span> 匝线圈，净电流为 <span class="arithmatex">\(i_{\text{enc}} = nih\)</span>：</li>
 </ul>
+<div class="arithmatex">\[
+\oint_{abcda} \vec{B}\cdot d\vec{l} = Bh = \mu_0 (nih) \implies B = \mu_0 n i
+\]</div>
+<p>即<strong>理想螺线管内部是平行于轴线的匀强磁场</strong>（大小仅取决于单位长度匝数 <span class="arithmatex">\(n\)</span> 与电流 <span class="arithmatex">\(i\)</span>，与螺线管的直径、总长度及管内距轴线的位置均无关，其在磁学中的地位正如平行板电容器在电学中的地位）。</p>
 <p><strong>4. 环形螺线管 / 螺绕环（Example 9.7: Toroid / Torus）</strong></p>
 <p>将长螺线管弯曲首尾相接形成中空圆环（甜甜圈形状），称为<strong>螺绕环</strong>（Toroid / Torus），总匝数为 <span class="arithmatex">\(N\)</span>，通有电流 <span class="arithmatex">\(i\)</span>。由旋转对称性，磁感线为环管内部的同心圆。取半径为 <span class="arithmatex">\(r\)</span> 的同心圆作为安培环路：</p>
 <ul>
-<li><strong>在环管内部空腔中</strong>：安培环路包围全部 <span class="arithmatex">\(N\)</span> 匝内圈导线，<span class="arithmatex">\(i_{\text{enc}} = Ni\)</span>，故：
-  $$
-  (B)(2\pi r) = \mu_0 N i \implies B(r) = \frac{\mu_0 N i}{2\pi r} \qquad (\text{注意：螺绕环截面上的磁场不均匀，与半径 } r \text{ 成反比})
-  $$</li>
+<li><strong>在环管内部空腔中</strong>：安培环路包围全部 <span class="arithmatex">\(N\)</span> 匝内圈导线，<span class="arithmatex">\(i_{\text{enc}} = Ni\)</span>，故：</li>
+</ul>
+<div class="arithmatex">\[
+(B)(2\pi r) = \mu_0 N i \implies B(r) = \frac{\mu_0 N i}{2\pi r} \qquad (\text{注意：螺绕环截面上的磁场不均匀，与半径 } r \text{ 成反比})
+\]</div>
+<ul>
 <li><strong>在中心空洞区（<span class="arithmatex">\(r &lt; R_{\text{inner}}\)</span>）与环管外部（<span class="arithmatex">\(r &gt; R_{\text{outer}}\)</span>）</strong>：安培环路包围的净电流为零（外部环路同时穿过内圈 <span class="arithmatex">\(N\)</span> 匝与外圈反向 <span class="arithmatex">\(N\)</span> 匝，正负抵消），故 <strong><span class="arithmatex">\(B = 0\)</span></strong>。</li>
 </ul>
 <table>
@@ -3584,31 +3594,37 @@ d\vec{B} = \frac{\mu_0}{4\pi} \frac{i\,d\vec{l} \times \vec{r}}{r^3} = \frac{\mu
 <h2 id="4-chapter-9-selected-exercises">4 Chapter 9 核心课后习题精解 (Selected Exercises)<a class="headerlink" href="#4-chapter-9-selected-exercises" title="Permanent link">&para;</a></h2>
 <details>
 <summary>Exercise 9.1 &amp; 9.2: Three-Segment Bent Wire &amp; Rotating Charged Spherical Shell（三段折线导线磁场与旋转带电球壳内外磁场）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 9.1</strong>: Three straight leads carry a current <span class="arithmatex">\(I\)</span> in the directions shown in <code>Figure 9.8</code>. The middle lead has length <span class="arithmatex">\(l\)</span>. The two outer leads are semi-infinite; each is joined to one end of the middle lead, lies on the side of it away from <span class="arithmatex">\(P\)</span>, and makes an angle of <span class="arithmatex">\(45^\circ\)</span> with the line of the middle lead. The foot of the perpendicular dropped from <span class="arithmatex">\(P\)</span> onto the middle lead is a distance <span class="arithmatex">\(a\)</span> from its left end (<span class="arithmatex">\(0 &lt; a &lt; l\)</span>), and <span class="arithmatex">\(P\)</span> is a distance <span class="arithmatex">\(b\)</span> from the lead. Calculate the magnitude and direction of the magnetic field at point <span class="arithmatex">\(P\)</span>.
-- <strong>Ex 9.2</strong>: A sphere with radius <span class="arithmatex">\(R\)</span> has a uniform charge distribution on its surface, carrying a total charge <span class="arithmatex">\(Q\)</span>. The center of the sphere is at the origin, and the sphere is rotating around the <span class="arithmatex">\(z\)</span> axis with angular velocity <span class="arithmatex">\(\omega\)</span> in a counterclockwise fashion, as seen from the positive <span class="arithmatex">\(z\)</span> axis. Calculate the magnitude of the magnetic field at point <span class="arithmatex">\((0, 0, z)\)</span> for both <span class="arithmatex">\(|z| &lt; R\)</span> and <span class="arithmatex">\(|z| &gt; R\)</span>.</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 9.1</strong>: Three straight leads carry a current <span class="arithmatex">\(I\)</span> in the directions shown in <code>Figure 9.8</code>. The middle lead has length <span class="arithmatex">\(l\)</span>. The two outer leads are semi-infinite; each is joined to one end of the middle lead, lies on the side of it away from <span class="arithmatex">\(P\)</span>, and makes an angle of <span class="arithmatex">\(45^\circ\)</span> with the line of the middle lead. The foot of the perpendicular dropped from <span class="arithmatex">\(P\)</span> onto the middle lead is a distance <span class="arithmatex">\(a\)</span> from its left end (<span class="arithmatex">\(0 &lt; a &lt; l\)</span>), and <span class="arithmatex">\(P\)</span> is a distance <span class="arithmatex">\(b\)</span> from the lead. Calculate the magnitude and direction of the magnetic field at point <span class="arithmatex">\(P\)</span>.</li>
+<li><strong>Ex 9.2</strong>: A sphere with radius <span class="arithmatex">\(R\)</span> has a uniform charge distribution on its surface, carrying a total charge <span class="arithmatex">\(Q\)</span>. The center of the sphere is at the origin, and the sphere is rotating around the <span class="arithmatex">\(z\)</span> axis with angular velocity <span class="arithmatex">\(\omega\)</span> in a counterclockwise fashion, as seen from the positive <span class="arithmatex">\(z\)</span> axis. Calculate the magnitude of the magnetic field at point <span class="arithmatex">\((0, 0, z)\)</span> for both <span class="arithmatex">\(|z| &lt; R\)</span> and <span class="arithmatex">\(|z| &gt; R\)</span>.</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 三段折线导线在点 <span class="arithmatex">\(P\)</span> 产生的合磁场（Exercise 9.1）</strong>：
 以点 <span class="arithmatex">\(P\)</span> 到中间导线的垂足为原点 <span class="arithmatex">\((0, 0, 0)\)</span>，令中间导线沿 <span class="arithmatex">\(x\)</span> 轴从左端点 <span class="arithmatex">\(A(-a, 0)\)</span> 延伸至右端点 <span class="arithmatex">\(B(l-a, 0)\)</span>（电流沿 <span class="arithmatex">\(+\hat{x}\)</span> 方向），点 <span class="arithmatex">\(P\)</span> 位于 <span class="arithmatex">\((0, -b, 0)\)</span>，纸面外法向为 <span class="arithmatex">\(+\hat{z}\)</span>。分别用毕奥-萨伐尔定律计算三段导线的贡献（以<strong>垂直纸面向里 <span class="arithmatex">\(-\hat{z}\)</span></strong> 为正方向）：</p>
 <ol>
 <li><strong>中间直导线段 <span class="arithmatex">\(AB\)</span></strong>：
-   点 <span class="arithmatex">\(P\)</span> 到 <span class="arithmatex">\(AB\)</span> 的垂直距离为 <span class="arithmatex">\(b\)</span>，左端点 <span class="arithmatex">\(A\)</span> 和右端点 <span class="arithmatex">\(B\)</span> 到原点的距离分别为 <span class="arithmatex">\(a\)</span> 和 <span class="arithmatex">\(l-a\)</span>（斜边距离分别为 <span class="arithmatex">\(r_1 = \sqrt{a^2 + b^2}\)</span> 和 <span class="arithmatex">\(r_2 = \sqrt{(l-a)^2 + b^2}\)</span>）。由有限长直导线公式，磁场方向垂直纸面向里（<span class="arithmatex">\(-\hat{z}\)</span>），大小为：
-   $$
-   B_{\text{mid}} = \frac{\mu_0 I}{4\pi b}\left( \frac{a}{\sqrt{a^2 + b^2}} + \frac{l - a}{\sqrt{(l - a)^2 + b^2}} \right)
-   $$</li>
+   点 <span class="arithmatex">\(P\)</span> 到 <span class="arithmatex">\(AB\)</span> 的垂直距离为 <span class="arithmatex">\(b\)</span>，左端点 <span class="arithmatex">\(A\)</span> 和右端点 <span class="arithmatex">\(B\)</span> 到原点的距离分别为 <span class="arithmatex">\(a\)</span> 和 <span class="arithmatex">\(l-a\)</span>（斜边距离分别为 <span class="arithmatex">\(r_1 = \sqrt{a^2 + b^2}\)</span> 和 <span class="arithmatex">\(r_2 = \sqrt{(l-a)^2 + b^2}\)</span>）。由有限长直导线公式，磁场方向垂直纸面向里（<span class="arithmatex">\(-\hat{z}\)</span>），大小为：</li>
+</ol>
+<div class="arithmatex">\[
+B_{\text{mid}} = \frac{\mu_0 I}{4\pi b}\left( \frac{a}{\sqrt{a^2 + b^2}} + \frac{l - a}{\sqrt{(l - a)^2 + b^2}} \right)
+\]</div>
+<ol>
 <li><strong>左侧半无限长引线（从左上方以 <span class="arithmatex">\(45^\circ\)</span> 流入端点 <span class="arithmatex">\(A(-a, 0)\)</span>）</strong>：
    沿电流方向（指向 <span class="arithmatex">\(A\)</span>）的单位矢量为 <span class="arithmatex">\(\hat{u}_1 = \frac{1}{\sqrt{2}}(\hat{x} - \hat{y})\)</span>，从 <span class="arithmatex">\(A\)</span> 指向 <span class="arithmatex">\(P\)</span> 的矢量为 <span class="arithmatex">\(\vec{R}_1 = a\hat{x} - b\hat{y} \ (r_1 = \sqrt{a^2 + b^2})\)</span>。
-   点 <span class="arithmatex">\(P\)</span> 到该引线所在直线的有向垂直距离（对应向里 <span class="arithmatex">\(-\hat{z}\)</span> 方向）为 <span class="arithmatex">\(d_1 = (-\hat{z})\cdot(\hat{u}_1\times\vec{R}_1) = \frac{b - a}{\sqrt{2}}\)</span>，且沿引线方向投影为 <span class="arithmatex">\(-\hat{u}_1\cdot\vec{R}_1 = -\frac{a + b}{\sqrt{2}}\)</span>。代入半无限长导线公式 <span class="arithmatex">\(B = \frac{\mu_0 I}{4\pi d_\perp}(1 - \cos\alpha_1) = \frac{\mu_0 I d_\perp}{4\pi r_1(r_1 - \vec{R}_1\cdot\hat{u}_{\text{ray}})}\)</span>，得向里分量为：
-   $$
-   B_{\text{left}} = \frac{\mu_0 I}{4\pi} \frac{b - a}{\sqrt{a^2 + b^2}\left(\sqrt{2(a^2 + b^2)} + a + b\right)} = \frac{\mu_0 I}{4\pi(b - a)}\left( \sqrt{2} - \frac{a + b}{\sqrt{a^2 + b^2}} \right)
-   $$</li>
-<li><strong>右侧半无限长引线（从端点 <span class="arithmatex">\(B(l-a, 0)\)</span> 向右上方以 <span class="arithmatex">\(45^\circ\)</span> 流出）</strong>：
-   由左右镜像对称性，只需将左引线公式中的 <span class="arithmatex">\(a\)</span> 替换为 <span class="arithmatex">\(l - a\)</span>，即得向里分量为：
-   $$
-   B_{\text{right}} = \frac{\mu_0 I}{4\pi} \frac{b - (l - a)}{\sqrt{(l - a)^2 + b^2}\left(\sqrt{2[(l - a)^2 + b^2]} + l - a + b\right)} = \frac{\mu_0 I}{4\pi(b - l + a)}\left( \sqrt{2} - \frac{l - a + b}{\sqrt{(l - a)^2 + b^2}} \right)
-   $$</li>
+   点 <span class="arithmatex">\(P\)</span> 到该引线所在直线的有向垂直距离（对应向里 <span class="arithmatex">\(-\hat{z}\)</span> 方向）为 <span class="arithmatex">\(d_1 = (-\hat{z})\cdot(\hat{u}_1\times\vec{R}_1) = \frac{b - a}{\sqrt{2}}\)</span>，且沿引线方向投影为 <span class="arithmatex">\(-\hat{u}_1\cdot\vec{R}_1 = -\frac{a + b}{\sqrt{2}}\)</span>。代入半无限长导线公式 <span class="arithmatex">\(B = \frac{\mu_0 I}{4\pi d_\perp}(1 - \cos\alpha_1) = \frac{\mu_0 I d_\perp}{4\pi r_1(r_1 - \vec{R}_1\cdot\hat{u}_{\text{ray}})}\)</span>，得向里分量为：</li>
 </ol>
+<div class="arithmatex">\[
+B_{\text{left}} = \frac{\mu_0 I}{4\pi} \frac{b - a}{\sqrt{a^2 + b^2}\left(\sqrt{2(a^2 + b^2)} + a + b\right)} = \frac{\mu_0 I}{4\pi(b - a)}\left( \sqrt{2} - \frac{a + b}{\sqrt{a^2 + b^2}} \right)
+\]</div>
+<ol>
+<li><strong>右侧半无限长引线（从端点 <span class="arithmatex">\(B(l-a, 0)\)</span> 向右上方以 <span class="arithmatex">\(45^\circ\)</span> 流出）</strong>：
+   由左右镜像对称性，只需将左引线公式中的 <span class="arithmatex">\(a\)</span> 替换为 <span class="arithmatex">\(l - a\)</span>，即得向里分量为：</li>
+</ol>
+<div class="arithmatex">\[
+B_{\text{right}} = \frac{\mu_0 I}{4\pi} \frac{b - (l - a)}{\sqrt{(l - a)^2 + b^2}\left(\sqrt{2[(l - a)^2 + b^2]} + l - a + b\right)} = \frac{\mu_0 I}{4\pi(b - l + a)}\left( \sqrt{2} - \frac{l - a + b}{\sqrt{(l - a)^2 + b^2}} \right)
+\]</div>
 <p>将三部分相加，总磁场沿 <span class="arithmatex">\(z\)</span> 轴方向，指向纸面内（<span class="arithmatex">\(-\hat{z}\)</span>）的总大小为：</p>
 <div class="arithmatex">\[
 B_P = B_{\text{mid}} + B_{\text{left}} + B_{\text{right}} = \frac{\mu_0 I}{4\pi}\left[ \frac{a}{b r_1} + \frac{l - a}{b r_2} + \frac{b - a}{r_1\left(\sqrt{2}\,r_1 + a + b\right)} + \frac{b - l + a}{r_2\left(\sqrt{2}\,r_2 + l - a + b\right)} \right]
@@ -3616,10 +3632,12 @@ B_P = B_{\text{mid}} + B_{\text{left}} + B_{\text{right}} = \frac{\mu_0 I}{4\pi}
 <p>其中 <span class="arithmatex">\(r_1 = \sqrt{a^2 + b^2}\)</span>，<span class="arithmatex">\(r_2 = \sqrt{(l - a)^2 + b^2}\)</span>。</p>
 <hr />
 <p><strong>2. 旋转均匀带电薄球壳在旋转轴（<span class="arithmatex">\(z\)</span> 轴）上的磁场分布（Exercise 9.2，经典必考积分题）</strong>：
-球壳面电荷密度为 <span class="arithmatex">\(\sigma = \frac{Q}{4\pi R^2}\)</span>。将球壳按极角 <span class="arithmatex">\(\theta \in [0, \pi]\)</span> 切分为无数个平行于 <span class="arithmatex">\(xy\)</span> 平面的细圆环：
-- 极角 <span class="arithmatex">\(\theta\)</span> 处的细圆环半径为 <span class="arithmatex">\(a(\theta) = R\sin\theta\)</span>，中心位于 <span class="arithmatex">\((0, 0, R\cos\theta)\)</span>，环宽为 <span class="arithmatex">\(R\,d\theta\)</span>；
-- 细圆环所带电荷量为 <span class="arithmatex">\(dq = \sigma(2\pi R\sin\theta)(R\,d\theta) = \frac{Q}{2}\sin\theta\,d\theta\)</span>；
-- 随球壳以角速度 <span class="arithmatex">\(\omega\)</span> 旋转时，细圆环形成的微元电流为 <span class="arithmatex">\(di = \frac{\omega}{2\pi}dq = \frac{Q\omega}{4\pi}\sin\theta\,d\theta\)</span>。</p>
+球壳面电荷密度为 <span class="arithmatex">\(\sigma = \frac{Q}{4\pi R^2}\)</span>。将球壳按极角 <span class="arithmatex">\(\theta \in [0, \pi]\)</span> 切分为无数个平行于 <span class="arithmatex">\(xy\)</span> 平面的细圆环：</p>
+<ul>
+<li>极角 <span class="arithmatex">\(\theta\)</span> 处的细圆环半径为 <span class="arithmatex">\(a(\theta) = R\sin\theta\)</span>，中心位于 <span class="arithmatex">\((0, 0, R\cos\theta)\)</span>，环宽为 <span class="arithmatex">\(R\,d\theta\)</span>；</li>
+<li>细圆环所带电荷量为 <span class="arithmatex">\(dq = \sigma(2\pi R\sin\theta)(R\,d\theta) = \frac{Q}{2}\sin\theta\,d\theta\)</span>；</li>
+<li>随球壳以角速度 <span class="arithmatex">\(\omega\)</span> 旋转时，细圆环形成的微元电流为 <span class="arithmatex">\(di = \frac{\omega}{2\pi}dq = \frac{Q\omega}{4\pi}\sin\theta\,d\theta\)</span>。</li>
+</ul>
 <p>直接套用 §1.2 中 Example 9.1 的载流圆环轴线磁场公式 <span class="arithmatex">\(dB_z = \frac{\mu_0 [a(\theta)]^2 di}{2\left([a(\theta)]^2 + (z - R\cos\theta)^2\right)^{3/2}}\)</span>，从 <span class="arithmatex">\(\theta = 0\)</span> 到 <span class="arithmatex">\(\pi\)</span> 积分：</p>
 <div class="arithmatex">\[
 B_z(z) = \frac{\mu_0 Q \omega R^2}{8\pi} \int_0^\pi \frac{\sin^3\theta\,d\theta}{\left(R^2 + z^2 - 2Rz\cos\theta\right)^{3/2}}
@@ -3632,46 +3650,58 @@ B_z(z) = \frac{\mu_0 Q \omega R^2}{8\pi} \int_0^\pi \frac{\sin^3\theta\,d\theta}
 &amp;= \frac{1}{4R^3 z^3} \left[ 2(R^2 + z^2)s - \frac{s^3}{3} + \frac{(R^2 - z^2)^2}{s} \right]_{\big||z|-R\big|}^{|z|+R}
 \end{aligned}
 \]</div>
-<p>分球内和球外两种情况代入上下限：
-- <strong>当 <span class="arithmatex">\(|z| &lt; R\)</span>（球壳内部，<span class="arithmatex">\(\big||z| - R\big| = R - |z|\)</span>）</strong>：
-  方括号计算结果为 <span class="arithmatex">\(\frac{16}{3}|z|^3\)</span>，与分母中的 <span class="arithmatex">\(4R^3 |z|^3\)</span> 约分后消去 <span class="arithmatex">\(z\)</span>，得到 <span class="arithmatex">\(\frac{4}{3R^3}\)</span>。因此<strong>旋转带电球壳内部是沿 <span class="arithmatex">\(+z\)</span> 方向的匀强磁场</strong>：
-  $$
-  \vec{B}<em _text_outside="\text{outside">{\text{inside}} = \frac{\mu_0 Q \omega}{6\pi R}\hat{z} \qquad (|z| &lt; R)
-  $$
-- <strong>当 <span class="arithmatex">\(|z| &gt; R\)</span>（球壳外部，<span class="arithmatex">\(\big||z| - R\big| = |z| - R\)</span>）</strong>：
-  方括号计算结果为 <span class="arithmatex">\(\frac{16}{3}R^3\)</span>，约分后得到 <span class="arithmatex">\(\frac{4}{3|z|^3}\)</span>。因此<strong>球壳外部轴线上表现为标准磁偶极子场</strong>：
-  $$
-  \vec{B}</em> \qquad (|z| &gt; R)
-  $$}} = \frac{\mu_0 Q \omega R^2}{6\pi |z|^3}\hat{z</p>
+<p>分球内和球外两种情况代入上下限：</p>
+<ul>
+<li><strong>当 <span class="arithmatex">\(|z| &lt; R\)</span>（球壳内部，<span class="arithmatex">\(\big||z| - R\big| = R - |z|\)</span>）</strong>：
+  方括号计算结果为 <span class="arithmatex">\(\frac{16}{3}|z|^3\)</span>，与分母中的 <span class="arithmatex">\(4R^3 |z|^3\)</span> 约分后消去 <span class="arithmatex">\(z\)</span>，得到 <span class="arithmatex">\(\frac{4}{3R^3}\)</span>。因此<strong>旋转带电球壳内部是沿 <span class="arithmatex">\(+z\)</span> 方向的匀强磁场</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+\vec{B}_{\text{inside}} = \frac{\mu_0 Q \omega}{6\pi R}\hat{z} \qquad (|z| &lt; R)
+\]</div>
+<ul>
+<li><strong>当 <span class="arithmatex">\(|z| &gt; R\)</span>（球壳外部，<span class="arithmatex">\(\big||z| - R\big| = |z| - R\)</span>）</strong>：
+  方括号计算结果为 <span class="arithmatex">\(\frac{16}{3}R^3\)</span>，约分后得到 <span class="arithmatex">\(\frac{4}{3|z|^3}\)</span>。因此<strong>球壳外部轴线上表现为标准磁偶极子场</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+\vec{B}_{\text{outside}} = \frac{\mu_0 Q \omega R^2}{6\pi |z|^3}\hat{z} \qquad (|z| &gt; R)
+\]</div>
 </details>
 <details>
 <summary>Exercise 9.3, 9.4 &amp; 9.5: Coaxial Cable, Overlapping Cylinders Cavity &amp; Intersecting Current Sheets（同轴电缆、交叠圆柱空腔匀强场与正交电流板）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 9.3</strong>: A long straight coaxial cable consists of a conducting cylinder with radius <span class="arithmatex">\(a\)</span>, and a conducting tube with inner radius <span class="arithmatex">\(b\)</span> and outer radius <span class="arithmatex">\(c \ (a &lt; b &lt; c)\)</span>. Currents of same magnitude <span class="arithmatex">\(I\)</span> but opposite directions are passing through the system (<code>Figure 9.9</code>), distributed uniformly within each conductor. Calculate the magnitude of <span class="arithmatex">\(B\)</span> at radius <span class="arithmatex">\(r\)</span> for: (a) <span class="arithmatex">\(r &lt; a\)</span>; (b) <span class="arithmatex">\(a &lt; r &lt; b\)</span>; (c) <span class="arithmatex">\(b &lt; r &lt; c\)</span>; (d) <span class="arithmatex">\(r &gt; c\)</span>.
-- <strong>Ex 9.4</strong>: Consider two infinitely long cylinders of radius <span class="arithmatex">\(R\)</span> whose parallel axes are a distance <span class="arithmatex">\(2a\)</span> apart (<span class="arithmatex">\(R &gt; a\)</span>). In the shaded non-overlapping area two opposite currents are passing through (<code>Figure 9.10</code>), where the current density is uniform with magnitude <span class="arithmatex">\(j\)</span>, and no current flows in the overlap. Calculate the magnitude and direction of the magnetic field at any point inside the overlapping area.
-- <strong>Ex 9.5</strong>: Two infinitely large thin inter-penetrating boards are assembled as shown in <code>Figure 9.11</code> (<span class="arithmatex">\(xy\)</span> plane carries surface current density <span class="arithmatex">\(J_s\hat{y}\)</span>, <span class="arithmatex">\(xz\)</span> plane carries <span class="arithmatex">\(J_s\hat{z}\)</span>). Calculate the magnitude of the magnetic field in each of the four regions of space.</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 9.3</strong>: A long straight coaxial cable consists of a conducting cylinder with radius <span class="arithmatex">\(a\)</span>, and a conducting tube with inner radius <span class="arithmatex">\(b\)</span> and outer radius <span class="arithmatex">\(c \ (a &lt; b &lt; c)\)</span>. Currents of same magnitude <span class="arithmatex">\(I\)</span> but opposite directions are passing through the system (<code>Figure 9.9</code>), distributed uniformly within each conductor. Calculate the magnitude of <span class="arithmatex">\(B\)</span> at radius <span class="arithmatex">\(r\)</span> for: (a) <span class="arithmatex">\(r &lt; a\)</span>; (b) <span class="arithmatex">\(a &lt; r &lt; b\)</span>; (c) <span class="arithmatex">\(b &lt; r &lt; c\)</span>; (d) <span class="arithmatex">\(r &gt; c\)</span>.</li>
+<li><strong>Ex 9.4</strong>: Consider two infinitely long cylinders of radius <span class="arithmatex">\(R\)</span> whose parallel axes are a distance <span class="arithmatex">\(2a\)</span> apart (<span class="arithmatex">\(R &gt; a\)</span>). In the shaded non-overlapping area two opposite currents are passing through (<code>Figure 9.10</code>), where the current density is uniform with magnitude <span class="arithmatex">\(j\)</span>, and no current flows in the overlap. Calculate the magnitude and direction of the magnetic field at any point inside the overlapping area.</li>
+<li><strong>Ex 9.5</strong>: Two infinitely large thin inter-penetrating boards are assembled as shown in <code>Figure 9.11</code> (<span class="arithmatex">\(xy\)</span> plane carries surface current density <span class="arithmatex">\(J_s\hat{y}\)</span>, <span class="arithmatex">\(xz\)</span> plane carries <span class="arithmatex">\(J_s\hat{z}\)</span>). Calculate the magnitude of the magnetic field in each of the four regions of space.</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 同轴电缆四个区域的磁场分布（Exercise 9.3）</strong>：
 由柱对称性，取半径为 <span class="arithmatex">\(r\)</span> 的同心圆作为安培环路，<span class="arithmatex">\(\oint \vec{B}\cdot d\vec{l} = 2\pi r B = \mu_0 I_{\text{enc}}(r)\)</span>：</p>
 <ul>
-<li><strong>(a) 内导体内部（<span class="arithmatex">\(r &lt; a\)</span>）</strong>：<span class="arithmatex">\(I_{\text{enc}} = I\frac{\pi r^2}{\pi a^2} = I\frac{r^2}{a^2}\)</span>，故：
-  $$
-  B(r) = \frac{\mu_0 I r}{2\pi a^2} \qquad (r &lt; a)
-  $$</li>
-<li><strong>(b) 内外导体之间（<span class="arithmatex">\(a &lt; r &lt; b\)</span>）</strong>：包围全部内导体电流 <span class="arithmatex">\(I_{\text{enc}} = I\)</span>，故：
-  $$
-  B(r) = \frac{\mu_0 I}{2\pi r} \qquad (a &lt; r &lt; b)
-  $$</li>
-<li><strong>(c) 外导体管壁内部（<span class="arithmatex">\(b &lt; r &lt; c\)</span>）</strong>：外导体截面积为 <span class="arithmatex">\(\pi(c^2 - b^2)\)</span>，反向电流密度为 <span class="arithmatex">\(j_{\text{out}} = \frac{I}{\pi(c^2 - b^2)}\)</span>。安培环路包围的净电流为 <span class="arithmatex">\(I_{\text{enc}} = I - I\frac{\pi(r^2 - b^2)}{\pi(c^2 - b^2)} = I\frac{c^2 - r^2}{c^2 - b^2}\)</span>，故：
-  $$
-  B(r) = \frac{\mu_0 I}{2\pi r}\left(\frac{c^2 - r^2}{c^2 - b^2}\right) \qquad (b &lt; r &lt; c)
-  $$</li>
-<li><strong>(d) 电缆外部（<span class="arithmatex">\(r &gt; c\)</span>）</strong>：正反电流完全抵消，<span class="arithmatex">\(I_{\text{enc}} = I - I = 0\)</span>，故：
-  $$
-  B(r) = 0 \qquad (r &gt; c, \ \text{同轴电缆对外部空间实现磁屏蔽})
-  $$</li>
+<li><strong>(a) 内导体内部（<span class="arithmatex">\(r &lt; a\)</span>）</strong>：<span class="arithmatex">\(I_{\text{enc}} = I\frac{\pi r^2}{\pi a^2} = I\frac{r^2}{a^2}\)</span>，故：</li>
 </ul>
+<div class="arithmatex">\[
+B(r) = \frac{\mu_0 I r}{2\pi a^2} \qquad (r &lt; a)
+\]</div>
+<ul>
+<li><strong>(b) 内外导体之间（<span class="arithmatex">\(a &lt; r &lt; b\)</span>）</strong>：包围全部内导体电流 <span class="arithmatex">\(I_{\text{enc}} = I\)</span>，故：</li>
+</ul>
+<div class="arithmatex">\[
+B(r) = \frac{\mu_0 I}{2\pi r} \qquad (a &lt; r &lt; b)
+\]</div>
+<ul>
+<li><strong>(c) 外导体管壁内部（<span class="arithmatex">\(b &lt; r &lt; c\)</span>）</strong>：外导体截面积为 <span class="arithmatex">\(\pi(c^2 - b^2)\)</span>，反向电流密度为 <span class="arithmatex">\(j_{\text{out}} = \frac{I}{\pi(c^2 - b^2)}\)</span>。安培环路包围的净电流为 <span class="arithmatex">\(I_{\text{enc}} = I - I\frac{\pi(r^2 - b^2)}{\pi(c^2 - b^2)} = I\frac{c^2 - r^2}{c^2 - b^2}\)</span>，故：</li>
+</ul>
+<div class="arithmatex">\[
+B(r) = \frac{\mu_0 I}{2\pi r}\left(\frac{c^2 - r^2}{c^2 - b^2}\right) \qquad (b &lt; r &lt; c)
+\]</div>
+<ul>
+<li><strong>(d) 电缆外部（<span class="arithmatex">\(r &gt; c\)</span>）</strong>：正反电流完全抵消，<span class="arithmatex">\(I_{\text{enc}} = I - I = 0\)</span>，故：</li>
+</ul>
+<div class="arithmatex">\[
+B(r) = 0 \qquad (r &gt; c, \ \text{同轴电缆对外部空间实现磁屏蔽})
+\]</div>
 <hr />
 <p><strong>2. 两交叠反向载流圆柱空腔内的匀强磁场（Exercise 9.4，高频必考压轴模型）</strong>：
 本题是静磁学中与第二章 Exercise 2.5（两交叠带电球体）完全对偶的经典名题！
@@ -3690,27 +3720,35 @@ B_z(z) = \frac{\mu_0 Q \omega R^2}{8\pi} \int_0^\pi \frac{\sin^3\theta\,d\theta}
 <p><strong>结论</strong>：交叠区域内的磁场是一个<strong>处处均匀的匀强磁场</strong>！其大小恒为 <strong><span class="arithmatex">\(B = \mu_0 j a\)</span></strong>，方向垂直于两轴心连线<strong>竖直向下</strong>（<span class="arithmatex">\(-\hat{y}\)</span> 方向）。</p>
 <hr />
 <p><strong>3. 两正交无限大载流薄板在四个象限中的磁场（Exercise 9.5）</strong>：
-由 §2.2 Example 9.5 可知，单块面电流密度为 <span class="arithmatex">\(J_s\)</span> 的无限大薄板在两侧产生的匀强磁场大小均为 <span class="arithmatex">\(B_0 = \frac{1}{2}\mu_0 J_s\)</span>，方向由右手定则 <span class="arithmatex">\(\frac{1}{2}\mu_0 \vec{J}_s \times \hat{n}\)</span>（<span class="arithmatex">\(\hat{n}\)</span> 为从薄板指向场点的法向量）给出：
-1. <strong>水平板（位于 <span class="arithmatex">\(z = 0\)</span> 的 <span class="arithmatex">\(xy\)</span> 平面，电流沿 <span class="arithmatex">\(+\hat{y}\)</span>，即 <span class="arithmatex">\(\vec{J}_{s1} = J_s\hat{y}\)</span>）</strong>：
-   在 <span class="arithmatex">\(z &gt; 0\)</span>（上半空间，<span class="arithmatex">\(\hat{n} = +\hat{z}\)</span>）产生 <span class="arithmatex">\(\vec{B}_1 = +\frac{1}{2}\mu_0 J_s (\hat{y}\times\hat{z}) = +\frac{1}{2}\mu_0 J_s \hat{x}\)</span>；在 <span class="arithmatex">\(z &lt; 0\)</span>（下半空间）产生 <span class="arithmatex">\(-\frac{1}{2}\mu_0 J_s \hat{x}\)</span>。故对任意位置恒有：
-   $$
-   \vec{B}_1 = \frac{1}{2}\mu_0 J_s \operatorname{sgn}(z)\,\hat{x}
-   $$
-2. <strong>竖直板（位于 <span class="arithmatex">\(y = 0\)</span> 的 <span class="arithmatex">\(xz\)</span> 平面，电流沿 <span class="arithmatex">\(+\hat{z}\)</span>，即 <span class="arithmatex">\(\vec{J}_{s2} = J_s\hat{z}\)</span>）</strong>：
-   在 <span class="arithmatex">\(y &gt; 0\)</span>（右半空间，<span class="arithmatex">\(\hat{n} = +\hat{y}\)</span>）产生 <span class="arithmatex">\(\vec{B}_2 = \frac{1}{2}\mu_0 J_s (\hat{z}\times\hat{y}) = -\frac{1}{2}\mu_0 J_s \hat{x}\)</span>；在 <span class="arithmatex">\(y &lt; 0\)</span>（左半空间）产生 <span class="arithmatex">\(+\frac{1}{2}\mu_0 J_s \hat{x}\)</span>。故对任意位置恒有：
-   $$
-   \vec{B}_2 = -\frac{1}{2}\mu_0 J_s \operatorname{sgn}(y)\,\hat{x}
-   $$</p>
-<p>将两板磁场在四个象限（Four regions）内叠加：
-- <strong>在第一象限（<span class="arithmatex">\(y &gt; 0, z &gt; 0\)</span>）和第三象限（<span class="arithmatex">\(y &lt; 0, z &lt; 0\)</span>）</strong>（即 <span class="arithmatex">\(yz &gt; 0\)</span> 的两个对角区域）：<span class="arithmatex">\(\operatorname{sgn}(y) = \operatorname{sgn}(z)\)</span>，<span class="arithmatex">\(\vec{B}_1\)</span> 与 <span class="arithmatex">\(\vec{B}_2\)</span> 等大反向，<strong>合磁场大小 <span class="arithmatex">\(B = 0\)</span></strong>；
-- <strong>在第二象限（<span class="arithmatex">\(y &lt; 0, z &gt; 0\)</span>）和第四象限（<span class="arithmatex">\(y &gt; 0, z &lt; 0\)</span>）</strong>（即 <span class="arithmatex">\(yz &lt; 0\)</span> 的两个对角区域）：<span class="arithmatex">\(\operatorname{sgn}(y) = -\operatorname{sgn}(z)\)</span>，<span class="arithmatex">\(\vec{B}_1\)</span> 与 <span class="arithmatex">\(\vec{B}_2\)</span> 同向叠加，<strong>合磁场大小 <span class="arithmatex">\(B = \mu_0 J_s\)</span></strong>（在 <span class="arithmatex">\(y&lt;0, z&gt;0\)</span> 区沿 <span class="arithmatex">\(+\hat{x}\)</span>，在 <span class="arithmatex">\(y&gt;0, z&lt;0\)</span> 区沿 <span class="arithmatex">\(-\hat{x}\)</span>）。</p>
+由 §2.2 Example 9.5 可知，单块面电流密度为 <span class="arithmatex">\(J_s\)</span> 的无限大薄板在两侧产生的匀强磁场大小均为 <span class="arithmatex">\(B_0 = \frac{1}{2}\mu_0 J_s\)</span>，方向由右手定则 <span class="arithmatex">\(\frac{1}{2}\mu_0 \vec{J}_s \times \hat{n}\)</span>（<span class="arithmatex">\(\hat{n}\)</span> 为从薄板指向场点的法向量）给出：</p>
+<ol>
+<li><strong>水平板（位于 <span class="arithmatex">\(z = 0\)</span> 的 <span class="arithmatex">\(xy\)</span> 平面，电流沿 <span class="arithmatex">\(+\hat{y}\)</span>，即 <span class="arithmatex">\(\vec{J}_{s1} = J_s\hat{y}\)</span>）</strong>：
+   在 <span class="arithmatex">\(z &gt; 0\)</span>（上半空间，<span class="arithmatex">\(\hat{n} = +\hat{z}\)</span>）产生 <span class="arithmatex">\(\vec{B}_1 = +\frac{1}{2}\mu_0 J_s (\hat{y}\times\hat{z}) = +\frac{1}{2}\mu_0 J_s \hat{x}\)</span>；在 <span class="arithmatex">\(z &lt; 0\)</span>（下半空间）产生 <span class="arithmatex">\(-\frac{1}{2}\mu_0 J_s \hat{x}\)</span>。故对任意位置恒有：</li>
+</ol>
+<div class="arithmatex">\[
+\vec{B}_1 = \frac{1}{2}\mu_0 J_s \operatorname{sgn}(z)\,\hat{x}
+\]</div>
+<ol>
+<li><strong>竖直板（位于 <span class="arithmatex">\(y = 0\)</span> 的 <span class="arithmatex">\(xz\)</span> 平面，电流沿 <span class="arithmatex">\(+\hat{z}\)</span>，即 <span class="arithmatex">\(\vec{J}_{s2} = J_s\hat{z}\)</span>）</strong>：
+   在 <span class="arithmatex">\(y &gt; 0\)</span>（右半空间，<span class="arithmatex">\(\hat{n} = +\hat{y}\)</span>）产生 <span class="arithmatex">\(\vec{B}_2 = \frac{1}{2}\mu_0 J_s (\hat{z}\times\hat{y}) = -\frac{1}{2}\mu_0 J_s \hat{x}\)</span>；在 <span class="arithmatex">\(y &lt; 0\)</span>（左半空间）产生 <span class="arithmatex">\(+\frac{1}{2}\mu_0 J_s \hat{x}\)</span>。故对任意位置恒有：</li>
+</ol>
+<div class="arithmatex">\[
+\vec{B}_2 = -\frac{1}{2}\mu_0 J_s \operatorname{sgn}(y)\,\hat{x}
+\]</div>
+<p>将两板磁场在四个象限（Four regions）内叠加：</p>
+<ul>
+<li><strong>在第一象限（<span class="arithmatex">\(y &gt; 0, z &gt; 0\)</span>）和第三象限（<span class="arithmatex">\(y &lt; 0, z &lt; 0\)</span>）</strong>（即 <span class="arithmatex">\(yz &gt; 0\)</span> 的两个对角区域）：<span class="arithmatex">\(\operatorname{sgn}(y) = \operatorname{sgn}(z)\)</span>，<span class="arithmatex">\(\vec{B}_1\)</span> 与 <span class="arithmatex">\(\vec{B}_2\)</span> 等大反向，<strong>合磁场大小 <span class="arithmatex">\(B = 0\)</span></strong>；</li>
+<li><strong>在第二象限（<span class="arithmatex">\(y &lt; 0, z &gt; 0\)</span>）和第四象限（<span class="arithmatex">\(y &gt; 0, z &lt; 0\)</span>）</strong>（即 <span class="arithmatex">\(yz &lt; 0\)</span> 的两个对角区域）：<span class="arithmatex">\(\operatorname{sgn}(y) = -\operatorname{sgn}(z)\)</span>，<span class="arithmatex">\(\vec{B}_1\)</span> 与 <span class="arithmatex">\(\vec{B}_2\)</span> 同向叠加，<strong>合磁场大小 <span class="arithmatex">\(B = \mu_0 J_s\)</span></strong>（在 <span class="arithmatex">\(y&lt;0, z&gt;0\)</span> 区沿 <span class="arithmatex">\(+\hat{x}\)</span>，在 <span class="arithmatex">\(y&gt;0, z&lt;0\)</span> 区沿 <span class="arithmatex">\(-\hat{x}\)</span>）。</li>
+</ul>
 </details>
 <details>
 <summary>Exercise 9.6, 9.7 &amp; 9.8: Repelling Hanging Wires, Figure-Eight Circulation &amp; Helical Solenoid（悬挂导线斥力平衡、“8”字回路环流与考虑轴向电流的螺旋螺线管）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 9.6</strong>: Two long, straight, parallel wires, each of mass <span class="arithmatex">\(\lambda\)</span> per unit length, hang side by side from a common horizontal axis by light insulating threads of length <span class="arithmatex">\(L\)</span>. When carrying equal opposite currents <span class="arithmatex">\(I\)</span>, they repel each other, and in equilibrium the threads of each wire make an angle <span class="arithmatex">\(\theta\)</span> with the vertical. Find <span class="arithmatex">\(I\)</span> in terms of <span class="arithmatex">\(\lambda, L, \theta, \mu_0\)</span> and <span class="arithmatex">\(g\)</span>.
-- <strong>Ex 9.7</strong>: Two long straight wires cross the plane of the page at right angles at <span class="arithmatex">\(A\)</span> (current <span class="arithmatex">\(i_1 &gt; 0\)</span> out of the page) and <span class="arithmatex">\(B\)</span> (current <span class="arithmatex">\(i_2 &gt; 0\)</span> into the page). Evaluate <span class="arithmatex">\(\oint \vec{B}\cdot d\vec{l}\)</span> along: (a) A path that goes around <span class="arithmatex">\(A\)</span> twice, counterclockwise, without going around <span class="arithmatex">\(B\)</span>; (b) A figure-eight path whose two loops meet at a single crossing point, where one loop goes around <span class="arithmatex">\(A\)</span> counterclockwise and the other goes around <span class="arithmatex">\(B\)</span>.
-- <strong>Ex 9.8</strong>: A long solenoid of radius <span class="arithmatex">\(R\)</span> is wound from a single wire as a tight, single-layer helix with <span class="arithmatex">\(n\)</span> turns per unit length, carrying steady current <span class="arithmatex">\(i\)</span>. Model the winding as a thin cylindrical sheet of radius <span class="arithmatex">\(R\)</span> that carries a current <span class="arithmatex">\(ni\)</span> per unit length around the axis and, in addition, a total current <span class="arithmatex">\(i\)</span> along the axis. (a) Find the magnitudes of the axial and azimuthal components of <span class="arithmatex">\(\vec{B}\)</span> inside (<span class="arithmatex">\(r &lt; R\)</span>) and outside (<span class="arithmatex">\(r &gt; R\)</span>). (b) Find the ratio of the magnitude of the field just outside the winding to its magnitude inside.</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 9.6</strong>: Two long, straight, parallel wires, each of mass <span class="arithmatex">\(\lambda\)</span> per unit length, hang side by side from a common horizontal axis by light insulating threads of length <span class="arithmatex">\(L\)</span>. When carrying equal opposite currents <span class="arithmatex">\(I\)</span>, they repel each other, and in equilibrium the threads of each wire make an angle <span class="arithmatex">\(\theta\)</span> with the vertical. Find <span class="arithmatex">\(I\)</span> in terms of <span class="arithmatex">\(\lambda, L, \theta, \mu_0\)</span> and <span class="arithmatex">\(g\)</span>.</li>
+<li><strong>Ex 9.7</strong>: Two long straight wires cross the plane of the page at right angles at <span class="arithmatex">\(A\)</span> (current <span class="arithmatex">\(i_1 &gt; 0\)</span> out of the page) and <span class="arithmatex">\(B\)</span> (current <span class="arithmatex">\(i_2 &gt; 0\)</span> into the page). Evaluate <span class="arithmatex">\(\oint \vec{B}\cdot d\vec{l}\)</span> along: (a) A path that goes around <span class="arithmatex">\(A\)</span> twice, counterclockwise, without going around <span class="arithmatex">\(B\)</span>; (b) A figure-eight path whose two loops meet at a single crossing point, where one loop goes around <span class="arithmatex">\(A\)</span> counterclockwise and the other goes around <span class="arithmatex">\(B\)</span>.</li>
+<li><strong>Ex 9.8</strong>: A long solenoid of radius <span class="arithmatex">\(R\)</span> is wound from a single wire as a tight, single-layer helix with <span class="arithmatex">\(n\)</span> turns per unit length, carrying steady current <span class="arithmatex">\(i\)</span>. Model the winding as a thin cylindrical sheet of radius <span class="arithmatex">\(R\)</span> that carries a current <span class="arithmatex">\(ni\)</span> per unit length around the axis and, in addition, a total current <span class="arithmatex">\(i\)</span> along the axis. (a) Find the magnitudes of the axial and azimuthal components of <span class="arithmatex">\(\vec{B}\)</span> inside (<span class="arithmatex">\(r &lt; R\)</span>) and outside (<span class="arithmatex">\(r &gt; R\)</span>). (b) Find the ratio of the magnitude of the field just outside the winding to its magnitude inside.</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 双悬挂反向载流导线的平衡电流（Exercise 9.6）</strong>：
@@ -3725,94 +3763,110 @@ d = 2L\sin\theta
 <hr />
 <p><strong>2. 绕行两圈路径与“8”字形自交路径的安培环流（Exercise 9.7）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 路径逆时针（从读者方向看）绕导线 <span class="arithmatex">\(A\)</span> 两圈且不包围 <span class="arithmatex">\(B\)</span>。由右手定则，穿出纸面的电流 <span class="arithmatex">\(i_1\)</span> 对应逆时针绕行方向为正，绕行两圈（<span class="arithmatex">\(\Delta\phi = 4\pi\)</span>）累加两次：
-  $$
-  \oint \vec{B} \cdot d\vec{l} = +2\mu_0 i_1
-  $$</li>
-<li><strong>(b)</strong> 对于在交点处发生交叉（Crosses itself）的“8”字形连续路径：当左半环逆时针绕过 <span class="arithmatex">\(A\)</span>（贡献 <span class="arithmatex">\(+\mu_0 i_1\)</span>）并通过交叉点进入右半环时，右半环的绕行方向必然自动反转变为<strong>顺时针</strong>（Clockwise）绕过 <span class="arithmatex">\(B\)</span>！
-  由于导线 <span class="arithmatex">\(B\)</span> 的电流 <span class="arithmatex">\(i_2\)</span> 是穿入纸面的（<span class="arithmatex">\(\otimes\)</span>），顺时针绕行方向通过右手定则判别恰与穿入纸面的方向一致（贡献也为正：<span class="arithmatex">\(+\mu_0 i_2\)</span>）。因此总环流为两部分之和：
-  $$
-  \oint_{\text{figure-eight}} \vec{B} \cdot d\vec{l} = \mu_0(i_1 + i_2)
-  $$</li>
+<li><strong>(a)</strong> 路径逆时针（从读者方向看）绕导线 <span class="arithmatex">\(A\)</span> 两圈且不包围 <span class="arithmatex">\(B\)</span>。由右手定则，穿出纸面的电流 <span class="arithmatex">\(i_1\)</span> 对应逆时针绕行方向为正，绕行两圈（<span class="arithmatex">\(\Delta\phi = 4\pi\)</span>）累加两次：</li>
 </ul>
+<div class="arithmatex">\[
+\oint \vec{B} \cdot d\vec{l} = +2\mu_0 i_1
+\]</div>
+<ul>
+<li><strong>(b)</strong> 对于在交点处发生交叉（Crosses itself）的“8”字形连续路径：当左半环逆时针绕过 <span class="arithmatex">\(A\)</span>（贡献 <span class="arithmatex">\(+\mu_0 i_1\)</span>）并通过交叉点进入右半环时，右半环的绕行方向必然自动反转变为<strong>顺时针</strong>（Clockwise）绕过 <span class="arithmatex">\(B\)</span>！
+  由于导线 <span class="arithmatex">\(B\)</span> 的电流 <span class="arithmatex">\(i_2\)</span> 是穿入纸面的（<span class="arithmatex">\(\otimes\)</span>），顺时针绕行方向通过右手定则判别恰与穿入纸面的方向一致（贡献也为正：<span class="arithmatex">\(+\mu_0 i_2\)</span>）。因此总环流为两部分之和：</li>
+</ul>
+<div class="arithmatex">\[
+\oint_{\text{figure-eight}} \vec{B} \cdot d\vec{l} = \mu_0(i_1 + i_2)
+\]</div>
 <hr />
 <p><strong>3. 计入轴向推进电流的单层螺旋螺线管（Exercise 9.8）</strong>：
 将圆柱面电流分解为“环向電流层（单位长度 <span class="arithmatex">\(ni\)</span>）”与“轴向圆柱面电流（总电流 <span class="arithmatex">\(i\)</span> 均匀分布在周长 <span class="arithmatex">\(2\pi R\)</span> 上）”两部分的独立叠加：</p>
 <ul>
 <li><strong>(a) 管内（<span class="arithmatex">\(r &lt; R\)</span>）与管外（<span class="arithmatex">\(r &gt; R\)</span>）的轴向分量 <span class="arithmatex">\(B_z\)</span> 和方位角分量 <span class="arithmatex">\(B_\phi\)</span></strong>：</li>
-<li><strong>轴向分量 <span class="arithmatex">\(B_z\)</span>（由环向电流 <span class="arithmatex">\(ni\)</span> 产生，即标准理想螺线管模型）</strong>：
-     $$
-     B_z = \begin{cases}
-     \mu_0 n i, &amp; r &lt; R \quad (\text{管内}), \
-     0, &amp; r &gt; R \quad (\text{管外}).
-     \end{cases}
-     $$</li>
+<li><strong>轴向分量 <span class="arithmatex">\(B_z\)</span>（由环向电流 <span class="arithmatex">\(ni\)</span> 产生，即标准理想螺线管模型）</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+B_z = \begin{cases}
+\mu_0 n i, &amp; r &lt; R \quad (\text{管内}), \\
+0, &amp; r &gt; R \quad (\text{管外}).
+\end{cases}
+\]</div>
+<ol>
 <li><strong>方位角分量 <span class="arithmatex">\(B_\phi\)</span>（由轴向圆管电流 <span class="arithmatex">\(i\)</span> 产生，取半径为 <span class="arithmatex">\(r\)</span> 的同心圆安培环路 <span class="arithmatex">\(2\pi r B_\phi = \mu_0 I_{\text{axial, enc}}\)</span>）</strong>：<ul>
 <li>当 <span class="arithmatex">\(r &lt; R\)</span>（管内）时：圆环路内部无轴向电流（<span class="arithmatex">\(I_{\text{axial, enc}} = 0\)</span>），故 <span class="arithmatex">\(B_\phi = 0\)</span>；</li>
 <li>当 <span class="arithmatex">\(r &gt; R\)</span>（管外）时：圆环路包围全部轴向电流 <span class="arithmatex">\(I_{\text{axial, enc}} = i\)</span>，故 <span class="arithmatex">\(B_\phi = \dfrac{\mu_0 i}{2\pi r}\)</span>。</li>
 </ul>
 </li>
 <li><strong>(b) 紧贴管外壁（<span class="arithmatex">\(r = R^+\)</span>）与管内（<span class="arithmatex">\(r &lt; R\)</span>）的磁感应强度模长之比</strong>：
-  在管内 <span class="arithmatex">\(|\vec{B}_{\text{in}}| = \mu_0 n i\)</span>；在紧贴管外壁 <span class="arithmatex">\(r = R^+\)</span> 处，<span class="arithmatex">\(|\vec{B}_{\text{out}}(R^+)| = \frac{\mu_0 i}{2\pi R}\)</span>。两者之比为：
-  $$
-  \frac{B(R^+)}{B_{\text{inside}}} = \frac{\mu_0 i / (2\pi R)}{\mu_0 n i} = \frac{1}{2\pi n R}
-  $$</li>
-</ul>
+  在管内 <span class="arithmatex">\(|\vec{B}_{\text{in}}| = \mu_0 n i\)</span>；在紧贴管外壁 <span class="arithmatex">\(r = R^+\)</span> 处，<span class="arithmatex">\(|\vec{B}_{\text{out}}(R^+)| = \frac{\mu_0 i}{2\pi R}\)</span>。两者之比为：</li>
+</ol>
+<div class="arithmatex">\[
+\frac{B(R^+)}{B_{\text{inside}}} = \frac{\mu_0 i / (2\pi R)}{\mu_0 n i} = \frac{1}{2\pi n R}
+\]</div>
 </details>
 <details>
 <summary>Exercise 9.9 &amp; 9.10: Wire Threaded Through a Toroid &amp; Validity Test of Magnetic Fields（穿过螺绕环的导线受力与磁场无散性判别）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 9.9</strong>: An ideal toroidal coil of <span class="arithmatex">\(N\)</span> turns carries a steady current <span class="arithmatex">\(I\)</span>. Its tube has a circular cross section of radius <span class="arithmatex">\(a\)</span>, whose center runs around a circle of radius <span class="arithmatex">\(R \ (R &gt; a)\)</span> in the <span class="arithmatex">\(xy\)</span> plane, centered at the origin. The magnetic field inside the tube circulates counterclockwise as seen from <span class="arithmatex">\(+z\)</span>. A thin, straight test wire is threaded through the winding along the <span class="arithmatex">\(x\)</span> axis, from <span class="arithmatex">\(x = R - a\)</span> to <span class="arithmatex">\(x = R + a\)</span>, carrying current <span class="arithmatex">\(i\)</span> in the <span class="arithmatex">\(+x\)</span> direction.
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li>
+<p><strong>Ex 9.9</strong>: An ideal toroidal coil of <span class="arithmatex">\(N\)</span> turns carries a steady current <span class="arithmatex">\(I\)</span>. Its tube has a circular cross section of radius <span class="arithmatex">\(a\)</span>, whose center runs around a circle of radius <span class="arithmatex">\(R \ (R &gt; a)\)</span> in the <span class="arithmatex">\(xy\)</span> plane, centered at the origin. The magnetic field inside the tube circulates counterclockwise as seen from <span class="arithmatex">\(+z\)</span>. A thin, straight test wire is threaded through the winding along the <span class="arithmatex">\(x\)</span> axis, from <span class="arithmatex">\(x = R - a\)</span> to <span class="arithmatex">\(x = R + a\)</span>, carrying current <span class="arithmatex">\(i\)</span> in the <span class="arithmatex">\(+x\)</span> direction.
   (a) Find the magnetic force on this segment of wire.
-  (b) Let <span class="arithmatex">\(B_0\)</span> be the magnitude of the field on the central circle of the tube (<span class="arithmatex">\(r = R\)</span>). Show that the magnitude of the force is larger than <span class="arithmatex">\(2aiB_0\)</span>.
-- <strong>Ex 9.10</strong>: Each of the following time-independent vector fields (<span class="arithmatex">\(k \neq 0\)</span>) is proposed as the magnetic field in some region of space. For each, decide whether it can be a magnetic field. If it can, find the current density <span class="arithmatex">\(\vec{j}\)</span> that must flow in that region; if it cannot, find its outward flux through the surface of the cube <span class="arithmatex">\(0 \le x \le s, \ 0 \le y \le s, \ 0 \le z \le s\)</span> (<span class="arithmatex">\(s &gt; 0\)</span>):
+  (b) Let <span class="arithmatex">\(B_0\)</span> be the magnitude of the field on the central circle of the tube (<span class="arithmatex">\(r = R\)</span>). Show that the magnitude of the force is larger than <span class="arithmatex">\(2aiB_0\)</span>.</p>
+</li>
+<li>
+<p><strong>Ex 9.10</strong>: Each of the following time-independent vector fields (<span class="arithmatex">\(k \neq 0\)</span>) is proposed as the magnetic field in some region of space. For each, decide whether it can be a magnetic field. If it can, find the current density <span class="arithmatex">\(\vec{j}\)</span> that must flow in that region; if it cannot, find its outward flux through the surface of the cube <span class="arithmatex">\(0 \le x \le s, \ 0 \le y \le s, \ 0 \le z \le s\)</span> (<span class="arithmatex">\(s &gt; 0\)</span>):
   (a) <span class="arithmatex">\(\vec{B} = k(x\hat{x} - y\hat{y})\)</span>; (b) <span class="arithmatex">\(\vec{B} = k(x\hat{x} + y\hat{y})\)</span>; (c) <span class="arithmatex">\(\vec{B} = kx\hat{z}\)</span>.</p>
+</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 沿径向穿过螺绕环管腔的载流直导线所受安培力（Exercise 9.9）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 在 <span class="arithmatex">\(x\)</span> 轴上从 <span class="arithmatex">\(x = R - a\)</span> 到 <span class="arithmatex">\(x = R + a\)</span> 的管腔区间内，螺绕环的磁场逆时针环绕，因此在正 <span class="arithmatex">\(x\)</span> 半轴上磁场方向沿 <span class="arithmatex">\(+\hat{y}\)</span> 方向，大小为 <span class="arithmatex">\(B(x) = \frac{\mu_0 NI}{2\pi x}\)</span>：
-  $$
-  \vec{B}(x, 0, 0) = \frac{\mu_0 NI}{2\pi x}\hat{y} \qquad (R - a \le x \le R + a)
-  $$
-  测试导线线元为 <span class="arithmatex">\(i\,d\vec{l} = i\,dx\,\hat{x}\)</span>，所受微元安培力为 <span class="arithmatex">\(d\vec{F} = i\,dx\,\hat{x} \times \left(\frac{\mu_0 NI}{2\pi x}\hat{y}\right) = \frac{\mu_0 NI i}{2\pi x}dx\,\hat{z}\)</span>。在 <span class="arithmatex">\([R - a, R + a]\)</span> 上积分得总磁力：
-  $$
-  \vec{F} = \hat{z} \frac{\mu_0 NI i}{2\pi} \int_{R - a}^{R + a} \frac{dx}{x} = \frac{\mu_0 NI i}{2\pi}\ln\left(\frac{R + a}{R - a}\right)\hat{z}
-  $$</li>
+<li><strong>(a)</strong> 在 <span class="arithmatex">\(x\)</span> 轴上从 <span class="arithmatex">\(x = R - a\)</span> 到 <span class="arithmatex">\(x = R + a\)</span> 的管腔区间内，螺绕环的磁场逆时针环绕，因此在正 <span class="arithmatex">\(x\)</span> 半轴上磁场方向沿 <span class="arithmatex">\(+\hat{y}\)</span> 方向，大小为 <span class="arithmatex">\(B(x) = \frac{\mu_0 NI}{2\pi x}\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+\vec{B}(x, 0, 0) = \frac{\mu_0 NI}{2\pi x}\hat{y} \qquad (R - a \le x \le R + a)
+\]</div>
+<p>测试导线线元为 <span class="arithmatex">\(i\,d\vec{l} = i\,dx\,\hat{x}\)</span>，所受微元安培力为 <span class="arithmatex">\(d\vec{F} = i\,dx\,\hat{x} \times \left(\frac{\mu_0 NI}{2\pi x}\hat{y}\right) = \frac{\mu_0 NI i}{2\pi x}dx\,\hat{z}\)</span>。在 <span class="arithmatex">\([R - a, R + a]\)</span> 上积分得总磁力：</p>
+<div class="arithmatex">\[
+\vec{F} = \hat{z} \frac{\mu_0 NI i}{2\pi} \int_{R - a}^{R + a} \frac{dx}{x} = \frac{\mu_0 NI i}{2\pi}\ln\left(\frac{R + a}{R - a}\right)\hat{z}
+\]</div>
+<ul>
 <li><strong>(b) 与中心圆场强 <span class="arithmatex">\(B_0 = \frac{\mu_0 NI}{2\pi R}\)</span> 均匀估算值 <span class="arithmatex">\(2aiB_0\)</span> 的大小比较</strong>：
   注意到 <span class="arithmatex">\(\frac{\mu_0 NI}{2\pi} = R B_0\)</span>，故实际磁力大小可写为 <span class="arithmatex">\(F = i R B_0 \ln\left(\frac{1 + a/R}{1 - a/R}\right)\)</span>。
-  利用对数函数的泰勒级数展开（对 <span class="arithmatex">\(0 &lt; u = \frac{a}{R} &lt; 1\)</span>）：
-  $$
-  \ln\left(\frac{1 + u}{1 - u}\right) = 2\left(u + \frac{u^3}{3} + \frac{u^5}{5} + \cdots\right) &gt; 2u = \frac{2a}{R}
-  $$
-  （或从凸函数性质看：因 <span class="arithmatex">\(B(x) \propto \frac{1}{x}\)</span> 是严格下凸函数，<span class="arithmatex">\(f''(x) &gt; 0\)</span>，由琴生不等式知其在对称区间 <span class="arithmatex">\([R-a, R+a]\)</span> 上的积分平均值必严格大于中点值 <span class="arithmatex">\(B(R) = B_0\)</span>）。因此恒有：
-  $$
-  F = i R B_0 \ln\left(\frac{1 + a/R}{1 - a/R}\right) &gt; i R B_0 \left(\frac{2a}{R}\right) = 2aiB_0
-  $$</li>
+  利用对数函数的泰勒级数展开（对 <span class="arithmatex">\(0 &lt; u = \frac{a}{R} &lt; 1\)</span>）：</li>
 </ul>
+<div class="arithmatex">\[
+\ln\left(\frac{1 + u}{1 - u}\right) = 2\left(u + \frac{u^3}{3} + \frac{u^5}{5} + \cdots\right) &gt; 2u = \frac{2a}{R}
+\]</div>
+<p>（或从凸函数性质看：因 <span class="arithmatex">\(B(x) \propto \frac{1}{x}\)</span> 是严格下凸函数，<span class="arithmatex">\(f''(x) &gt; 0\)</span>，由琴生不等式知其在对称区间 <span class="arithmatex">\([R-a, R+a]\)</span> 上的积分平均值必严格大于中点值 <span class="arithmatex">\(B(R) = B_0\)</span>）。因此恒有：</p>
+<div class="arithmatex">\[
+F = i R B_0 \ln\left(\frac{1 + a/R}{1 - a/R}\right) &gt; i R B_0 \left(\frac{2a}{R}\right) = 2aiB_0
+\]</div>
 <hr />
 <p><strong>2. 候选磁场矢量的无散性检验（<span class="arithmatex">\(\nabla\cdot\vec{B} = 0\)</span>）、电流密度与立方体磁通量（Exercise 9.10）</strong>：
 判断一个稳恒矢量场能否作为真实物理磁场的充要条件是它必须满足磁场高斯定理 <strong><span class="arithmatex">\(\nabla\cdot\vec{B} = 0\)</span></strong>。若满足，则由安培环路定理微分形式 <span class="arithmatex">\(\vec{j} = \frac{1}{\mu_0}(\nabla\times\vec{B})\)</span> 求出所需电流密度；若不满足，则由散度定理 <span class="arithmatex">\(\Phi = \oint_S \vec{B}\cdot d\vec{A} = \int_{\text{cube}} (\nabla\cdot\vec{B})\,dV\)</span> 求出穿过边长为 <span class="arithmatex">\(s\)</span> 的立方体的净通量：</p>
 <ul>
 <li><strong>(a) <span class="arithmatex">\(\vec{B} = k(x\hat{x} - y\hat{y})\)</span></strong>：
   计算散度：<span class="arithmatex">\(\nabla\cdot\vec{B} = \frac{\partial(kx)}{\partial x} + \frac{\partial(-ky)}{\partial y} = k - k = 0\)</span>。
-  因此它<strong>可以作为真实磁场</strong>！计算其旋度求电流密度：
-  $$
-  \vec{j} = \frac{1}{\mu_0}(\nabla\times\vec{B}) = \vec{0} \qquad (\text{该区域内无电流，磁场由区域外部的电流或磁极产生})
-  $$</li>
+  因此它<strong>可以作为真实磁场</strong>！计算其旋度求电流密度：</li>
+</ul>
+<div class="arithmatex">\[
+\vec{j} = \frac{1}{\mu_0}(\nabla\times\vec{B}) = \vec{0} \qquad (\text{该区域内无电流，磁场由区域外部的电流或磁极产生})
+\]</div>
+<ul>
 <li><strong>(b) <span class="arithmatex">\(\vec{B} = k(x\hat{x} + y\hat{y})\)</span></strong>：
   计算散度：<span class="arithmatex">\(\nabla\cdot\vec{B} = \frac{\partial(kx)}{\partial x} + \frac{\partial(ky)}{\partial y} = k + k = 2k \neq 0\)</span>。
-  因此它<strong>不能作为真实磁场</strong>！利用散度定理计算穿过立方体 <span class="arithmatex">\([0, s]^3\)</span>（体积 <span class="arithmatex">\(V = s^3\)</span>）的向外通量：
-  $$
-  \Phi = \int_V (\nabla\cdot\vec{B})\,dV = 2k \cdot s^3 = 2ks^3
-  $$</li>
+  因此它<strong>不能作为真实磁场</strong>！利用散度定理计算穿过立方体 <span class="arithmatex">\([0, s]^3\)</span>（体积 <span class="arithmatex">\(V = s^3\)</span>）的向外通量：</li>
+</ul>
+<div class="arithmatex">\[
+\Phi = \int_V (\nabla\cdot\vec{B})\,dV = 2k \cdot s^3 = 2ks^3
+\]</div>
+<ul>
 <li><strong>(c) <span class="arithmatex">\(\vec{B} = kx\hat{z}\)</span></strong>：
   计算散度：<span class="arithmatex">\(\nabla\cdot\vec{B} = \frac{\partial(kx)}{\partial z} = 0\)</span>。
-  因此它<strong>可以作为真实磁场</strong>！由安培环路定理微分形式计算区域内的电流密度：
-  $$
-  \vec{j} = \frac{1}{\mu_0}(\nabla\times\vec{B}) = \frac{1}{\mu_0}\left(-\hat{y}\frac{\partial B_z}{\partial x}\right) = -\frac{k}{\mu_0}\hat{y}
-  $$</li>
+  因此它<strong>可以作为真实磁场</strong>！由安培环路定理微分形式计算区域内的电流密度：</li>
 </ul>
+<div class="arithmatex">\[
+\vec{j} = \frac{1}{\mu_0}(\nabla\times\vec{B}) = \frac{1}{\mu_0}\left(-\hat{y}\frac{\partial B_z}{\partial x}\right) = -\frac{k}{\mu_0}\hat{y}
+\]</div>
 </details>
 
 

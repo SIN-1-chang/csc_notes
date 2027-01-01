@@ -3347,10 +3347,12 @@ d\vec{E} = \frac{1}{4\pi\epsilon_0} \frac{dq}{r^2} \hat{r} \implies \vec{E} = \i
 <p>设半径为 <span class="arithmatex">\(R\)</span> 的细圆环均匀带有总电荷 <span class="arithmatex">\(q &gt; 0\)</span>，其<strong>线电荷密度</strong>（Linear charge density，单位长度电荷量）为 <span class="arithmatex">\(\lambda = \frac{q}{2\pi R}\)</span>。考察圆环中心轴线上距环心为 <span class="arithmatex">\(z\)</span> 的点 <span class="arithmatex">\(P\)</span>：</p>
 <ul>
 <li><strong>微元与对称性分析</strong>：取弧长微元 <span class="arithmatex">\(ds\)</span>，其电荷量为 <span class="arithmatex">\(dq = \lambda\,ds\)</span>，到点 <span class="arithmatex">\(P\)</span> 的距离为 <span class="arithmatex">\(r = \sqrt{z^2 + R^2}\)</span>。由于圆环关于中心轴旋转对称，<span class="arithmatex">\(d\vec{E}\)</span> 垂直于 <span class="arithmatex">\(z\)</span> 轴的分量成对抵消，仅剩沿 <span class="arithmatex">\(z\)</span> 轴的分量 <span class="arithmatex">\(dE_z = dE\cos\theta\)</span>，其中 <span class="arithmatex">\(\cos\theta = \frac{z}{r} = \frac{z}{(z^2 + R^2)^{1/2}}\)</span>。</li>
-<li><strong>积分求解</strong>：由于环上各微元到点 <span class="arithmatex">\(P\)</span> 的距离 <span class="arithmatex">\(r\)</span> 与倾角 <span class="arithmatex">\(\theta\)</span> 均相同，沿整圈周长 <span class="arithmatex">\(\int ds = 2\pi R\)</span> 积分得：
-  $$
-  E_z = \int dE_z = \frac{z\lambda}{4\pi\epsilon_0(z^2 + R^2)^{3/2}} \int_0^{2\pi R} ds = \frac{qz}{4\pi\epsilon_0(z^2 + R^2)^{3/2}}
-  $$</li>
+<li><strong>积分求解</strong>：由于环上各微元到点 <span class="arithmatex">\(P\)</span> 的距离 <span class="arithmatex">\(r\)</span> 与倾角 <span class="arithmatex">\(\theta\)</span> 均相同，沿整圈周长 <span class="arithmatex">\(\int ds = 2\pi R\)</span> 积分得：</li>
+</ul>
+<div class="arithmatex">\[
+E_z = \int dE_z = \frac{z\lambda}{4\pi\epsilon_0(z^2 + R^2)^{3/2}} \int_0^{2\pi R} ds = \frac{qz}{4\pi\epsilon_0(z^2 + R^2)^{3/2}}
+\]</div>
+<ul>
 <li><strong>极限情况检验（Checking Limiting Cases）</strong>：</li>
 <li><strong>远场极限（<span class="arithmatex">\(z \gg R\)</span>）</strong>：忽略分母中的 <span class="arithmatex">\(R^2\)</span>，得 <span class="arithmatex">\(E \approx \frac{1}{4\pi\epsilon_0}\frac{q}{z^2}\)</span>，即从极远处观察时，圆环退化为一个点电荷；</li>
 <li><strong>环心极限（<span class="arithmatex">\(z = 0\)</span>）</strong>：代入得 <span class="arithmatex">\(E_z = 0\)</span>，符合关于 <span class="arithmatex">\(z = 0\)</span> 平面的镜像对称性（Mirror symmetry）。</li>
@@ -3359,26 +3361,30 @@ d\vec{E} = \frac{1}{4\pi\epsilon_0} \frac{dq}{r^2} \hat{r} \implies \vec{E} = \i
 <p>设半径为 <span class="arithmatex">\(R\)</span> 的绝缘圆盘表面均匀带有正电荷，其<strong>面电荷密度</strong>（Surface charge density，单位面积电荷量）为 <span class="arithmatex">\(\sigma = \frac{Q}{\pi R^2}\)</span>。求中心轴线上 <span class="arithmatex">\(z &gt; 0\)</span> 处的电场：</p>
 <ul>
 <li><strong>复用细圆环结论（Recycling the Ring Result）</strong>：将圆盘分割为半径为 <span class="arithmatex">\(r\)</span>、径向宽度为 <span class="arithmatex">\(dr\)</span> 的同心细圆环（Concentric thin rings），微元面积为 <span class="arithmatex">\(dA = 2\pi r\,dr\)</span>，所带电荷为 <span class="arithmatex">\(dq = \sigma\,dA = \sigma(2\pi r\,dr)\)</span>。</li>
-<li><strong>直接套用圆环公式积分</strong>：将圆环公式中的 <span class="arithmatex">\(R\)</span> 替换为 <span class="arithmatex">\(r\)</span>、<span class="arithmatex">\(q\)</span> 替换为 <span class="arithmatex">\(dq\)</span>，从盘心 <span class="arithmatex">\(r = 0\)</span> 积分至边缘 <span class="arithmatex">\(r = R\)</span>：
-  $$
-  E_z = \int_0^R \frac{z\sigma(2\pi r\,dr)}{4\pi\epsilon_0(z^2 + r^2)^{3/2}} = \frac{\sigma z}{4\epsilon_0} \int_0^R (z^2 + r^2)^{-3/2}\,d(r^2) = \frac{\sigma}{2\epsilon_0}\left[1 - \frac{z}{\sqrt{z^2 + R^2}}\right]
-  $$
-  （若采用极坐标二重积分 <span class="arithmatex">\(dS = r\,dr\,d\phi\)</span>，结果完全一致；对于 <span class="arithmatex">\(z &lt; 0\)</span> 的一侧，由镜像对称性知电场方向相反，合并可写为含 <span class="arithmatex">\(\operatorname{sgn}(z)\)</span> 的形式）。</li>
+<li><strong>直接套用圆环公式积分</strong>：将圆环公式中的 <span class="arithmatex">\(R\)</span> 替换为 <span class="arithmatex">\(r\)</span>、<span class="arithmatex">\(q\)</span> 替换为 <span class="arithmatex">\(dq\)</span>，从盘心 <span class="arithmatex">\(r = 0\)</span> 积分至边缘 <span class="arithmatex">\(r = R\)</span>：</li>
 </ul>
+<div class="arithmatex">\[
+E_z = \int_0^R \frac{z\sigma(2\pi r\,dr)}{4\pi\epsilon_0(z^2 + r^2)^{3/2}} = \frac{\sigma z}{4\epsilon_0} \int_0^R (z^2 + r^2)^{-3/2}\,d(r^2) = \frac{\sigma}{2\epsilon_0}\left[1 - \frac{z}{\sqrt{z^2 + R^2}}\right]
+\]</div>
+<p>（若采用极坐标二重积分 <span class="arithmatex">\(dS = r\,dr\,d\phi\)</span>，结果完全一致；对于 <span class="arithmatex">\(z &lt; 0\)</span> 的一侧，由镜像对称性知电场方向相反，合并可写为含 <span class="arithmatex">\(\operatorname{sgn}(z)\)</span> 的形式）。</p>
 <hr />
 <h2 id="2-electric-flux-and-gauss-law">2 电通量与高斯定理 (Electric Flux and Gauss' Law)<a class="headerlink" href="#2-electric-flux-and-gauss-law" title="Permanent link">&para;</a></h2>
 <h3 id="21">2.1 电通量的定义与符号约定<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
 <p>为了克服直接微元积分的繁琐计算，我们借助对称性与<strong>电通量</strong>（Electric Flux，定量描述穿过某个曲面的电场线数量）来建立电荷与电场的全局关系。</p>
 <ol>
-<li><strong>匀强场与平面微元</strong>：对于面积为 <span class="arithmatex">\(\Delta A\)</span> 的微小平面块（Small patch），定义垂直于表面且模长等于面积的<strong>面积矢量</strong>（Area Vector）<span class="arithmatex">\(\Delta\vec{A} = \Delta A\,\hat{n}\)</span>。当匀强电场 <span class="arithmatex">\(\vec{E}\)</span> 与法线夹角为 <span class="arithmatex">\(\theta\)</span> 时，穿过该面元的电通量为：
-   $$
-   \Delta\Phi = (E\cos\theta)\Delta A = \vec{E} \cdot \Delta\vec{A}
-   $$</li>
-<li><strong>一般曲面上的电通量</strong>：对弯曲曲面或非均匀电场，将曲面细分为无穷小面元 <span class="arithmatex">\(d\vec{A} = \hat{n}\,dA\)</span>（讲义中亦记作 <span class="arithmatex">\(d\vec{S}\)</span>）并积分：
-   $$
-   \Phi = \int_S \vec{E} \cdot d\vec{A}
-   $$
-   电通量 <span class="arithmatex">\(\Phi\)</span> 是<strong>标量</strong>（Scalar），其国际单位制（SI unit）为 <span class="arithmatex">\(\text{N}\cdot\text{m}^2/\text{C}\)</span>。</li>
+<li><strong>匀强场与平面微元</strong>：对于面积为 <span class="arithmatex">\(\Delta A\)</span> 的微小平面块（Small patch），定义垂直于表面且模长等于面积的<strong>面积矢量</strong>（Area Vector）<span class="arithmatex">\(\Delta\vec{A} = \Delta A\,\hat{n}\)</span>。当匀强电场 <span class="arithmatex">\(\vec{E}\)</span> 与法线夹角为 <span class="arithmatex">\(\theta\)</span> 时，穿过该面元的电通量为：</li>
+</ol>
+<div class="arithmatex">\[
+\Delta\Phi = (E\cos\theta)\Delta A = \vec{E} \cdot \Delta\vec{A}
+\]</div>
+<ol>
+<li><strong>一般曲面上的电通量</strong>：对弯曲曲面或非均匀电场，将曲面细分为无穷小面元 <span class="arithmatex">\(d\vec{A} = \hat{n}\,dA\)</span>（讲义中亦记作 <span class="arithmatex">\(d\vec{S}\)</span>）并积分：</li>
+</ol>
+<div class="arithmatex">\[
+\Phi = \int_S \vec{E} \cdot d\vec{A}
+\]</div>
+<p>电通量 <span class="arithmatex">\(\Phi\)</span> 是<strong>标量</strong>（Scalar），其国际单位制（SI unit）为 <span class="arithmatex">\(\text{N}\cdot\text{m}^2/\text{C}\)</span>。</p>
+<ol>
 <li><strong>闭合高斯面（Closed Gaussian Surface）的法向约定</strong>：
    对于任意假想闭合曲面（高斯面），规定面积矢量 <span class="arithmatex">\(d\vec{A}\)</span> 的方向永远<strong>由内向外</strong>（Pointing outward from the interior）。由此得到三种穿透情形的通量符号：</li>
 </ol>
@@ -3456,12 +3462,12 @@ d\vec{E} = \frac{1}{4\pi\epsilon_0} \frac{dq}{r^2} \hat{r} \implies \vec{E} = \i
 <p>将实心球视为一层层同心薄球壳的叠加（Shell-by-shell theorem）：在半径 <span class="arithmatex">\(r &lt; R\)</span> 处，位于 <span class="arithmatex">\(r\)</span> 外部的球壳对该点不产生电场，只有半径小于 <span class="arithmatex">\(r\)</span> 的内部球体产生贡献：</p>
 <ul>
 <li><strong>球体外部（<span class="arithmatex">\(r \ge R\)</span>）</strong>：<span class="arithmatex">\(q_{\text{enc}} = q \implies \vec{E} = \dfrac{q}{4\pi\epsilon_0 r^2}\hat{r}\)</span>。</li>
-<li><strong>球体内部（<span class="arithmatex">\(r \le R\)</span>）</strong>：高斯球面包围的电荷量按体积比缩放为 <span class="arithmatex">\(q' = q_{\text{enc}} = q\left(\frac{r}{R}\right)^3\)</span>。代入高斯定理 <span class="arithmatex">\((4\pi r^2)E = \frac{q'}{\epsilon_0}\)</span>：
-  $$
-  E = \frac{q}{4\pi\epsilon_0 R^3} r \implies \vec{E}(\vec{r}) = \left(\frac{q}{4\pi\epsilon_0 R^3}\right)\vec{r} = \frac{\rho}{3\epsilon_0}\vec{r} \qquad (r \le R)
-  $$
-  即均匀带电球体内部的电场强度与到球心的距离 <span class="arithmatex">\(r\)</span> 成正比。</li>
+<li><strong>球体内部（<span class="arithmatex">\(r \le R\)</span>）</strong>：高斯球面包围的电荷量按体积比缩放为 <span class="arithmatex">\(q' = q_{\text{enc}} = q\left(\frac{r}{R}\right)^3\)</span>。代入高斯定理 <span class="arithmatex">\((4\pi r^2)E = \frac{q'}{\epsilon_0}\)</span>：</li>
 </ul>
+<div class="arithmatex">\[
+E = \frac{q}{4\pi\epsilon_0 R^3} r \implies \vec{E}(\vec{r}) = \left(\frac{q}{4\pi\epsilon_0 R^3}\right)\vec{r} = \frac{\rho}{3\epsilon_0}\vec{r} \qquad (r \le R)
+\]</div>
+<p>即均匀带电球体内部的电场强度与到球心的距离 <span class="arithmatex">\(r\)</span> 成正比。</p>
 <h3 id="32-planar-symmetry">3.2 平面对称体系 (Planar Symmetry)<a class="headerlink" href="#32-planar-symmetry" title="Permanent link">&para;</a></h3>
 <p>平面对称是指电荷密度 <span class="arithmatex">\(\rho(z)\)</span> 仅依赖于直角坐标 <span class="arithmatex">\(z\)</span>。统一选取跨接带电平面的<strong>圆柱形高斯“药盒”</strong>（Cylindrical Pillbox，两底面平行于带电平面，底面积均为 <span class="arithmatex">\(A\)</span>）。</p>
 <p><strong>无限大均匀带电绝缘薄板（Infinite Nonconducting Sheet，面电荷密度 <span class="arithmatex">\(\sigma\)</span>）</strong>：
@@ -3566,10 +3572,12 @@ d\vec{A}_{\text{sphere}} = R^2\sin\theta\,d\theta\,d\phi\,\hat{r} = R^2\,d\Omega
 <h2 id="5-chapter-2-selected-exercises">5 Chapter 2 核心课后习题精解 (Selected Exercises)<a class="headerlink" href="#5-chapter-2-selected-exercises" title="Permanent link">&para;</a></h2>
 <details>
 <summary>Exercise 2.1, 2.2 &amp; 2.3: Local Flux, Radial Field Density &amp; Infinite Cylinder（局域通量密度、恒定径向场反推电荷密度与无限长圆柱）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 2.1</strong>: An electric field is given by <span class="arithmatex">\(\vec{E} = y^2\hat{i} + (y - x^2)\hat{j} + \frac{xy}{z}\hat{k}\)</span>. At a point <span class="arithmatex">\(\vec{r} = (3, 2, 1)\)</span>, please calculate the local flux per area if the local area vector is: (a) <span class="arithmatex">\(\hat{i}\,dS\)</span>; (b) <span class="arithmatex">\(\hat{j}\,dS\)</span>; (c) <span class="arithmatex">\(\frac{1}{\sqrt{3}}(\hat{i} + \hat{j} + \hat{k})\,dS\)</span>.
-- <strong>Ex 2.2</strong>: A spherically symmetric charge density <span class="arithmatex">\(\rho(r)\)</span> produces an electric field that points radially outward and has the same magnitude <span class="arithmatex">\(E\)</span> at every <span class="arithmatex">\(r &gt; 0\)</span>. Please give the expression of <span class="arithmatex">\(\rho(r)\)</span>.
-- <strong>Ex 2.3</strong>: Consider an infinitely long cylinder of radius <span class="arithmatex">\(R\)</span> and a uniform charge density <span class="arithmatex">\(\rho_0 &gt; 0\)</span>. Use Gauss' law to determine the magnitude of the electric field at a distance <span class="arithmatex">\(r\)</span> from the central axis of the cylinder. You should give the expressions of <span class="arithmatex">\(E\)</span> for both <span class="arithmatex">\(r \le R\)</span> and <span class="arithmatex">\(r &gt; R\)</span>.</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 2.1</strong>: An electric field is given by <span class="arithmatex">\(\vec{E} = y^2\hat{i} + (y - x^2)\hat{j} + \frac{xy}{z}\hat{k}\)</span>. At a point <span class="arithmatex">\(\vec{r} = (3, 2, 1)\)</span>, please calculate the local flux per area if the local area vector is: (a) <span class="arithmatex">\(\hat{i}\,dS\)</span>; (b) <span class="arithmatex">\(\hat{j}\,dS\)</span>; (c) <span class="arithmatex">\(\frac{1}{\sqrt{3}}(\hat{i} + \hat{j} + \hat{k})\,dS\)</span>.</li>
+<li><strong>Ex 2.2</strong>: A spherically symmetric charge density <span class="arithmatex">\(\rho(r)\)</span> produces an electric field that points radially outward and has the same magnitude <span class="arithmatex">\(E\)</span> at every <span class="arithmatex">\(r &gt; 0\)</span>. Please give the expression of <span class="arithmatex">\(\rho(r)\)</span>.</li>
+<li><strong>Ex 2.3</strong>: Consider an infinitely long cylinder of radius <span class="arithmatex">\(R\)</span> and a uniform charge density <span class="arithmatex">\(\rho_0 &gt; 0\)</span>. Use Gauss' law to determine the magnitude of the electric field at a distance <span class="arithmatex">\(r\)</span> from the central axis of the cylinder. You should give the expressions of <span class="arithmatex">\(E\)</span> for both <span class="arithmatex">\(r \le R\)</span> and <span class="arithmatex">\(r &gt; R\)</span>.</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 局域面积通量密度计算（Exercise 2.1）</strong>：
@@ -3577,10 +3585,12 @@ d\vec{A}_{\text{sphere}} = R^2\sin\theta\,d\theta\,d\phi\,\hat{r} = R^2\,d\Omega
 <div class="arithmatex">\[
 \vec{E}(3, 2, 1) = 2^2\hat{i} + (2 - 3^2)\hat{j} + \frac{3 \times 2}{1}\hat{k} = 4\hat{i} - 7\hat{j} + 6\hat{k}
 \]</div>
-<p>单位面积的局域电通量即为 <span class="arithmatex">\(\frac{d\Phi}{dS} = \vec{E} \cdot \hat{n}\)</span>：
-- <strong>(a)</strong> <span class="arithmatex">\(\hat{n} = \hat{i}\)</span>：<span class="arithmatex">\(\vec{E}\cdot\hat{i} = 4\)</span>；
-- <strong>(b)</strong> <span class="arithmatex">\(\hat{n} = \hat{j}\)</span>：<span class="arithmatex">\(\vec{E}\cdot\hat{j} = -7\)</span>；
-- <strong>(c)</strong> <span class="arithmatex">\(\hat{n} = \frac{1}{\sqrt{3}}(\hat{i} + \hat{j} + \hat{k})\)</span>：<span class="arithmatex">\(\vec{E}\cdot\hat{n} = \frac{4 - 7 + 6}{\sqrt{3}} = \sqrt{3}\)</span>。</p>
+<p>单位面积的局域电通量即为 <span class="arithmatex">\(\frac{d\Phi}{dS} = \vec{E} \cdot \hat{n}\)</span>：</p>
+<ul>
+<li><strong>(a)</strong> <span class="arithmatex">\(\hat{n} = \hat{i}\)</span>：<span class="arithmatex">\(\vec{E}\cdot\hat{i} = 4\)</span>；</li>
+<li><strong>(b)</strong> <span class="arithmatex">\(\hat{n} = \hat{j}\)</span>：<span class="arithmatex">\(\vec{E}\cdot\hat{j} = -7\)</span>；</li>
+<li><strong>(c)</strong> <span class="arithmatex">\(\hat{n} = \frac{1}{\sqrt{3}}(\hat{i} + \hat{j} + \hat{k})\)</span>：<span class="arithmatex">\(\vec{E}\cdot\hat{n} = \frac{4 - 7 + 6}{\sqrt{3}} = \sqrt{3}\)</span>。</li>
+</ul>
 <hr />
 <p><strong>2. 模长恒定的径向电场反推体电荷密度 <span class="arithmatex">\(\rho(r)\)</span>（Exercise 2.2）</strong>：
 取半径为 <span class="arithmatex">\(r\)</span> 的同心球面作为高斯面，由球对称性及高斯定理：</p>
@@ -3595,33 +3605,41 @@ d\vec{A}_{\text{sphere}} = R^2\sin\theta\,d\theta\,d\phi\,\hat{r} = R^2\,d\Omega
 <p><strong>3. 无限长均匀带电圆柱体的电场分布（Exercise 2.3）</strong>：
 取半径为 <span class="arithmatex">\(r\)</span>、长度为 <span class="arithmatex">\(L\)</span> 的同轴圆柱面作为高斯面。由柱对称性，电场沿径向向外且在侧面上大小处处相等，两端平底面法线与 <span class="arithmatex">\(\vec{E}\)</span> 垂直故无通量，因此总电通量为 <span class="arithmatex">\(\Phi = 2\pi r L E(r)\)</span>：</p>
 <ul>
-<li><strong>当 <span class="arithmatex">\(r \le R\)</span>（圆柱内部）</strong>：高斯面内包围的电荷量为 <span class="arithmatex">\(q_{\text{enc}} = \rho_0 (\pi r^2 L)\)</span>。由高斯定理：
-  $$
-  \epsilon_0 (2\pi r L E) = \rho_0 \pi r^2 L \implies E(r) = \frac{\rho_0 r}{2\epsilon_0} \qquad (r \le R)
-  $$</li>
-<li><strong>当 <span class="arithmatex">\(r &gt; R\)</span>（圆柱外部）</strong>：高斯面内包围的电荷量为整个圆柱段的总电荷 <span class="arithmatex">\(q_{\text{enc}} = \rho_0 (\pi R^2 L)\)</span>。由高斯定理：
-  $$
-  \epsilon_0 (2\pi r L E) = \rho_0 \pi R^2 L \implies E(r) = \frac{\rho_0 R^2}{2\epsilon_0 r} \qquad (r &gt; R)
-  $$</li>
+<li><strong>当 <span class="arithmatex">\(r \le R\)</span>（圆柱内部）</strong>：高斯面内包围的电荷量为 <span class="arithmatex">\(q_{\text{enc}} = \rho_0 (\pi r^2 L)\)</span>。由高斯定理：</li>
 </ul>
+<div class="arithmatex">\[
+\epsilon_0 (2\pi r L E) = \rho_0 \pi r^2 L \implies E(r) = \frac{\rho_0 r}{2\epsilon_0} \qquad (r \le R)
+\]</div>
+<ul>
+<li><strong>当 <span class="arithmatex">\(r &gt; R\)</span>（圆柱外部）</strong>：高斯面内包围的电荷量为整个圆柱段的总电荷 <span class="arithmatex">\(q_{\text{enc}} = \rho_0 (\pi R^2 L)\)</span>。由高斯定理：</li>
+</ul>
+<div class="arithmatex">\[
+\epsilon_0 (2\pi r L E) = \rho_0 \pi R^2 L \implies E(r) = \frac{\rho_0 R^2}{2\epsilon_0 r} \qquad (r &gt; R)
+\]</div>
 </details>
 <details>
 <summary>Exercise 2.4 &amp; 2.5: Concentric Spherical Shells &amp; Overlapping Charged Spheres（同心球壳屏蔽与两重叠带电球体交叠区匀强场）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 2.4</strong>: Two uniformly charged spherical shells are both centered at the origin, whose radii are <span class="arithmatex">\(R_1\)</span> and <span class="arithmatex">\(R_2 \ (R_1 &lt; R_2)\)</span>. Given that the surface charge density is <span class="arithmatex">\(+\sigma \ (\sigma &gt; 0)\)</span> for the outer shell, and that the electric field is zero for any point located outside the outer shell, please calculate: (a) The surface charge density of the inner shell; (b) The magnitude of the electric field for <span class="arithmatex">\(R_1 &lt; r &lt; R_2\)</span>; (c) The magnitude of the electric field inside the inner shell (<span class="arithmatex">\(r &lt; R_1\)</span>).
-- <strong>Ex 2.5</strong>: Two uniformly charged balls, of radii <span class="arithmatex">\(R_1\)</span> and <span class="arithmatex">\(R_2\)</span> and charge densities <span class="arithmatex">\(-\rho\)</span> and <span class="arithmatex">\(+\rho\)</span> with <span class="arithmatex">\(\rho &gt; 0\)</span>, overlap: their centers are a distance <span class="arithmatex">\(d &lt; R_1 + R_2\)</span> apart, and in the overlap region the two charge densities add. Let <span class="arithmatex">\(\vec{d}\)</span>, with <span class="arithmatex">\(|\vec{d}| = d\)</span>, be the vector from the center of the <span class="arithmatex">\(-\rho\)</span> ball to the center of the <span class="arithmatex">\(+\rho\)</span> ball. Please calculate both the magnitude and the direction of the electric field in the overlap region, in terms of <span class="arithmatex">\(\rho\)</span> and <span class="arithmatex">\(\vec{d}\)</span>.</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 2.4</strong>: Two uniformly charged spherical shells are both centered at the origin, whose radii are <span class="arithmatex">\(R_1\)</span> and <span class="arithmatex">\(R_2 \ (R_1 &lt; R_2)\)</span>. Given that the surface charge density is <span class="arithmatex">\(+\sigma \ (\sigma &gt; 0)\)</span> for the outer shell, and that the electric field is zero for any point located outside the outer shell, please calculate: (a) The surface charge density of the inner shell; (b) The magnitude of the electric field for <span class="arithmatex">\(R_1 &lt; r &lt; R_2\)</span>; (c) The magnitude of the electric field inside the inner shell (<span class="arithmatex">\(r &lt; R_1\)</span>).</li>
+<li><strong>Ex 2.5</strong>: Two uniformly charged balls, of radii <span class="arithmatex">\(R_1\)</span> and <span class="arithmatex">\(R_2\)</span> and charge densities <span class="arithmatex">\(-\rho\)</span> and <span class="arithmatex">\(+\rho\)</span> with <span class="arithmatex">\(\rho &gt; 0\)</span>, overlap: their centers are a distance <span class="arithmatex">\(d &lt; R_1 + R_2\)</span> apart, and in the overlap region the two charge densities add. Let <span class="arithmatex">\(\vec{d}\)</span>, with <span class="arithmatex">\(|\vec{d}| = d\)</span>, be the vector from the center of the <span class="arithmatex">\(-\rho\)</span> ball to the center of the <span class="arithmatex">\(+\rho\)</span> ball. Please calculate both the magnitude and the direction of the electric field in the overlap region, in terms of <span class="arithmatex">\(\rho\)</span> and <span class="arithmatex">\(\vec{d}\)</span>.</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 外部零电场的双同心球壳（Exercise 2.4）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 在外球壳外部 <span class="arithmatex">\(r &gt; R_2\)</span> 区域取同心球面高斯面，因 <span class="arithmatex">\(E = 0\)</span>，高斯面内包围的总净电荷必为零：
-  $$
-  q_{\text{enc}} = 4\pi R_1^2 \sigma_1 + 4\pi R_2^2 \sigma = 0 \implies \sigma_1 = -\frac{R_2^2}{R_1^2}\sigma
-  $$</li>
-<li><strong>(b)</strong> 当 <span class="arithmatex">\(R_1 &lt; r &lt; R_2\)</span> 时，高斯面仅包围内球壳电荷 <span class="arithmatex">\(q_{\text{enc}} = 4\pi R_1^2 \sigma_1 = -4\pi R_2^2 \sigma\)</span>，由高斯定理 <span class="arithmatex">\(4\pi r^2 E = \frac{|q_{\text{enc}}|}{\epsilon_0}\)</span> 得场强大小为：
-  $$
-  E(r) = \frac{\sigma R_2^2}{\epsilon_0 r^2} \qquad (\text{方向指向球心})
-  $$</li>
+<li><strong>(a)</strong> 在外球壳外部 <span class="arithmatex">\(r &gt; R_2\)</span> 区域取同心球面高斯面，因 <span class="arithmatex">\(E = 0\)</span>，高斯面内包围的总净电荷必为零：</li>
+</ul>
+<div class="arithmatex">\[
+q_{\text{enc}} = 4\pi R_1^2 \sigma_1 + 4\pi R_2^2 \sigma = 0 \implies \sigma_1 = -\frac{R_2^2}{R_1^2}\sigma
+\]</div>
+<ul>
+<li><strong>(b)</strong> 当 <span class="arithmatex">\(R_1 &lt; r &lt; R_2\)</span> 时，高斯面仅包围内球壳电荷 <span class="arithmatex">\(q_{\text{enc}} = 4\pi R_1^2 \sigma_1 = -4\pi R_2^2 \sigma\)</span>，由高斯定理 <span class="arithmatex">\(4\pi r^2 E = \frac{|q_{\text{enc}}|}{\epsilon_0}\)</span> 得场强大小为：</li>
+</ul>
+<div class="arithmatex">\[
+E(r) = \frac{\sigma R_2^2}{\epsilon_0 r^2} \qquad (\text{方向指向球心})
+\]</div>
+<ul>
 <li><strong>(c)</strong> 当 <span class="arithmatex">\(r &lt; R_1\)</span> 时，高斯面内不包围任何电荷（<span class="arithmatex">\(q_{\text{enc}} = 0\)</span>），故 <span class="arithmatex">\(E(r) = 0\)</span>。</li>
 </ul>
 <hr />
@@ -3643,56 +3661,68 @@ d\vec{A}_{\text{sphere}} = R^2\sin\theta\,d\theta\,d\phi\,\hat{r} = R^2\,d\Omega
 </details>
 <details>
 <summary>Exercise 2.6 &amp; 2.7: Flux Through a Cube and a Circular Disk（立方体中心/顶点通量与圆盘/圆柱侧面通量）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 2.6</strong>: A point charge <span class="arithmatex">\(q &gt; 0\)</span> and an imaginary cube of side <span class="arithmatex">\(a\)</span> are given. The normal of every face of the cube points out of the cube. (a) The charge sits at the center of the cube. Find the electric flux through each face. (b) The charge now sits at one corner of the cube. Find the electric flux through each of the six faces. (Hint: consider the eight identical cubes that share this corner.)
-- <strong>Ex 2.7</strong>: A point charge <span class="arithmatex">\(q &gt; 0\)</span> lies on the axis of a flat disk of radius <span class="arithmatex">\(R\)</span>, at a distance <span class="arithmatex">\(d &gt; 0\)</span> from the center of the disk. The normal of the disk points away from <span class="arithmatex">\(q\)</span>. (a) The sphere of radius <span class="arithmatex">\(\sqrt{d^2 + R^2}\)</span> centered on <span class="arithmatex">\(q\)</span> passes through the rim of the disk. The disk and the part of this sphere on the far side of the disk from <span class="arithmatex">\(q\)</span> together enclose a region that contains no charge. Use Gauss' law for this closed surface to show that the flux through the disk equals the flux through that part of the sphere, and hence find the flux through the disk. Check your answer when <span class="arithmatex">\(R \gg d\)</span> and when <span class="arithmatex">\(R \ll d\)</span>. (b) The charge is now at the center of a closed cylinder of radius <span class="arithmatex">\(R\)</span> and length <span class="arithmatex">\(2d\)</span> whose axis passes through <span class="arithmatex">\(q\)</span>. Without evaluating any new integral, find the flux through the curved side of the cylinder.</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 2.6</strong>: A point charge <span class="arithmatex">\(q &gt; 0\)</span> and an imaginary cube of side <span class="arithmatex">\(a\)</span> are given. The normal of every face of the cube points out of the cube. (a) The charge sits at the center of the cube. Find the electric flux through each face. (b) The charge now sits at one corner of the cube. Find the electric flux through each of the six faces. (Hint: consider the eight identical cubes that share this corner.)</li>
+<li><strong>Ex 2.7</strong>: A point charge <span class="arithmatex">\(q &gt; 0\)</span> lies on the axis of a flat disk of radius <span class="arithmatex">\(R\)</span>, at a distance <span class="arithmatex">\(d &gt; 0\)</span> from the center of the disk. The normal of the disk points away from <span class="arithmatex">\(q\)</span>. (a) The sphere of radius <span class="arithmatex">\(\sqrt{d^2 + R^2}\)</span> centered on <span class="arithmatex">\(q\)</span> passes through the rim of the disk. The disk and the part of this sphere on the far side of the disk from <span class="arithmatex">\(q\)</span> together enclose a region that contains no charge. Use Gauss' law for this closed surface to show that the flux through the disk equals the flux through that part of the sphere, and hence find the flux through the disk. Check your answer when <span class="arithmatex">\(R \gg d\)</span> and when <span class="arithmatex">\(R \ll d\)</span>. (b) The charge is now at the center of a closed cylinder of radius <span class="arithmatex">\(R\)</span> and length <span class="arithmatex">\(2d\)</span> whose axis passes through <span class="arithmatex">\(q\)</span>. Without evaluating any new integral, find the flux through the curved side of the cylinder.</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 立方体六个面的电通量巧解（Exercise 2.6）</strong>：</p>
 <ul>
-<li><strong>(a) 电荷位于立方体中心</strong>：由高斯定理，穿过整个立方体的总通量为 <span class="arithmatex">\(\frac{q}{\epsilon_0}\)</span>。因六个面关于中心完全对称，每个面的电通量相等：
-  $$
-  \Phi_{\text{face}} = \frac{q}{6\epsilon_0}
-  $$</li>
+<li><strong>(a) 电荷位于立方体中心</strong>：由高斯定理，穿过整个立方体的总通量为 <span class="arithmatex">\(\frac{q}{\epsilon_0}\)</span>。因六个面关于中心完全对称，每个面的电通量相等：</li>
+</ul>
+<div class="arithmatex">\[
+\Phi_{\text{face}} = \frac{q}{6\epsilon_0}
+\]</div>
+<ul>
 <li><strong>(b) 电荷位于立方体的一个顶点（Corner）</strong>：</li>
 <li>对于<strong>相交于该顶点的 3 个相邻面</strong>：点电荷发出的电场线始终平行于（掠过）这 3 个面（<span class="arithmatex">\(\vec{E} \perp \hat{n}\)</span>），因此穿过这 3 个面的电通量均为 <span class="arithmatex">\(\Phi_{\text{near}} = 0\)</span>。</li>
-<li>对于<strong>不经过该顶点的另外 3 个远端面</strong>：以该顶点为中心，用 <span class="arithmatex">\(8\)</span> 个完全相同的小立方体拼成一个边长为 <span class="arithmatex">\(2a\)</span> 的大立方体，使点电荷 <span class="arithmatex">\(q\)</span> 恰好位于大立方体的正中心。大立方体的总通量 <span class="arithmatex">\(\frac{q}{\epsilon_0}\)</span> 被其表面包含的 <span class="arithmatex">\(8 \times 3 = 24\)</span> 个等效小正方形面均分，因此穿过每个远端面的电通量为：
-    $$
-    \Phi_{\text{far}} = \frac{q}{24\epsilon_0}
-    $$</li>
+<li>对于<strong>不经过该顶点的另外 3 个远端面</strong>：以该顶点为中心，用 <span class="arithmatex">\(8\)</span> 个完全相同的小立方体拼成一个边长为 <span class="arithmatex">\(2a\)</span> 的大立方体，使点电荷 <span class="arithmatex">\(q\)</span> 恰好位于大立方体的正中心。大立方体的总通量 <span class="arithmatex">\(\frac{q}{\epsilon_0}\)</span> 被其表面包含的 <span class="arithmatex">\(8 \times 3 = 24\)</span> 个等效小正方形面均分，因此穿过每个远端面的电通量为：</li>
 </ul>
+<div class="arithmatex">\[
+\Phi_{\text{far}} = \frac{q}{24\epsilon_0}
+\]</div>
 <hr />
 <p><strong>2. 圆盘电通量与闭合圆柱侧面电通量（Exercise 2.7）</strong>：</p>
 <ul>
 <li><strong>(a) 穿过半径为 <span class="arithmatex">\(R\)</span> 的圆盘的电通量</strong>：
   圆盘与以 <span class="arithmatex">\(q\)</span> 为球心、半径为 <span class="arithmatex">\(r_0 = \sqrt{d^2 + R^2}\)</span> 的远端球冠（Spherical cap）共同围成一个不含电荷的闭合空间。由高斯定理，从圆盘穿入该区域的通量必等于从球冠穿出的通量，故 <span class="arithmatex">\(\Phi_{\text{disk}} = \Phi_{\text{cap}}\)</span>。
-  在球冠上，电场处处沿径向且大小恒为 <span class="arithmatex">\(E = \frac{q}{4\pi\epsilon_0 r_0^2}\)</span>。设圆盘边缘对 <span class="arithmatex">\(q\)</span> 的半张角为 <span class="arithmatex">\(\theta_0\)</span>（满足 <span class="arithmatex">\(\cos\theta_0 = \frac{d}{\sqrt{d^2 + R^2}}\)</span>），则球冠面积为 <span class="arithmatex">\(\int_0^{\theta_0} 2\pi r_0^2\sin\theta\,d\theta = 2\pi r_0^2(1 - \cos\theta_0)\)</span>。因此：
-  $$
-  \Phi_{\text{disk}} = E \cdot S_{\text{cap}} = \frac{q}{2\epsilon_0}(1 - \cos\theta_0) = \frac{q}{2\epsilon_0}\left(1 - \frac{d}{\sqrt{d^2 + R^2}}\right)
-  $$
-  极限检验：当 <span class="arithmatex">\(R \gg d\)</span> 时，<span class="arithmatex">\(\Phi_{\text{disk}} \to \frac{q}{2\epsilon_0}\)</span>（无限大平面截取点电荷一半的电场线）；当 <span class="arithmatex">\(R \ll d\)</span> 时，<span class="arithmatex">\((1 + R^2/d^2)^{-1/2} \approx 1 - \frac{R^2}{2d^2}\)</span>，故 <span class="arithmatex">\(\Phi_{\text{disk}} \approx \frac{q}{4\pi\epsilon_0 d^2}\cdot (\pi R^2)\)</span>（远场小圆盘近似为轴线场强乘以圆盘面积）。</li>
-<li><strong>(b) 闭合圆柱体侧面的电通量</strong>：
-  点电荷 <span class="arithmatex">\(q\)</span> 位于高为 <span class="arithmatex">\(2d\)</span>、半径为 <span class="arithmatex">\(R\)</span> 的闭合圆柱体正中心，总通量为 <span class="arithmatex">\(\frac{q}{\epsilon_0}\)</span>，减去上下两个底面圆盘的通量 <span class="arithmatex">\(2\Phi_{\text{disk}}\)</span> 即得侧面（Curved side）通量：
-  $$
-  \Phi_{\text{side}} = \frac{q}{\epsilon_0} - 2\Phi_{\text{disk}} = \frac{q}{\epsilon_0}\frac{d}{\sqrt{d^2 + R^2}}
-  $$</li>
+  在球冠上，电场处处沿径向且大小恒为 <span class="arithmatex">\(E = \frac{q}{4\pi\epsilon_0 r_0^2}\)</span>。设圆盘边缘对 <span class="arithmatex">\(q\)</span> 的半张角为 <span class="arithmatex">\(\theta_0\)</span>（满足 <span class="arithmatex">\(\cos\theta_0 = \frac{d}{\sqrt{d^2 + R^2}}\)</span>），则球冠面积为 <span class="arithmatex">\(\int_0^{\theta_0} 2\pi r_0^2\sin\theta\,d\theta = 2\pi r_0^2(1 - \cos\theta_0)\)</span>。因此：</li>
 </ul>
+<div class="arithmatex">\[
+\Phi_{\text{disk}} = E \cdot S_{\text{cap}} = \frac{q}{2\epsilon_0}(1 - \cos\theta_0) = \frac{q}{2\epsilon_0}\left(1 - \frac{d}{\sqrt{d^2 + R^2}}\right)
+\]</div>
+<p>极限检验：当 <span class="arithmatex">\(R \gg d\)</span> 时，<span class="arithmatex">\(\Phi_{\text{disk}} \to \frac{q}{2\epsilon_0}\)</span>（无限大平面截取点电荷一半的电场线）；当 <span class="arithmatex">\(R \ll d\)</span> 时，<span class="arithmatex">\((1 + R^2/d^2)^{-1/2} \approx 1 - \frac{R^2}{2d^2}\)</span>，故 <span class="arithmatex">\(\Phi_{\text{disk}} \approx \frac{q}{4\pi\epsilon_0 d^2}\cdot (\pi R^2)\)</span>（远场小圆盘近似为轴线场强乘以圆盘面积）。</p>
+<ul>
+<li><strong>(b) 闭合圆柱体侧面的电通量</strong>：
+  点电荷 <span class="arithmatex">\(q\)</span> 位于高为 <span class="arithmatex">\(2d\)</span>、半径为 <span class="arithmatex">\(R\)</span> 的闭合圆柱体正中心，总通量为 <span class="arithmatex">\(\frac{q}{\epsilon_0}\)</span>，减去上下两个底面圆盘的通量 <span class="arithmatex">\(2\Phi_{\text{disk}}\)</span> 即得侧面（Curved side）通量：</li>
+</ul>
+<div class="arithmatex">\[
+\Phi_{\text{side}} = \frac{q}{\epsilon_0} - 2\Phi_{\text{disk}} = \frac{q}{\epsilon_0}\frac{d}{\sqrt{d^2 + R^2}}
+\]</div>
 </details>
 <details>
 <summary>Exercise 2.8, 2.9 &amp; 2.10: Non-Symmetric Sphere, p-n Junction Slab &amp; Modified Coulomb Law（非对称场平均、p-n结空间电荷区与库仑平方反比律检验）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 2.8</strong>: Two point charges, each <span class="arithmatex">\(q &gt; 0\)</span>, are fixed at <span class="arithmatex">\((0, 0, a)\)</span> and <span class="arithmatex">\((0, 0, -a)\)</span>, where <span class="arithmatex">\(a &gt; 0\)</span>. Let <span class="arithmatex">\(S\)</span> be the sphere of radius <span class="arithmatex">\(R &gt; a\)</span> centered at the origin, with its normal pointing outward. (a) Find the net electric flux through <span class="arithmatex">\(S\)</span>. (b) Calculate the electric field at <span class="arithmatex">\((R, 0, 0)\)</span> and <span class="arithmatex">\((0, 0, R)\)</span> of <span class="arithmatex">\(S\)</span>. (c) From (a), find the average outward component of the field over <span class="arithmatex">\(S\)</span>, <span class="arithmatex">\(\langle E_n \rangle = \frac{1}{4\pi R^2}\oint_S \vec{E}\cdot d\vec{S}\)</span>, and compare it with (b). Can Gauss' law alone give the electric field at every point of <span class="arithmatex">\(S\)</span>? Why could it give the field of a uniformly charged spherical shell?
-- <strong>Ex 2.9</strong>: In a simple model of a <span class="arithmatex">\(p\text{-}n\)</span> junction, the charge density depends only on <span class="arithmatex">\(z\)</span>: <span class="arithmatex">\(\rho(z) = -\rho_0\)</span> for <span class="arithmatex">\(-a &lt; z &lt; 0\)</span>, <span class="arithmatex">\(\rho(z) = +\rho_0\)</span> for <span class="arithmatex">\(0 &lt; z &lt; a\)</span>, and <span class="arithmatex">\(\rho(z) = 0\)</span> for <span class="arithmatex">\(|z| &gt; a\)</span>, where <span class="arithmatex">\(\rho_0 &gt; 0\)</span>. (a) Treat the charge as a stack of thin charged plates to show that <span class="arithmatex">\(E = 0\)</span> for <span class="arithmatex">\(|z| &gt; a\)</span>. Explain why a pillbox placed symmetrically about <span class="arithmatex">\(z = 0\)</span> gives no information here. (b) Using a pillbox with one end in <span class="arithmatex">\(z &lt; -a\)</span>, find <span class="arithmatex">\(E(z)\)</span> for <span class="arithmatex">\(-a &lt; z &lt; a\)</span>. Where is the magnitude of the field largest, and what is its value there?
-- <strong>Ex 2.10</strong>: Suppose Coulomb's law were slightly different, so that a point charge <span class="arithmatex">\(q &gt; 0\)</span> at the origin produced <span class="arithmatex">\(\vec{E} = \frac{1}{4\pi\epsilon_0}\frac{q}{r^2}\left(\frac{r_0}{r}\right)^\delta \hat{r}\)</span> (<span class="arithmatex">\(\delta &gt; 0\)</span>). (a) Calculate the flux of this field through a sphere of radius <span class="arithmatex">\(R\)</span> centered on <span class="arithmatex">\(q\)</span>. Is the result consistent with Gauss' law? (b) Two concentric spheres of radii <span class="arithmatex">\(R_1 &lt; R_2\)</span> centered on <span class="arithmatex">\(q\)</span> enclose a region with no charge. Calculate the net flux through this closed surface. Which property of the flux fails? What does this tell you about the exponent in Coulomb's law?</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 2.8</strong>: Two point charges, each <span class="arithmatex">\(q &gt; 0\)</span>, are fixed at <span class="arithmatex">\((0, 0, a)\)</span> and <span class="arithmatex">\((0, 0, -a)\)</span>, where <span class="arithmatex">\(a &gt; 0\)</span>. Let <span class="arithmatex">\(S\)</span> be the sphere of radius <span class="arithmatex">\(R &gt; a\)</span> centered at the origin, with its normal pointing outward. (a) Find the net electric flux through <span class="arithmatex">\(S\)</span>. (b) Calculate the electric field at <span class="arithmatex">\((R, 0, 0)\)</span> and <span class="arithmatex">\((0, 0, R)\)</span> of <span class="arithmatex">\(S\)</span>. (c) From (a), find the average outward component of the field over <span class="arithmatex">\(S\)</span>, <span class="arithmatex">\(\langle E_n \rangle = \frac{1}{4\pi R^2}\oint_S \vec{E}\cdot d\vec{S}\)</span>, and compare it with (b). Can Gauss' law alone give the electric field at every point of <span class="arithmatex">\(S\)</span>? Why could it give the field of a uniformly charged spherical shell?</li>
+<li><strong>Ex 2.9</strong>: In a simple model of a <span class="arithmatex">\(p\text{-}n\)</span> junction, the charge density depends only on <span class="arithmatex">\(z\)</span>: <span class="arithmatex">\(\rho(z) = -\rho_0\)</span> for <span class="arithmatex">\(-a &lt; z &lt; 0\)</span>, <span class="arithmatex">\(\rho(z) = +\rho_0\)</span> for <span class="arithmatex">\(0 &lt; z &lt; a\)</span>, and <span class="arithmatex">\(\rho(z) = 0\)</span> for <span class="arithmatex">\(|z| &gt; a\)</span>, where <span class="arithmatex">\(\rho_0 &gt; 0\)</span>. (a) Treat the charge as a stack of thin charged plates to show that <span class="arithmatex">\(E = 0\)</span> for <span class="arithmatex">\(|z| &gt; a\)</span>. Explain why a pillbox placed symmetrically about <span class="arithmatex">\(z = 0\)</span> gives no information here. (b) Using a pillbox with one end in <span class="arithmatex">\(z &lt; -a\)</span>, find <span class="arithmatex">\(E(z)\)</span> for <span class="arithmatex">\(-a &lt; z &lt; a\)</span>. Where is the magnitude of the field largest, and what is its value there?</li>
+<li><strong>Ex 2.10</strong>: Suppose Coulomb's law were slightly different, so that a point charge <span class="arithmatex">\(q &gt; 0\)</span> at the origin produced <span class="arithmatex">\(\vec{E} = \frac{1}{4\pi\epsilon_0}\frac{q}{r^2}\left(\frac{r_0}{r}\right)^\delta \hat{r}\)</span> (<span class="arithmatex">\(\delta &gt; 0\)</span>). (a) Calculate the flux of this field through a sphere of radius <span class="arithmatex">\(R\)</span> centered on <span class="arithmatex">\(q\)</span>. Is the result consistent with Gauss' law? (b) Two concentric spheres of radii <span class="arithmatex">\(R_1 &lt; R_2\)</span> centered on <span class="arithmatex">\(q\)</span> enclose a region with no charge. Calculate the net flux through this closed surface. Which property of the flux fails? What does this tell you about the exponent in Coulomb's law?</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 非球对称电荷分布下的高斯面平均值辨析（Exercise 2.8）</strong>：</p>
 <ul>
 <li><strong>(a)</strong> 球面 <span class="arithmatex">\(S \ (R &gt; a)\)</span> 包围了两个 <span class="arithmatex">\(+q\)</span> 电荷，由高斯定理得净通量 <span class="arithmatex">\(\Phi = \dfrac{2q}{\epsilon_0}\)</span>。</li>
-<li><strong>(b)</strong> 由库仑定律直接叠加：
+<li>
+<p><strong>(b)</strong> 由库仑定律直接叠加：
   在赤道点 <span class="arithmatex">\((R, 0, 0)\)</span>：<span class="arithmatex">\(\vec{E}(R, 0, 0) = \dfrac{2qR}{4\pi\epsilon_0(R^2 + a^2)^{3/2}}\hat{x}\)</span>；
-  在极点 <span class="arithmatex">\((0, 0, R)\)</span>：<span class="arithmatex">\(\vec{E}(0, 0, R) = \frac{q}{4\pi\epsilon_0}\left[\frac{1}{(R-a)^2} + \frac{1}{(R+a)^2}\right]\hat{z} = \dfrac{q(R^2 + a^2)}{2\pi\epsilon_0(R^2 - a^2)^2}\hat{z}\)</span>。</li>
-<li><strong>(c)</strong> 球面上的平均法向场强为 <span class="arithmatex">\(\langle E_n \rangle = \frac{\Phi}{4\pi R^2} = \dfrac{2q}{4\pi\epsilon_0 R^2}\)</span>，恰好介于赤道较弱场强与极点较强场强之间。这说明当缺乏球对称性时，球面上各点 <span class="arithmatex">\(E_n\)</span> 并不相等，<strong>单靠高斯定理只能给出球面上的积分平均值，而无法求出逐点场强</strong>（均匀带电球壳之所以能用高斯定理求出逐点场强，是因为球对称性保证了球面上各点场强大小严格相等且方向均沿径向）。</li>
+  在极点 <span class="arithmatex">\((0, 0, R)\)</span>：<span class="arithmatex">\(\vec{E}(0, 0, R) = \frac{q}{4\pi\epsilon_0}\left[\frac{1}{(R-a)^2} + \frac{1}{(R+a)^2}\right]\hat{z} = \dfrac{q(R^2 + a^2)}{2\pi\epsilon_0(R^2 - a^2)^2}\hat{z}\)</span>。</p>
+</li>
+<li>
+<p><strong>(c)</strong> 球面上的平均法向场强为 <span class="arithmatex">\(\langle E_n \rangle = \frac{\Phi}{4\pi R^2} = \dfrac{2q}{4\pi\epsilon_0 R^2}\)</span>，恰好介于赤道较弱场强与极点较强场强之间。这说明当缺乏球对称性时，球面上各点 <span class="arithmatex">\(E_n\)</span> 并不相等，<strong>单靠高斯定理只能给出球面上的积分平均值，而无法求出逐点场强</strong>（均匀带电球壳之所以能用高斯定理求出逐点场强，是因为球对称性保证了球面上各点场强大小严格相等且方向均沿径向）。</p>
+</li>
 </ul>
 <hr />
 <p><strong>2. 半导体 <span class="arithmatex">\(p\text{-}n\)</span> 结空间电荷区的电场分布（Exercise 2.9）</strong>：</p>
@@ -3706,17 +3736,19 @@ d\vec{A}_{\text{sphere}} = R^2\sin\theta\,d\theta\,d\phi\,\hat{r} = R^2\,d\Omega
 <hr />
 <p><strong>3. 库仑定律幂次修正对高斯定理的破坏（Exercise 2.10）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 穿过半径为 <span class="arithmatex">\(R\)</span> 的同心球面的通量为：
-  $$
-  \Phi(R) = 4\pi R^2 E(R) = \frac{q}{\epsilon_0}\left(\frac{r_0}{R}\right)^\delta
-  $$
-  当 <span class="arithmatex">\(\delta \neq 0\)</span> 时，通量依赖于高斯面半径 <span class="arithmatex">\(R\)</span>，与高斯定理矛盾。</li>
-<li><strong>(b)</strong> 对于无电荷的球壳区域 <span class="arithmatex">\(R_1 &lt; r &lt; R_2\)</span>，穿过内外表面的净向外通量为：
-  $$
-  \Phi_{\text{net}} = \Phi(R_2) - \Phi(R_1) = \frac{q}{\epsilon_0}\left[\left(\frac{r_0}{R_2}\right)^\delta - \left(\frac{r_0}{R_1}\right)^\delta\right] &lt; 0
-  $$
-  这意味着电场线在无电荷的真空区域内凭空消失（通量守恒性失效）！由此可见，<strong>高斯定理的成立严格依赖于库仑定律中 <span class="arithmatex">\(1/r^2\)</span> 的精确平方反比幂次（<span class="arithmatex">\(\delta \equiv 0\)</span>）</strong>。</li>
+<li><strong>(a)</strong> 穿过半径为 <span class="arithmatex">\(R\)</span> 的同心球面的通量为：</li>
 </ul>
+<div class="arithmatex">\[
+\Phi(R) = 4\pi R^2 E(R) = \frac{q}{\epsilon_0}\left(\frac{r_0}{R}\right)^\delta
+\]</div>
+<p>当 <span class="arithmatex">\(\delta \neq 0\)</span> 时，通量依赖于高斯面半径 <span class="arithmatex">\(R\)</span>，与高斯定理矛盾。</p>
+<ul>
+<li><strong>(b)</strong> 对于无电荷的球壳区域 <span class="arithmatex">\(R_1 &lt; r &lt; R_2\)</span>，穿过内外表面的净向外通量为：</li>
+</ul>
+<div class="arithmatex">\[
+\Phi_{\text{net}} = \Phi(R_2) - \Phi(R_1) = \frac{q}{\epsilon_0}\left[\left(\frac{r_0}{R_2}\right)^\delta - \left(\frac{r_0}{R_1}\right)^\delta\right] &lt; 0
+\]</div>
+<p>这意味着电场线在无电荷的真空区域内凭空消失（通量守恒性失效）！由此可见，<strong>高斯定理的成立严格依赖于库仑定律中 <span class="arithmatex">\(1/r^2\)</span> 的精确平方反比幂次（<span class="arithmatex">\(\delta \equiv 0\)</span>）</strong>。</p>
 </details>
 
 

@@ -3380,64 +3380,73 @@ U(x) = \begin{cases} 0, &amp; 0 &lt; x &lt; L, \\ +\infty, &amp; x \le 0 \text{ 
 <details>
 <summary>展开推导：从定态薛定谔方程与驻波类比导出本征波函数及能级</summary>
 <ol>
-<li>
-<p><strong>求解定态薛定谔方程</strong>：在阱内 <span class="arithmatex">\(0 &lt; x &lt; L\)</span> 处 <span class="arithmatex">\(U(x) = 0\)</span>，方程为：
-   $$
-   -\frac{\hbar^2}{2m}\frac{d^2\psi(x)}{dx^2} = E\psi(x) \implies \psi(x) = Ae^{ikx} + Be^{-ikx}, \qquad k = \frac{\sqrt{2mE}}{\hbar}
-   $$
-   （单一右行或左行行波 <span class="arithmatex">\(e^{\pm ikx}\)</span> 均无法同时满足两端为零的边界条件，必须作特定线性组合形成驻波。）</p>
-</li>
-<li>
-<p><strong>代入边界条件</strong>：</p>
-</li>
+<li><strong>求解定态薛定谔方程</strong>：在阱内 <span class="arithmatex">\(0 &lt; x &lt; L\)</span> 处 <span class="arithmatex">\(U(x) = 0\)</span>，方程为：</li>
+</ol>
+<div class="arithmatex">\[
+-\frac{\hbar^2}{2m}\frac{d^2\psi(x)}{dx^2} = E\psi(x) \implies \psi(x) = Ae^{ikx} + Be^{-ikx}, \qquad k = \frac{\sqrt{2mE}}{\hbar}
+\]</div>
+<p>（单一右行或左行行波 <span class="arithmatex">\(e^{\pm ikx}\)</span> 均无法同时满足两端为零的边界条件，必须作特定线性组合形成驻波。）</p>
+<ol>
+<li><strong>代入边界条件</strong>：</li>
 <li><span class="arithmatex">\(\psi(0) = 0 \implies A + B = 0 \implies B = -A\)</span>，因此 <span class="arithmatex">\(\psi(x) = A\left(e^{ikx} - e^{-ikx}\right) = A'\sin(kx)\)</span>（其中 <span class="arithmatex">\(A' = 2iA\)</span>）。</li>
-<li><span class="arithmatex">\(\psi(L) = 0 \implies \sin(kL) = 0\)</span>（排除平凡解 <span class="arithmatex">\(A' = 0\)</span>），故：
-     $$
-     k_n L = n\pi \implies k_n = \frac{n\pi}{L}, \qquad n = 1, 2, 3, \dots
-     $$</li>
+<li><span class="arithmatex">\(\psi(L) = 0 \implies \sin(kL) = 0\)</span>（排除平凡解 <span class="arithmatex">\(A' = 0\)</span>），故：</li>
+</ol>
+<div class="arithmatex">\[
+k_n L = n\pi \implies k_n = \frac{n\pi}{L}, \qquad n = 1, 2, 3, \dots
+\]</div>
+<ul>
 <li>
 <p><strong>与弦驻波与德布罗意波长一致</strong>：由 <span class="arithmatex">\(k_n = 2\pi/\lambda_n\)</span> 得 <strong><span class="arithmatex">\(L = \dfrac{n\lambda_n}{2}\)</span></strong>（阱宽恰好等于半波长的整数倍）。</p>
 </li>
 <li>
-<p><strong>归一化确定振幅 <span class="arithmatex">\(A'\)</span></strong>：
-   $$
-   \int_{-\infty}^{\infty}\lvert\psi_n(x)\rvert^2\,dx = \lvert A'\rvert^2 \int_0^L \sin^2!\left(\frac{n\pi}{L}x\right)dx = \lvert A'\rvert^2 \cdot \frac{L}{2} = 1 \implies A' = \sqrt{\frac{2}{L}}
-   $$
-   （在不计全局相位因子的约定下取正实数 <span class="arithmatex">\(A' = \sqrt{2/L}\)</span>。）</p>
+<p><strong>归一化确定振幅 <span class="arithmatex">\(A'\)</span></strong>：</p>
 </li>
-<li>
-<p><strong>导出量子化能级</strong>：阱内 <span class="arithmatex">\(U = 0\)</span>，总能量 <span class="arithmatex">\(E = K = \dfrac{p^2}{2m} = \dfrac{h^2}{2m\lambda^2} = \dfrac{\hbar^2 k^2}{2m}\)</span>，代入 <span class="arithmatex">\(\lambda_n = \dfrac{2L}{n}\)</span> 或 <span class="arithmatex">\(k_n = \dfrac{n\pi}{L}\)</span>：
-   $$
-   E_n = \frac{h^2}{8mL^2}n^2 = E_L^\infty n^2, \qquad n = 1, 2, 3, \dots
-   $$</p>
-</li>
+</ul>
+<div class="arithmatex">\[
+\int_{-\infty}^{\infty}\lvert\psi_n(x)\rvert^2\,dx = \lvert A'\rvert^2 \int_0^L \sin^2\!\left(\frac{n\pi}{L}x\right)dx = \lvert A'\rvert^2 \cdot \frac{L}{2} = 1 \implies A' = \sqrt{\frac{2}{L}}
+\]</div>
+<p>（在不计全局相位因子的约定下取正实数 <span class="arithmatex">\(A' = \sqrt{2/L}\)</span>。）</p>
+<ol>
+<li><strong>导出量子化能级</strong>：阱内 <span class="arithmatex">\(U = 0\)</span>，总能量 <span class="arithmatex">\(E = K = \dfrac{p^2}{2m} = \dfrac{h^2}{2m\lambda^2} = \dfrac{\hbar^2 k^2}{2m}\)</span>，代入 <span class="arithmatex">\(\lambda_n = \dfrac{2L}{n}\)</span> 或 <span class="arithmatex">\(k_n = \dfrac{n\pi}{L}\)</span>：</li>
 </ol>
+<div class="arithmatex">\[
+E_n = \frac{h^2}{8mL^2}n^2 = E_L^\infty n^2, \qquad n = 1, 2, 3, \dots
+\]</div>
 </details>
 <h3 id="22">2.2 本征态、能级特征与核心物理概念<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
 <ul>
-<li><strong>归一化本征波函数与概率密度</strong>（<span class="arithmatex">\(0 \le x \le L\)</span>，阱外为 <span class="arithmatex">\(0\)</span>）：
-  $$
-  \psi_n(x) = \sqrt{\frac{2}{L}}\sin!\left(\frac{n\pi}{L}x\right), \qquad \rho_n(x) = \lvert\psi_n(x)\rvert^2 = \frac{2}{L}\sin^2!\left(\frac{n\pi}{L}x\right)
-  $$
-  其中第 <span class="arithmatex">\(n\)</span> 态的概率密度在阱内恰有 <strong><span class="arithmatex">\(n\)</span> 个波包峰（鼓包）</strong>和 <span class="arithmatex">\(n - 1\)</span> 个内部节点。</li>
-<li><strong>量子化能级</strong>：
-  $$
-  E_n = \left(\frac{h^2}{8mL^2}\right)n^2 \equiv E_L^\infty n^2 \propto \frac{n^2}{L^2}, \qquad n = 1, 2, 3, \dots
-  $$</li>
+<li><strong>归一化本征波函数与概率密度</strong>（<span class="arithmatex">\(0 \le x \le L\)</span>，阱外为 <span class="arithmatex">\(0\)</span>）：</li>
+</ul>
+<div class="arithmatex">\[
+\psi_n(x) = \sqrt{\frac{2}{L}}\sin\!\left(\frac{n\pi}{L}x\right), \qquad \rho_n(x) = \lvert\psi_n(x)\rvert^2 = \frac{2}{L}\sin^2\!\left(\frac{n\pi}{L}x\right)
+\]</div>
+<p>其中第 <span class="arithmatex">\(n\)</span> 态的概率密度在阱内恰有 <strong><span class="arithmatex">\(n\)</span> 个波包峰（鼓包）</strong>和 <span class="arithmatex">\(n - 1\)</span> 个内部节点。</p>
+<ul>
+<li><strong>量子化能级</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+E_n = \left(\frac{h^2}{8mL^2}\right)n^2 \equiv E_L^\infty n^2 \propto \frac{n^2}{L^2}, \qquad n = 1, 2, 3, \dots
+\]</div>
+<ul>
 <li><strong>标度律</strong>：<strong>势阱越窄（<span class="arithmatex">\(L\)</span> 越小），能级越高、间距越大</strong>（<span class="arithmatex">\(E_n \uparrow\)</span>）；能级间距随 <span class="arithmatex">\(n\)</span> 增大而拉宽（<span class="arithmatex">\(E_{n+1} - E_n = (2n + 1)E_1\)</span>）。</li>
-<li><strong>数值基准（<span class="arithmatex">\(L = 100\text{ pm} = 1.00\text{ Å}\)</span> 的电子）</strong>：用 <span class="arithmatex">\(hc \approx 12400\text{ eV}\cdot\text{Å}\)</span>、<span class="arithmatex">\(m_e c^2 \approx 511{,}000\text{ eV}\)</span> 计算：
-    $$
-    E_1 = \frac{(hc)^2}{8(m_e c^2)L^2} \approx 37.6\text{ eV}
-    $$
-    对应 <span class="arithmatex">\(E_2 \approx 150\text{ eV}\)</span>、<span class="arithmatex">\(E_3 \approx 338\text{ eV}\)</span>、<span class="arithmatex">\(E_4 \approx 602\text{ eV}\)</span>、<span class="arithmatex">\(E_5 \approx 940\text{ eV}\)</span>。</li>
+<li><strong>数值基准（<span class="arithmatex">\(L = 100\text{ pm} = 1.00\text{ Å}\)</span> 的电子）</strong>：用 <span class="arithmatex">\(hc \approx 12400\text{ eV}\cdot\text{Å}\)</span>、<span class="arithmatex">\(m_e c^2 \approx 511{,}000\text{ eV}\)</span> 计算：</li>
+</ul>
+<div class="arithmatex">\[
+E_1 = \frac{(hc)^2}{8(m_e c^2)L^2} \approx 37.6\text{ eV}
+\]</div>
+<div class="highlight"><pre><span></span><code>对应 $E_2 \approx 150\text{ eV}$、$E_3 \approx 338\text{ eV}$、$E_4 \approx 602\text{ eV}$、$E_5 \approx 940\text{ eV}$。
+</code></pre></div>
+<ul>
 <li><strong>基态与零点能（Zero-Point Energy）</strong>：</li>
 <li><span class="arithmatex">\(n = 1\)</span> 的最低能态 <span class="arithmatex">\(E_1\)</span> 称为<strong>基态（Ground state）</strong>；<span class="arithmatex">\(n = 2, 3, 4, \dots\)</span> 分别称为第 1、第 2、第 3 …… 激发态。</li>
 <li><strong>为何不允许 <span class="arithmatex">\(n = 0\)</span>？</strong> 代入 <span class="arithmatex">\(n = 0\)</span> 虽给出 <span class="arithmatex">\(E_0 = 0\)</span>，但此时 <span class="arithmatex">\(\psi_0(x) \equiv 0 \implies \lvert\psi_0\rvert^2 \equiv 0\)</span>，意味着阱中根本不存在电子。因此<strong>受限量子系统必然具有非零的最小能量，称为零点能</strong>（也与不确定度原理 <span class="arithmatex">\(\Delta x \sim L \implies \Delta p \gtrsim \hbar/L \implies K \gtrsim \hbar^2/(2mL^2)\)</span> 一致）。</li>
-<li><strong>跃迁与光谱</strong>：电子通过吸收或发射单个光子在两能级 <span class="arithmatex">\(l\)</span> 与 <span class="arithmatex">\(n\)</span>（<span class="arithmatex">\(n &gt; l\)</span>）间跃迁，满足能量守恒：
-  $$
-  \hbar\omega_{ln} = \frac{hc}{\lambda} = \Delta E = E_n - E_l = E_L^\infty(n^2 - l^2)
-  $$
-  高能级电子向低能级自发退激时有多条可能路径，具体走哪条路径由概率决定。</li>
+<li><strong>跃迁与光谱</strong>：电子通过吸收或发射单个光子在两能级 <span class="arithmatex">\(l\)</span> 与 <span class="arithmatex">\(n\)</span>（<span class="arithmatex">\(n &gt; l\)</span>）间跃迁，满足能量守恒：</li>
+</ul>
+<div class="arithmatex">\[
+\hbar\omega_{ln} = \frac{hc}{\lambda} = \Delta E = E_n - E_l = E_L^\infty(n^2 - l^2)
+\]</div>
+<p>高能级电子向低能级自发退激时有多条可能路径，具体走哪条路径由概率决定。</p>
+<ul>
 <li><strong>玻尔对应原理（Correspondence Principle）</strong>：经典粒子在箱内来回匀速弹跳，各位置探测概率密度处处均匀（<span class="arithmatex">\(1/L\)</span>）；量子力学中虽然低能态（<span class="arithmatex">\(n = 1, 2, 3\)</span>）概率密度剧烈起伏，但当 <strong><span class="arithmatex">\(n\)</span> 足够大</strong>（如 <span class="arithmatex">\(n = 15\)</span>）时，波峰极其密集，在粗粒化（宏观分辨率）尺度下概率分布趋近均匀——<strong>大数极限下量子预言平滑过渡到经典物理</strong>。</li>
 </ul>
 <hr />
@@ -3603,12 +3612,12 @@ E = \underbrace{-\frac{\hbar^2}{2m}\frac{1}{X(x)}\frac{d^2 X(x)}{dx^2}}_{F(x)} +
 <hr />
 <p><strong>详细解答</strong>：</p>
 <ol>
-<li>
-<p><strong>单电子能级</strong>：对于边长为 <span class="arithmatex">\(L\)</span> 的三维立方无限深势阱，记能量单位 <span class="arithmatex">\(E_0 \equiv \dfrac{h^2}{8mL^2}\)</span>，单电子能级为：
-   $$
-   E_{n_x, n_y, n_z} = (n_x^2 + n_y^2 + n_z^2)E_0, \qquad n_x, n_y, n_z \in {1, 2, 3, \dots}
-   $$</p>
-</li>
+<li><strong>单电子能级</strong>：对于边长为 <span class="arithmatex">\(L\)</span> 的三维立方无限深势阱，记能量单位 <span class="arithmatex">\(E_0 \equiv \dfrac{h^2}{8mL^2}\)</span>，单电子能级为：</li>
+</ol>
+<div class="arithmatex">\[
+E_{n_x, n_y, n_z} = (n_x^2 + n_y^2 + n_z^2)E_0, \qquad n_x, n_y, n_z \in \{1, 2, 3, \dots\}
+\]</div>
+<ol>
 <li>
 <p><strong>泡利不相容原理（Pauli Exclusion Principle）</strong>：电子是自旋 <span class="arithmatex">\(s = 1/2\)</span> 的费米子，每个电子由 <span class="arithmatex">\((n_x, n_y, n_z, m_s)\)</span> 四个量子数唯一标识（<span class="arithmatex">\(m_s = \pm 1/2\)</span>，即自旋向上/向下）。因此<strong>每一个空间轨道 <span class="arithmatex">\((n_x, n_y, n_z)\)</span> 最多只能容纳 2 个自旋相反的电子</strong>。</p>
 </li>
@@ -3660,11 +3669,11 @@ E = \underbrace{-\frac{\hbar^2}{2m}\frac{1}{X(x)}\frac{d^2 X(x)}{dx^2}}_{F(x)} +
 </table>
 <p><em>(核对：由于 <span class="arithmatex">\(n_i \ge 1\)</span>，不存在满足 <span class="arithmatex">\(3 &lt; n_x^2 + n_y^2 + n_z^2 &lt; 6\)</span> 的整数组合。)</em></p>
 <ol>
-<li><strong>基态总能量求和</strong>：
-   $$
-   E_{\text{GS}} = 2 \times 3E_0 + 6 \times 6E_0 = (6 + 36)E_0 = \mathbf{42}\,\frac{h^2}{8mL^2}
-   $$</li>
+<li><strong>基态总能量求和</strong>：</li>
 </ol>
+<div class="arithmatex">\[
+E_{\text{GS}} = 2 \times 3E_0 + 6 \times 6E_0 = (6 + 36)E_0 = \mathbf{42}\,\frac{h^2}{8mL^2}
+\]</div>
 <p>故基态能量是 <span class="arithmatex">\(\dfrac{h^2}{8mL^2}\)</span> 的 <strong>42</strong> 倍。</p>
 <p><em>(易错对比：若错误忽略自旋、每个空间轨道只填 1 个电子，则会一路填到 <span class="arithmatex">\((3,1,1)\)</span> 得到 <span class="arithmatex">\(59\,E_0\)</span>，与题意不符。)</em></p>
 </details>

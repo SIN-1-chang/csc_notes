@@ -3403,25 +3403,31 @@ E_0^2 = E_{01}^2 + E_{02}^2 + 2E_{01}E_{02}\cos\delta
 </ul>
 <h3 id="21">2.1 自然光与产生稳定干涉的条件<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
 <p>普通热光源（如两根白炽灯丝）发出的光是<strong>非相干光（Incoherent light）</strong>：大量原子各自随机、独立地辐射极短波列（持续约纳秒量级），各点相位差迅速随机跳变，干涉项在人眼/探测器的观测时间尺度内被平均为零，屏幕呈现均匀照明。</p>
-<p>要观察到清晰稳定的干涉图样，两束光须满足：
-1. <strong>频率（几乎）相同</strong>：否则相位差 <span class="arithmatex">\(\delta\)</span> 随时间线性变化，干涉条纹会在检测时间内被平均抹平；
-2. <strong>相位差保持恒定（相干性 Coherence）</strong>：允许存在非零初相位差，但必须不随时间随机变化（激光器出现前，难以用两个独立光源产生稳定干涉）；
-3. <strong>振幅相近/相等（衬比度最高）</strong>：回答课件“Why?”——条纹可见度（对比度）定义为 <span class="arithmatex">\(V = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}} = \frac{2E_{01}E_{02}}{E_{01}^2 + E_{02}^2}\)</span>；由均值不等式知当且仅当 <span class="arithmatex">\(E_{01} = E_{02}\)</span> 时 <span class="arithmatex">\(V = 1\)</span>（暗纹光强降为零，明暗对比最鲜明）。</p>
+<p>要观察到清晰稳定的干涉图样，两束光须满足：</p>
+<ol>
+<li><strong>频率（几乎）相同</strong>：否则相位差 <span class="arithmatex">\(\delta\)</span> 随时间线性变化，干涉条纹会在检测时间内被平均抹平；</li>
+<li><strong>相位差保持恒定（相干性 Coherence）</strong>：允许存在非零初相位差，但必须不随时间随机变化（激光器出现前，难以用两个独立光源产生稳定干涉）；</li>
+<li><strong>振幅相近/相等（衬比度最高）</strong>：回答课件“Why?”——条纹可见度（对比度）定义为 <span class="arithmatex">\(V = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}} = \frac{2E_{01}E_{02}}{E_{01}^2 + E_{02}^2}\)</span>；由均值不等式知当且仅当 <span class="arithmatex">\(E_{01} = E_{02}\)</span> 时 <span class="arithmatex">\(V = 1\)</span>（暗纹光强降为零，明暗对比最鲜明）。</li>
+</ol>
 <hr />
 <h2 id="3-youngs-double-slit-experiment-1801">3 杨氏双缝干涉实验 (Young's Double-Slit Experiment, 1801)<a class="headerlink" href="#3-youngs-double-slit-experiment-1801" title="Permanent link">&para;</a></h2>
 <p><img alt="杨氏双缝干涉与远场光程差" src="../assets/17/double_slit_geometry.svg" /></p>
 <p><em>图 17.1　杨氏双缝干涉光路与远场光程差 ΔL ≈ d sinθ</em></p>
 <ul>
 <li><strong>前置单缝 <span class="arithmatex">\(S_0\)</span> 的作用</strong>：现实普通光源在空间上是非相干的。在双缝屏 <span class="arithmatex">\(B\)</span> 之前加一道窄单缝 <span class="arithmatex">\(S_0\)</span>（基于惠更斯原理，孔径小于或接近波长时波向前散开），可制备出<strong>空间相干</strong>的波阵面，使 <span class="arithmatex">\(S_1\)</span> 和 <span class="arithmatex">\(S_2\)</span> 被同一波阵面同相位照明（现代实验可直接用激光平面波替代 <span class="arithmatex">\(S_0\)</span>）。</li>
-<li><strong>远场光程差与相位差</strong>：设双缝间距为 <span class="arithmatex">\(d\)</span>，双缝到屏幕距离为 <span class="arithmatex">\(D\)</span>（满足远场条件 <span class="arithmatex">\(d \ll D\)</span>），屏幕上某点 <span class="arithmatex">\(P\)</span> 的角位置为 <span class="arithmatex">\(\theta\)</span>（垂直偏移 <span class="arithmatex">\(y\)</span>）：
-  $$
-  \Delta L = r_1 - r_2 = d\sin\theta, \qquad \delta_2 = 2\beta = k\Delta L = \frac{2\pi d}{\lambda}\sin\theta
-  $$</li>
-<li><strong>光强分布</strong>：令 <span class="arithmatex">\(L = (r_1 + r_2)/2 = \sqrt{D^2 + y^2}\)</span>，则 <span class="arithmatex">\(E_1 = E_0\cos(kL + \beta - \omega t)\)</span>，<span class="arithmatex">\(E_2 = E_0\cos(kL - \beta - \omega t)\)</span>。因单缝光强 <span class="arithmatex">\(I_1 = \langle E_1^2 \rangle = \frac{1}{2}E_0^2\)</span>，叠加后时间平均光强为：
-  $$
-  I = E_0^2\big[1 + \cos(2\beta)\big] = 2E_0^2\cos^2\beta = I_{\max}\cos^2\beta, \qquad \beta = \frac{\pi d}{\lambda}\sin\theta
-  $$
-  其中 <span class="arithmatex">\(I_{\max} = 4I_1 = 2E_0^2\)</span>（若忽略时间平均系数 <span class="arithmatex">\(1/2\)</span>，则 <span class="arithmatex">\(I \propto 2E_0^2[1 + \cos(2\beta)]\)</span>）。</li>
+<li><strong>远场光程差与相位差</strong>：设双缝间距为 <span class="arithmatex">\(d\)</span>，双缝到屏幕距离为 <span class="arithmatex">\(D\)</span>（满足远场条件 <span class="arithmatex">\(d \ll D\)</span>），屏幕上某点 <span class="arithmatex">\(P\)</span> 的角位置为 <span class="arithmatex">\(\theta\)</span>（垂直偏移 <span class="arithmatex">\(y\)</span>）：</li>
+</ul>
+<div class="arithmatex">\[
+\Delta L = r_1 - r_2 = d\sin\theta, \qquad \delta_2 = 2\beta = k\Delta L = \frac{2\pi d}{\lambda}\sin\theta
+\]</div>
+<ul>
+<li><strong>光强分布</strong>：令 <span class="arithmatex">\(L = (r_1 + r_2)/2 = \sqrt{D^2 + y^2}\)</span>，则 <span class="arithmatex">\(E_1 = E_0\cos(kL + \beta - \omega t)\)</span>，<span class="arithmatex">\(E_2 = E_0\cos(kL - \beta - \omega t)\)</span>。因单缝光强 <span class="arithmatex">\(I_1 = \langle E_1^2 \rangle = \frac{1}{2}E_0^2\)</span>，叠加后时间平均光强为：</li>
+</ul>
+<div class="arithmatex">\[
+I = E_0^2\big[1 + \cos(2\beta)\big] = 2E_0^2\cos^2\beta = I_{\max}\cos^2\beta, \qquad \beta = \frac{\pi d}{\lambda}\sin\theta
+\]</div>
+<p>其中 <span class="arithmatex">\(I_{\max} = 4I_1 = 2E_0^2\)</span>（若忽略时间平均系数 <span class="arithmatex">\(1/2\)</span>，则 <span class="arithmatex">\(I \propto 2E_0^2[1 + \cos(2\beta)]\)</span>）。</p>
+<ul>
 <li><strong>明暗条纹条件与条纹间距</strong>（<span class="arithmatex">\(m = 0, \pm 1, \pm 2, \dots\)</span>）：</li>
 <li><strong>明纹（Bright fringes）</strong>：<span class="arithmatex">\(\Delta L = d\sin\theta = m\lambda\)</span>；</li>
 <li><strong>暗纹（Dark fringes）</strong>：<span class="arithmatex">\(\Delta L = d\sin\theta = \left(m + \dfrac{1}{2}\right)\lambda\)</span>；</li>
@@ -3432,11 +3438,13 @@ E_0^2 = E_{01}^2 + E_{02}^2 + 2E_{01}E_{02}\cos\delta
 <h3 id="41">4.1 反射相位突变（半波损失）与介质内波长<a class="headerlink" href="#41" title="Permanent link">&para;</a></h3>
 <p><img alt="三层薄膜反射干涉与半波损失" src="../assets/17/thin_film_interference.svg" /></p>
 <p><em>图 17.2　三层薄膜反射光路及两界面的相位突变点</em></p>
-<p>光在两种折射率不同的介质界面发生反射或折射时：
-* <strong>折射（透射）</strong>：<strong>无</strong>附加相位突变（<span class="arithmatex">\(0\)</span>）。
-* <strong>从光密射向光疏（Off lower index，<span class="arithmatex">\(n_{\text{inc}} &gt; n_{\text{ref}}\)</span>）反射</strong>：<strong>无</strong>附加相位突变（<span class="arithmatex">\(0\)</span>）。
-* <strong>从光疏射向光密（Off higher index，<span class="arithmatex">\(n_{\text{inc}} &lt; n_{\text{ref}}\)</span>）反射</strong>：产生 <strong><span class="arithmatex">\(\lambda/2\)</span>（即 <span class="arithmatex">\(\pi\)</span> rad，半个波长）的附加相位突变（半波损失）</strong>。
-* <strong>介质内波长缩短</strong>：设真空波长为 <span class="arithmatex">\(\lambda\)</span>，折射率为 <span class="arithmatex">\(n_2\)</span> 的薄膜内波长为 <span class="arithmatex">\(\lambda_2 = \dfrac{v_2}{f} = \dfrac{\lambda}{n_2}\)</span>，故垂直入射（<span class="arithmatex">\(\theta \approx 0\)</span>）时往返几何路程 <span class="arithmatex">\(2L\)</span> 对应的光程差为 <span class="arithmatex">\(2n_2 L\)</span>。</p>
+<p>光在两种折射率不同的介质界面发生反射或折射时：</p>
+<ul>
+<li><strong>折射（透射）</strong>：<strong>无</strong>附加相位突变（<span class="arithmatex">\(0\)</span>）。</li>
+<li><strong>从光密射向光疏（Off lower index，<span class="arithmatex">\(n_{\text{inc}} &gt; n_{\text{ref}}\)</span>）反射</strong>：<strong>无</strong>附加相位突变（<span class="arithmatex">\(0\)</span>）。</li>
+<li><strong>从光疏射向光密（Off higher index，<span class="arithmatex">\(n_{\text{inc}} &lt; n_{\text{ref}}\)</span>）反射</strong>：产生 <strong><span class="arithmatex">\(\lambda/2\)</span>（即 <span class="arithmatex">\(\pi\)</span> rad，半个波长）的附加相位突变（半波损失）</strong>。</li>
+<li><strong>介质内波长缩短</strong>：设真空波长为 <span class="arithmatex">\(\lambda\)</span>，折射率为 <span class="arithmatex">\(n_2\)</span> 的薄膜内波长为 <span class="arithmatex">\(\lambda_2 = \dfrac{v_2}{f} = \dfrac{\lambda}{n_2}\)</span>，故垂直入射（<span class="arithmatex">\(\theta \approx 0\)</span>）时往返几何路程 <span class="arithmatex">\(2L\)</span> 对应的光程差为 <span class="arithmatex">\(2n_2 L\)</span>。</li>
+</ul>
 <h3 id="42-n_1-mid-n_2-mid-n_3">4.2 一般三层薄膜（<span class="arithmatex">\(n_1 \mid n_2 \mid n_3\)</span>）反射与透射条件总表<a class="headerlink" href="#42-n_1-mid-n_2-mid-n_3" title="Permanent link">&para;</a></h3>
 <p>下表总结了<strong>垂直入射</strong>时，薄膜厚度 <span class="arithmatex">\(L\)</span>、折射率 <span class="arithmatex">\(n_2\)</span> 与明暗条纹的判据（<span class="arithmatex">\(m = 0, 1, 2, \dots\)</span>）：</p>
 <table>
@@ -3477,28 +3485,32 @@ E_0^2 = E_{01}^2 + E_{02}^2 + 2E_{01}E_{02}\cos\delta
 <p><em>图 17.3　牛顿环装置与空气隙厚度近似关系 r² ≈ 2Rd</em></p>
 <p>将曲率半径为 <span class="arithmatex">\(R\)</span> 的平凸透镜置于平板玻璃上，两者之间形成中心厚度为零、向外逐渐增厚的<strong>空气薄膜</strong>（<span class="arithmatex">\(n_{\text{air}} \approx 1 &lt; n_{\text{glass}}\)</span>）。</p>
 <ol>
-<li><strong>几何厚度 <span class="arithmatex">\(t(r)\)</span></strong>：在距接触中心水平距离为 <span class="arithmatex">\(r\)</span> 处，由直角三角形勾股定理（斜边为 <span class="arithmatex">\(R\)</span>，两直角边为 <span class="arithmatex">\(R - t\)</span> 和 <span class="arithmatex">\(r\)</span>）：
-   $$
-   R^2 = (R - t)^2 + r^2 = R^2 - 2Rt + t^2 + r^2 \implies 2Rt - t^2 = r^2
-   $$
-   由于空气隙极薄（<span class="arithmatex">\(t \ll R\)</span>），略去二阶小项 <span class="arithmatex">\(t^2\)</span>，得：
-   $$
-   t \approx \frac{r^2}{2R} \implies 2t \approx \frac{r^2}{R}
-   $$</li>
+<li><strong>几何厚度 <span class="arithmatex">\(t(r)\)</span></strong>：在距接触中心水平距离为 <span class="arithmatex">\(r\)</span> 处，由直角三角形勾股定理（斜边为 <span class="arithmatex">\(R\)</span>，两直角边为 <span class="arithmatex">\(R - t\)</span> 和 <span class="arithmatex">\(r\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+R^2 = (R - t)^2 + r^2 = R^2 - 2Rt + t^2 + r^2 \implies 2Rt - t^2 = r^2
+\]</div>
+<p>由于空气隙极薄（<span class="arithmatex">\(t \ll R\)</span>），略去二阶小项 <span class="arithmatex">\(t^2\)</span>，得：</p>
+<div class="arithmatex">\[
+t \approx \frac{r^2}{2R} \implies 2t \approx \frac{r^2}{R}
+\]</div>
+<ol>
 <li><strong>判断反射光的半波损失</strong>：</li>
 <li>上表面（玻璃 → 空气）反射：由光密射向光疏，相移为 <strong><span class="arithmatex">\(0\)</span></strong>；</li>
 <li>下表面（空气 → 玻璃）反射：由光疏射向光密，相移为 <strong><span class="arithmatex">\(\lambda / 2\)</span></strong>（1 次半波损失）。</li>
 <li><strong>反射干涉明暗环半径</strong>（<span class="arithmatex">\(m = 0, 1, 2, \dots\)</span>）：</li>
-<li><strong>暗环（相消）</strong>：<span class="arithmatex">\(2t = m\lambda \implies \dfrac{r^2}{R} = m\lambda \implies\)</span>
-     $$
-     r_{\text{dark}} = \sqrt{m\lambda R} \qquad (m = 0 \text{ 给出中心为暗斑！})
-     $$</li>
-<li><strong>明环（相长）</strong>：<span class="arithmatex">\(2t = \left(m + \dfrac{1}{2}\right)\lambda \implies \dfrac{r^2}{R} = \left(m + \dfrac{1}{2}\right)\lambda \implies\)</span>
-     $$
-     r_{\text{bright}} = \sqrt{\left(m + \frac{1}{2}\right)\lambda R}
-     $$
-   <em>(注：越向外圆环间距越密；若在缝隙中充入折射率为 <span class="arithmatex">\(n\)</span> 的液体且 <span class="arithmatex">\(n &lt; n_{\text{glass}}\)</span>，则将 <span class="arithmatex">\(\lambda\)</span> 替换为 <span class="arithmatex">\(\lambda/n\)</span>；若从<strong>透射光</strong>观察，明环与暗环位置互换，中心为亮斑。)</em></li>
+<li><strong>暗环（相消）</strong>：<span class="arithmatex">\(2t = m\lambda \implies \dfrac{r^2}{R} = m\lambda \implies\)</span></li>
 </ol>
+<div class="arithmatex">\[
+r_{\text{dark}} = \sqrt{m\lambda R} \qquad (m = 0 \text{ 给出中心为暗斑！})
+\]</div>
+<ul>
+<li><strong>明环（相长）</strong>：<span class="arithmatex">\(2t = \left(m + \dfrac{1}{2}\right)\lambda \implies \dfrac{r^2}{R} = \left(m + \dfrac{1}{2}\right)\lambda \implies\)</span></li>
+</ul>
+<div class="arithmatex">\[
+r_{\text{bright}} = \sqrt{\left(m + \frac{1}{2}\right)\lambda R}
+\]</div>
+<p><em>(注：越向外圆环间距越密；若在缝隙中充入折射率为 <span class="arithmatex">\(n\)</span> 的液体且 <span class="arithmatex">\(n &lt; n_{\text{glass}}\)</span>，则将 <span class="arithmatex">\(\lambda\)</span> 替换为 <span class="arithmatex">\(\lambda/n\)</span>；若从<strong>透射光</strong>观察，明环与暗环位置互换，中心为亮斑。)</em></p>
 </details>
 <hr />
 <h2 id="5-homework-09-p9-1-p9-3">5 课后作业重点精解 (Homework 09: P9-1 ～ P9-3)<a class="headerlink" href="#5-homework-09-p9-1-p9-3" title="Permanent link">&para;</a></h2>
@@ -3510,21 +3522,27 @@ E_0^2 = E_{01}^2 + E_{02}^2 + 2E_{01}E_{02}\cos\delta
 <summary>P9-1: 双缝一缝覆盖云母片引起条纹移动</summary>
 <p><strong>题目</strong>：在杨氏双缝干涉装置的一条缝上覆盖一片薄云母片（折射率 <span class="arithmatex">\(n = 1.58\)</span>）。屏幕中央原本为中央明纹（<span class="arithmatex">\(m = 0\)</span>），现被原来的第 7 级侧明纹（<span class="arithmatex">\(m = 7\)</span>）占据。若光在空气中的波长 <span class="arithmatex">\(\lambda = 550\text{ nm}\)</span>，求云母片的厚度 <span class="arithmatex">\(t\)</span>。</p>
 <hr />
-<p><strong>解答</strong>：
-1. 放置厚度为 <span class="arithmatex">\(t\)</span> 的云母片后，光线穿过该厚度的光程由空气中的 <span class="arithmatex">\(t\)</span> 变为云母片中的 <span class="arithmatex">\(nt\)</span>，引入的<strong>额外光程差</strong>（等效相位延迟）为：
-   $$
-   \Delta_{\text{OPL}} = nt - t = (n - 1)t
-   $$
-   （等价地，云母片内包含的波数减去同厚度空气内包含的波数：<span class="arithmatex">\(\frac{t}{\lambda/n} - \frac{t}{\lambda} = \frac{(n - 1)t}{\lambda}\)</span>。）
-2. 屏幕中央点（几何路程差为零）现对应原来的第 <span class="arithmatex">\(m = 7\)</span> 级明纹，说明该额外光程差恰好等于 <span class="arithmatex">\(7\)</span> 个波长：
-   $$
-   (n - 1)t = m\lambda
-   $$
-3. 代入数值求解：
-   $$
-   t = \frac{m\lambda}{n - 1} = \frac{7 \times 550\text{ nm}}{1.58 - 1} = \frac{3850\text{ nm}}{0.58} \approx 6.64 \times 10^3\text{ nm} = \mathbf{6.64\text{ }\mu\text{m}}
-   $$
-   （按 <span class="arithmatex">\(n - 1 = 0.58\)</span> 两位有效数字保留为 <span class="arithmatex">\(6.6\text{ }\mu\text{m}\)</span>；干涉条纹整体向被云母片覆盖的那条缝一侧移动。）</p>
+<p><strong>解答</strong>：</p>
+<ol>
+<li>放置厚度为 <span class="arithmatex">\(t\)</span> 的云母片后，光线穿过该厚度的光程由空气中的 <span class="arithmatex">\(t\)</span> 变为云母片中的 <span class="arithmatex">\(nt\)</span>，引入的<strong>额外光程差</strong>（等效相位延迟）为：</li>
+</ol>
+<div class="arithmatex">\[
+\Delta_{\text{OPL}} = nt - t = (n - 1)t
+\]</div>
+<p>（等价地，云母片内包含的波数减去同厚度空气内包含的波数：<span class="arithmatex">\(\frac{t}{\lambda/n} - \frac{t}{\lambda} = \frac{(n - 1)t}{\lambda}\)</span>。）</p>
+<ol>
+<li>屏幕中央点（几何路程差为零）现对应原来的第 <span class="arithmatex">\(m = 7\)</span> 级明纹，说明该额外光程差恰好等于 <span class="arithmatex">\(7\)</span> 个波长：</li>
+</ol>
+<div class="arithmatex">\[
+(n - 1)t = m\lambda
+\]</div>
+<ol>
+<li>代入数值求解：</li>
+</ol>
+<div class="arithmatex">\[
+t = \frac{m\lambda}{n - 1} = \frac{7 \times 550\text{ nm}}{1.58 - 1} = \frac{3850\text{ nm}}{0.58} \approx 6.64 \times 10^3\text{ nm} = \mathbf{6.64\text{ }\mu\text{m}}
+\]</div>
+<p>（按 <span class="arithmatex">\(n - 1 = 0.58\)</span> 两位有效数字保留为 <span class="arithmatex">\(6.6\text{ }\mu\text{m}\)</span>；干涉条纹整体向被云母片覆盖的那条缝一侧移动。）</p>
 </details>
 <details>
 <summary>P9-2: 使用相量法叠加三个同频正弦波</summary>
@@ -3533,19 +3551,23 @@ E_0^2 = E_{01}^2 + E_{02}^2 + 2E_{01}E_{02}\cos\delta
 <p><strong>解答</strong>：
 以初相为 <span class="arithmatex">\(0^\circ\)</span> 的 <span class="arithmatex">\(y_1\)</span> 为参考方向（设为 <span class="arithmatex">\(t = 0\)</span> 时的水平 <span class="arithmatex">\(+x\)</span> 轴，逆时针为相位超前；每个相量在竖直轴上的投影即为对应正弦函数值）。三支相量的直角坐标分量分别为：</p>
 <ul>
-<li><strong>相量 1</strong>（模 <span class="arithmatex">\(10\)</span>，角 <span class="arithmatex">\(0^\circ\)</span>）：
-  $$
-  y_{1x} = 10\cos 0^\circ = 10.000, \qquad y_{1y} = 10\sin 0^\circ = 0.000
-  $$</li>
-<li><strong>相量 2</strong>（模 <span class="arithmatex">\(15\)</span>，角 <span class="arithmatex">\(+30^\circ\)</span>）：
-  $$
-  y_{2x} = 15\cos 30^\circ = \frac{15\sqrt{3}}{2} \approx 12.990, \qquad y_{2y} = 15\sin 30^\circ = 7.500
-  $$</li>
-<li><strong>相量 3</strong>（模 <span class="arithmatex">\(5.0\)</span>，角 <span class="arithmatex">\(-45^\circ\)</span>）：
-  $$
-  y_{3x} = 5.0\cos(-45^\circ) = \frac{5\sqrt{2}}{2} \approx 3.536, \qquad y_{3y} = 5.0\sin(-45^\circ) = -\frac{5\sqrt{2}}{2} \approx -3.536
-  $$</li>
+<li><strong>相量 1</strong>（模 <span class="arithmatex">\(10\)</span>，角 <span class="arithmatex">\(0^\circ\)</span>）：</li>
 </ul>
+<div class="arithmatex">\[
+y_{1x} = 10\cos 0^\circ = 10.000, \qquad y_{1y} = 10\sin 0^\circ = 0.000
+\]</div>
+<ul>
+<li><strong>相量 2</strong>（模 <span class="arithmatex">\(15\)</span>，角 <span class="arithmatex">\(+30^\circ\)</span>）：</li>
+</ul>
+<div class="arithmatex">\[
+y_{2x} = 15\cos 30^\circ = \frac{15\sqrt{3}}{2} \approx 12.990, \qquad y_{2y} = 15\sin 30^\circ = 7.500
+\]</div>
+<ul>
+<li><strong>相量 3</strong>（模 <span class="arithmatex">\(5.0\)</span>，角 <span class="arithmatex">\(-45^\circ\)</span>）：</li>
+</ul>
+<div class="arithmatex">\[
+y_{3x} = 5.0\cos(-45^\circ) = \frac{5\sqrt{2}}{2} \approx 3.536, \qquad y_{3y} = 5.0\sin(-45^\circ) = -\frac{5\sqrt{2}}{2} \approx -3.536
+\]</div>
 <p>将分量相加得合相量 <span class="arithmatex">\(\vec{y}_m = (y_{mx}, y_{my})\)</span>：</p>
 <div class="arithmatex">\[
 y_{mx} = 10.000 + 12.990 + 3.536 = 26.526, \qquad y_{my} = 0.000 + 7.500 - 3.536 = 3.964
@@ -3566,25 +3588,31 @@ y = y_1 + y_2 + y_3 \approx \mathbf{26.8\sin(\omega t + 8.50^\circ)}
 <summary>P9-3: 劈尖薄膜的透射干涉厚度变化量</summary>
 <p><strong>题目</strong>：波长 <span class="arithmatex">\(\lambda = 630\text{ nm}\)</span> 的宽光束垂直入射（与膜表面成 <span class="arithmatex">\(90^\circ\)</span>）到一块折射率 <span class="arithmatex">\(n = 1.50\)</span> 的薄劈尖膜上。<strong>透射光（Transmission）</strong>沿薄膜长度方向形成 10 条亮纹和 9 条暗纹。求薄膜从左到右的厚度变化量 <span class="arithmatex">\(\Delta L\)</span>。</p>
 <hr />
-<p><strong>解答</strong>：
-1. <strong>分析透射干涉的相位差（注意本题看的是透射，不是反射！）</strong>：
-   * 直接透射光 <span class="arithmatex">\(t_1\)</span>：空气 → 薄膜 → 空气，两次折射均无半波损失（相对相移 <span class="arithmatex">\(0\)</span>）；
-   * 经薄膜内部上下界面各反射一次后再透射出的光 <span class="arithmatex">\(t_2\)</span>：两次内部反射均为从光密介质（<span class="arithmatex">\(n = 1.50\)</span>）射向光疏介质（空气 <span class="arithmatex">\(n_{\text{air}} \approx 1\)</span>），<strong>两次反射相移均为 <span class="arithmatex">\(0\)</span></strong>；
-   * 几何光程差：<span class="arithmatex">\(\Delta_{\text{OPL}} = 2nL\)</span>。
-   * 因此，透射光相长（亮纹）与相消（暗纹）条件为（<span class="arithmatex">\(m = 0, 1, 2, \dots\)</span>）：
-     $$
-     \text{亮纹：} 2nL = m\lambda, \qquad \text{暗纹：} 2nL = \left(m + \frac{1}{2}\right)\lambda
-     $$
-2. <strong>求相邻亮纹对应的厚度差</strong>：
-   $$
-   \Delta L_{\text{adj}} = \frac{\lambda}{2n} = \frac{630\text{ nm}}{2 \times 1.50} = 210\text{ nm}
-   $$
-3. <strong>根据“10 亮 9 暗”计算总厚度变化</strong>：
-   10 条亮纹与夹在其间的 9 条暗纹按 <code>亮-暗-亮-…-暗-亮</code> 交替排列，从第 1 条亮纹（级次 <span class="arithmatex">\(m_1\)</span>）到第 10 条亮纹（级次 <span class="arithmatex">\(m_1 + 9\)</span>）共跨越 <span class="arithmatex">\(\Delta m = 10 - 1 = 9\)</span> 个级次间隔：
-   $$
-   \Delta L = L_{\text{right}} - L_{\text{left}} = \frac{9\lambda}{2n} = 9 \times 210\text{ nm} = 1890\text{ nm} = \mathbf{1.89\text{ }\mu\text{m}}
-   $$
-   <em>（严谨说明：若薄膜左、右边界不恰好落在亮纹中心，而是各自向外延伸不足半个条纹间距但又尚未出现第 10 条暗纹，则严格范围为 <span class="arithmatex">\(9\frac{\lambda}{2n} \le \Delta L &lt; 10\frac{\lambda}{2n}\)</span>，即 <span class="arithmatex">\(1.89\text{ }\mu\text{m} \le \Delta L &lt; 2.10\text{ }\mu\text{m}\)</span>；标准教材按两端取第 1 与第 10 条亮纹中心计算，结果为 <strong><span class="arithmatex">\(1.89\text{ }\mu\text{m}\)</span></strong>。）</em></p>
+<p><strong>解答</strong>：</p>
+<ol>
+<li><strong>分析透射干涉的相位差（注意本题看的是透射，不是反射！）</strong>：</li>
+<li>直接透射光 <span class="arithmatex">\(t_1\)</span>：空气 → 薄膜 → 空气，两次折射均无半波损失（相对相移 <span class="arithmatex">\(0\)</span>）；</li>
+<li>经薄膜内部上下界面各反射一次后再透射出的光 <span class="arithmatex">\(t_2\)</span>：两次内部反射均为从光密介质（<span class="arithmatex">\(n = 1.50\)</span>）射向光疏介质（空气 <span class="arithmatex">\(n_{\text{air}} \approx 1\)</span>），<strong>两次反射相移均为 <span class="arithmatex">\(0\)</span></strong>；</li>
+<li>几何光程差：<span class="arithmatex">\(\Delta_{\text{OPL}} = 2nL\)</span>。</li>
+<li>因此，透射光相长（亮纹）与相消（暗纹）条件为（<span class="arithmatex">\(m = 0, 1, 2, \dots\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+\text{亮纹：} 2nL = m\lambda, \qquad \text{暗纹：} 2nL = \left(m + \frac{1}{2}\right)\lambda
+\]</div>
+<ol>
+<li><strong>求相邻亮纹对应的厚度差</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+\Delta L_{\text{adj}} = \frac{\lambda}{2n} = \frac{630\text{ nm}}{2 \times 1.50} = 210\text{ nm}
+\]</div>
+<ol>
+<li><strong>根据“10 亮 9 暗”计算总厚度变化</strong>：
+   10 条亮纹与夹在其间的 9 条暗纹按 <code>亮-暗-亮-…-暗-亮</code> 交替排列，从第 1 条亮纹（级次 <span class="arithmatex">\(m_1\)</span>）到第 10 条亮纹（级次 <span class="arithmatex">\(m_1 + 9\)</span>）共跨越 <span class="arithmatex">\(\Delta m = 10 - 1 = 9\)</span> 个级次间隔：</li>
+</ol>
+<div class="arithmatex">\[
+\Delta L = L_{\text{right}} - L_{\text{left}} = \frac{9\lambda}{2n} = 9 \times 210\text{ nm} = 1890\text{ nm} = \mathbf{1.89\text{ }\mu\text{m}}
+\]</div>
+<p><em>（严谨说明：若薄膜左、右边界不恰好落在亮纹中心，而是各自向外延伸不足半个条纹间距但又尚未出现第 10 条暗纹，则严格范围为 <span class="arithmatex">\(9\frac{\lambda}{2n} \le \Delta L &lt; 10\frac{\lambda}{2n}\)</span>，即 <span class="arithmatex">\(1.89\text{ }\mu\text{m} \le \Delta L &lt; 2.10\text{ }\mu\text{m}\)</span>；标准教材按两端取第 1 与第 10 条亮纹中心计算，结果为 <strong><span class="arithmatex">\(1.89\text{ }\mu\text{m}\)</span></strong>。）</em></p>
 </details>
 
 

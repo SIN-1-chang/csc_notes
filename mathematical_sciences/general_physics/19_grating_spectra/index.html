@@ -3421,20 +3421,24 @@
 <p>在杨氏双缝干涉（第 17 章）中，我们理想化地假设缝宽 <span class="arithmatex">\(a \ll \lambda\)</span>，此时单缝衍射的中央主极大铺满整个屏幕，各干涉亮纹亮度几乎相等。但在可见光实验中，缝宽往往不能忽略，<strong>每条缝自身的单缝衍射会对双缝干涉条纹施加一个强度包络（Envelope）</strong>。</p>
 <ul>
 <li><strong>物理效果</strong>：干涉条纹的<strong>位置不变</strong>，仅相对亮度被单缝衍射因子压低；若某个干涉亮纹恰好落在单缝衍射的暗纹处，该级亮纹就会消失，即<strong>缺级（Missing Order）</strong>。</li>
-<li><strong>完整光强分布</strong>：
-  $$
-  I(\theta) = I_{\max}\left(\frac{\sin\alpha}{\alpha}\right)^2 \cos^2\beta
-  $$
-  其中两个无量纲相位参数定义为：
-  $$
-  \beta \equiv \frac{\delta_2}{2} = \frac{\pi d}{\lambda}\sin\theta, \qquad \alpha \equiv \frac{\pi a}{\lambda}\sin\theta
-  $$</li>
+<li><strong>完整光强分布</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+I(\theta) = I_{\max}\left(\frac{\sin\alpha}{\alpha}\right)^2 \cos^2\beta
+\]</div>
+<p>其中两个无量纲相位参数定义为：</p>
+<div class="arithmatex">\[
+\beta \equiv \frac{\delta_2}{2} = \frac{\pi d}{\lambda}\sin\theta, \qquad \alpha \equiv \frac{\pi a}{\lambda}\sin\theta
+\]</div>
+<ul>
 <li><strong><span class="arithmatex">\(\delta_2 = \dfrac{2\pi d}{\lambda}\sin\theta\)</span></strong>：两缝中心对应光线间的相位差。第一个干涉暗纹位于 <span class="arithmatex">\(\delta_2 = \pi\)</span>（即 <span class="arithmatex">\(\beta = \pi/2, \ d\sin\theta = \lambda/2\)</span>）。</li>
 <li><strong><span class="arithmatex">\(\alpha = \dfrac{\pi a}{\lambda}\sin\theta\)</span></strong>：单缝边缘到中心光线的相位差（全缝宽相位差的一半）。第一个衍射包络暗纹位于 <span class="arithmatex">\(\alpha = \pi\)</span>（即 <span class="arithmatex">\(a\sin\theta = \lambda\)</span>）。</li>
-<li><strong>缺级条件</strong>：干涉主极大（<span class="arithmatex">\(d\sin\theta = m\lambda\)</span>）与单缝衍射极小（<span class="arithmatex">\(a\sin\theta = p\lambda, \ p = \pm 1, \pm 2, \dots\)</span>）重合时发生缺级，即：
-    $$
-    m = p\frac{d}{a} \qquad (p = \pm 1, \pm 2, \dots)
-    $$</li>
+<li><strong>缺级条件</strong>：干涉主极大（<span class="arithmatex">\(d\sin\theta = m\lambda\)</span>）与单缝衍射极小（<span class="arithmatex">\(a\sin\theta = p\lambda, \ p = \pm 1, \pm 2, \dots\)</span>）重合时发生缺级，即：</li>
+</ul>
+<div class="arithmatex">\[
+m = p\frac{d}{a} \qquad (p = \pm 1, \pm 2, \dots)
+\]</div>
+<ul>
 <li><strong>数条纹定 <span class="arithmatex">\(d/a\)</span></strong>：由于 <span class="arithmatex">\(d\)</span> 和 <span class="arithmatex">\(a\)</span> 在角度空间（或 <span class="arithmatex">\(k_x = k\sin\theta\)</span>）内呈倒易关系——<strong>缝距或缝宽越大，对应的条纹角间隔越小</strong>——在中央衍射包络（<span class="arithmatex">\(-\pi &lt; \alpha &lt; \pi\)</span>）内可数出的干涉亮纹总数满足 <span class="arithmatex">\(N_{\text{central}} = 2m_{\max} + 1\)</span>（<span class="arithmatex">\(m_{\max}\)</span> 为严格小于 <span class="arithmatex">\(d/a\)</span> 的最大整数；若 <span class="arithmatex">\(d/a\)</span> 为整数，则 <span class="arithmatex">\(d/a = (N_{\text{central}} + 1)/2\)</span>）。</li>
 </ul>
 <h3 id="12">1.2 极限退化与干涉/衍射辨析<a class="headerlink" href="#12" title="Permanent link">&para;</a></h3>
@@ -3477,52 +3481,50 @@
 <details>
 <summary>展开推导：有限缝宽双缝 = 单缝方波 $*$ 双 $\delta$ 脉冲</summary>
 <ol>
-<li>
-<p><strong>单缝方波孔径及其傅里叶变换</strong>：
-   $$
-   E_{\text{sq}}(x) = \begin{cases} E_0, &amp; \lvert x \rvert \le a/2, \ 0, &amp; \text{其他}. \end{cases}
-   $$
-   $$
-   \mathcal{F}<a href="k_x">E_{\text{sq}}</a> = \int_{-a/2}^{a/2} E_0 e^{ik_x x}\,dx = \frac{E_0}{ik_x}\left[e^{ik_x x}\right]_{-a/2}^{a/2} = E_0 a\frac{\sin(k_x a/2)}{k_x a/2} = E_0 a\frac{\sin\alpha}{\alpha}
-   $$</p>
-</li>
-<li>
-<p><strong>极窄双缝脉冲函数及其傅里叶变换</strong>：
-   $$
-   h(x) = \delta!\left(x + \frac{d}{2}\right) + \delta!\left(x - \frac{d}{2}\right)
-   $$
-   利用狄拉克 <span class="arithmatex">\(\delta\)</span> 函数的筛选性质 <span class="arithmatex">\(\int_{-\infty}^{\infty} f(x)\delta(x - x_0)\,dx = f(x_0)\)</span>：
-   $$
-   \mathcal{F}<a href="k_x">h</a> = \int_{-\infty}^{\infty} h(x)e^{ik_x x}\,dx = e^{-ik_x d/2} + e^{ik_x d/2} = 2\cos!\left(\frac{k_x d}{2}\right) = 2\cos\beta
-   $$</p>
-</li>
-<li>
-<p><strong>有限缝宽双缝的直接积分</strong>：
-   设双缝中心位于 <span class="arithmatex">\(x = \pm d/2\)</span>、每缝宽 <span class="arithmatex">\(a\)</span>（<span class="arithmatex">\(d \ge a\)</span>），则孔径函数为：
-   $$
-   E_{\text{ds}}(x) = \begin{cases} E_0, &amp; \dfrac{d-a}{2} \le \lvert x \rvert \le \dfrac{d+a}{2}, \ 0, &amp; \text{其他}. \end{cases}
-   $$
-   作平移换元 <span class="arithmatex">\(x' = x \pm d/2\)</span>：
-   $$
-   \begin{aligned}
-   \mathcal{F}<a href="k_x">E_{\text{ds}}</a> &amp;= \int_{-(d+a)/2}^{-(d-a)/2} E_0 e^{ik_x x}\,dx + \int_{(d-a)/2}^{(d+a)/2} E_0 e^{ik_x x}\,dx \
-   &amp;= \underbrace{\left(e^{-ik_x d/2} + e^{ik_x d/2}\right)}<em -a_2="-a/2">{\text{双缝干涉因子 } \mathcal{F}[h]} \underbrace{\int</em>}^{a/2} E_0 e^{ik_x x'}\,dx'<em _text_sq="\text{sq">{\text{单缝衍射因子 } \mathcal{F}[E</em>
-   \end{aligned}
-   $$}}]} = 2E_0 a\cos\beta\cdot\frac{\sin\alpha}{\alpha</p>
-</li>
-<li>
-<p><strong>卷积定理视角（Convolution Theorem）</strong>：
-   两个函数 <span class="arithmatex">\(g_1, g_2\)</span> 的卷积定义为 <span class="arithmatex">\((g_1 * g_2)(x) = \int_{-\infty}^{\infty} g_1(x - y)g_2(y)\,dy\)</span>。卷积定理指出：<strong>两函数卷积的傅里叶变换，等于各自傅里叶变换的乘积</strong>：
-   $$
-   \mathcal{F}<a href="k_x">g_1 * g_2</a> = \mathcal{F}<a href="k_x">g_1</a>\cdot\mathcal{F}<a href="k_x">g_2</a>
-   $$
-   验证双缝孔径恰为 <span class="arithmatex">\(E_{\text{sq}}\)</span> 与 <span class="arithmatex">\(h\)</span> 的卷积：
-   $$
-   (E_{\text{sq}} * h)(x) = \int_{-\infty}^{\infty} E_{\text{sq}}(x - y)\left[\delta!\left(y + \frac{d}{2}\right) + \delta!\left(y - \frac{d}{2}\right)\right]dy = E_{\text{sq}}!\left(x + \frac{d}{2}\right) + E_{\text{sq}}!\left(x - \frac{d}{2}\right) = E_{\text{ds}}(x)
-   $$
-   故 <span class="arithmatex">\(\mathcal{F}[E_{\text{ds}}](k_x) = \mathcal{F}[E_{\text{sq}}](k_x)\,\mathcal{F}[h](k_x)\)</span>；模方后即得 <span class="arithmatex">\(I(\theta) = I_{\max}\left(\dfrac{\sin\alpha}{\alpha}\right)^2\cos^2\beta\)</span>。</p>
-</li>
+<li><strong>单缝方波孔径及其傅里叶变换</strong>：</li>
 </ol>
+<div class="arithmatex">\[
+E_{\text{sq}}(x) = \begin{cases} E_0, &amp; \lvert x \rvert \le a/2, \\ 0, &amp; \text{其他}. \end{cases}
+\]</div>
+<div class="arithmatex">\[
+\mathcal{F}[E_{\text{sq}}](k_x) = \int_{-a/2}^{a/2} E_0 e^{ik_x x}\,dx = \frac{E_0}{ik_x}\left[e^{ik_x x}\right]_{-a/2}^{a/2} = E_0 a\frac{\sin(k_x a/2)}{k_x a/2} = E_0 a\frac{\sin\alpha}{\alpha}
+\]</div>
+<ol>
+<li><strong>极窄双缝脉冲函数及其傅里叶变换</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+h(x) = \delta\!\left(x + \frac{d}{2}\right) + \delta\!\left(x - \frac{d}{2}\right)
+\]</div>
+<p>利用狄拉克 <span class="arithmatex">\(\delta\)</span> 函数的筛选性质 <span class="arithmatex">\(\int_{-\infty}^{\infty} f(x)\delta(x - x_0)\,dx = f(x_0)\)</span>：</p>
+<div class="arithmatex">\[
+\mathcal{F}[h](k_x) = \int_{-\infty}^{\infty} h(x)e^{ik_x x}\,dx = e^{-ik_x d/2} + e^{ik_x d/2} = 2\cos\!\left(\frac{k_x d}{2}\right) = 2\cos\beta
+\]</div>
+<ol>
+<li><strong>有限缝宽双缝的直接积分</strong>：
+   设双缝中心位于 <span class="arithmatex">\(x = \pm d/2\)</span>、每缝宽 <span class="arithmatex">\(a\)</span>（<span class="arithmatex">\(d \ge a\)</span>），则孔径函数为：</li>
+</ol>
+<div class="arithmatex">\[
+E_{\text{ds}}(x) = \begin{cases} E_0, &amp; \dfrac{d-a}{2} \le \lvert x \rvert \le \dfrac{d+a}{2}, \\ 0, &amp; \text{其他}. \end{cases}
+\]</div>
+<p>作平移换元 <span class="arithmatex">\(x' = x \pm d/2\)</span>：</p>
+<div class="arithmatex">\[
+\begin{aligned}
+\mathcal{F}[E_{\text{ds}}](k_x) &amp;= \int_{-(d+a)/2}^{-(d-a)/2} E_0 e^{ik_x x}\,dx + \int_{(d-a)/2}^{(d+a)/2} E_0 e^{ik_x x}\,dx \\
+&amp;= \underbrace{\left(e^{-ik_x d/2} + e^{ik_x d/2}\right)}_{\text{双缝干涉因子 } \mathcal{F}[h]} \underbrace{\int_{-a/2}^{a/2} E_0 e^{ik_x x'}\,dx'}_{\text{单缝衍射因子 } \mathcal{F}[E_{\text{sq}}]} = 2E_0 a\cos\beta\cdot\frac{\sin\alpha}{\alpha}
+\end{aligned}
+\]</div>
+<ol>
+<li><strong>卷积定理视角（Convolution Theorem）</strong>：
+   两个函数 <span class="arithmatex">\(g_1, g_2\)</span> 的卷积定义为 <span class="arithmatex">\((g_1 * g_2)(x) = \int_{-\infty}^{\infty} g_1(x - y)g_2(y)\,dy\)</span>。卷积定理指出：<strong>两函数卷积的傅里叶变换，等于各自傅里叶变换的乘积</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+\mathcal{F}[g_1 * g_2](k_x) = \mathcal{F}[g_1](k_x)\cdot\mathcal{F}[g_2](k_x)
+\]</div>
+<p>验证双缝孔径恰为 <span class="arithmatex">\(E_{\text{sq}}\)</span> 与 <span class="arithmatex">\(h\)</span> 的卷积：</p>
+<div class="arithmatex">\[
+(E_{\text{sq}} * h)(x) = \int_{-\infty}^{\infty} E_{\text{sq}}(x - y)\left[\delta\!\left(y + \frac{d}{2}\right) + \delta\!\left(y - \frac{d}{2}\right)\right]dy = E_{\text{sq}}\!\left(x + \frac{d}{2}\right) + E_{\text{sq}}\!\left(x - \frac{d}{2}\right) = E_{\text{ds}}(x)
+\]</div>
+<p>故 <span class="arithmatex">\(\mathcal{F}[E_{\text{ds}}](k_x) = \mathcal{F}[E_{\text{sq}}](k_x)\,\mathcal{F}[h](k_x)\)</span>；模方后即得 <span class="arithmatex">\(I(\theta) = I_{\max}\left(\dfrac{\sin\alpha}{\alpha}\right)^2\cos^2\beta\)</span>。</p>
 <p><em>(注：课件 p. 11 等式左端误印为 <span class="arithmatex">\(\mathcal{F}[E_{\text{sq}}(x)]\)</span>，正确写法为 <span class="arithmatex">\(\mathcal{F}[E_{\text{ds}}(x)]\)</span>；讲义 Fig. 5.4 中用 <span class="arithmatex">\(b\)</span> 表示单缝宽、<span class="arithmatex">\(a\)</span> 表示缝距，阅读图示时留意符号对应。)</em></p>
 </details>
 <hr />
@@ -3541,11 +3543,13 @@ I(\theta) = I_1 \frac{\sin^2(N\delta_N / 2)}{\sin^2(\delta_N / 2)}
 \]</div>
 <p><em>(其中 <span class="arithmatex">\(I_1 \propto E_0^2\)</span> 为单缝光强；若考虑有限缝宽 <span class="arithmatex">\(a\)</span>，整体再乘以单缝衍射包络 <span class="arithmatex">\(\left(\dfrac{\sin\alpha}{\alpha}\right)^2\)</span>。)</em></p>
 <ul>
-<li><strong>主极大（Principal Maxima / 光栅方程）</strong>：当分母为零，即 <span class="arithmatex">\(\delta_N / 2 = m\pi\)</span> 时，各缝子波完全同相相加，由洛必达法则得峰值强度正比于 <strong><span class="arithmatex">\(N^2\)</span></strong>（<span class="arithmatex">\(I_{\text{peak}} = N^2 I_1\)</span>）：
-  $$
-  \delta_N = \frac{2\pi}{\lambda}d\sin\theta = 2\pi m \iff d\sin\theta = m\lambda \qquad (m = 0, \pm 1, \pm 2, \dots)
-  $$
-  <em>(符号提醒：课件 p. 15 彩色光谱图中曾用 <span class="arithmatex">\(N = 0, \pm 1, \pm 2\)</span> 标注级次，正式公式统一使用 <span class="arithmatex">\(m\)</span> 表示级次、<span class="arithmatex">\(N\)</span> 表示狭缝总数。)</em></li>
+<li><strong>主极大（Principal Maxima / 光栅方程）</strong>：当分母为零，即 <span class="arithmatex">\(\delta_N / 2 = m\pi\)</span> 时，各缝子波完全同相相加，由洛必达法则得峰值强度正比于 <strong><span class="arithmatex">\(N^2\)</span></strong>（<span class="arithmatex">\(I_{\text{peak}} = N^2 I_1\)</span>）：</li>
+</ul>
+<div class="arithmatex">\[
+\delta_N = \frac{2\pi}{\lambda}d\sin\theta = 2\pi m \iff d\sin\theta = m\lambda \qquad (m = 0, \pm 1, \pm 2, \dots)
+\]</div>
+<p><em>(符号提醒：课件 p. 15 彩色光谱图中曾用 <span class="arithmatex">\(N = 0, \pm 1, \pm 2\)</span> 标注级次，正式公式统一使用 <span class="arithmatex">\(m\)</span> 表示级次、<span class="arithmatex">\(N\)</span> 表示狭缝总数。)</em></p>
+<ul>
 <li><strong>极小值（暗纹）与次极大个数</strong>：当 <span class="arithmatex">\(N\delta_N / 2 = p\pi\)</span> 且 <span class="arithmatex">\(p\)</span> 不是 <span class="arithmatex">\(N\)</span> 的整数倍时，<span class="arithmatex">\(I(\theta) = 0\)</span>。因此在任意相邻两个主极大之间，存在 <strong><span class="arithmatex">\(N - 1\)</span> 个极小（暗纹）</strong>和 <strong><span class="arithmatex">\(N - 2\)</span> 个微弱次极大</strong>。</li>
 <li><span class="arithmatex">\(N = 2\)</span>：主峰相对值 <span class="arithmatex">\(4\)</span>，间夹 <span class="arithmatex">\(1\)</span> 暗纹、<span class="arithmatex">\(0\)</span> 次极大；</li>
 <li><span class="arithmatex">\(N = 3\)</span>：主峰相对值 <span class="arithmatex">\(9\)</span>，间夹 <span class="arithmatex">\(2\)</span> 暗纹、<span class="arithmatex">\(1\)</span> 次极大（相对值 <span class="arithmatex">\(1\)</span>，详见 <strong>P9-6</strong>）；</li>
@@ -3628,13 +3632,14 @@ I(\theta) = I_1 \frac{\sin^2(N\delta_N / 2)}{\sin^2(\delta_N / 2)}
 <ol>
 <li><strong>主极大位置不含狭缝数 <span class="arithmatex">\(N\)</span></strong>：主极大条件永远是 <strong><span class="arithmatex">\(d\sin\theta = m\lambda\)</span></strong>（<span class="arithmatex">\(m = 0, \pm 1, \pm 2, \dots\)</span>），只由光栅常数 <span class="arithmatex">\(d\)</span> 决定！</li>
 <li><strong><span class="arithmatex">\(N\)</span> 出现在哪里？</strong> 仅出现在<strong>全部零点（极小值）条件</strong> <strong><span class="arithmatex">\(Nd\sin\theta = m'\lambda\)</span></strong>（<span class="arithmatex">\(m' \in \mathbb{Z}\)</span>，但 <strong><span class="arithmatex">\(m' \neq 0, \pm N, \pm 2N, \dots\)</span></strong>；当 <span class="arithmatex">\(m' = mN\)</span> 时刚好退化回主极大 <span class="arithmatex">\(d\sin\theta = m\lambda\)</span>）。每相邻两主极大间有 <strong><span class="arithmatex">\(N-1\)</span> 个极小值</strong>与 <strong><span class="arithmatex">\(N-2\)</span> 个微弱次极大</strong>，主极大峰高 <span class="arithmatex">\(\propto N^2\)</span>，角半宽 <span class="arithmatex">\(\propto 1/N\)</span>。</li>
-<li><strong>双缝衍射缺级（Missing Orders，<span class="arithmatex">\(m, a, d\)</span> 关系）</strong>：干涉极大 <span class="arithmatex">\(d\sin\theta = m\lambda\)</span> 与单缝衍射极小 <span class="arithmatex">\(a\sin\theta = m'\lambda\)</span> 重合时该级干涉亮纹消失，条件为：
-   $$
-   \frac{d}{a} = \frac{m}{m'} \qquad (m' = \pm 1, \pm 2, \dots)
-   $$
-   <em>注意：23–24 期末有大题只要求快速写出 <span class="arithmatex">\(m, a, d\)</span> 的关系，直接联立两条件消去 <span class="arithmatex">\(\sin\theta/\lambda\)</span> 即可，不必做冗长积分推导。</em></li>
+<li><strong>双缝衍射缺级（Missing Orders，<span class="arithmatex">\(m, a, d\)</span> 关系）</strong>：干涉极大 <span class="arithmatex">\(d\sin\theta = m\lambda\)</span> 与单缝衍射极小 <span class="arithmatex">\(a\sin\theta = m'\lambda\)</span> 重合时该级干涉亮纹消失，条件为：</li>
 </ol>
 </div>
+<div class="arithmatex">\[
+\frac{d}{a} = \frac{m}{m'} \qquad (m' = \pm 1, \pm 2, \dots)
+\]</div>
+<div class="highlight"><pre><span></span><code>   *注意：23–24 期末有大题只要求快速写出 $m, a, d$ 的关系，直接联立两条件消去 $\sin\theta/\lambda$ 即可，不必做冗长积分推导。*
+</code></pre></div>
 <h3 id="22">2.2 谱线半宽与光谱仪分辨特征<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
 <p>中央谱线（<span class="arithmatex">\(m = 0\)</span>）的<strong>角半宽 <span class="arithmatex">\(\Delta\theta_{\text{hw}}\)</span></strong>定义为从峰值（<span class="arithmatex">\(\theta = 0\)</span>）到两侧第一个极小值（此时 <span class="arithmatex">\(N\)</span> 支相量首尾恰围成封闭正 <span class="arithmatex">\(N\)</span> 边形，总相位差 <span class="arithmatex">\(N\delta_N = 2\pi\)</span>）的角距离：</p>
 <div class="arithmatex">\[
@@ -3689,49 +3694,77 @@ I(\theta) = I_1 \frac{\sin^2(N\delta_N / 2)}{\sin^2(\delta_N / 2)}
 </ul>
 <hr />
 <h2 id="4-homework-09-p9-5-p9-6">4 课后作业重点精解 (Homework 09: P9-5 &amp; P9-6)<a class="headerlink" href="#4-homework-09-p9-5-p9-6" title="Permanent link">&para;</a></h2>
-<div class="admonition tip">
-<p class="admonition-title">题面核对说明</p>
-<p>当前对话未重新附带 <code>homework09_25.pdf</code> 原件，以下给出 <strong>P9-5</strong> 的标准读图解题流程、缺级验证公式（无具体图谱数据，避免臆测数值）以及 <strong>P9-6</strong>（三缝光栅光强推导）的完整解析解答。如贴出 P9-5 的具体图谱或数值，可立即补算核对。</p>
-</div>
 <details>
-<summary>P9-5: 双缝衍射-干涉光强图谱读取 $d, a$ 与缺级验证（通用解题模板）</summary>
-<p>对于光强曲线 <span class="arithmatex">\(I(\theta) = I_{\max}\left(\dfrac{\sin\alpha}{\alpha}\right)^2\cos^2\beta\)</span>（已知入射波长 <span class="arithmatex">\(\lambda\)</span>）：</p>
-<ol>
-<li><strong>读取缝距 <span class="arithmatex">\(d\)</span></strong>：</li>
-<li>从图中读取任意清晰可见的第 <span class="arithmatex">\(m\)</span> 级干涉亮纹角度 <span class="arithmatex">\(\theta_m\)</span>（或相邻亮纹平均角间距 <span class="arithmatex">\(\Delta\theta\)</span>）。</li>
-<li>小角近似下 <span class="arithmatex">\(\Delta\theta \approx \dfrac{\lambda}{d}\)</span>，或精确利用：
-     $$
-     d = \frac{m\lambda}{\sin\theta_m}
-     $$</li>
-<li>
-<p><em>(防错检查：读取“亮纹”位置时应取 <span class="arithmatex">\(\cos^2\beta = 1\)</span> 的局部峰值中心；因衍射包络斜率影响，严格峰值会略偏向中央一点点，但通常取干涉极大方程估计 <span class="arithmatex">\(d\)</span>，或改读相邻干涉暗纹 <span class="arithmatex">\(\theta_k\)</span> 用 <span class="arithmatex">\(d\sin\theta_k = (k + \frac{1}{2})\lambda\)</span> 读数更准确。)</em></p>
-</li>
-<li>
-<p><strong>读取缝宽 <span class="arithmatex">\(a\)</span></strong>：</p>
-</li>
-<li>找到光强包络线<strong>首次平滑降至零</strong>的位置 <span class="arithmatex">\(\theta_{\text{env}, 1}\)</span>（此处可能正好吞掉某个干涉亮纹，也可能位于两亮纹之间）。</li>
-<li>
-<p>由单缝第一级暗纹条件 <span class="arithmatex">\(a\sin\theta_{\text{env}, 1} = \lambda\)</span> 解出：
-     $$
-     a = \frac{\lambda}{\sin\theta_{\text{env}, 1}}
-     $$</p>
-</li>
-<li>
-<p><strong>验证缺级（Missing Orders）</strong>：</p>
-</li>
-<li>计算比值 <span class="arithmatex">\(\dfrac{d}{a}\)</span>。若 <span class="arithmatex">\(d/a\)</span> 恰好等于某整数 <span class="arithmatex">\(k\)</span>，则满足 <span class="arithmatex">\(m = p k\)</span>（<span class="arithmatex">\(p = \pm 1, \pm 2, \dots\)</span>）的干涉亮纹均因 <span class="arithmatex">\(\sin\alpha = 0\)</span> 而完全消失，例如 <span class="arithmatex">\(d/a = 3\)</span> 时第 <span class="arithmatex">\(\pm 3, \pm 6, \dots\)</span> 级缺级；</li>
-<li>
-<p>中央包络（<span class="arithmatex">\(-\pi &lt; \alpha &lt; \pi\)</span>）内应有 <span class="arithmatex">\(2k - 1\)</span> 个亮峰（如 <span class="arithmatex">\(d/a = 3\)</span> 时中央有 <span class="arithmatex">\(5\)</span> 个亮峰：<span class="arithmatex">\(m = -2, -1, 0, +1, +2\)</span>）。</p>
-</li>
-<li>
-<p><strong>验证某级亮纹相对光强 <span class="arithmatex">\(I_m / I_{\max}\)</span></strong>：</p>
-</li>
-<li>在第 <span class="arithmatex">\(m\)</span> 级干涉亮纹处，<span class="arithmatex">\(\cos^2\beta = 1\)</span> 且 <span class="arithmatex">\(\sin\theta_m = \dfrac{m\lambda}{d}\)</span>，代入 <span class="arithmatex">\(\alpha_m = \dfrac{\pi a}{\lambda}\sin\theta_m = \dfrac{\pi m a}{d}\)</span>：
-     $$
-     \frac{I_m}{I_{\max}} = \left[\frac{\sin(\pi m a / d)}{\pi m a / d}\right]^2
-     $$</li>
-<li>与图中第 <span class="arithmatex">\(m\)</span> 级亮峰的纵坐标读数比对即可完成校验。</li>
-</ol>
+<summary>P9-5: 双缝衍射-干涉光强图谱读取缝宽 $a$、缝距 $d$ 与核验 $m=1,2$ 光强</summary>
+<p><strong>题目（原题直译，据 <code>homework09_25.pdf</code> p. 6 原图读取）</strong>：波长 <span class="arithmatex">\(\lambda = 440\text{ nm}\)</span> 的单色光通过双缝，得到如图所示的 <span class="arithmatex">\(I\)</span>–<span class="arithmatex">\(\theta\)</span> 衍射-干涉图样：中央主极大峰值 <span class="arithmatex">\(I_m = 7.0\text{ mW/cm}^2\)</span>，衍射包络线<strong>首次降至零</strong>位于 <span class="arithmatex">\(\theta_{\text{env},1} = 5.0^\circ\)</span>；在 <span class="arithmatex">\(0^\circ \sim 5.0^\circ\)</span> 之间清晰可见 <span class="arithmatex">\(m=0\)</span>（峰值 <span class="arithmatex">\(7.0\)</span>）、<span class="arithmatex">\(m=1\)</span>（约 <span class="arithmatex">\(5.7\)</span>）、<span class="arithmatex">\(m=2\)</span>（约 <span class="arithmatex">\(2.9\)</span>）、<span class="arithmatex">\(m=3\)</span>（约 <span class="arithmatex">\(0.65\)</span>）四个亮峰，而第 <span class="arithmatex">\(m=4\)</span> 级亮纹正好被包络线零点吞没（<strong>缺级</strong>）。求：</p>
+<ul>
+<li><strong>(a)</strong> 缝宽 <span class="arithmatex">\(a\)</span>；</li>
+<li><strong>(b)</strong> 缝距 <span class="arithmatex">\(d\)</span>；</li>
+<li><strong>(c)</strong> 理论核验 <span class="arithmatex">\(m = 1\)</span> 与 <span class="arithmatex">\(m = 2\)</span> 两级干涉亮纹的显示光强。</li>
+</ul>
+<p><strong>解题思路</strong>：双缝总光强 <span class="arithmatex">\(I(\theta) = I_m\left(\dfrac{\sin\alpha}{\alpha}\right)^2\cos^2\beta\)</span>，其中 <span class="arithmatex">\(\alpha = \frac{\pi a}{\lambda}\sin\theta\)</span>，<span class="arithmatex">\(\beta = \frac{\pi d}{\lambda}\sin\theta\)</span>。<strong>包络零点定缝宽 <span class="arithmatex">\(a\)</span>，缺级整数比定缝距 <span class="arithmatex">\(d\)</span></strong>！</p>
+<p><strong>详细解答</strong>：</p>
+<p><strong>(a) 由衍射包络第一零点求缝宽 <span class="arithmatex">\(a\)</span></strong>：
+单缝第一极小条件为 <span class="arithmatex">\(a\sin\theta_{\text{env},1} = \lambda\)</span>：</p>
+<div class="arithmatex">\[
+a = \frac{\lambda}{\sin 5.0^\circ} = \frac{440 \times 10^{-9}\text{ m}}{0.087156} \approx \mathbf{5.05\text{ }\mu\text{m}}
+\]</div>
+<p><strong>(b) 由缺级关系求缝距 <span class="arithmatex">\(d\)</span></strong>：
+图中 <span class="arithmatex">\(0^\circ &lt; \theta &lt; 5.0^\circ\)</span> 内依次出现了 <span class="arithmatex">\(m = 1, 2, 3\)</span> 三个侧亮峰，而第 <span class="arithmatex">\(m = 4\)</span> 级干涉极大恰与 <span class="arithmatex">\(\theta = 5.0^\circ\)</span> 处的单缝衍射极小重合（缺级）。因此 <span class="arithmatex">\(d/a = 4\)</span>：</p>
+<div class="arithmatex">\[
+d = 4a = \frac{4\lambda}{\sin 5.0^\circ} \approx 4 \times 5.048\text{ }\mu\text{m} \approx \mathbf{20.2\text{ }\mu\text{m}}
+\]</div>
+<p><strong>(c) 理论核验各级干涉亮纹光强</strong>：
+在第 <span class="arithmatex">\(m\)</span> 级干涉极大处 <span class="arithmatex">\(\cos^2\beta = 1\)</span> 且 <span class="arithmatex">\(\sin\theta_m = \dfrac{m\lambda}{d}\)</span>，故 <span class="arithmatex">\(\alpha_m = \dfrac{\pi a}{\lambda}\cdot\dfrac{m\lambda}{d} = \dfrac{m\pi}{4}\)</span>：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">级次 <span class="arithmatex">\(m\)</span></th>
+<th style="text-align: center;">角度 <span class="arithmatex">\(\theta_m\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\alpha_m = m\pi/4\)</span></th>
+<th style="text-align: center;">理论光强 <span class="arithmatex">\(I_m\left(\frac{\sin\alpha_m}{\alpha_m}\right)^2\)</span></th>
+<th style="text-align: center;">原图目测读数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: center;"><code>0.00°</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: center;"><strong><code>7.00 mW/cm²</code></strong></td>
+<td style="text-align: center;"><code>7.0</code></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong><span class="arithmatex">\(1\)</span></strong></td>
+<td style="text-align: center;"><code>1.25°</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(\pi/4\)</span></td>
+<td style="text-align: center;"><strong><code>5.67 mW/cm²</code></strong></td>
+<td style="text-align: center;"><code>≈ 5.7</code> ✓</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong><span class="arithmatex">\(2\)</span></strong></td>
+<td style="text-align: center;"><code>2.50°</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(\pi/2\)</span></td>
+<td style="text-align: center;"><strong><code>2.84 mW/cm²</code></strong></td>
+<td style="text-align: center;"><code>≈ 2.9</code> ✓</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong><span class="arithmatex">\(3\)</span></strong></td>
+<td style="text-align: center;"><code>3.75°</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(3\pi/4\)</span></td>
+<td style="text-align: center;"><strong><code>0.63 mW/cm²</code></strong></td>
+<td style="text-align: center;"><code>≈ 0.65</code> ✓</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(4\)</span></td>
+<td style="text-align: center;"><code>5.00°</code></td>
+<td style="text-align: center;"><span class="arithmatex">\(\pi\)</span></td>
+<td style="text-align: center;"><strong><code>0.00</code>（缺级）</strong></td>
+<td style="text-align: center;"><code>0</code> ✓</td>
+</tr>
+</tbody>
+</table>
+<p><em>(与原图绿色曲线峰值完全吻合！考试做此类读图题时，先数“<strong>中央主极大右边到第一个包络零点之间有几个峰</strong>”，若为 <span class="arithmatex">\(k-1\)</span> 个峰且零点处恰好缺级，则 <span class="arithmatex">\(d/a = k\)</span>。)</em></p>
 </details>
 <details>
 <summary>P9-6: 三缝光栅（$N = 3$）光强公式推导与极值分析</summary>

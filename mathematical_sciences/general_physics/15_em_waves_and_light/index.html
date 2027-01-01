@@ -3447,14 +3447,18 @@ v = \frac{1}{\sqrt{\epsilon_r \mu_r}}\frac{1}{\sqrt{\epsilon_0 \mu_0}} = \frac{c
 <h3 id="22">2.2 反射定律、折射定律（斯涅尔定律）与全反射<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
 <p>入射角 <span class="arithmatex">\(\theta_1\)</span>、反射角 <span class="arithmatex">\(\theta_1'\)</span> 与折射角 <span class="arithmatex">\(\theta_2\)</span> 均相对于<strong>界面法线（Normal）</strong>度量，且三条光线共面（位于入射面内）：</p>
 <ul>
-<li><strong>反射定律（Law of Reflection）</strong>：
-  $$
-  \theta_1' = \theta_1
-  $$</li>
-<li><strong>折射定律 / 斯涅尔定律（Snell's Law）</strong>：
-  $$
-  n_1 \sin\theta_1 = n_2 \sin\theta_2
-  $$</li>
+<li><strong>反射定律（Law of Reflection）</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+\theta_1' = \theta_1
+\]</div>
+<ul>
+<li><strong>折射定律 / 斯涅尔定律（Snell's Law）</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+n_1 \sin\theta_1 = n_2 \sin\theta_2
+\]</div>
+<ul>
 <li><strong><span class="arithmatex">\(n_2 = n_1\)</span></strong>：<span class="arithmatex">\(\theta_2 = \theta_1\)</span>，光线不偏折；</li>
 <li><strong><span class="arithmatex">\(n_2 &gt; n_1\)</span></strong>（光疏 <span class="arithmatex">\(\to\)</span> 光密）：<span class="arithmatex">\(\theta_2 &lt; \theta_1\)</span>，折射光线<strong>偏向法线</strong>；</li>
 <li><strong><span class="arithmatex">\(n_2 &lt; n_1\)</span></strong>（光密 <span class="arithmatex">\(\to\)</span> 光疏）：<span class="arithmatex">\(\theta_2 &gt; \theta_1\)</span>，折射光线<strong>偏离法线</strong>。</li>
@@ -3465,8 +3469,10 @@ v = \frac{1}{\sqrt{\epsilon_r \mu_r}}\frac{1}{\sqrt{\epsilon_0 \mu_0}} = \frac{c
 <div class="arithmatex">\[
 n_1 \sin\theta_c = n_2 \sin\frac{\pi}{2} \implies \sin\theta_c = \frac{n_2}{n_1}
 \]</div>
-<p>例如玻璃射向空气时 <span class="arithmatex">\(n_{\text{glass}}\sin\theta_c = n_{\text{air}}\)</span>。当 <span class="arithmatex">\(\theta_1 &gt; \theta_c\)</span> 时，不再有折射光线，<strong>全部光能被反射回原介质</strong>。
-* <strong>典型应用</strong>：通信光纤中的“之”字形光传输；医用内窥镜（endoscope）通常包含两束细光纤，一束负责导入照明光，另一束将体内图像传回相机。</p>
+<p>例如玻璃射向空气时 <span class="arithmatex">\(n_{\text{glass}}\sin\theta_c = n_{\text{air}}\)</span>。当 <span class="arithmatex">\(\theta_1 &gt; \theta_c\)</span> 时，不再有折射光线，<strong>全部光能被反射回原介质</strong>。</p>
+<ul>
+<li><strong>典型应用</strong>：通信光纤中的“之”字形光传输；医用内窥镜（endoscope）通常包含两束细光纤，一束负责导入照明光，另一束将体内图像传回相机。</li>
+</ul>
 <hr />
 <h2 id="3-three-perspectives">3 反射与折射定律的三种等价理解 (Three Perspectives)<a class="headerlink" href="#3-three-perspectives" title="Permanent link">&para;</a></h2>
 <p>课件从三个不同层次的物理视角推导了反射与折射定律，体现了实验事实在不同理论框架下的逻辑自洽性：</p>
@@ -3505,16 +3511,18 @@ n_1 \sin\theta_c = n_2 \sin\frac{\pi}{2} \implies \sin\theta_c = \frac{n_2}{n_1}
 </ol>
 <p><img alt="费马原理折射最速路径" src="../assets/15/fermat_refraction.svg" /></p>
 <p><em>图 15.1　费马原理推导折射定律的光程极值路径</em></p>
-<p>$$
-   t(x) = \frac{\overline{SO}}{v_i} + \frac{\overline{OP}}{v_t} = \frac{\sqrt{h^2 + x^2}}{c / n_i} + \frac{\sqrt{b^2 + (a - x)^2}}{c / n_t}
-   $$
-   令一阶导数为零求极值：
-   $$
-   \frac{dt}{dx} = \frac{n_i}{c}\frac{x}{\sqrt{h^2 + x^2}} - \frac{n_t}{c}\frac{a - x}{\sqrt{b^2 + (a - x)^2}} = \frac{n_i}{c}\sin\theta_i - \frac{n_t}{c}\sin\theta_t = 0
-   $$
-   整理即得斯涅尔定律 <strong><span class="arithmatex">\(n_i \sin\theta_i = n_t \sin\theta_t\)</span></strong>（二阶导数 <span class="arithmatex">\(\frac{d^2 t}{dx^2} = \frac{n_i h^2}{c(h^2+x^2)^{3/2}} + \frac{n_t b^2}{c[b^2+(a-x)^2]^{3/2}} &gt; 0\)</span>，确为极小值）。
-   <em>注意：极小化的对象是<strong>总时间</strong>，而非总几何长度。</em>
-4. <strong>海市蜃楼（下蜃景，Pool Mirage）</strong>：炎热沙漠或夏季公路表面附近空气温度随高度下降（越贴近地面越热、密度越低、折射率越小、光速越快）。来自天空的光线在掠射角很小时，为使到达观察者眼睛的<strong>总时间最短</strong>，会向下弯曲并在靠近热路面处多走一段“更快”的路径再折回上方，观察者逆着光线望去便会在路面上看到倒立的天空虚像，宛如积水倒影。</p>
+<div class="arithmatex">\[
+t(x) = \frac{\overline{SO}}{v_i} + \frac{\overline{OP}}{v_t} = \frac{\sqrt{h^2 + x^2}}{c / n_i} + \frac{\sqrt{b^2 + (a - x)^2}}{c / n_t}
+\]</div>
+<p>令一阶导数为零求极值：</p>
+<div class="arithmatex">\[
+\frac{dt}{dx} = \frac{n_i}{c}\frac{x}{\sqrt{h^2 + x^2}} - \frac{n_t}{c}\frac{a - x}{\sqrt{b^2 + (a - x)^2}} = \frac{n_i}{c}\sin\theta_i - \frac{n_t}{c}\sin\theta_t = 0
+\]</div>
+<p>整理即得斯涅尔定律 <strong><span class="arithmatex">\(n_i \sin\theta_i = n_t \sin\theta_t\)</span></strong>（二阶导数 <span class="arithmatex">\(\frac{d^2 t}{dx^2} = \frac{n_i h^2}{c(h^2+x^2)^{3/2}} + \frac{n_t b^2}{c[b^2+(a-x)^2]^{3/2}} &gt; 0\)</span>，确为极小值）。
+   <em>注意：极小化的对象是<strong>总时间</strong>，而非总几何长度。</em></p>
+<ol>
+<li><strong>海市蜃楼（下蜃景，Pool Mirage）</strong>：炎热沙漠或夏季公路表面附近空气温度随高度下降（越贴近地面越热、密度越低、折射率越小、光速越快）。来自天空的光线在掠射角很小时，为使到达观察者眼睛的<strong>总时间最短</strong>，会向下弯曲并在靠近热路面处多走一段“更快”的路径再折回上方，观察者逆着光线望去便会在路面上看到倒立的天空虚像，宛如积水倒影。</li>
+</ol>
 </details>
 <details>
 <summary>展开推导 2：惠更斯原理（Huygens' Principle）推导折射定律</summary>
@@ -3523,19 +3531,23 @@ n_1 \sin\theta_c = n_2 \sin\frac{\pi}{2} \implies \sin\theta_c = \frac{n_2}{n_1}
 <p><em>图 15.2　惠更斯次波包络面作图推导斯涅耳折射定律</em></p>
 <ul>
 <li>当波阵面一端 <span class="arithmatex">\(h\)</span> 刚触及界面时，另一端 <span class="arithmatex">\(e\)</span> 在空气中尚需经过时间 <span class="arithmatex">\(\Delta t = \lambda_1 / v_1\)</span> 才能到达界面上的 <span class="arithmatex">\(c\)</span> 点（<span class="arithmatex">\(\overline{ec} = \lambda_1\)</span>）。</li>
-<li>在同一时间 <span class="arithmatex">\(\Delta t\)</span> 内，<span class="arithmatex">\(h\)</span> 点发出的次级子波在介质 2（玻璃）中以速度 <span class="arithmatex">\(v_2\)</span> 扩散形成半径为 <span class="arithmatex">\(\overline{hg} = v_2 \Delta t = \lambda_2\)</span> 的球面波，因此满足：
-  $$
-  \frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2}
-  $$</li>
-<li>新的折射波阵面必为同时相切于 <span class="arithmatex">\(c\)</span> 点与半径 <span class="arithmatex">\(\lambda_2\)</span> 圆弧（切点 <span class="arithmatex">\(g\)</span>）的平面 <span class="arithmatex">\(cg\)</span>。在直角三角形 <span class="arithmatex">\(ehc\)</span> 与 <span class="arithmatex">\(hgc\)</span> 中，共同斜边为 <span class="arithmatex">\(\overline{hc}\)</span>，故：
-  $$
-  \sin\theta_1 = \frac{\lambda_1}{\overline{hc}}, \qquad \sin\theta_2 = \frac{\lambda_2}{\overline{hc}}
-  $$</li>
-<li>两式相除并代入 <span class="arithmatex">\(n = c/v\)</span>：
-  $$
-  \frac{\sin\theta_1}{\sin\theta_2} = \frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2} = \frac{c/n_1}{c/n_2} = \frac{n_2}{n_1} \implies n_1\sin\theta_1 = n_2\sin\theta_2
-  $$</li>
+<li>在同一时间 <span class="arithmatex">\(\Delta t\)</span> 内，<span class="arithmatex">\(h\)</span> 点发出的次级子波在介质 2（玻璃）中以速度 <span class="arithmatex">\(v_2\)</span> 扩散形成半径为 <span class="arithmatex">\(\overline{hg} = v_2 \Delta t = \lambda_2\)</span> 的球面波，因此满足：</li>
 </ul>
+<div class="arithmatex">\[
+\frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2}
+\]</div>
+<ul>
+<li>新的折射波阵面必为同时相切于 <span class="arithmatex">\(c\)</span> 点与半径 <span class="arithmatex">\(\lambda_2\)</span> 圆弧（切点 <span class="arithmatex">\(g\)</span>）的平面 <span class="arithmatex">\(cg\)</span>。在直角三角形 <span class="arithmatex">\(ehc\)</span> 与 <span class="arithmatex">\(hgc\)</span> 中，共同斜边为 <span class="arithmatex">\(\overline{hc}\)</span>，故：</li>
+</ul>
+<div class="arithmatex">\[
+\sin\theta_1 = \frac{\lambda_1}{\overline{hc}}, \qquad \sin\theta_2 = \frac{\lambda_2}{\overline{hc}}
+\]</div>
+<ul>
+<li>两式相除并代入 <span class="arithmatex">\(n = c/v\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+\frac{\sin\theta_1}{\sin\theta_2} = \frac{\lambda_1}{\lambda_2} = \frac{v_1}{v_2} = \frac{c/n_1}{c/n_2} = \frac{n_2}{n_1} \implies n_1\sin\theta_1 = n_2\sin\theta_2
+\]</div>
 </details>
 <details>
 <summary>展开推导 3：电磁场边值条件推导反射与折射定律</summary>
@@ -3548,31 +3560,37 @@ n_1 \sin\theta_c = n_2 \sin\frac{\pi}{2} \implies \sin\theta_c = \frac{n_2}{n_1}
 \end{aligned}
 \]</div>
 <ol>
-<li><strong>切向电场连续条件</strong>：在界面处取跨两介质的极窄矩形闭合回路 <span class="arithmatex">\(C\)</span>，应用法拉第电磁感应定律 <span class="arithmatex">\(\oint \vec{E}\cdot d\vec{l} = -\frac{d\Phi_B}{dt}\)</span>。令回路高度趋于零（磁通量趋于零），得到界面两侧电场切向分量连续：
-   $$
-   \hat{u}_n \times (\vec{E}_i + \vec{E}_r) - \hat{u}_n \times \vec{E}_t = \vec{0}
-   $$</li>
-<li><strong>时间匹配（频率守恒）</strong>：上述等式须对<strong>所有时刻 <span class="arithmatex">\(t\)</span></strong> 恒成立，这要求三角函数的时间项完全相同，即：
-   $$
-   \omega_i = \omega_r = \omega_t
-   $$
-   物理意义：介质内的带电粒子在入射波驱动下作同频率的受迫振动。</li>
-<li><strong>空间相位匹配（共面与角度定律）</strong>：上述等式还须对界面 <span class="arithmatex">\(y = b\)</span> 上的<strong>所有位置 <span class="arithmatex">\(\vec{r}\)</span></strong> 恒成立，即：
-   $$
-   (\vec{k}<em y="b">i\cdot\vec{r})\big|</em>} = (\vec{k<em y="b">r\cdot\vec{r} + \phi_r)\big|</em>} = (\vec{k<em y="b">t\cdot\vec{r} + \phi_t)\big|</em>
-   $$
-   对界面上任意两点 <span class="arithmatex">\(\vec{r}_1, \vec{r}_2\)</span> 作差消去初相位常数，得到：
-   $$
-   (\vec{k}_i - \vec{k}_r)\cdot(\vec{r}_1 - \vec{r}_2) = 0, \qquad (\vec{k}_i - \vec{k}_t)\cdot(\vec{r}_1 - \vec{r}_2) = 0
-   $$
-   由于界面内任意矢量 <span class="arithmatex">\(\vec{r}_1 - \vec{r}_2\)</span> 均满足 <span class="arithmatex">\(\hat{u}_n\cdot(\vec{r}_1 - \vec{r}_2) = 0\)</span>，故 <span class="arithmatex">\((\vec{k}_i - \vec{k}_r)\)</span> 和 <span class="arithmatex">\((\vec{k}_i - \vec{k}_t)\)</span> 均平行于 <span class="arithmatex">\(\hat{u}_n\)</span>，等价于叉乘为零：
-   $$
-   \vec{k}_i \times \hat{u}_n = \vec{k}_r \times \hat{u}_n = \vec{k}_t \times \hat{u}_n
-   $$
-   由此可见三者共面（入射面）；又因入射与反射波在同一介质中 <span class="arithmatex">\(k_i = k_r\)</span>，得 <strong><span class="arithmatex">\(\theta_i = \theta_r\)</span></strong>；代入 <span class="arithmatex">\(\vec{k} = nk_0\hat{k}\)</span> 即得斯涅尔定律的矢量形式：
-   $$
-   n_i(\hat{k}_i \times \hat{u}_n) = n_t(\hat{k}_t \times \hat{u}_n)
-   $$</li>
+<li><strong>切向电场连续条件</strong>：在界面处取跨两介质的极窄矩形闭合回路 <span class="arithmatex">\(C\)</span>，应用法拉第电磁感应定律 <span class="arithmatex">\(\oint \vec{E}\cdot d\vec{l} = -\frac{d\Phi_B}{dt}\)</span>。令回路高度趋于零（磁通量趋于零），得到界面两侧电场切向分量连续：</li>
+</ol>
+<div class="arithmatex">\[
+\hat{u}_n \times (\vec{E}_i + \vec{E}_r) - \hat{u}_n \times \vec{E}_t = \vec{0}
+\]</div>
+<ol>
+<li><strong>时间匹配（频率守恒）</strong>：上述等式须对<strong>所有时刻 <span class="arithmatex">\(t\)</span></strong> 恒成立，这要求三角函数的时间项完全相同，即：</li>
+</ol>
+<div class="arithmatex">\[
+\omega_i = \omega_r = \omega_t
+\]</div>
+<p>物理意义：介质内的带电粒子在入射波驱动下作同频率的受迫振动。</p>
+<ol>
+<li><strong>空间相位匹配（共面与角度定律）</strong>：上述等式还须对界面 <span class="arithmatex">\(y = b\)</span> 上的<strong>所有位置 <span class="arithmatex">\(\vec{r}\)</span></strong> 恒成立，即：</li>
+</ol>
+<div class="arithmatex">\[
+(\vec{k}_i\cdot\vec{r})\big|_{y=b} = (\vec{k}_r\cdot\vec{r} + \phi_r)\big|_{y=b} = (\vec{k}_t\cdot\vec{r} + \phi_t)\big|_{y=b}
+\]</div>
+<p>对界面上任意两点 <span class="arithmatex">\(\vec{r}_1, \vec{r}_2\)</span> 作差消去初相位常数，得到：</p>
+<div class="arithmatex">\[
+(\vec{k}_i - \vec{k}_r)\cdot(\vec{r}_1 - \vec{r}_2) = 0, \qquad (\vec{k}_i - \vec{k}_t)\cdot(\vec{r}_1 - \vec{r}_2) = 0
+\]</div>
+<p>由于界面内任意矢量 <span class="arithmatex">\(\vec{r}_1 - \vec{r}_2\)</span> 均满足 <span class="arithmatex">\(\hat{u}_n\cdot(\vec{r}_1 - \vec{r}_2) = 0\)</span>，故 <span class="arithmatex">\((\vec{k}_i - \vec{k}_r)\)</span> 和 <span class="arithmatex">\((\vec{k}_i - \vec{k}_t)\)</span> 均平行于 <span class="arithmatex">\(\hat{u}_n\)</span>，等价于叉乘为零：</p>
+<div class="arithmatex">\[
+\vec{k}_i \times \hat{u}_n = \vec{k}_r \times \hat{u}_n = \vec{k}_t \times \hat{u}_n
+\]</div>
+<p>由此可见三者共面（入射面）；又因入射与反射波在同一介质中 <span class="arithmatex">\(k_i = k_r\)</span>，得 <strong><span class="arithmatex">\(\theta_i = \theta_r\)</span></strong>；代入 <span class="arithmatex">\(\vec{k} = nk_0\hat{k}\)</span> 即得斯涅尔定律的矢量形式：</p>
+<div class="arithmatex">\[
+n_i(\hat{k}_i \times \hat{u}_n) = n_t(\hat{k}_t \times \hat{u}_n)
+\]</div>
+<ol>
 <li><strong>延伸注记</strong>：反射与折射定律仅依赖界面的<strong>相位匹配条件</strong>；而振幅 <span class="arithmatex">\(\vec{E}_{0i}, \vec{E}_{0r}, \vec{E}_{0t}\)</span> 间的约束关系给出<strong>菲涅尔方程（Fresnel Equations）</strong>，将在第 20 章用于解释反射偏振现象。</li>
 </ol>
 </details>
@@ -3605,22 +3623,26 @@ n_1 \sin\theta_c = n_2 \sin\frac{\pi}{2} \implies \sin\theta_c = \frac{n_2}{n_1}
 <details>
 <summary>展开验证：两大电磁场不变量与平面光波的协变性</summary>
 <ol>
-<li><strong>点积不变性 <span class="arithmatex">\(\vec{E}'\cdot\vec{B}' = \vec{E}\cdot\vec{B}\)</span></strong>：
-   $$
-   \begin{aligned}
-   \vec{E}'\cdot\vec{B}' &amp;= E_x B_x + \gamma^2\left(E_y B_y + \frac{\beta}{c}E_y E_z - c\beta B_y B_z - \beta^2 E_z B_z\right) \
-   &amp;\quad + \gamma^2\left(E_z B_z - \frac{\beta}{c}E_y E_z + c\beta B_y B_z - \beta^2 E_y B_y\right) \
-   &amp;= E_x B_x + \gamma^2(1 - \beta^2)(E_y B_y + E_z B_z) = \vec{E}\cdot\vec{B}
-   \end{aligned}
-   $$</li>
-<li><strong>模方差异不变性 <span class="arithmatex">\(E'^2 - c^2 B'^2 = E^2 - c^2 B^2\)</span></strong>：
-   $$
-   \begin{aligned}
-   E_y'^2 - c^2 B_z'^2 &amp;= \gamma^2\big[(E_y - \beta c B_z)^2 - (cB_z - \beta E_y)^2\big] = \gamma^2(1-\beta^2)(E_y^2 - c^2 B_z^2) = E_y^2 - c^2 B_z^2, \
-   E_z'^2 - c^2 B_y'^2 &amp;= \gamma^2\big[(E_z + \beta c B_y)^2 - (cB_y + \beta E_z)^2\big] = \gamma^2(1-\beta^2)(E_z^2 - c^2 B_y^2) = E_z^2 - c^2 B_y^2.
-   \end{aligned}
-   $$
-   再加上 <span class="arithmatex">\(E_x'^2 - c^2 B_x'^2 = E_x^2 - c^2 B_x^2\)</span> 相加即得证。</li>
+<li><strong>点积不变性 <span class="arithmatex">\(\vec{E}'\cdot\vec{B}' = \vec{E}\cdot\vec{B}\)</span></strong>：</li>
+</ol>
+<div class="arithmatex">\[
+\begin{aligned}
+\vec{E}'\cdot\vec{B}' &amp;= E_x B_x + \gamma^2\left(E_y B_y + \frac{\beta}{c}E_y E_z - c\beta B_y B_z - \beta^2 E_z B_z\right) \\
+&amp;\quad + \gamma^2\left(E_z B_z - \frac{\beta}{c}E_y E_z + c\beta B_y B_z - \beta^2 E_y B_y\right) \\
+&amp;= E_x B_x + \gamma^2(1 - \beta^2)(E_y B_y + E_z B_z) = \vec{E}\cdot\vec{B}
+\end{aligned}
+\]</div>
+<ol>
+<li><strong>模方差异不变性 <span class="arithmatex">\(E'^2 - c^2 B'^2 = E^2 - c^2 B^2\)</span></strong>：</li>
+</ol>
+<div class="arithmatex">\[
+\begin{aligned}
+E_y'^2 - c^2 B_z'^2 &amp;= \gamma^2\big[(E_y - \beta c B_z)^2 - (cB_z - \beta E_y)^2\big] = \gamma^2(1-\beta^2)(E_y^2 - c^2 B_z^2) = E_y^2 - c^2 B_z^2, \\
+E_z'^2 - c^2 B_y'^2 &amp;= \gamma^2\big[(E_z + \beta c B_y)^2 - (cB_y + \beta E_z)^2\big] = \gamma^2(1-\beta^2)(E_z^2 - c^2 B_y^2) = E_z^2 - c^2 B_y^2.
+\end{aligned}
+\]</div>
+<p>再加上 <span class="arithmatex">\(E_x'^2 - c^2 B_x'^2 = E_x^2 - c^2 B_x^2\)</span> 相加即得证。</p>
+<ol>
 <li><strong>物理推论（联系狭义相对论光速不变原理）</strong>：对于真空平面光波，因 <span class="arithmatex">\(\vec{E} \perp \vec{B}\)</span> 且 <span class="arithmatex">\(E = cB\)</span>，上述两个不变量<strong>均为零</strong>。因此经过任意洛伦兹变换后仍有 <span class="arithmatex">\(\vec{E}' \perp \vec{B}'\)</span> 且 <span class="arithmatex">\(E' = cB'\)</span>——<strong>光波在任何惯性参考系中看起来仍然是光波</strong>。</li>
 </ol>
 </details>
@@ -3634,17 +3656,21 @@ n_1 \sin\theta_c = n_2 \sin\frac{\pi}{2} \implies \sin\theta_c = \frac{n_2}{n_1}
 <summary>P8-1: 真空平面电磁波的磁场振幅、偏振轴与瞬时方向</summary>
 <p><strong>题目</strong>：真空中沿 <span class="arithmatex">\(+x\)</span> 方向传播的平面电磁波，<span class="arithmatex">\(E_x = E_y = 0\)</span>，<span class="arithmatex">\(E_z = (2.0\text{ V/m})\cos\big[(\pi \times 10^{15}\text{ s}^{-1})(t - x/c)\big]\)</span>。求：(a) 磁场分量振幅；(b) 磁场沿哪个坐标轴振荡；(c) 当某点 <span class="arithmatex">\(P\)</span> 处电场指向 <span class="arithmatex">\(+z\)</span> 时，该点磁场方向。</p>
 <hr />
-<p><strong>解答</strong>：
-* <strong>(a)</strong> 真空平面波满足 <span class="arithmatex">\(B_m = E_m / c\)</span>：
-  $$
-  B_m = \frac{2.0\text{ V/m}}{2.9979 \times 10^8\text{ m/s}} \approx 6.67 \times 10^{-9}\text{ T} = 6.67\text{ nT}
-  $$
-* <strong>(b)</strong> 传播方向 <span class="arithmatex">\(\hat{k} = +\hat{x}\)</span>，电场 <span class="arithmatex">\(\vec{E} \parallel \hat{z}\)</span>。由 <span class="arithmatex">\(\vec{B} \perp \vec{E}\)</span> 且 <span class="arithmatex">\(\vec{B} \perp \vec{k}\)</span>，磁场沿 <strong><span class="arithmatex">\(y\)</span> 轴</strong>方向振荡。
-* <strong>(c)</strong> 由 <span class="arithmatex">\(\vec{B} = \dfrac{1}{c}(\hat{k} \times \vec{E})\)</span>，当 <span class="arithmatex">\(\vec{E}\)</span> 沿 <span class="arithmatex">\(+\hat{z}\)</span> 时：
-  $$
-  \hat{k} \times \hat{E} = \hat{x} \times \hat{z} = -\hat{y}
-  $$
-  即磁场指向 <strong><span class="arithmatex">\(-y\)</span> 方向</strong>（复核坡印亭矢量：<span class="arithmatex">\(\vec{E}\times\vec{B} \propto \hat{z}\times(-\hat{y}) = +\hat{x}\)</span>，与传播方向一致）。</p>
+<p><strong>解答</strong>：</p>
+<ul>
+<li><strong>(a)</strong> 真空平面波满足 <span class="arithmatex">\(B_m = E_m / c\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+B_m = \frac{2.0\text{ V/m}}{2.9979 \times 10^8\text{ m/s}} \approx 6.67 \times 10^{-9}\text{ T} = 6.67\text{ nT}
+\]</div>
+<ul>
+<li><strong>(b)</strong> 传播方向 <span class="arithmatex">\(\hat{k} = +\hat{x}\)</span>，电场 <span class="arithmatex">\(\vec{E} \parallel \hat{z}\)</span>。由 <span class="arithmatex">\(\vec{B} \perp \vec{E}\)</span> 且 <span class="arithmatex">\(\vec{B} \perp \vec{k}\)</span>，磁场沿 <strong><span class="arithmatex">\(y\)</span> 轴</strong>方向振荡。</li>
+<li><strong>(c)</strong> 由 <span class="arithmatex">\(\vec{B} = \dfrac{1}{c}(\hat{k} \times \vec{E})\)</span>，当 <span class="arithmatex">\(\vec{E}\)</span> 沿 <span class="arithmatex">\(+\hat{z}\)</span> 时：</li>
+</ul>
+<div class="arithmatex">\[
+\hat{k} \times \hat{E} = \hat{x} \times \hat{z} = -\hat{y}
+\]</div>
+<p>即磁场指向 <strong><span class="arithmatex">\(-y\)</span> 方向</strong>（复核坡印亭矢量：<span class="arithmatex">\(\vec{E}\times\vec{B} \propto \hat{z}\times(-\hat{y}) = +\hat{x}\)</span>，与传播方向一致）。</p>
 </details>
 <details>
 <summary>P8-2: 三层平行介质斯涅尔定律读图计算</summary>
@@ -3656,16 +3682,18 @@ n_1 \sin\theta_c = n_2 \sin\frac{\pi}{2} \implies \sin\theta_c = \frac{n_2}{n_1}
 n_1 \sin\theta_1 = n_2 \sin\theta_2 = n_3 \sin\theta_3
 \]</div>
 <ul>
-<li><strong>(a)</strong> 从图 (b) 可清晰读出曲线穿过网格交点 <strong><span class="arithmatex">\((n_3 = 1.6, \ \theta_3 = 40.0^\circ)\)</span></strong>（验证其余交点：<span class="arithmatex">\(n_3=1.5 \to \theta_3\approx 43.3^\circ\)</span>，<span class="arithmatex">\(n_3=1.75 \to \theta_3\approx 36.0^\circ\)</span>，<span class="arithmatex">\(n_3=2.0 \to \theta_3\approx 31.0^\circ\)</span>，完全吻合）。代入 <span class="arithmatex">\(\theta_1 = 40^\circ\)</span>：
-  $$
-  n_1 = n_3 \frac{\sin\theta_3}{\sin\theta_1} = 1.6 \times \frac{\sin 40^\circ}{\sin 40^\circ} = \mathbf{1.6}
-  $$</li>
-<li><strong>(b)</strong> <strong>无法计算（信息不足）</strong>。因为平行边界使 <span class="arithmatex">\(n_2\sin\theta_2\)</span> 在首尾方程中完全消去，只要光不在 1–2 界面发生全反射（即满足 <span class="arithmatex">\(n_2 \ge n_1\sin 40^\circ \approx 1.03\)</span>），<span class="arithmatex">\(n_2\)</span> 的具体数值不影响 <span class="arithmatex">\(\theta_3\)</span> 随 <span class="arithmatex">\(n_3\)</span> 的关系曲线。</li>
-<li><strong>(c)</strong> 仍假设光能顺利穿过介质 2（即 <span class="arithmatex">\(n_2 \ge 1.6\sin 70^\circ \approx 1.50\)</span>），由 <span class="arithmatex">\(n_1\sin\theta_1 = n_3\sin\theta_3\)</span>：
-  $$
-  \sin\theta_3 = \frac{1.6 \sin 70^\circ}{2.4} \approx \frac{1.6 \times 0.9397}{2.4} \approx 0.6265 \implies \theta_3 \approx \mathbf{38.8^\circ}
-  $$</li>
+<li><strong>(a)</strong> 从图 (b) 可清晰读出曲线穿过网格交点 <strong><span class="arithmatex">\((n_3 = 1.6, \ \theta_3 = 40.0^\circ)\)</span></strong>（验证其余交点：<span class="arithmatex">\(n_3=1.5 \to \theta_3\approx 43.3^\circ\)</span>，<span class="arithmatex">\(n_3=1.75 \to \theta_3\approx 36.0^\circ\)</span>，<span class="arithmatex">\(n_3=2.0 \to \theta_3\approx 31.0^\circ\)</span>，完全吻合）。代入 <span class="arithmatex">\(\theta_1 = 40^\circ\)</span>：</li>
 </ul>
+<div class="arithmatex">\[
+n_1 = n_3 \frac{\sin\theta_3}{\sin\theta_1} = 1.6 \times \frac{\sin 40^\circ}{\sin 40^\circ} = \mathbf{1.6}
+\]</div>
+<ul>
+<li><strong>(b)</strong> <strong>无法计算（信息不足）</strong>。因为平行边界使 <span class="arithmatex">\(n_2\sin\theta_2\)</span> 在首尾方程中完全消去，只要光不在 1–2 界面发生全反射（即满足 <span class="arithmatex">\(n_2 \ge n_1\sin 40^\circ \approx 1.03\)</span>），<span class="arithmatex">\(n_2\)</span> 的具体数值不影响 <span class="arithmatex">\(\theta_3\)</span> 随 <span class="arithmatex">\(n_3\)</span> 的关系曲线。</li>
+<li><strong>(c)</strong> 仍假设光能顺利穿过介质 2（即 <span class="arithmatex">\(n_2 \ge 1.6\sin 70^\circ \approx 1.50\)</span>），由 <span class="arithmatex">\(n_1\sin\theta_1 = n_3\sin\theta_3\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+\sin\theta_3 = \frac{1.6 \sin 70^\circ}{2.4} \approx \frac{1.6 \times 0.9397}{2.4} \approx 0.6265 \implies \theta_3 \approx \mathbf{38.8^\circ}
+\]</div>
 </details>
 <details>
 <summary>P8-3: 三棱镜最小偏向角折射率公式证明</summary>
@@ -3674,21 +3702,27 @@ n_1 \sin\theta_1 = n_2 \sin\theta_2 = n_3 \sin\theta_3
 n = \frac{\sin\frac{1}{2}(\psi + \phi)}{\sin\frac{1}{2}\phi}
 \]</div>
 <hr />
-<p><strong>证明</strong>：
-1. 设光在入射面内的折射角为 <span class="arithmatex">\(\theta_r\)</span>，在出射面内的入射角为 <span class="arithmatex">\(\theta_r'\)</span>。因两侧外部均为空气（<span class="arithmatex">\(n_{\text{air}} \approx 1\)</span>）且外部角均为 <span class="arithmatex">\(\theta\)</span>，由斯涅尔定律得 <span class="arithmatex">\(\sin\theta = n\sin\theta_r = n\sin\theta_r'\)</span>，故 <strong><span class="arithmatex">\(\theta_r = \theta_r'\)</span></strong>。
-2. 考察三棱镜顶点、两处入射/出射点及两法线交点构成的四边形：两法线与棱镜侧面分别成 <span class="arithmatex">\(90^\circ\)</span>，故两法线夹角为 <span class="arithmatex">\(180^\circ - \phi\)</span>。再看内部光线与两法线构成的三角形：
-   $$
-   \theta_r + \theta_r' + (180^\circ - \phi) = 180^\circ \implies \theta_r + \theta_r' = \phi \implies \theta_r = \frac{1}{2}\phi
-   $$
-3. 光线在入射面处偏转 <span class="arithmatex">\(\delta_1 = \theta - \theta_r\)</span>，在出射面处偏转 <span class="arithmatex">\(\delta_2 = \theta - \theta_r'\)</span>，总偏向角为：
-   $$
-   \psi = \delta_1 + \delta_2 = 2\theta - (\theta_r + \theta_r') = 2\theta - \phi \implies \theta = \frac{1}{2}(\psi + \phi)
-   $$
-4. 将 <span class="arithmatex">\(\theta\)</span> 与 <span class="arithmatex">\(\theta_r\)</span> 代入入射面的斯涅尔定律 <span class="arithmatex">\(1\cdot\sin\theta = n\sin\theta_r\)</span>，立得：
-   $$
-   n = \frac{\sin\frac{1}{2}(\psi + \phi)}{\sin\frac{1}{2}\phi}
-   $$
-   （该对称光路对应的偏向角为最小偏向角，是实验室精密测量玻璃折射率的经典方法。）</p>
+<p><strong>证明</strong>：</p>
+<ol>
+<li>设光在入射面内的折射角为 <span class="arithmatex">\(\theta_r\)</span>，在出射面内的入射角为 <span class="arithmatex">\(\theta_r'\)</span>。因两侧外部均为空气（<span class="arithmatex">\(n_{\text{air}} \approx 1\)</span>）且外部角均为 <span class="arithmatex">\(\theta\)</span>，由斯涅尔定律得 <span class="arithmatex">\(\sin\theta = n\sin\theta_r = n\sin\theta_r'\)</span>，故 <strong><span class="arithmatex">\(\theta_r = \theta_r'\)</span></strong>。</li>
+<li>考察三棱镜顶点、两处入射/出射点及两法线交点构成的四边形：两法线与棱镜侧面分别成 <span class="arithmatex">\(90^\circ\)</span>，故两法线夹角为 <span class="arithmatex">\(180^\circ - \phi\)</span>。再看内部光线与两法线构成的三角形：</li>
+</ol>
+<div class="arithmatex">\[
+\theta_r + \theta_r' + (180^\circ - \phi) = 180^\circ \implies \theta_r + \theta_r' = \phi \implies \theta_r = \frac{1}{2}\phi
+\]</div>
+<ol>
+<li>光线在入射面处偏转 <span class="arithmatex">\(\delta_1 = \theta - \theta_r\)</span>，在出射面处偏转 <span class="arithmatex">\(\delta_2 = \theta - \theta_r'\)</span>，总偏向角为：</li>
+</ol>
+<div class="arithmatex">\[
+\psi = \delta_1 + \delta_2 = 2\theta - (\theta_r + \theta_r') = 2\theta - \phi \implies \theta = \frac{1}{2}(\psi + \phi)
+\]</div>
+<ol>
+<li>将 <span class="arithmatex">\(\theta\)</span> 与 <span class="arithmatex">\(\theta_r\)</span> 代入入射面的斯涅尔定律 <span class="arithmatex">\(1\cdot\sin\theta = n\sin\theta_r\)</span>，立得：</li>
+</ol>
+<div class="arithmatex">\[
+n = \frac{\sin\frac{1}{2}(\psi + \phi)}{\sin\frac{1}{2}\phi}
+\]</div>
+<p>（该对称光路对应的偏向角为最小偏向角，是实验室精密测量玻璃折射率的经典方法。）</p>
 </details>
 
 

@@ -3493,12 +3493,18 @@
 </table>
 <h3 id="12-ammeter-voltmeter-and-grounding">1.2 电路测量仪表与接地 (Ammeter, Voltmeter and Grounding)<a class="headerlink" href="#12-ammeter-voltmeter-and-grounding" title="Permanent link">&para;</a></h3>
 <ol>
-<li><strong>电流表 / 安培计（Ammeter）</strong>：
-   用于测量支路中的电流 <span class="arithmatex">\(i\)</span>。必须断开导线将电流表<strong>串联</strong>（In series）接入待测支路中。为了不改变原电路的待测电流，电流表的内阻 <span class="arithmatex">\(R_A\)</span> 必须远小于电路中的其他电阻（<strong><span class="arithmatex">\(R_A \ll R\)</span></strong>；理想电流表 <span class="arithmatex">\(R_A = 0\)</span>）。</li>
-<li><strong>电压表 / 伏特计（Voltmeter）</strong>：
-   用于测量电路任意两点间的电势差 <span class="arithmatex">\(V\)</span>。必须将电压表两端<strong>并联</strong>（In parallel）跨接在待测元件两端。为了不分流原电路电流从而不改变待测电压，电压表的内阻 <span class="arithmatex">\(R_V\)</span> 必须远大于待测元件的电阻（<strong><span class="arithmatex">\(R_V \gg R\)</span></strong>；理想电压表 <span class="arithmatex">\(R_V = \infty\)</span>）。</li>
-<li><strong>电路接地（Grounding a Circuit）</strong>：
-   将电路中的某特定节点与大地（地下导电湿润土壤或岩石）相连。由于地球电容极大，吸收或提供电荷时电势几乎不变，因此单点接地<strong>仅意味着将该接地节点的电势规定为零参考点（<span class="arithmatex">\(V_{\text{ground}} = 0\)</span>）</strong>，单一接地线本身没有电流流过，也不会改变电路各支路的电流分布。</li>
+<li>
+<p><strong>电流表 / 安培计（Ammeter）</strong>：
+   用于测量支路中的电流 <span class="arithmatex">\(i\)</span>。必须断开导线将电流表<strong>串联</strong>（In series）接入待测支路中。为了不改变原电路的待测电流，电流表的内阻 <span class="arithmatex">\(R_A\)</span> 必须远小于电路中的其他电阻（<strong><span class="arithmatex">\(R_A \ll R\)</span></strong>；理想电流表 <span class="arithmatex">\(R_A = 0\)</span>）。</p>
+</li>
+<li>
+<p><strong>电压表 / 伏特计（Voltmeter）</strong>：
+   用于测量电路任意两点间的电势差 <span class="arithmatex">\(V\)</span>。必须将电压表两端<strong>并联</strong>（In parallel）跨接在待测元件两端。为了不分流原电路电流从而不改变待测电压，电压表的内阻 <span class="arithmatex">\(R_V\)</span> 必须远大于待测元件的电阻（<strong><span class="arithmatex">\(R_V \gg R\)</span></strong>；理想电压表 <span class="arithmatex">\(R_V = \infty\)</span>）。</p>
+</li>
+<li>
+<p><strong>电路接地（Grounding a Circuit）</strong>：
+   将电路中的某特定节点与大地（地下导电湿润土壤或岩石）相连。由于地球电容极大，吸收或提供电荷时电势几乎不变，因此单点接地<strong>仅意味着将该接地节点的电势规定为零参考点（<span class="arithmatex">\(V_{\text{ground}} = 0\)</span>）</strong>，单一接地线本身没有电流流过，也不会改变电路各支路的电流分布。</p>
+</li>
 </ol>
 <hr />
 <h2 id="2-energy-conservation-and-kirchhoffs-rules">2 电路中的能量守恒与基尔霍夫定律 (Energy Conservation and Kirchhoff's Rules)<a class="headerlink" href="#2-energy-conservation-and-kirchhoffs-rules" title="Permanent link">&para;</a></h2>
@@ -3596,19 +3602,23 @@ P = i V_R = i^2 R = \frac{V_R^2}{R}
 <p><strong>解（对称性电流分配法）</strong>：
 假设总电流 <span class="arithmatex">\(i\)</span> 从顶点 <span class="arithmatex">\(P\)</span> 流入，并从体对角顶点 <span class="arithmatex">\(P'\)</span> 流出。立方体绕体对角线 <span class="arithmatex">\(P\text{-}P'\)</span> 具有三重旋转对称性（Three-fold rotational symmetry）以及过体对角线的镜面反射对称性：</p>
 <ol>
-<li><strong>与起点 <span class="arithmatex">\(P\)</span> 相连的 3 条棱</strong>：由于地位完全等价，流入 <span class="arithmatex">\(P\)</span> 的总电流 <span class="arithmatex">\(i\)</span> 必然被这 <span class="arithmatex">\(3\)</span> 条棱均分，每条棱上的电流均为：
-   $$
-   i_1 = \frac{i}{3}
-   $$</li>
-<li><strong>中间层的 6 条棱</strong>：每条从 <span class="arithmatex">\(P\)</span> 出发的棱到达相邻顶点后，都会分叉进入两条地位完全等价的中间棱，因此流入该顶点的电流 <span class="arithmatex">\(\frac{i}{3}\)</span> 再次被平分，中间层 <span class="arithmatex">\(6\)</span> 条棱上的电流均为：
-   $$
-   i_2 = \frac{1}{2} \times \frac{i}{3} = \frac{i}{6}
-   $$</li>
-<li><strong>汇入终点 <span class="arithmatex">\(P'\)</span> 的 3 条棱</strong>：由出入口对称性，最后汇入 <span class="arithmatex">\(P'\)</span> 的 <span class="arithmatex">\(3\)</span> 条棱每条各承载电流：
-   $$
-   i_3 = \frac{i}{6} + \frac{i}{6} = \frac{i}{3}
-   $$</li>
+<li><strong>与起点 <span class="arithmatex">\(P\)</span> 相连的 3 条棱</strong>：由于地位完全等价，流入 <span class="arithmatex">\(P\)</span> 的总电流 <span class="arithmatex">\(i\)</span> 必然被这 <span class="arithmatex">\(3\)</span> 条棱均分，每条棱上的电流均为：</li>
 </ol>
+<div class="arithmatex">\[
+i_1 = \frac{i}{3}
+\]</div>
+<ol>
+<li><strong>中间层的 6 条棱</strong>：每条从 <span class="arithmatex">\(P\)</span> 出发的棱到达相邻顶点后，都会分叉进入两条地位完全等价的中间棱，因此流入该顶点的电流 <span class="arithmatex">\(\frac{i}{3}\)</span> 再次被平分，中间层 <span class="arithmatex">\(6\)</span> 条棱上的电流均为：</li>
+</ol>
+<div class="arithmatex">\[
+i_2 = \frac{1}{2} \times \frac{i}{3} = \frac{i}{6}
+\]</div>
+<ol>
+<li><strong>汇入终点 <span class="arithmatex">\(P'\)</span> 的 3 条棱</strong>：由出入口对称性，最后汇入 <span class="arithmatex">\(P'\)</span> 的 <span class="arithmatex">\(3\)</span> 条棱每条各承载电流：</li>
+</ol>
+<div class="arithmatex">\[
+i_3 = \frac{i}{6} + \frac{i}{6} = \frac{i}{3}
+\]</div>
 <p>任选一条从 <span class="arithmatex">\(P\)</span> 到 <span class="arithmatex">\(P'\)</span> 的三步最短路径，计算 <span class="arithmatex">\(P\)</span> 与 <span class="arithmatex">\(P'\)</span> 之间的总电势降：</p>
 <div class="arithmatex">\[
 V = i_1 R + i_2 R + i_3 R = \frac{i}{3}R + \frac{i}{6}R + \frac{i}{3}R = \frac{5}{6}iR \implies R_{\text{eq}} = \frac{V}{i} = \frac{5}{6}R
@@ -3645,29 +3655,33 @@ U = \int_{\text{all space}} u_E\,d^3r = \int \frac{1}{2}\epsilon_0 E^2\,dV
 <p><strong>1. 圆柱形电容器的单位长度储能（Example 7.3）</strong></p>
 <p>设同轴圆柱形电容器内外半径为 <span class="arithmatex">\(a, b \ (b &gt; a)\)</span>，长为 <span class="arithmatex">\(L\)</span>，单位长度带电量为 <span class="arithmatex">\(\pm\lambda\)</span>（总电荷 <span class="arithmatex">\(q = \lambda L\)</span>）。</p>
 <ul>
-<li><strong>方法 1（直接用电容公式）</strong>：代入第六章结果 <span class="arithmatex">\(C = \frac{2\pi\epsilon_0 L}{\ln(b/a)}\)</span>：
-  $$
-  \frac{U}{L} = \frac{1}{L}\frac{q^2}{2C} = \frac{\lambda^2 L^2}{2L \cdot \frac{2\pi\epsilon_0 L}{\ln(b/a)}} = \frac{\lambda^2}{4\pi\epsilon_0}\ln\left(\frac{b}{a}\right)
-  $$</li>
-<li><strong>方法 2（空间能量密度积分）</strong>：在 <span class="arithmatex">\(a &lt; r &lt; b\)</span> 区域内，电场为 <span class="arithmatex">\(E(r) = \frac{\lambda}{2\pi\epsilon_0 r}\)</span>，能量密度为 <span class="arithmatex">\(u_E(r) = \frac{1}{2}\epsilon_0 E^2 = \frac{\lambda^2}{8\pi^2\epsilon_0 r^2}\)</span>。取半径为 <span class="arithmatex">\(r\)</span>、厚为 <span class="arithmatex">\(dr\)</span>、单位长度的薄圆筒体积元 <span class="arithmatex">\(dV/L = 2\pi r\,dr\)</span> 积分：
-  $$
-  \frac{U}{L} = \int_a^b u_E(r) \cdot 2\pi r\,dr = \frac{\lambda^2}{4\pi\epsilon_0}\int_a^b \frac{dr}{r} = \frac{\lambda^2}{4\pi\epsilon_0}\ln\left(\frac{b}{a}\right)
-  $$</li>
+<li><strong>方法 1（直接用电容公式）</strong>：代入第六章结果 <span class="arithmatex">\(C = \frac{2\pi\epsilon_0 L}{\ln(b/a)}\)</span>：</li>
 </ul>
+<div class="arithmatex">\[
+\frac{U}{L} = \frac{1}{L}\frac{q^2}{2C} = \frac{\lambda^2 L^2}{2L \cdot \frac{2\pi\epsilon_0 L}{\ln(b/a)}} = \frac{\lambda^2}{4\pi\epsilon_0}\ln\left(\frac{b}{a}\right)
+\]</div>
+<ul>
+<li><strong>方法 2（空间能量密度积分）</strong>：在 <span class="arithmatex">\(a &lt; r &lt; b\)</span> 区域内，电场为 <span class="arithmatex">\(E(r) = \frac{\lambda}{2\pi\epsilon_0 r}\)</span>，能量密度为 <span class="arithmatex">\(u_E(r) = \frac{1}{2}\epsilon_0 E^2 = \frac{\lambda^2}{8\pi^2\epsilon_0 r^2}\)</span>。取半径为 <span class="arithmatex">\(r\)</span>、厚为 <span class="arithmatex">\(dr\)</span>、单位长度的薄圆筒体积元 <span class="arithmatex">\(dV/L = 2\pi r\,dr\)</span> 积分：</li>
+</ul>
+<div class="arithmatex">\[
+\frac{U}{L} = \int_a^b u_E(r) \cdot 2\pi r\,dr = \frac{\lambda^2}{4\pi\epsilon_0}\int_a^b \frac{dr}{r} = \frac{\lambda^2}{4\pi\epsilon_0}\ln\left(\frac{b}{a}\right)
+\]</div>
 <hr />
 <p><strong>2. 球形电容器的总储能（Example 7.4）</strong></p>
 <p>设同心球形电容器内外半径为 <span class="arithmatex">\(a, b \ (b &gt; a)\)</span>，带电量为 <span class="arithmatex">\(\pm q\)</span>。在 <span class="arithmatex">\(a &lt; r &lt; b\)</span> 内径向场为 <span class="arithmatex">\(E(r) = \frac{q}{4\pi\epsilon_0 r^2}\)</span>，电势差为 <span class="arithmatex">\(V = \int_a^b E\,dr = \frac{q(b-a)}{4\pi\epsilon_0 ab}\)</span>，故球形电容器电容为 <span class="arithmatex">\(C = \frac{q}{V} = 4\pi\epsilon_0\frac{ab}{b - a}\)</span>。</p>
 <ul>
-<li><strong>方法 1（直接用电容公式）</strong>：
-  $$
-  U = \frac{q^2}{2C} = \frac{q^2(b - a)}{8\pi\epsilon_0 ab}
-  $$</li>
-<li><strong>方法 2（空间能量密度积分）</strong>：能量密度为 <span class="arithmatex">\(u_E(r) = \frac{1}{2}\epsilon_0 E^2 = \frac{q^2}{32\pi^2\epsilon_0 r^4}\)</span>。取薄球壳体积元 <span class="arithmatex">\(dV = 4\pi r^2\,dr\)</span> 在 <span class="arithmatex">\([a, b]\)</span> 上积分：
-  $$
-  U = \int_a^b \left(\frac{q^2}{32\pi^2\epsilon_0 r^4}\right) 4\pi r^2\,dr = \frac{q^2}{8\pi\epsilon_0}\int_a^b \frac{dr}{r^2} = \frac{q^2}{8\pi\epsilon_0}\left(\frac{1}{a} - \frac{1}{b}\right) = \frac{q^2(b - a)}{8\pi\epsilon_0 ab}
-  $$
-  两种方法结果完全一致（当令 <span class="arithmatex">\(b \to \infty\)</span> 时，即退化为半径为 <span class="arithmatex">\(a\)</span> 的孤立导体球静电能 <span class="arithmatex">\(U = \frac{q^2}{8\pi\epsilon_0 a}\)</span>）。</li>
+<li><strong>方法 1（直接用电容公式）</strong>：</li>
 </ul>
+<div class="arithmatex">\[
+U = \frac{q^2}{2C} = \frac{q^2(b - a)}{8\pi\epsilon_0 ab}
+\]</div>
+<ul>
+<li><strong>方法 2（空间能量密度积分）</strong>：能量密度为 <span class="arithmatex">\(u_E(r) = \frac{1}{2}\epsilon_0 E^2 = \frac{q^2}{32\pi^2\epsilon_0 r^4}\)</span>。取薄球壳体积元 <span class="arithmatex">\(dV = 4\pi r^2\,dr\)</span> 在 <span class="arithmatex">\([a, b]\)</span> 上积分：</li>
+</ul>
+<div class="arithmatex">\[
+U = \int_a^b \left(\frac{q^2}{32\pi^2\epsilon_0 r^4}\right) 4\pi r^2\,dr = \frac{q^2}{8\pi\epsilon_0}\int_a^b \frac{dr}{r^2} = \frac{q^2}{8\pi\epsilon_0}\left(\frac{1}{a} - \frac{1}{b}\right) = \frac{q^2(b - a)}{8\pi\epsilon_0 ab}
+\]</div>
+<p>两种方法结果完全一致（当令 <span class="arithmatex">\(b \to \infty\)</span> 时，即退化为半径为 <span class="arithmatex">\(a\)</span> 的孤立导体球静电能 <span class="arithmatex">\(U = \frac{q^2}{8\pi\epsilon_0 a}\)</span>）。</p>
 </details>
 <hr />
 <h2 id="4-rc-rc-circuits-charging-and-discharging">4 RC 暂态电路 (RC Circuits: Charging and Discharging)<a class="headerlink" href="#4-rc-rc-circuits-charging-and-discharging" title="Permanent link">&para;</a></h2>
@@ -3724,11 +3738,13 @@ i\mathcal{E} = i^2 R + i\frac{q}{C} \iff R\frac{dq}{dt} + \frac{q}{C} = \mathcal
 </table>
 <div class="admonition tip">
 <p class="admonition-title">能量守恒结论：为电容器充电时的 50% 焦耳热损耗铁律</p>
-<p>当用恒定电动势为 <span class="arithmatex">\(\mathcal{E}\)</span> 的理想电源通过任意电阻 <span class="arithmatex">\(R\)</span> 将原本未充电的电容器 <span class="arithmatex">\(C\)</span> 完全充满（<span class="arithmatex">\(t \to \infty\)</span>，最终电荷 <span class="arithmatex">\(q_f = C\mathcal{E}\)</span>）时：
-- 电源总共做的功为：<span class="arithmatex">\(W_{\text{battery}} = \int_0^\infty \mathcal{E} i\,dt = \mathcal{E} q_f = C\mathcal{E}^2\)</span>；
-- 最终储存在电容器中的静电能为：<span class="arithmatex">\(U_C = \frac{1}{2}C\mathcal{E}^2\)</span>；
-- 电阻上产生的总焦耳热为：<span class="arithmatex">\(H = \int_0^\infty i^2 R\,dt = \frac{\mathcal{E}^2}{R}\int_0^\infty e^{-2t/(RC)}\,dt = \frac{1}{2}C\mathcal{E}^2\)</span>。
-可以看到，<strong>无论串联电阻 <span class="arithmatex">\(R\)</span> 的阻值取多大，电源输出的总能量中恒有一半（<span class="arithmatex">\(50\%\)</span>）储存在电容器内，另一半（<span class="arithmatex">\(50\%\)</span>）在电阻上转化为焦耳热耗散掉</strong>！</p>
+<p>当用恒定电动势为 <span class="arithmatex">\(\mathcal{E}\)</span> 的理想电源通过任意电阻 <span class="arithmatex">\(R\)</span> 将原本未充电的电容器 <span class="arithmatex">\(C\)</span> 完全充满（<span class="arithmatex">\(t \to \infty\)</span>，最终电荷 <span class="arithmatex">\(q_f = C\mathcal{E}\)</span>）时：</p>
+<ul>
+<li>电源总共做的功为：<span class="arithmatex">\(W_{\text{battery}} = \int_0^\infty \mathcal{E} i\,dt = \mathcal{E} q_f = C\mathcal{E}^2\)</span>；</li>
+<li>最终储存在电容器中的静电能为：<span class="arithmatex">\(U_C = \frac{1}{2}C\mathcal{E}^2\)</span>；</li>
+<li>电阻上产生的总焦耳热为：<span class="arithmatex">\(H = \int_0^\infty i^2 R\,dt = \frac{\mathcal{E}^2}{R}\int_0^\infty e^{-2t/(RC)}\,dt = \frac{1}{2}C\mathcal{E}^2\)</span>。
+可以看到，<strong>无论串联电阻 <span class="arithmatex">\(R\)</span> 的阻值取多大，电源输出的总能量中恒有一半（<span class="arithmatex">\(50\%\)</span>）储存在电容器内，另一半（<span class="arithmatex">\(50\%\)</span>）在电阻上转化为焦耳热耗散掉</strong>！</li>
+</ul>
 </div>
 <hr />
 <h2 id="5-capacitors-with-dielectrics-atomic-view">5 电介质电容器与原子极化微观机制 (Capacitors with Dielectrics &amp; Atomic View)<a class="headerlink" href="#5-capacitors-with-dielectrics-atomic-view" title="Permanent link">&para;</a></h2>
@@ -3755,10 +3771,14 @@ E = \frac{E_0}{\kappa} = \frac{q}{\kappa\epsilon_0 A} = \frac{q - q'}{\epsilon_0
 <summary>Appendix 7B: An Atomic View of Dielectrics（有极分子与无极分子电介质的微观极化机制）</summary>
 <p>从原子与分子层面看，电介质按分子结构可分为两大类：</p>
 <ol>
-<li><strong>有极分子电介质（Type I: Polar Dielectrics，如水 <span class="arithmatex">\(\text{H}_2\text{O}\)</span>）</strong>：
-   每个分子本身就具有永久电偶极矩（Permanent electric dipole moment）<span class="arithmatex">\(\vec{p}\)</span>。在无外电场时，由于热运动搅乱，各分子的偶极矩取向完全随机，宏观净极化为零；当施加外电场 <span class="arithmatex">\(\vec{E}_0\)</span> 后，偶极子受到力矩 <span class="arithmatex">\(\vec{\tau} = \vec{p}\times\vec{E}_0\)</span> 作用，倾向于顺着外电场方向排列（取向极化）。</li>
-<li><strong>无极分子电介质（Type II: Nonpolar Dielectrics，如稀有气体、<span class="arithmatex">\(\text{O}_2, \text{Si}\)</span> 等）</strong>：
-   在无外电场时，分子的正负电荷中心重合，无永久偶极矩；当置于外电场 <span class="arithmatex">\(\vec{E}_0\)</span> 中时，外电场使原子核与电子云发生相对位移畸变（位移极化），感应出顺着外电场方向的感生电偶极矩 <span class="arithmatex">\(\vec{p}\)</span>。</li>
+<li>
+<p><strong>有极分子电介质（Type I: Polar Dielectrics，如水 <span class="arithmatex">\(\text{H}_2\text{O}\)</span>）</strong>：
+   每个分子本身就具有永久电偶极矩（Permanent electric dipole moment）<span class="arithmatex">\(\vec{p}\)</span>。在无外电场时，由于热运动搅乱，各分子的偶极矩取向完全随机，宏观净极化为零；当施加外电场 <span class="arithmatex">\(\vec{E}_0\)</span> 后，偶极子受到力矩 <span class="arithmatex">\(\vec{\tau} = \vec{p}\times\vec{E}_0\)</span> 作用，倾向于顺着外电场方向排列（取向极化）。</p>
+</li>
+<li>
+<p><strong>无极分子电介质（Type II: Nonpolar Dielectrics，如稀有气体、<span class="arithmatex">\(\text{O}_2, \text{Si}\)</span> 等）</strong>：
+   在无外电场时，分子的正负电荷中心重合，无永久偶极矩；当置于外电场 <span class="arithmatex">\(\vec{E}_0\)</span> 中时，外电场使原子核与电子云发生相对位移畸变（位移极化），感应出顺着外电场方向的感生电偶极矩 <span class="arithmatex">\(\vec{p}\)</span>。</p>
+</li>
 </ol>
 <p><strong>宏观退极化场效应</strong>：无论是取向极化还是位移极化，均匀电介质板内部相邻分子的正负端彼此中和（体束缚电荷 <span class="arithmatex">\(\rho_b = 0\)</span>），但在电介质靠近正极板的左表面会露出一层负束缚电荷（<span class="arithmatex">\(-q'\)</span>），在靠近负极板的右表面露出一层正束缚电荷（<span class="arithmatex">\(+q'\)</span>）。这两层表面束缚电荷在介质内部建立起一个<strong>与外加电场 <span class="arithmatex">\(\vec{E}_0\)</span> 方向相反的附加电场 <span class="arithmatex">\(\vec{E}'\)</span></strong>，从而削弱了介质内部的合电场 <span class="arithmatex">\(\vec{E} = \vec{E}_0 + \vec{E}'\)</span>（模长降为 <span class="arithmatex">\(E_0/\kappa\)</span>）。</p>
 </details>
@@ -3766,32 +3786,40 @@ E = \frac{E_0}{\kappa} = \frac{q}{\kappa\epsilon_0 A} = \frac{q - q'}{\epsilon_0
 <h2 id="6-chapter-7-selected-exercises">6 Chapter 7 核心课后习题精解 (Selected Exercises)<a class="headerlink" href="#6-chapter-7-selected-exercises" title="Permanent link">&para;</a></h2>
 <details>
 <summary>Exercise 7.1, 7.2 &amp; 7.3: Coaxial Energy, Tunable Resistor Bridge &amp; Wheatstone Bridge（同轴圆柱储能、可调电桥最小电流与惠斯通电桥）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 7.1</strong>: A metallic cylinder (radius <span class="arithmatex">\(a\)</span>, length <span class="arithmatex">\(l\)</span>) and a coaxial metallic cylindrical shell (radius <span class="arithmatex">\(b\)</span>, length <span class="arithmatex">\(l\)</span>) have vacuum between <span class="arithmatex">\(a &lt; r &lt; b\)</span>. The inner cylinder carries <span class="arithmatex">\(+Q\)</span> and the outer shell <span class="arithmatex">\(-Q\)</span> (ignore boundary effects). (a) What is the energy density <span class="arithmatex">\(u_E\)</span> at radius <span class="arithmatex">\(r \ (a &lt; r &lt; b)\)</span>? (b) What is the total potential energy <span class="arithmatex">\(U\)</span> of the system? (c) What is the capacitance <span class="arithmatex">\(C\)</span> of the system?
-- <strong>Ex 7.2</strong>: Consider a DC circuit composed of 4 resistors and an ideal emf <span class="arithmatex">\(\mathcal{E}\)</span> (<code>Figure 7.6</code>: triangle <span class="arithmatex">\(ABC\)</span> with <span class="arithmatex">\(r_1\)</span> on <span class="arithmatex">\(AB\)</span>, <span class="arithmatex">\(r_3\)</span> on <span class="arithmatex">\(AC\)</span>, potentiometer <span class="arithmatex">\(r_4\)</span> on <span class="arithmatex">\(BC\)</span>; central branch from <span class="arithmatex">\(A\)</span> has <span class="arithmatex">\(\mathcal{E}\)</span> and <span class="arithmatex">\(r_2\)</span> connected to sliding contact <span class="arithmatex">\(D\)</span> on <span class="arithmatex">\(r_4\)</span>). Let <span class="arithmatex">\(x\)</span> be the resistance of the part of <span class="arithmatex">\(r_4\)</span> between <span class="arithmatex">\(B\)</span> and <span class="arithmatex">\(D\)</span>, and assume <span class="arithmatex">\(r_4 \ge |r_1 - r_3|\)</span>. Find the value of <span class="arithmatex">\(x\)</span> for which the current <span class="arithmatex">\(i\)</span> in the branch <span class="arithmatex">\(AD\)</span> is smallest, and that smallest current.
-- <strong>Ex 7.3</strong>: Consider the Wheatstone bridge (<code>Figure 7.7</code>: <span class="arithmatex">\(\mathcal{E}\)</span> and <span class="arithmatex">\(r_0\)</span> in main branch between <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span>; bridge arms <span class="arithmatex">\(AC=r_1, AD=r_2, CB=r_3, DB=r_4\)</span>, and central galvanometer resistor <span class="arithmatex">\(CD=r_g\)</span>). Take <span class="arithmatex">\(I\)</span> positive from <span class="arithmatex">\(C\)</span> to <span class="arithmatex">\(D\)</span>. (a) Compute the current <span class="arithmatex">\(I\)</span> going through <span class="arithmatex">\(r_g\)</span>. (b) What is the condition for <span class="arithmatex">\(I\)</span> to be zero?</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 7.1</strong>: A metallic cylinder (radius <span class="arithmatex">\(a\)</span>, length <span class="arithmatex">\(l\)</span>) and a coaxial metallic cylindrical shell (radius <span class="arithmatex">\(b\)</span>, length <span class="arithmatex">\(l\)</span>) have vacuum between <span class="arithmatex">\(a &lt; r &lt; b\)</span>. The inner cylinder carries <span class="arithmatex">\(+Q\)</span> and the outer shell <span class="arithmatex">\(-Q\)</span> (ignore boundary effects). (a) What is the energy density <span class="arithmatex">\(u_E\)</span> at radius <span class="arithmatex">\(r \ (a &lt; r &lt; b)\)</span>? (b) What is the total potential energy <span class="arithmatex">\(U\)</span> of the system? (c) What is the capacitance <span class="arithmatex">\(C\)</span> of the system?</li>
+<li><strong>Ex 7.2</strong>: Consider a DC circuit composed of 4 resistors and an ideal emf <span class="arithmatex">\(\mathcal{E}\)</span> (<code>Figure 7.6</code>: triangle <span class="arithmatex">\(ABC\)</span> with <span class="arithmatex">\(r_1\)</span> on <span class="arithmatex">\(AB\)</span>, <span class="arithmatex">\(r_3\)</span> on <span class="arithmatex">\(AC\)</span>, potentiometer <span class="arithmatex">\(r_4\)</span> on <span class="arithmatex">\(BC\)</span>; central branch from <span class="arithmatex">\(A\)</span> has <span class="arithmatex">\(\mathcal{E}\)</span> and <span class="arithmatex">\(r_2\)</span> connected to sliding contact <span class="arithmatex">\(D\)</span> on <span class="arithmatex">\(r_4\)</span>). Let <span class="arithmatex">\(x\)</span> be the resistance of the part of <span class="arithmatex">\(r_4\)</span> between <span class="arithmatex">\(B\)</span> and <span class="arithmatex">\(D\)</span>, and assume <span class="arithmatex">\(r_4 \ge |r_1 - r_3|\)</span>. Find the value of <span class="arithmatex">\(x\)</span> for which the current <span class="arithmatex">\(i\)</span> in the branch <span class="arithmatex">\(AD\)</span> is smallest, and that smallest current.</li>
+<li><strong>Ex 7.3</strong>: Consider the Wheatstone bridge (<code>Figure 7.7</code>: <span class="arithmatex">\(\mathcal{E}\)</span> and <span class="arithmatex">\(r_0\)</span> in main branch between <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span>; bridge arms <span class="arithmatex">\(AC=r_1, AD=r_2, CB=r_3, DB=r_4\)</span>, and central galvanometer resistor <span class="arithmatex">\(CD=r_g\)</span>). Take <span class="arithmatex">\(I\)</span> positive from <span class="arithmatex">\(C\)</span> to <span class="arithmatex">\(D\)</span>. (a) Compute the current <span class="arithmatex">\(I\)</span> going through <span class="arithmatex">\(r_g\)</span>. (b) What is the condition for <span class="arithmatex">\(I\)</span> to be zero?</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 同轴圆柱电容器的能量密度、总储能与电容（Exercise 7.1）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 由高斯定理，在 <span class="arithmatex">\(a &lt; r &lt; b\)</span> 处径向电场为 <span class="arithmatex">\(E(r) = \frac{Q}{2\pi\epsilon_0 l r}\)</span>，故电场能量密度为：
-  $$
-  u_E(r) = \frac{1}{2}\epsilon_0 E^2(r) = \frac{Q^2}{8\pi^2\epsilon_0 l^2 r^2}
-  $$</li>
-<li><strong>(b)</strong> 对 <span class="arithmatex">\(a &lt; r &lt; b\)</span> 的圆柱壳体积元 <span class="arithmatex">\(dV = 2\pi r l\,dr\)</span> 积分求总静电能：
-  $$
-  U = \int_a^b u_E(r) 2\pi r l\,dr = \frac{Q^2}{4\pi\epsilon_0 l}\int_a^b \frac{dr}{r} = \frac{Q^2}{4\pi\epsilon_0 l}\ln\left(\frac{b}{a}\right)
-  $$</li>
-<li><strong>(c)</strong> 由 <span class="arithmatex">\(U = \frac{Q^2}{2C}\)</span> 直接反解电容：
-  $$
-  C = \frac{Q^2}{2U} = \frac{2\pi\epsilon_0 l}{\ln(b/a)}
-  $$</li>
+<li><strong>(a)</strong> 由高斯定理，在 <span class="arithmatex">\(a &lt; r &lt; b\)</span> 处径向电场为 <span class="arithmatex">\(E(r) = \frac{Q}{2\pi\epsilon_0 l r}\)</span>，故电场能量密度为：</li>
 </ul>
+<div class="arithmatex">\[
+u_E(r) = \frac{1}{2}\epsilon_0 E^2(r) = \frac{Q^2}{8\pi^2\epsilon_0 l^2 r^2}
+\]</div>
+<ul>
+<li><strong>(b)</strong> 对 <span class="arithmatex">\(a &lt; r &lt; b\)</span> 的圆柱壳体积元 <span class="arithmatex">\(dV = 2\pi r l\,dr\)</span> 积分求总静电能：</li>
+</ul>
+<div class="arithmatex">\[
+U = \int_a^b u_E(r) 2\pi r l\,dr = \frac{Q^2}{4\pi\epsilon_0 l}\int_a^b \frac{dr}{r} = \frac{Q^2}{4\pi\epsilon_0 l}\ln\left(\frac{b}{a}\right)
+\]</div>
+<ul>
+<li><strong>(c)</strong> 由 <span class="arithmatex">\(U = \frac{Q^2}{2C}\)</span> 直接反解电容：</li>
+</ul>
+<div class="arithmatex">\[
+C = \frac{Q^2}{2U} = \frac{2\pi\epsilon_0 l}{\ln(b/a)}
+\]</div>
 <hr />
 <p><strong>2. 滑动变阻器分流网络的最小干路电流（Exercise 7.2）</strong>：
-触头 <span class="arithmatex">\(D\)</span> 将底边电阻 <span class="arithmatex">\(r_4\)</span> 分为左段 <span class="arithmatex">\(R_{BD} = x\)</span> 与右段 <span class="arithmatex">\(R_{DC} = r_4 - x\)</span>。观察拓扑结构可知，从节点 <span class="arithmatex">\(A\)</span> 到节点 <span class="arithmatex">\(D\)</span> 之间有两条并联外支路：
-- 左支路 <span class="arithmatex">\(A \to B \to D\)</span> 的总电阻为 <span class="arithmatex">\(R_L(x) = r_1 + x\)</span>；
-- 右支路 <span class="arithmatex">\(A \to C \to D\)</span> 的总电阻为 <span class="arithmatex">\(R_R(x) = r_3 + r_4 - x\)</span>。</p>
+触头 <span class="arithmatex">\(D\)</span> 将底边电阻 <span class="arithmatex">\(r_4\)</span> 分为左段 <span class="arithmatex">\(R_{BD} = x\)</span> 与右段 <span class="arithmatex">\(R_{DC} = r_4 - x\)</span>。观察拓扑结构可知，从节点 <span class="arithmatex">\(A\)</span> 到节点 <span class="arithmatex">\(D\)</span> 之间有两条并联外支路：</p>
+<ul>
+<li>左支路 <span class="arithmatex">\(A \to B \to D\)</span> 的总电阻为 <span class="arithmatex">\(R_L(x) = r_1 + x\)</span>；</li>
+<li>右支路 <span class="arithmatex">\(A \to C \to D\)</span> 的总电阻为 <span class="arithmatex">\(R_R(x) = r_3 + r_4 - x\)</span>。</li>
+</ul>
 <p>这两条支路并联后再与中间支路 <span class="arithmatex">\(AD\)</span>（含电源 <span class="arithmatex">\(\mathcal{E}\)</span> 与内阻 <span class="arithmatex">\(r_2\)</span>）串联闭合。因此，<span class="arithmatex">\(AD\)</span> 支路中的总电流为：</p>
 <div class="arithmatex">\[
 i(x) = \frac{\mathcal{E}}{r_2 + R_{\parallel}(x)}, \qquad \text{其中 } R_{\parallel}(x) = \frac{(r_1 + x)(r_3 + r_4 - x)}{(r_1 + x) + (r_3 + r_4 - x)} = \frac{(r_1 + x)(r_3 + r_4 - x)}{r_1 + r_3 + r_4}
@@ -3808,28 +3836,36 @@ i_{\min} = \frac{\mathcal{E}}{r_2 + \dfrac{r_1 + r_3 + r_4}{4}} = \frac{4\mathca
 <hr />
 <p><strong>3. 惠斯通电桥（Wheatstone Bridge）检流计电流与平衡条件（Exercise 7.3）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 设通过 <span class="arithmatex">\(r_1\)</span>（<span class="arithmatex">\(A\to C\)</span>）、<span class="arithmatex">\(r_2\)</span>（<span class="arithmatex">\(A\to D\)</span>）的电流分别为 <span class="arithmatex">\(i_1, i_2\)</span>，通过桥支路 <span class="arithmatex">\(r_g\)</span>（<span class="arithmatex">\(C\to D\)</span>）的电流为 <span class="arithmatex">\(I\)</span>。由节点定律知：通过 <span class="arithmatex">\(r_3\)</span>（<span class="arithmatex">\(C\to B\)</span>）的电流为 <span class="arithmatex">\(i_1 - I\)</span>，通过 <span class="arithmatex">\(r_4\)</span>（<span class="arithmatex">\(D\to B\)</span>）的电流为 <span class="arithmatex">\(i_2 + I\)</span>，通过电源干路（<span class="arithmatex">\(B\to A\)</span>）的总电流为 <span class="arithmatex">\(i_1 + i_2\)</span>。
-  对三个独立回路列出基尔霍夫回路方程（KVL）：</li>
-<li>左三角回路 <span class="arithmatex">\(A \to C \to D \to A\)</span>：<span class="arithmatex">\(-i_1 r_1 - I r_g + i_2 r_2 = 0 \implies i_2 r_2 - i_1 r_1 = I r_g\)</span></li>
+<li>
+<p><strong>(a)</strong> 设通过 <span class="arithmatex">\(r_1\)</span>（<span class="arithmatex">\(A\to C\)</span>）、<span class="arithmatex">\(r_2\)</span>（<span class="arithmatex">\(A\to D\)</span>）的电流分别为 <span class="arithmatex">\(i_1, i_2\)</span>，通过桥支路 <span class="arithmatex">\(r_g\)</span>（<span class="arithmatex">\(C\to D\)</span>）的电流为 <span class="arithmatex">\(I\)</span>。由节点定律知：通过 <span class="arithmatex">\(r_3\)</span>（<span class="arithmatex">\(C\to B\)</span>）的电流为 <span class="arithmatex">\(i_1 - I\)</span>，通过 <span class="arithmatex">\(r_4\)</span>（<span class="arithmatex">\(D\to B\)</span>）的电流为 <span class="arithmatex">\(i_2 + I\)</span>，通过电源干路（<span class="arithmatex">\(B\to A\)</span>）的总电流为 <span class="arithmatex">\(i_1 + i_2\)</span>。
+  对三个独立回路列出基尔霍夫回路方程（KVL）：</p>
+</li>
+<li>
+<p>左三角回路 <span class="arithmatex">\(A \to C \to D \to A\)</span>：<span class="arithmatex">\(-i_1 r_1 - I r_g + i_2 r_2 = 0 \implies i_2 r_2 - i_1 r_1 = I r_g\)</span></p>
+</li>
 <li>右三角回路 <span class="arithmatex">\(C \to B \to D \to C\)</span>：<span class="arithmatex">\(-(i_1 - I)r_3 + (i_2 + I)r_4 + I r_g = 0 \implies -i_1 r_3 + i_2 r_4 + I(r_3 + r_4 + r_g) = 0\)</span></li>
 <li>外侧底回路 <span class="arithmatex">\(A \to D \to B \to A\)</span>：<span class="arithmatex">\(\mathcal{E} - (i_1 + i_2)r_0 - i_2 r_2 - (i_2 + I)r_4 = 0 \implies i_1 r_0 + i_2(r_0 + r_2 + r_4) + I r_4 = \mathcal{E}\)</span></li>
 </ul>
-<p>由式 (1)、(2) 将 <span class="arithmatex">\(i_1, i_2\)</span> 用 <span class="arithmatex">\(I\)</span> 表示并代入式 (3) 消元（或直接应用克莱姆法则 / 戴维南等效定理），解得流过检流计 <span class="arithmatex">\(r_g\)</span> 的电流精确通式为：
-  $$
-  I = \frac{\mathcal{E}(r_2 r_3 - r_1 r_4)}{r_0\left[(r_1 + r_3)(r_2 + r_4) + r_g(r_1 + r_2 + r_3 + r_4)\right] + r_g(r_1 + r_3)(r_2 + r_4) + r_1 r_3(r_2 + r_4) + r_2 r_4(r_1 + r_3)}
-  $$
-- <strong>(b) 电桥平衡条件（Condition for <span class="arithmatex">\(I = 0\)</span>）</strong>：
-  令分子为零，立得电桥平衡充要条件：
-  $$
-  r_2 r_3 - r_1 r_4 = 0 \iff r_1 r_4 = r_2 r_3 \iff \frac{r_1}{r_2} = \frac{r_3}{r_4}
-  $$
-  （物理意义：当上下两条支路的分压比相等时，<span class="arithmatex">\(C, D\)</span> 两点电势相等 <span class="arithmatex">\(V_C = V_D\)</span>，桥支路中无电流通过，且该平衡条件与电源内阻 <span class="arithmatex">\(r_0\)</span> 及检流计内阻 <span class="arithmatex">\(r_g\)</span> 完全无关）。</p>
+<p>由式 (1)、(2) 将 <span class="arithmatex">\(i_1, i_2\)</span> 用 <span class="arithmatex">\(I\)</span> 表示并代入式 (3) 消元（或直接应用克莱姆法则 / 戴维南等效定理），解得流过检流计 <span class="arithmatex">\(r_g\)</span> 的电流精确通式为：</p>
+<div class="arithmatex">\[
+I = \frac{\mathcal{E}(r_2 r_3 - r_1 r_4)}{r_0\left[(r_1 + r_3)(r_2 + r_4) + r_g(r_1 + r_2 + r_3 + r_4)\right] + r_g(r_1 + r_3)(r_2 + r_4) + r_1 r_3(r_2 + r_4) + r_2 r_4(r_1 + r_3)}
+\]</div>
+<ul>
+<li><strong>(b) 电桥平衡条件（Condition for <span class="arithmatex">\(I = 0\)</span>）</strong>：
+  令分子为零，立得电桥平衡充要条件：</li>
+</ul>
+<div class="arithmatex">\[
+r_2 r_3 - r_1 r_4 = 0 \iff r_1 r_4 = r_2 r_3 \iff \frac{r_1}{r_2} = \frac{r_3}{r_4}
+\]</div>
+<p>（物理意义：当上下两条支路的分压比相等时，<span class="arithmatex">\(C, D\)</span> 两点电势相等 <span class="arithmatex">\(V_C = V_D\)</span>，桥支路中无电流通过，且该平衡条件与电源内阻 <span class="arithmatex">\(r_0\)</span> 及检流计内阻 <span class="arithmatex">\(r_g\)</span> 完全无关）。</p>
 </details>
 <details>
 <summary>Exercise 7.4 &amp; 7.5: Single-Loop &amp; Multi-Branch RC Charging Transients（单回路与含分流支路的 RC 暂态充电演化）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 7.4</strong>: Consider the RC circuit in <code>Figure 7.8</code> (an ideal emf <span class="arithmatex">\(\mathcal{E}\)</span>, resistor <span class="arithmatex">\(r_1\)</span>, and capacitor <span class="arithmatex">\(C\)</span> in a single series loop with a switch). The capacitor was not charged before the switch was closed at <span class="arithmatex">\(t = 0\)</span>. Let <span class="arithmatex">\(Q\)</span> be the magnitude of the charge on either plate. What is the time dependence of <span class="arithmatex">\(Q\)</span> at time <span class="arithmatex">\(t &gt; 0\)</span>?
-- <strong>Ex 7.5</strong>: Consider the RC circuit shown in <code>Figure 7.9</code> (bottom branch has ideal emf <span class="arithmatex">\(\mathcal{E}\)</span> in series with <span class="arithmatex">\(r_1\)</span> and switch; middle branch has resistor <span class="arithmatex">\(r_2\)</span> in parallel; top branch has capacitor <span class="arithmatex">\(C\)</span> in series with resistor <span class="arithmatex">\(r_3\)</span>). The capacitor is uncharged when the switch is closed at <span class="arithmatex">\(t = 0\)</span>. Find the time dependence of <span class="arithmatex">\(Q\)</span> for <span class="arithmatex">\(t &gt; 0\)</span>, and its limit as <span class="arithmatex">\(t \to \infty\)</span>.</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 7.4</strong>: Consider the RC circuit in <code>Figure 7.8</code> (an ideal emf <span class="arithmatex">\(\mathcal{E}\)</span>, resistor <span class="arithmatex">\(r_1\)</span>, and capacitor <span class="arithmatex">\(C\)</span> in a single series loop with a switch). The capacitor was not charged before the switch was closed at <span class="arithmatex">\(t = 0\)</span>. Let <span class="arithmatex">\(Q\)</span> be the magnitude of the charge on either plate. What is the time dependence of <span class="arithmatex">\(Q\)</span> at time <span class="arithmatex">\(t &gt; 0\)</span>?</li>
+<li><strong>Ex 7.5</strong>: Consider the RC circuit shown in <code>Figure 7.9</code> (bottom branch has ideal emf <span class="arithmatex">\(\mathcal{E}\)</span> in series with <span class="arithmatex">\(r_1\)</span> and switch; middle branch has resistor <span class="arithmatex">\(r_2\)</span> in parallel; top branch has capacitor <span class="arithmatex">\(C\)</span> in series with resistor <span class="arithmatex">\(r_3\)</span>). The capacitor is uncharged when the switch is closed at <span class="arithmatex">\(t = 0\)</span>. Find the time dependence of <span class="arithmatex">\(Q\)</span> for <span class="arithmatex">\(t &gt; 0\)</span>, and its limit as <span class="arithmatex">\(t \to \infty\)</span>.</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 标准单回路 RC 充电过程（Exercise 7.4）</strong>：
@@ -3844,15 +3880,19 @@ Q(t) = C\mathcal{E}\left(1 - e^{-\frac{t}{r_1 C}}\right) \qquad (t &gt; 0)
 <hr />
 <p><strong>2. 含并联分流电阻的多回路 RC 充电过程（Exercise 7.5，高频必考题型）</strong>：
 设流过电容支路（含 <span class="arithmatex">\(C\)</span> 和 <span class="arithmatex">\(r_3\)</span>）的充电电流为 <span class="arithmatex">\(i_3 = \frac{dQ}{dt}\)</span>，流过中间并联电阻 <span class="arithmatex">\(r_2\)</span> 的电流为 <span class="arithmatex">\(i_2\)</span>。由节点定律，流过底部电源支路（含 <span class="arithmatex">\(\mathcal{E}\)</span> 和 <span class="arithmatex">\(r_1\)</span>）的干路总电流为 <span class="arithmatex">\(i_1 = i_2 + i_3\)</span>。</p>
-<p>列出两个独立回路的基尔霍夫回路方程（KVL）：
-1. 下方回路（含 <span class="arithmatex">\(\mathcal{E}, r_1, r_2\)</span>）：
-   $$
-   \mathcal{E} - (i_2 + i_3)r_1 - i_2 r_2 = 0 \implies i_2 = \frac{\mathcal{E} - i_3 r_1}{r_1 + r_2}
-   $$
-2. 上方外圈回路（或由并联节点电压 <span class="arithmatex">\(V_{\text{node}} = i_2 r_2 = i_3 r_3 + \frac{Q}{C}\)</span>）：
-   $$
-   i_3 r_3 + \frac{Q}{C} = i_2 r_2 = \frac{r_2}{r_1 + r_2}(\mathcal{E} - i_3 r_1)
-   $$</p>
+<p>列出两个独立回路的基尔霍夫回路方程（KVL）：</p>
+<ol>
+<li>下方回路（含 <span class="arithmatex">\(\mathcal{E}, r_1, r_2\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+\mathcal{E} - (i_2 + i_3)r_1 - i_2 r_2 = 0 \implies i_2 = \frac{\mathcal{E} - i_3 r_1}{r_1 + r_2}
+\]</div>
+<ol>
+<li>上方外圈回路（或由并联节点电压 <span class="arithmatex">\(V_{\text{node}} = i_2 r_2 = i_3 r_3 + \frac{Q}{C}\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+i_3 r_3 + \frac{Q}{C} = i_2 r_2 = \frac{r_2}{r_1 + r_2}(\mathcal{E} - i_3 r_1)
+\]</div>
 <p>将含 <span class="arithmatex">\(i_3 = \frac{dQ}{dt}\)</span> 的项移至等式左侧合并：</p>
 <div class="arithmatex">\[
 \left(r_3 + \frac{r_1 r_2}{r_1 + r_2}\right)\frac{dQ}{dt} + \frac{Q}{C} = \frac{r_2}{r_1 + r_2}\mathcal{E}
@@ -3869,166 +3909,198 @@ Q(t) = \frac{r_2}{r_1 + r_2}C\mathcal{E}\left[1 - \exp\left(-\frac{(r_1 + r_2)t}
 </details>
 <details>
 <summary>Exercise 7.6, 7.7 &amp; 7.8: Ammeter/Voltmeter Error Analysis, Grounding Shift &amp; Parallel Batteries（伏安法内外接误差分析、接地点平移与双电池并联充放电）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 7.6</strong>: An unknown resistor <span class="arithmatex">\(R\)</span> is measured with an ammeter (<span class="arithmatex">\(R_A\)</span>) and a voltmeter (<span class="arithmatex">\(R_V\)</span>), powered by a battery (<span class="arithmatex">\(\mathcal{E}, r\)</span>). The measured resistance is <span class="arithmatex">\(R_m = V/i\)</span>. In connection (i) the voltmeter is connected across <span class="arithmatex">\(R\)</span> only (ammeter outside). In connection (ii) the voltmeter is connected across both the ammeter and <span class="arithmatex">\(R\)</span> (ammeter inside).
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li>
+<p><strong>Ex 7.6</strong>: An unknown resistor <span class="arithmatex">\(R\)</span> is measured with an ammeter (<span class="arithmatex">\(R_A\)</span>) and a voltmeter (<span class="arithmatex">\(R_V\)</span>), powered by a battery (<span class="arithmatex">\(\mathcal{E}, r\)</span>). The measured resistance is <span class="arithmatex">\(R_m = V/i\)</span>. In connection (i) the voltmeter is connected across <span class="arithmatex">\(R\)</span> only (ammeter outside). In connection (ii) the voltmeter is connected across both the ammeter and <span class="arithmatex">\(R\)</span> (ammeter inside).
   (a) Find <span class="arithmatex">\(R_m\)</span> for each connection. Does it depend on <span class="arithmatex">\(\mathcal{E}\)</span> or <span class="arithmatex">\(r\)</span>?
-  (b) Find the relative error <span class="arithmatex">\((R_m - R)/R\)</span> for each connection, and the value <span class="arithmatex">\(R^*\)</span> of <span class="arithmatex">\(R\)</span> at which the two errors have equal magnitudes. Which connection gives the smaller error when <span class="arithmatex">\(R &gt; R^*\)</span>?
-- <strong>Ex 7.7</strong>: An ideal emf <span class="arithmatex">\(\mathcal{E} &gt; 0\)</span> is connected between <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span> (arrow from <span class="arithmatex">\(A\)</span> to <span class="arithmatex">\(B\)</span>). Branch 1 from <span class="arithmatex">\(B\)</span> to <span class="arithmatex">\(A\)</span> contains <span class="arithmatex">\(R_1\)</span>, node <span class="arithmatex">\(C\)</span>, and <span class="arithmatex">\(R_2\)</span>; Branch 2 contains <span class="arithmatex">\(R_3\)</span>.
+  (b) Find the relative error <span class="arithmatex">\((R_m - R)/R\)</span> for each connection, and the value <span class="arithmatex">\(R^*\)</span> of <span class="arithmatex">\(R\)</span> at which the two errors have equal magnitudes. Which connection gives the smaller error when <span class="arithmatex">\(R &gt; R^*\)</span>?</p>
+</li>
+<li>
+<p><strong>Ex 7.7</strong>: An ideal emf <span class="arithmatex">\(\mathcal{E} &gt; 0\)</span> is connected between <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span> (arrow from <span class="arithmatex">\(A\)</span> to <span class="arithmatex">\(B\)</span>). Branch 1 from <span class="arithmatex">\(B\)</span> to <span class="arithmatex">\(A\)</span> contains <span class="arithmatex">\(R_1\)</span>, node <span class="arithmatex">\(C\)</span>, and <span class="arithmatex">\(R_2\)</span>; Branch 2 contains <span class="arithmatex">\(R_3\)</span>.
   (a) Find <span class="arithmatex">\(i_{12}\)</span>, <span class="arithmatex">\(i_3\)</span>, <span class="arithmatex">\(i\)</span>, and <span class="arithmatex">\(R_{\text{eq}} = \mathcal{E}/i\)</span>.
   (b) Node <span class="arithmatex">\(A\)</span> is grounded; find <span class="arithmatex">\(V_A, V_B, V_C\)</span>. The ground is then moved from <span class="arithmatex">\(A\)</span> to <span class="arithmatex">\(C\)</span>; find the three potentials again. Which quantities in (a) change?
-  (c) Show that the power supplied by <span class="arithmatex">\(\mathcal{E}\)</span> equals the total power dissipated in the three resistors.
-- <strong>Ex 7.8</strong>: Two batteries (<span class="arithmatex">\(\mathcal{E}_1, r_1\)</span>) and (<span class="arithmatex">\(\mathcal{E}_2, r_2\)</span>) are connected in parallel with their positive terminals joined to one end of a load resistor <span class="arithmatex">\(R &gt; 0\)</span>.
+  (c) Show that the power supplied by <span class="arithmatex">\(\mathcal{E}\)</span> equals the total power dissipated in the three resistors.</p>
+</li>
+<li>
+<p><strong>Ex 7.8</strong>: Two batteries (<span class="arithmatex">\(\mathcal{E}_1, r_1\)</span>) and (<span class="arithmatex">\(\mathcal{E}_2, r_2\)</span>) are connected in parallel with their positive terminals joined to one end of a load resistor <span class="arithmatex">\(R &gt; 0\)</span>.
   (a) Find the current <span class="arithmatex">\(i_R\)</span> through <span class="arithmatex">\(R\)</span>, and the current <span class="arithmatex">\(i_2\)</span> leaving battery 2.
   (b) Find the condition on <span class="arithmatex">\(\mathcal{E}_2\)</span> under which battery 2 is being charged (<span class="arithmatex">\(i_2 &lt; 0\)</span>). What does the condition become when <span class="arithmatex">\(R \to \infty\)</span> and when <span class="arithmatex">\(\mathcal{E}_1 = \mathcal{E}_2\)</span>?</p>
+</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 伏安法测电阻的电流表外接法 (i) 与内接法 (ii) 误差分析（Exercise 7.6）</strong>：</p>
 <ul>
 <li><strong>(a)</strong></li>
-<li><strong>接法 (i)（电流表外接法，电压表直接并联在 <span class="arithmatex">\(R\)</span> 两端）</strong>：电压表读数 <span class="arithmatex">\(V\)</span> 为 <span class="arithmatex">\(R\)</span> 两端真实电压，但电流表读数 <span class="arithmatex">\(i = i_R + i_V = \frac{V}{R} + \frac{V}{R_V}\)</span> 包含了电压表的分流。故测量值为：
-    $$
-    R_m^{(i)} = \frac{V}{i} = \frac{1}{\frac{1}{R} + \frac{1}{R_V}} = \frac{R R_V}{R + R_V}
-    $$</li>
-<li><strong>接法 (ii)（电流表内接法，电压表跨接在电流表和 <span class="arithmatex">\(R\)</span> 串联整体两端）</strong>：电流表读数 <span class="arithmatex">\(i\)</span> 为流过 <span class="arithmatex">\(R\)</span> 的真实电流，但电压表读数 <span class="arithmatex">\(V = i(R + R_A)\)</span> 包含了电流表的分压。故测量值为：
-    $$
-    R_m^{(ii)} = \frac{V}{i} = R + R_A
-    $$
-  两种接法下的 <span class="arithmatex">\(R_m\)</span> <strong>均与电源电动势 <span class="arithmatex">\(\mathcal{E}\)</span> 和电源内阻 <span class="arithmatex">\(r\)</span> 完全无关</strong>。</li>
+<li><strong>接法 (i)（电流表外接法，电压表直接并联在 <span class="arithmatex">\(R\)</span> 两端）</strong>：电压表读数 <span class="arithmatex">\(V\)</span> 为 <span class="arithmatex">\(R\)</span> 两端真实电压，但电流表读数 <span class="arithmatex">\(i = i_R + i_V = \frac{V}{R} + \frac{V}{R_V}\)</span> 包含了电压表的分流。故测量值为：</li>
+</ul>
+<div class="arithmatex">\[
+R_m^{(i)} = \frac{V}{i} = \frac{1}{\frac{1}{R} + \frac{1}{R_V}} = \frac{R R_V}{R + R_V}
+\]</div>
+<ul>
+<li><strong>接法 (ii)（电流表内接法，电压表跨接在电流表和 <span class="arithmatex">\(R\)</span> 串联整体两端）</strong>：电流表读数 <span class="arithmatex">\(i\)</span> 为流过 <span class="arithmatex">\(R\)</span> 的真实电流，但电压表读数 <span class="arithmatex">\(V = i(R + R_A)\)</span> 包含了电流表的分压。故测量值为：</li>
+</ul>
+<div class="arithmatex">\[
+R_m^{(ii)} = \frac{V}{i} = R + R_A
+\]</div>
+<p>两种接法下的 <span class="arithmatex">\(R_m\)</span> <strong>均与电源电动势 <span class="arithmatex">\(\mathcal{E}\)</span> 和电源内阻 <span class="arithmatex">\(r\)</span> 完全无关</strong>。</p>
+<ul>
 <li><strong>(b) 相对误差与临界电阻 <span class="arithmatex">\(R^*\)</span></strong>：</li>
 <li>接法 (i) 相对误差（测量值偏小）：<span class="arithmatex">\(\delta_{(i)} = \dfrac{R_m^{(i)} - R}{R} = -\dfrac{R}{R + R_V}\)</span>；</li>
 <li>接法 (ii) 相对误差（测量值偏大）：<span class="arithmatex">\(\delta_{(ii)} = \dfrac{R_m^{(ii)} - R}{R} = +\dfrac{R_A}{R}\)</span>。
-  令两者绝对值相等：
-  $$
-  \frac{R^<em>}{R^</em> + R_V} = \frac{R_A}{R^<em>} \implies (R^</em>)^2 - R_A R^* - R_A R_V = 0 \implies R^* = \frac{R_A + \sqrt{R_A^2 + 4R_A R_V}}{2} \quad (\approx \sqrt{R_A R_V})
-  $$
-  当待测电阻较大（<strong><span class="arithmatex">\(R &gt; R^*\)</span></strong>）时，<span class="arithmatex">\(\delta_{(ii)} = \frac{R_A}{R}\)</span> 随 <span class="arithmatex">\(R\)</span> 增大而减小，而 <span class="arithmatex">\(|\delta_{(i)}|\)</span> 随 <span class="arithmatex">\(R\)</span> 增大而增大，故<strong>接法 (ii)（电流表内接法）的误差更小</strong>（口诀：“大内偏大，小外偏小”）。</li>
+  令两者绝对值相等：</li>
 </ul>
+<div class="arithmatex">\[
+\frac{R^*}{R^* + R_V} = \frac{R_A}{R^*} \implies (R^*)^2 - R_A R^* - R_A R_V = 0 \implies R^* = \frac{R_A + \sqrt{R_A^2 + 4R_A R_V}}{2} \quad (\approx \sqrt{R_A R_V})
+\]</div>
+<p>当待测电阻较大（<strong><span class="arithmatex">\(R &gt; R^*\)</span></strong>）时，<span class="arithmatex">\(\delta_{(ii)} = \frac{R_A}{R}\)</span> 随 <span class="arithmatex">\(R\)</span> 增大而减小，而 <span class="arithmatex">\(|\delta_{(i)}|\)</span> 随 <span class="arithmatex">\(R\)</span> 增大而增大，故<strong>接法 (ii)（电流表内接法）的误差更小</strong>（口诀：“大内偏大，小外偏小”）。</p>
 <hr />
 <p><strong>2. 双支路并联电路、接地点平移与功率平衡验证（Exercise 7.7）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> <span class="arithmatex">\(A, B\)</span> 间电势差为 <span class="arithmatex">\(\mathcal{E}\)</span>。支路 1 总电阻为 <span class="arithmatex">\(R_1 + R_2\)</span>，支路 2 电阻为 <span class="arithmatex">\(R_3\)</span>：
-  $$
-  i_{12} = \frac{\mathcal{E}}{R_1 + R_2}, \qquad i_3 = \frac{\mathcal{E}}{R_3}, \qquad i = i_{12} + i_3 = \mathcal{E}\left(\frac{1}{R_1 + R_2} + \frac{1}{R_3}\right), \qquad R_{\text{eq}} = \frac{(R_1 + R_2)R_3}{R_1 + R_2 + R_3}
-  $$</li>
+<li><strong>(a)</strong> <span class="arithmatex">\(A, B\)</span> 间电势差为 <span class="arithmatex">\(\mathcal{E}\)</span>。支路 1 总电阻为 <span class="arithmatex">\(R_1 + R_2\)</span>，支路 2 电阻为 <span class="arithmatex">\(R_3\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+i_{12} = \frac{\mathcal{E}}{R_1 + R_2}, \qquad i_3 = \frac{\mathcal{E}}{R_3}, \qquad i = i_{12} + i_3 = \mathcal{E}\left(\frac{1}{R_1 + R_2} + \frac{1}{R_3}\right), \qquad R_{\text{eq}} = \frac{(R_1 + R_2)R_3}{R_1 + R_2 + R_3}
+\]</div>
+<ul>
 <li><strong>(b) 接地点平移</strong>：</li>
 <li>当节点 <span class="arithmatex">\(A\)</span> 接地时：<span class="arithmatex">\(V_A = 0\)</span>，<span class="arithmatex">\(V_B = \mathcal{E}\)</span>，<span class="arithmatex">\(V_C = V_A + i_{12} R_2 = \dfrac{R_2}{R_1 + R_2}\mathcal{E}\)</span>。</li>
-<li>当接地点移至节点 <span class="arithmatex">\(C\)</span> 时（所有节点电势整体平移 <span class="arithmatex">\(-\frac{R_2}{R_1 + R_2}\mathcal{E}\)</span>）：
-    $$
-    V_C' = 0, \qquad V_A' = -\frac{R_2}{R_1 + R_2}\mathcal{E}, \qquad V_B' = +\frac{R_1}{R_1 + R_2}\mathcal{E}
-    $$
-  <strong>(a) 中求出的所有电流（<span class="arithmatex">\(i_{12}, i_3, i\)</span>）以及等效电阻 <span class="arithmatex">\(R_{\text{eq}}\)</span> 均完全不变</strong>（因为电流只取决于电势差，与电势零点的选取无关）。</li>
-<li><strong>(c) 功率守恒验证</strong>：
-  三个电阻耗散的总热功率为：
-  $$
-  P_{\text{diss}} = i_{12}^2 R_1 + i_{12}^2 R_2 + i_3^2 R_3 = i_{12}^2(R_1 + R_2) + i_3^2 R_3 = \frac{\mathcal{E}^2}{R_1 + R_2} + \frac{\mathcal{E}^2}{R_3} = \mathcal{E}(i_{12} + i_3) = i\mathcal{E} = P_{\text{emf}}
-  $$</li>
+<li>当接地点移至节点 <span class="arithmatex">\(C\)</span> 时（所有节点电势整体平移 <span class="arithmatex">\(-\frac{R_2}{R_1 + R_2}\mathcal{E}\)</span>）：</li>
 </ul>
+<div class="arithmatex">\[
+V_C' = 0, \qquad V_A' = -\frac{R_2}{R_1 + R_2}\mathcal{E}, \qquad V_B' = +\frac{R_1}{R_1 + R_2}\mathcal{E}
+\]</div>
+<p><strong>(a) 中求出的所有电流（<span class="arithmatex">\(i_{12}, i_3, i\)</span>）以及等效电阻 <span class="arithmatex">\(R_{\text{eq}}\)</span> 均完全不变</strong>（因为电流只取决于电势差，与电势零点的选取无关）。</p>
+<ul>
+<li><strong>(c) 功率守恒验证</strong>：
+  三个电阻耗散的总热功率为：</li>
+</ul>
+<div class="arithmatex">\[
+P_{\text{diss}} = i_{12}^2 R_1 + i_{12}^2 R_2 + i_3^2 R_3 = i_{12}^2(R_1 + R_2) + i_3^2 R_3 = \frac{\mathcal{E}^2}{R_1 + R_2} + \frac{\mathcal{E}^2}{R_3} = \mathcal{E}(i_{12} + i_3) = i\mathcal{E} = P_{\text{emf}}
+\]</div>
 <hr />
 <p><strong>3. 双电池并联供电与电池反充条件（Exercise 7.8）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 设两电池正极汇合端与负极汇合端（即负载电阻 <span class="arithmatex">\(R\)</span> 两端）的电势差为 <span class="arithmatex">\(V = i_R R\)</span>。由回路定律知两电池支路的电流分别为 <span class="arithmatex">\(i_1 = \frac{\mathcal{E}_1 - i_R R}{r_1}\)</span> 和 <span class="arithmatex">\(i_2 = \frac{\mathcal{E}_2 - i_R R}{r_2}\)</span>。代入节点定律 <span class="arithmatex">\(i_R = i_1 + i_2\)</span>：
-  $$
-  i_R = \frac{\mathcal{E}_1}{r_1} + \frac{\mathcal{E}_2}{r_2} - i_R R\left(\frac{1}{r_1} + \frac{1}{r_2}\right) \implies i_R = \frac{\mathcal{E}_1 r_2 + \mathcal{E}_2 r_1}{r_1 r_2 + R(r_1 + r_2)}
-  $$
-  将 <span class="arithmatex">\(i_R\)</span> 代回 <span class="arithmatex">\(i_2 = \frac{\mathcal{E}_2 - i_R R}{r_2}\)</span> 通分化简，得流过电池 2 的电流：
-  $$
-  i_2 = \frac{\mathcal{E}_2(r_1 + R) - \mathcal{E}_1 R}{r_1 r_2 + R(r_1 + r_2)}
-  $$</li>
+<li><strong>(a)</strong> 设两电池正极汇合端与负极汇合端（即负载电阻 <span class="arithmatex">\(R\)</span> 两端）的电势差为 <span class="arithmatex">\(V = i_R R\)</span>。由回路定律知两电池支路的电流分别为 <span class="arithmatex">\(i_1 = \frac{\mathcal{E}_1 - i_R R}{r_1}\)</span> 和 <span class="arithmatex">\(i_2 = \frac{\mathcal{E}_2 - i_R R}{r_2}\)</span>。代入节点定律 <span class="arithmatex">\(i_R = i_1 + i_2\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+i_R = \frac{\mathcal{E}_1}{r_1} + \frac{\mathcal{E}_2}{r_2} - i_R R\left(\frac{1}{r_1} + \frac{1}{r_2}\right) \implies i_R = \frac{\mathcal{E}_1 r_2 + \mathcal{E}_2 r_1}{r_1 r_2 + R(r_1 + r_2)}
+\]</div>
+<p>将 <span class="arithmatex">\(i_R\)</span> 代回 <span class="arithmatex">\(i_2 = \frac{\mathcal{E}_2 - i_R R}{r_2}\)</span> 通分化简，得流过电池 2 的电流：</p>
+<div class="arithmatex">\[
+i_2 = \frac{\mathcal{E}_2(r_1 + R) - \mathcal{E}_1 R}{r_1 r_2 + R(r_1 + r_2)}
+\]</div>
+<ul>
 <li><strong>(b) 电池 2 被充电的条件（<span class="arithmatex">\(i_2 &lt; 0\)</span>）</strong>：
-  由于分母恒正，令分子小于零即得：
-  $$
-  \mathcal{E}_2 &lt; \frac{R}{r_1 + R}\mathcal{E}_1
-  $$</li>
+  由于分母恒正，令分子小于零即得：</li>
+</ul>
+<div class="arithmatex">\[
+\mathcal{E}_2 &lt; \frac{R}{r_1 + R}\mathcal{E}_1
+\]</div>
+<ul>
 <li>当移除外负载（<span class="arithmatex">\(R \to \infty\)</span>）时：<span class="arithmatex">\(\frac{R}{r_1 + R} \to 1\)</span>，条件简化为 <span class="arithmatex">\(\mathcal{E}_2 &lt; \mathcal{E}_1\)</span>（高电动势电池直接给低电动势电池充电）；</li>
 <li>当 <span class="arithmatex">\(\mathcal{E}_1 = \mathcal{E}_2\)</span> 时：由于 <span class="arithmatex">\(\frac{R}{r_1 + R} &lt; 1\)</span>，不等式 <span class="arithmatex">\(\mathcal{E}_2 &lt; \frac{R}{r_1 + R}\mathcal{E}_2\)</span> 绝无可能成立，即两个相同电动势的电池并联接负载时绝不会发生相互反充。</li>
 </ul>
 </details>
 <details>
 <summary>Exercise 7.9 &amp; 7.10: Capacitor Plate Force via Virtual Work &amp; Two-Capacitor Discharge（虚功原理求极板引力及双电容放电能量损耗）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 7.9</strong>: A parallel-plate capacitor in vacuum has plates of area <span class="arithmatex">\(S\)</span> separated by <span class="arithmatex">\(x\)</span>. The lower plate is fixed, and the upper plate is moved slowly by <span class="arithmatex">\(dx\)</span>. Let <span class="arithmatex">\(F\)</span> be the electric force on the upper plate (positive in the direction of increasing <span class="arithmatex">\(x\)</span>).
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li>
+<p><strong>Ex 7.9</strong>: A parallel-plate capacitor in vacuum has plates of area <span class="arithmatex">\(S\)</span> separated by <span class="arithmatex">\(x\)</span>. The lower plate is fixed, and the upper plate is moved slowly by <span class="arithmatex">\(dx\)</span>. Let <span class="arithmatex">\(F\)</span> be the electric force on the upper plate (positive in the direction of increasing <span class="arithmatex">\(x\)</span>).
   (a) The plates are isolated and carry charges <span class="arithmatex">\(\pm q\)</span>. Find <span class="arithmatex">\(U(x)\)</span>, and from the change of <span class="arithmatex">\(U\)</span> in <span class="arithmatex">\(dx\)</span>, find <span class="arithmatex">\(F\)</span>.
-  (b) The plates are instead connected to an ideal battery that keeps their potential difference at <span class="arithmatex">\(V\)</span>. Find <span class="arithmatex">\(U(x)\)</span>, and the work <span class="arithmatex">\(dW_b\)</span> done by the battery when <span class="arithmatex">\(x\)</span> increases by <span class="arithmatex">\(dx\)</span>. Explain why <span class="arithmatex">\(F = -dU/dx\)</span> now gives the wrong sign, find <span class="arithmatex">\(F\)</span> from energy conservation, and compare with (a).
-- <strong>Ex 7.10</strong>: Two ideal capacitors <span class="arithmatex">\(C_1, C_2\)</span> have their lower plates joined (<span class="arithmatex">\(V = 0\)</span>). Initially their upper plates are isolated at potentials <span class="arithmatex">\(V_1 &gt; V_2 \ge 0\)</span> (charges <span class="arithmatex">\(C_1 V_1\)</span> and <span class="arithmatex">\(C_2 V_2\)</span>). At <span class="arithmatex">\(t = 0\)</span> a switch joins the two upper plates through a resistor <span class="arithmatex">\(R &gt; 0\)</span>.
+  (b) The plates are instead connected to an ideal battery that keeps their potential difference at <span class="arithmatex">\(V\)</span>. Find <span class="arithmatex">\(U(x)\)</span>, and the work <span class="arithmatex">\(dW_b\)</span> done by the battery when <span class="arithmatex">\(x\)</span> increases by <span class="arithmatex">\(dx\)</span>. Explain why <span class="arithmatex">\(F = -dU/dx\)</span> now gives the wrong sign, find <span class="arithmatex">\(F\)</span> from energy conservation, and compare with (a).</p>
+</li>
+<li>
+<p><strong>Ex 7.10</strong>: Two ideal capacitors <span class="arithmatex">\(C_1, C_2\)</span> have their lower plates joined (<span class="arithmatex">\(V = 0\)</span>). Initially their upper plates are isolated at potentials <span class="arithmatex">\(V_1 &gt; V_2 \ge 0\)</span> (charges <span class="arithmatex">\(C_1 V_1\)</span> and <span class="arithmatex">\(C_2 V_2\)</span>). At <span class="arithmatex">\(t = 0\)</span> a switch joins the two upper plates through a resistor <span class="arithmatex">\(R &gt; 0\)</span>.
   (a) Using charge conservation, find the final common potential <span class="arithmatex">\(V_f\)</span> and final charges <span class="arithmatex">\(q_1, q_2\)</span>.
   (b) Find <span class="arithmatex">\(i(t)\)</span>, <span class="arithmatex">\(q_1(t)\)</span>, <span class="arithmatex">\(q_2(t)\)</span> for <span class="arithmatex">\(t \ge 0\)</span>, and the time constant <span class="arithmatex">\(\tau\)</span>.
   (c) Find the initial energy <span class="arithmatex">\(U_i\)</span>, final energy <span class="arithmatex">\(U_f\)</span>, and heat <span class="arithmatex">\(H = \int_0^\infty i^2 R\,dt\)</span> produced in <span class="arithmatex">\(R\)</span>. Show that <span class="arithmatex">\(H = U_i - U_f\)</span>, and that <span class="arithmatex">\(H\)</span> does not depend on <span class="arithmatex">\(R\)</span>.</p>
+</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 平行板电容器极板间引力的虚功原理分析：孤立恒流源 vs. 恒压源（Exercise 7.9，经典必考压轴题）</strong>：</p>
 <ul>
 <li><strong>(a) 极板孤立（电荷量 <span class="arithmatex">\(q\)</span> 恒定）</strong>：
-  电容为 <span class="arithmatex">\(C(x) = \frac{\epsilon_0 S}{x}\)</span>，故储存的静电能为：
-  $$
-  U(x) = \frac{q^2}{2C(x)} = \frac{q^2 x}{2\epsilon_0 S}
-  $$
-  由于系统与外界无电荷及电能交换，当上极板缓慢移动 <span class="arithmatex">\(dx\)</span> 时，电场力对上极板所做的功等于系统静电能的减少量 <span class="arithmatex">\(F\,dx = -dU\)</span>：
-  $$
-  F = -\frac{dU}{dx} = -\frac{q^2}{2\epsilon_0 S} \qquad (\text{负号表示上极板受到向下的吸引力})
-  $$
-  <em>（注：这与第五章 Exercise 5.7 由静电压强 <span class="arithmatex">\(P = \frac{\sigma^2}{2\epsilon_0}\)</span> 乘以面积 <span class="arithmatex">\(S\)</span> 得到的结果完全一致！）</em></li>
-<li><strong>(b) 极板接恒压电源（电压 <span class="arithmatex">\(V\)</span> 恒定）</strong>：
-  此时储存的静电能写为：
-  $$
-  U(x) = \frac{1}{2}C(x)V^2 = \frac{\epsilon_0 S V^2}{2x}
-  $$
-  当间距 <span class="arithmatex">\(x\)</span> 增大 <span class="arithmatex">\(dx\)</span> 时，电容减小 <span class="arithmatex">\(dC = -\frac{\epsilon_0 S}{x^2}dx\)</span>，极板上的电荷量变化为 <span class="arithmatex">\(dq = V\,dC = -\frac{\epsilon_0 S V}{x^2}dx &lt; 0\)</span>（即有电荷 <span class="arithmatex">\(|dq|\)</span> 退回电源，电源做负功）。电源在此过程中所做的功为：
-  $$
-  dW_b = V\,dq = -\frac{\epsilon_0 S V^2}{x^2}dx = 2\,dU
-  $$
-  <strong>为什么此时 <span class="arithmatex">\(F = -dU/dx\)</span> 会给出错误的正号？</strong>
-  因为公式 <span class="arithmatex">\(F = -dU/dx\)</span> 仅适用于<strong>孤立系统</strong>（无外界电源做功 <span class="arithmatex">\(dW_b = 0\)</span>）。当连接电源时，系统不再孤立！由完整的功能原理（外力做功 <span class="arithmatex">\(F_{\text{ext}}\,dx = -F\,dx\)</span> 加上电源做功 <span class="arithmatex">\(dW_b\)</span> 等于储能变化 <span class="arithmatex">\(dU\)</span>）：
-  $$
-  -F\,dx + dW_b = dU \implies F = \frac{dW_b - dU}{dx} = -\frac{\epsilon_0 S V^2}{2x^2} = -\frac{q^2}{2\epsilon_0 S}
-  $$
-  可以看到，计入电源做功 <span class="arithmatex">\(dW_b = 2\,dU\)</span> 后，实际的静电力 <span class="arithmatex">\(F\)</span> 与 (a) 中完全相同（因为瞬时静电力仅取决于当时的极板电荷状态，与极板是否连着导线无关）。</li>
+  电容为 <span class="arithmatex">\(C(x) = \frac{\epsilon_0 S}{x}\)</span>，故储存的静电能为：</li>
 </ul>
+<div class="arithmatex">\[
+U(x) = \frac{q^2}{2C(x)} = \frac{q^2 x}{2\epsilon_0 S}
+\]</div>
+<p>由于系统与外界无电荷及电能交换，当上极板缓慢移动 <span class="arithmatex">\(dx\)</span> 时，电场力对上极板所做的功等于系统静电能的减少量 <span class="arithmatex">\(F\,dx = -dU\)</span>：</p>
+<div class="arithmatex">\[
+F = -\frac{dU}{dx} = -\frac{q^2}{2\epsilon_0 S} \qquad (\text{负号表示上极板受到向下的吸引力})
+\]</div>
+<p><em>（注：这与第五章 Exercise 5.7 由静电压强 <span class="arithmatex">\(P = \frac{\sigma^2}{2\epsilon_0}\)</span> 乘以面积 <span class="arithmatex">\(S\)</span> 得到的结果完全一致！）</em></p>
+<ul>
+<li><strong>(b) 极板接恒压电源（电压 <span class="arithmatex">\(V\)</span> 恒定）</strong>：
+  此时储存的静电能写为：</li>
+</ul>
+<div class="arithmatex">\[
+U(x) = \frac{1}{2}C(x)V^2 = \frac{\epsilon_0 S V^2}{2x}
+\]</div>
+<p>当间距 <span class="arithmatex">\(x\)</span> 增大 <span class="arithmatex">\(dx\)</span> 时，电容减小 <span class="arithmatex">\(dC = -\frac{\epsilon_0 S}{x^2}dx\)</span>，极板上的电荷量变化为 <span class="arithmatex">\(dq = V\,dC = -\frac{\epsilon_0 S V}{x^2}dx &lt; 0\)</span>（即有电荷 <span class="arithmatex">\(|dq|\)</span> 退回电源，电源做负功）。电源在此过程中所做的功为：</p>
+<div class="arithmatex">\[
+dW_b = V\,dq = -\frac{\epsilon_0 S V^2}{x^2}dx = 2\,dU
+\]</div>
+<p><strong>为什么此时 <span class="arithmatex">\(F = -dU/dx\)</span> 会给出错误的正号？</strong>
+  因为公式 <span class="arithmatex">\(F = -dU/dx\)</span> 仅适用于<strong>孤立系统</strong>（无外界电源做功 <span class="arithmatex">\(dW_b = 0\)</span>）。当连接电源时，系统不再孤立！由完整的功能原理（外力做功 <span class="arithmatex">\(F_{\text{ext}}\,dx = -F\,dx\)</span> 加上电源做功 <span class="arithmatex">\(dW_b\)</span> 等于储能变化 <span class="arithmatex">\(dU\)</span>）：</p>
+<div class="arithmatex">\[
+-F\,dx + dW_b = dU \implies F = \frac{dW_b - dU}{dx} = -\frac{\epsilon_0 S V^2}{2x^2} = -\frac{q^2}{2\epsilon_0 S}
+\]</div>
+<p>可以看到，计入电源做功 <span class="arithmatex">\(dW_b = 2\,dU\)</span> 后，实际的静电力 <span class="arithmatex">\(F\)</span> 与 (a) 中完全相同（因为瞬时静电力仅取决于当时的极板电荷状态，与极板是否连着导线无关）。</p>
 <hr />
 <p><strong>2. 双电容器通过电阻互连放电的暂态演化与能量耗散（Exercise 7.10）</strong>：</p>
 <ul>
 <li><strong>(a) 最终稳态电压 <span class="arithmatex">\(V_f\)</span> 与最终电荷</strong>：
-  由两上极板总电荷守恒，任意时刻均有 <span class="arithmatex">\(q_1(t) + q_2(t) = C_1 V_1 + C_2 V_2\)</span>。当 <span class="arithmatex">\(t \to \infty\)</span> 达到稳态时，电流降为零，两电容上极板达到共同电势 <span class="arithmatex">\(V_f\)</span>：
-  $$
-  (C_1 + C_2)V_f = C_1 V_1 + C_2 V_2 \implies V_f = \frac{C_1 V_1 + C_2 V_2}{C_1 + C_2}
-  $$
-  最终电荷量分别为 <span class="arithmatex">\(q_1(\infty) = C_1 V_f = \dfrac{C_1(C_1 V_1 + C_2 V_2)}{C_1 + C_2}\)</span>，<span class="arithmatex">\(q_2(\infty) = C_2 V_f = \dfrac{C_2(C_1 V_1 + C_2 V_2)}{C_1 + C_2}\)</span>。</li>
+  由两上极板总电荷守恒，任意时刻均有 <span class="arithmatex">\(q_1(t) + q_2(t) = C_1 V_1 + C_2 V_2\)</span>。当 <span class="arithmatex">\(t \to \infty\)</span> 达到稳态时，电流降为零，两电容上极板达到共同电势 <span class="arithmatex">\(V_f\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+(C_1 + C_2)V_f = C_1 V_1 + C_2 V_2 \implies V_f = \frac{C_1 V_1 + C_2 V_2}{C_1 + C_2}
+\]</div>
+<p>最终电荷量分别为 <span class="arithmatex">\(q_1(\infty) = C_1 V_f = \dfrac{C_1(C_1 V_1 + C_2 V_2)}{C_1 + C_2}\)</span>，<span class="arithmatex">\(q_2(\infty) = C_2 V_f = \dfrac{C_2(C_1 V_1 + C_2 V_2)}{C_1 + C_2}\)</span>。</p>
+<ul>
 <li><strong>(b) 暂态电流 <span class="arithmatex">\(i(t)\)</span>、电荷 <span class="arithmatex">\(q_1(t), q_2(t)\)</span> 与时间常数 <span class="arithmatex">\(\tau\)</span></strong>：
-  由于电流 <span class="arithmatex">\(i(t)\)</span> 从 <span class="arithmatex">\(C_1\)</span> 上极板流向 <span class="arithmatex">\(C_2\)</span> 上极板，故有：
-  $$
-  i(t) = -\frac{dq_1}{dt} = +\frac{dq_2}{dt}
-  $$
-  对闭合回路应用基尔霍夫回路定律（KVL）：
-  $$
-  \frac{q_1(t)}{C_1} - i(t)R - \frac{q_2(t)}{C_2} = 0
-  $$
-  两边对时间 <span class="arithmatex">\(t\)</span> 求导，并将 <span class="arithmatex">\(\frac{dq_1}{dt} = -i, \ \frac{dq_2}{dt} = +i\)</span> 代入：
-  $$
-  R\frac{di}{dt} + \left(\frac{1}{C_1} + \frac{1}{C_2}\right)i = 0 \implies \frac{di}{dt} + \frac{i}{\tau} = 0, \qquad \text{其中等效时间常数 } \tau = \frac{C_1 C_2}{C_1 + C_2}R = C_{\text{series}}R
-  $$
-  结合初始电流 <span class="arithmatex">\(i(0) = \frac{V_1 - V_2}{R}\)</span>，立即解得：
-  $$
-  i(t) = \frac{V_1 - V_2}{R} e^{-t/\tau}
-  $$
-  对 <span class="arithmatex">\(i(t)\)</span> 积分可得两极板电荷量随时间的演化：
-  $$
-  \begin{aligned}
-  q_1(t) &amp;= C_1 V_1 - \int_0^t i(t')\,dt' = \frac{C_1(C_1 V_1 + C_2 V_2)}{C_1 + C_2} + \frac{C_1 C_2(V_1 - V_2)}{C_1 + C_2} e^{-t/\tau} \
-  q_2(t) &amp;= C_2 V_2 + \int_0^t i(t')\,dt' = \frac{C_2(C_1 V_1 + C_2 V_2)}{C_1 + C_2} - \frac{C_1 C_2(V_1 - V_2)}{C_1 + C_2} e^{-t/\tau}
-  \end{aligned}
-  $$</li>
+  由于电流 <span class="arithmatex">\(i(t)\)</span> 从 <span class="arithmatex">\(C_1\)</span> 上极板流向 <span class="arithmatex">\(C_2\)</span> 上极板，故有：</li>
+</ul>
+<div class="arithmatex">\[
+i(t) = -\frac{dq_1}{dt} = +\frac{dq_2}{dt}
+\]</div>
+<p>对闭合回路应用基尔霍夫回路定律（KVL）：</p>
+<div class="arithmatex">\[
+\frac{q_1(t)}{C_1} - i(t)R - \frac{q_2(t)}{C_2} = 0
+\]</div>
+<p>两边对时间 <span class="arithmatex">\(t\)</span> 求导，并将 <span class="arithmatex">\(\frac{dq_1}{dt} = -i, \ \frac{dq_2}{dt} = +i\)</span> 代入：</p>
+<div class="arithmatex">\[
+R\frac{di}{dt} + \left(\frac{1}{C_1} + \frac{1}{C_2}\right)i = 0 \implies \frac{di}{dt} + \frac{i}{\tau} = 0, \qquad \text{其中等效时间常数 } \tau = \frac{C_1 C_2}{C_1 + C_2}R = C_{\text{series}}R
+\]</div>
+<p>结合初始电流 <span class="arithmatex">\(i(0) = \frac{V_1 - V_2}{R}\)</span>，立即解得：</p>
+<div class="arithmatex">\[
+i(t) = \frac{V_1 - V_2}{R} e^{-t/\tau}
+\]</div>
+<p>对 <span class="arithmatex">\(i(t)\)</span> 积分可得两极板电荷量随时间的演化：</p>
+<div class="arithmatex">\[
+\begin{aligned}
+q_1(t) &amp;= C_1 V_1 - \int_0^t i(t')\,dt' = \frac{C_1(C_1 V_1 + C_2 V_2)}{C_1 + C_2} + \frac{C_1 C_2(V_1 - V_2)}{C_1 + C_2} e^{-t/\tau} \\
+q_2(t) &amp;= C_2 V_2 + \int_0^t i(t')\,dt' = \frac{C_2(C_1 V_1 + C_2 V_2)}{C_1 + C_2} - \frac{C_1 C_2(V_1 - V_2)}{C_1 + C_2} e^{-t/\tau}
+\end{aligned}
+\]</div>
+<ul>
 <li><strong>(c) 初始储能、终态储能与电阻焦耳热积分</strong>：</li>
 <li>初始总静电能：<span class="arithmatex">\(U_i = \frac{1}{2}C_1 V_1^2 + \frac{1}{2}C_2 V_2^2\)</span>；</li>
 <li>终态总静电能：<span class="arithmatex">\(U_f = \frac{1}{2}(C_1 + C_2)V_f^2 = \frac{(C_1 V_1 + C_2 V_2)^2}{2(C_1 + C_2)}\)</span>；</li>
-<li>直接积分计算电阻 <span class="arithmatex">\(R\)</span> 上产生的总焦耳热 <span class="arithmatex">\(H\)</span>：
-    $$
-    H = \int_0^\infty i^2(t) R\,dt = \frac{(V_1 - V_2)^2}{R} \int_0^\infty e^{-2t/\tau}\,dt = \frac{(V_1 - V_2)^2}{R} \cdot \frac{\tau}{2} = \frac{1}{2}\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2
-    $$
-  另一方面，计算初末静电能之差：
-  $$
-  U_i - U_f = \frac{1}{2}C_1 V_1^2 + \frac{1}{2}C_2 V_2^2 - \frac{(C_1 V_1 + C_2 V_2)^2}{2(C_1 + C_2)} = \frac{C_1 C_2(V_1^2 - 2V_1 V_2 + V_2^2)}{2(C_1 + C_2)} = \frac{1}{2}\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2 = H
-  $$
-  由此严格证得 <span class="arithmatex">\(H = U_i - U_f\)</span>，且总耗散热量 <span class="arithmatex">\(H\)</span> <strong>与连接电阻 <span class="arithmatex">\(R\)</span> 的阻值大小完全无关</strong>（<span class="arithmatex">\(R\)</span> 越小，放电峰值电流越大但持续时间 <span class="arithmatex">\(\tau\)</span> 越短，积分总热量恒定不变）。</li>
+<li>直接积分计算电阻 <span class="arithmatex">\(R\)</span> 上产生的总焦耳热 <span class="arithmatex">\(H\)</span>：</li>
 </ul>
+<div class="arithmatex">\[
+H = \int_0^\infty i^2(t) R\,dt = \frac{(V_1 - V_2)^2}{R} \int_0^\infty e^{-2t/\tau}\,dt = \frac{(V_1 - V_2)^2}{R} \cdot \frac{\tau}{2} = \frac{1}{2}\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2
+\]</div>
+<p>另一方面，计算初末静电能之差：</p>
+<div class="arithmatex">\[
+U_i - U_f = \frac{1}{2}C_1 V_1^2 + \frac{1}{2}C_2 V_2^2 - \frac{(C_1 V_1 + C_2 V_2)^2}{2(C_1 + C_2)} = \frac{C_1 C_2(V_1^2 - 2V_1 V_2 + V_2^2)}{2(C_1 + C_2)} = \frac{1}{2}\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2 = H
+\]</div>
+<p>由此严格证得 <span class="arithmatex">\(H = U_i - U_f\)</span>，且总耗散热量 <span class="arithmatex">\(H\)</span> <strong>与连接电阻 <span class="arithmatex">\(R\)</span> 的阻值大小完全无关</strong>（<span class="arithmatex">\(R\)</span> 越小，放电峰值电流越大但持续时间 <span class="arithmatex">\(\tau\)</span> 越短，积分总热量恒定不变）。</p>
 </details>
 
 

@@ -1913,56 +1913,6 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="4 课后作业重点精解 (Homework 09: P9-4)">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1. 极值条件推导
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#2" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. 精确光强化简恒等式
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#3" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3. 数值求解（牛顿迭代法）
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#4-vs" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4. 前三级次极大精确值 vs. 中点近似对比表
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
 </li>
       
     </ul>
@@ -3290,56 +3240,6 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="4 课后作业重点精解 (Homework 09: P9-4)">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1. 极值条件推导
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#2" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. 精确光强化简恒等式
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#3" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3. 数值求解（牛顿迭代法）
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#4-vs" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4. 前三级次极大精确值 vs. 中点近似对比表
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
 </li>
       
     </ul>
@@ -3510,25 +3410,27 @@
 <p><em>图 18.1　单缝衍射第一暗纹的半波带配对相消示意</em></p>
 <p>设平面波（波长 <span class="arithmatex">\(\lambda\)</span>）垂直入射宽为 <span class="arithmatex">\(a\)</span> 的长狭缝，远场条件下（<span class="arithmatex">\(D \gg a\)</span>）各条光线以近似相同的角度 <span class="arithmatex">\(\theta\)</span> 射向屏幕：</p>
 <ol>
-<li><strong>第一级暗纹（<span class="arithmatex">\(m = 1\)</span>）</strong>：将狭缝平分为上下两个宽为 <span class="arithmatex">\(a/2\)</span> 的子带。取上子带顶端光线 <span class="arithmatex">\(r_1\)</span> 与下子带顶端光线 <span class="arithmatex">\(r_2\)</span>，若它们到达屏幕时程差为 <span class="arithmatex">\(\lambda/2\)</span>，则两子带内任意对应位置的光线均成对相消：
-   $$
-   \frac{a}{2}\sin\theta = \frac{\lambda}{2} \implies \sin\theta = \frac{\lambda}{a}
-   $$</li>
-<li><strong>第二级暗纹（<span class="arithmatex">\(m = 2\)</span>）</strong>：将狭缝平分为四个宽为 <span class="arithmatex">\(a/4\)</span> 的子带，令相邻两子带对应光线程差为 <span class="arithmatex">\(\lambda/2\)</span>（两两成对抵消）：
-   $$
-   \frac{a}{4}\sin\theta = \frac{\lambda}{2} \implies a\sin\theta = 2\lambda
-   $$</li>
-<li>
-<p><strong>一般暗纹条件</strong>（上下对称分布）：
-   $$
-   a\sin\theta = m\lambda, \qquad m = \pm 1, \pm 2, \pm 3, \dots
-   $$
-   <em>(注：<span class="arithmatex">\(m = 0\)</span> 对应中央亮纹中心，不是暗纹。)</em></p>
-</li>
-<li>
-<p><strong>临界情形 <span class="arithmatex">\(a = \lambda\)</span></strong>：第一级暗纹出现在 <span class="arithmatex">\(\sin\theta = 1 \implies \theta = \pm 90^\circ\)</span>，此时<strong>中央亮纹铺满整个观察屏</strong>；若 <span class="arithmatex">\(a &lt; \lambda\)</span>，则屏幕上不再出现衍射暗纹（退化为近似均匀扩散的球面/柱面波）。</p>
-</li>
+<li><strong>第一级暗纹（<span class="arithmatex">\(m = 1\)</span>）</strong>：将狭缝平分为上下两个宽为 <span class="arithmatex">\(a/2\)</span> 的子带。取上子带顶端光线 <span class="arithmatex">\(r_1\)</span> 与下子带顶端光线 <span class="arithmatex">\(r_2\)</span>，若它们到达屏幕时程差为 <span class="arithmatex">\(\lambda/2\)</span>，则两子带内任意对应位置的光线均成对相消：</li>
 </ol>
+<div class="arithmatex">\[
+\frac{a}{2}\sin\theta = \frac{\lambda}{2} \implies \sin\theta = \frac{\lambda}{a}
+\]</div>
+<ol>
+<li><strong>第二级暗纹（<span class="arithmatex">\(m = 2\)</span>）</strong>：将狭缝平分为四个宽为 <span class="arithmatex">\(a/4\)</span> 的子带，令相邻两子带对应光线程差为 <span class="arithmatex">\(\lambda/2\)</span>（两两成对抵消）：</li>
+</ol>
+<div class="arithmatex">\[
+\frac{a}{4}\sin\theta = \frac{\lambda}{2} \implies a\sin\theta = 2\lambda
+\]</div>
+<ol>
+<li><strong>一般暗纹条件</strong>（上下对称分布）：</li>
+</ol>
+<div class="arithmatex">\[
+a\sin\theta = m\lambda, \qquad m = \pm 1, \pm 2, \pm 3, \dots
+\]</div>
+<p><em>(注：<span class="arithmatex">\(m = 0\)</span> 对应中央亮纹中心，不是暗纹。)</em></p>
+<ul>
+<li><strong>临界情形 <span class="arithmatex">\(a = \lambda\)</span></strong>：第一级暗纹出现在 <span class="arithmatex">\(\sin\theta = 1 \implies \theta = \pm 90^\circ\)</span>，此时<strong>中央亮纹铺满整个观察屏</strong>；若 <span class="arithmatex">\(a &lt; \lambda\)</span>，则屏幕上不再出现衍射暗纹（退化为近似均匀扩散的球面/柱面波）。</li>
+</ul>
 <h3 id="22">2.2 光强分布公式与三种等价推导<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
 <p><img alt="单缝夫琅禾费衍射光强分布" src="../assets/18/single_slit_diffraction.svg" /></p>
 <p><em>图 18.2　单缝夫琅禾费衍射相对光强曲线 I/Im = (sinα/α)²</em></p>
@@ -3557,15 +3459,17 @@ I(\theta) = E_0^2 \lim_{N \to \infty} \frac{\sin^2\alpha}{N^2 (\alpha/N)^2} = I_
 <p>将 <span class="arithmatex">\(N\)</span> 个等长（<span class="arithmatex">\(E_m/N\)</span>）的子波相量首尾相接，相邻两相量偏转角为 <span class="arithmatex">\(\gamma = \frac{ka}{N}\sin\theta\)</span>。当 <span class="arithmatex">\(N \to \infty\)</span> 时，折线趋于一段<strong>弧长为 <span class="arithmatex">\(E_m\)</span>、圆心角为 <span class="arithmatex">\(\phi = ka\sin\theta = 2\alpha\)</span> 的圆弧</strong>。</p>
 <ol>
 <li>由弧长公式得圆弧半径：<span class="arithmatex">\(E_m = R\phi \implies R = \dfrac{E_m}{\phi}\)</span>。</li>
-<li>合振幅 <span class="arithmatex">\(E_\theta\)</span> 即为该圆弧所对的弦长（由等腰三角形余弦定理 <span class="arithmatex">\(E_\theta^2 = 2R^2 - 2R^2\cos\phi = 4R^2\sin^2(\phi/2)\)</span>）：
-   $$
-   E_\theta = 2R\sin\frac{\phi}{2} = \frac{2E_m}{\phi}\sin\frac{\phi}{2} = E_m\frac{\sin\alpha}{\alpha}
-   $$</li>
-<li>平方即得相对光强：
-   $$
-   \frac{I(\theta)}{I_{\max}} = \frac{E_\theta^2}{E_m^2} = \left(\frac{\sin\alpha}{\alpha}\right)^2
-   $$</li>
+<li>合振幅 <span class="arithmatex">\(E_\theta\)</span> 即为该圆弧所对的弦长（由等腰三角形余弦定理 <span class="arithmatex">\(E_\theta^2 = 2R^2 - 2R^2\cos\phi = 4R^2\sin^2(\phi/2)\)</span>）：</li>
 </ol>
+<div class="arithmatex">\[
+E_\theta = 2R\sin\frac{\phi}{2} = \frac{2E_m}{\phi}\sin\frac{\phi}{2} = E_m\frac{\sin\alpha}{\alpha}
+\]</div>
+<ol>
+<li>平方即得相对光强：</li>
+</ol>
+<div class="arithmatex">\[
+\frac{I(\theta)}{I_{\max}} = \frac{E_\theta^2}{E_m^2} = \left(\frac{\sin\alpha}{\alpha}\right)^2
+\]</div>
 <p><strong>关键相量状态速查（对应课件 Fig. 3 / 讲义 Fig. 4.8）</strong>：</p>
 <table>
 <thead>
@@ -3664,19 +3568,23 @@ I_{\text{sq}}(\theta) = \left\lvert\frac{1}{a}\tilde{E}_{\text{sq}}(k_x)\right\r
 <p><em>图 18.3　瑞利判据：两相邻艾里斑刚好分辨时的合成光强曲线</em></p>
 <p>当光通过直径为 <span class="arithmatex">\(a\)</span>（或记作 <span class="arithmatex">\(d\)</span>）的圆孔（如透镜光圈、望远镜口径、人眼瞳孔）时，远场图样是圆盘二维傅里叶变换（含一阶贝塞尔函数 <span class="arithmatex">\(J_1\)</span>）形成的<strong>艾里斑（Airy Pattern）</strong>——中央亮圆盘外围环绕若干渐暗同心亮环。</p>
 <ul>
-<li><strong>圆孔第一级暗环条件</strong>（对比单缝 <span class="arithmatex">\(\sin\theta = \lambda/a\)</span>，多出几何因子 <strong>1.22</strong>）：
-  $$
-  \sin\theta = 1.22\frac{\lambda}{a}
-  $$</li>
-<li><strong>瑞利判据（Rayleigh's Criterion）</strong>：两个遥远点光源发出的衍射图样，当<strong>一个光源的中央主极大中心刚好落在另一个光源的第一级暗环上</strong>时，两者刚好可被分辨，对应最小分辨角：
-  $$
-  \theta_R = \arcsin!\left(\frac{1.22\lambda}{a}\right) \approx 1.22\frac{\lambda}{a}
-  $$</li>
-<li><strong>空间最小可分辨间距</strong>：若两物体距光学孔径距离为 <span class="arithmatex">\(D\)</span>、间距为 <span class="arithmatex">\(L\)</span>（张角 <span class="arithmatex">\(\theta \approx L/D\)</span>），可分辨条件为 <span class="arithmatex">\(\theta &gt; \theta_R\)</span>，即：
-  $$
-  L &gt; 1.22\frac{\lambda D}{a}
-  $$</li>
+<li><strong>圆孔第一级暗环条件</strong>（对比单缝 <span class="arithmatex">\(\sin\theta = \lambda/a\)</span>，多出几何因子 <strong>1.22</strong>）：</li>
 </ul>
+<div class="arithmatex">\[
+\sin\theta = 1.22\frac{\lambda}{a}
+\]</div>
+<ul>
+<li><strong>瑞利判据（Rayleigh's Criterion）</strong>：两个遥远点光源发出的衍射图样，当<strong>一个光源的中央主极大中心刚好落在另一个光源的第一级暗环上</strong>时，两者刚好可被分辨，对应最小分辨角：</li>
+</ul>
+<div class="arithmatex">\[
+\theta_R = \arcsin\!\left(\frac{1.22\lambda}{a}\right) \approx 1.22\frac{\lambda}{a}
+\]</div>
+<ul>
+<li><strong>空间最小可分辨间距</strong>：若两物体距光学孔径距离为 <span class="arithmatex">\(D\)</span>、间距为 <span class="arithmatex">\(L\)</span>（张角 <span class="arithmatex">\(\theta \approx L/D\)</span>），可分辨条件为 <span class="arithmatex">\(\theta &gt; \theta_R\)</span>，即：</li>
+</ul>
+<div class="arithmatex">\[
+L &gt; 1.22\frac{\lambda D}{a}
+\]</div>
 <h3 id="32">3.2 典型应用：人眼分辨极限与芯片光刻<a class="headerlink" href="#32" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>人眼视觉与点彩画派（回应课件总结提问）</strong>：人眼瞳孔（pupil）与晶状体系统构成直径约 <span class="arithmatex">\(a \approx 2\text{–}8\text{ mm}\)</span> 的圆孔。取典型明亮环境 <span class="arithmatex">\(a \approx 2\text{–}3\text{ mm}\)</span>、敏感黄绿光 <span class="arithmatex">\(\lambda \approx 550\text{ nm}\)</span>，衍射极限分辨角约 <span class="arithmatex">\(\theta_R \approx 2.2\times 10^{-4}\text{–}3.4\times 10^{-4}\text{ rad}\)</span>（约 <span class="arithmatex">\(0.8'\text{–}1.2'\)</span> 角分，在明视近点 <span class="arithmatex">\(25\text{ cm}\)</span> 处对应约 <span class="arithmatex">\(0.06\text{–}0.08\text{ mm}\)</span>）。因此当观察者远离 GIMP 点阵化图片或马西米利安·吕斯（Maximilien Luce）的点彩画（Pointillism）时，相邻色点张角 <span class="arithmatex">\(\theta &lt; \theta_R\)</span>，艾里斑重叠混合成连续色调。</li>
@@ -3684,83 +3592,78 @@ I_{\text{sq}}(\theta) = \left\lvert\frac{1}{a}\tilde{E}_{\text{sq}}(k_x)\right\r
 </ul>
 <hr />
 <h2 id="4-homework-09-p9-4">4 课后作业重点精解 (Homework 09: P9-4)<a class="headerlink" href="#4-homework-09-p9-4" title="Permanent link">&para;</a></h2>
-<div class="admonition tip">
-<p class="admonition-title">题面核对说明</p>
-<p>当前上下文仅保留 <code>homework09_25.pdf</code> 中 <strong>P9-4</strong> 的考点说明（单缝衍射次极大满足 <span class="arithmatex">\(\tan\alpha = \alpha\)</span> 及数值精确求解）。以下给出完整解析推导、前三级次极大的精确数值解（含牛顿迭代流程）与相对光强对比表；若原题另有指定参数小问，贴出题面即可补算。</p>
-</div>
 <details>
-<summary>P9-4: 单缝衍射次极大条件 $\tan\alpha = \alpha$ 的推导与精确求解</summary>
-<h4 id="1">1. 极值条件推导<a class="headerlink" href="#1" title="Permanent link">&para;</a></h4>
-<p>单缝夫琅禾费衍射光强为 <span class="arithmatex">\(I(\alpha) = I_{\max}\left(\dfrac{\sin\alpha}{\alpha}\right)^2\)</span>，其中 <span class="arithmatex">\(\alpha = \dfrac{\pi a}{\lambda}\sin\theta\)</span>。对 <span class="arithmatex">\(\alpha\)</span> 求导并令其为零：</p>
+<summary>P9-4: 单缝衍射次极大条件 $\tan\alpha = \alpha$ 的推导与前三级精确求解 `(a)–(g)`</summary>
+<p><strong>题目（原题直译）</strong>：单缝夫琅禾费衍射光强为 <span class="arithmatex">\(I(\theta) = I_m\left(\dfrac{\sin\alpha}{\alpha}\right)^2\)</span>。</p>
+<ul>
+<li><strong>(a)</strong> 证明对 <span class="arithmatex">\(\alpha\)</span> 求导并令结果为零，可精确得到次极大位置满足超越方程 <span class="arithmatex">\(\tan\alpha = \alpha\)</span>；</li>
+<li>再结合 <span class="arithmatex">\(\alpha = \left(m + \frac{1}{2}\right)\pi\)</span>（注意这些 <span class="arithmatex">\(m\)</span> <strong>不是整数</strong>，因为次极大并不严格位于两暗纹正中点），分别求：</li>
+<li><strong>(b)(c)</strong> 最小正根 <span class="arithmatex">\(\alpha_1\)</span> 及对应 <span class="arithmatex">\(m_1\)</span>；</li>
+<li><strong>(d)(e)</strong> 第二小正根 <span class="arithmatex">\(\alpha_2\)</span> 及对应 <span class="arithmatex">\(m_2\)</span>；</li>
+<li><strong>(f)(g)</strong> 第三小正根 <span class="arithmatex">\(\alpha_3\)</span> 及对应 <span class="arithmatex">\(m_3\)</span>。</li>
+</ul>
+<p><strong>解题思路</strong>：对 <span class="arithmatex">\(\frac{\sin\alpha}{\alpha}\)</span> 用商法则求导 → 舍去暗纹 <span class="arithmatex">\(\sin\alpha = 0\)</span> 得到 <span class="arithmatex">\(\tan\alpha = \alpha\)</span> → 用牛顿迭代法在略小于 <span class="arithmatex">\((k + \frac{1}{2})\pi\)</span> 处求解。</p>
+<p><strong>详细解答</strong>：</p>
+<p><strong>(a) 极值条件推导</strong>：</p>
 <div class="arithmatex">\[
-\frac{dI}{d\alpha} = 2 I_{\max}\frac{\sin\alpha}{\alpha}\cdot\frac{\alpha\cos\alpha - \sin\alpha}{\alpha^2} = 0
+\frac{dI}{d\alpha} = 2I_m\frac{\sin\alpha}{\alpha}\cdot\frac{\alpha\cos\alpha - \sin\alpha}{\alpha^2} = 0
 \]</div>
 <ul>
-<li><strong>极小值（暗纹）</strong>：<span class="arithmatex">\(\sin\alpha = 0\)</span> 且 <span class="arithmatex">\(\alpha \neq 0\)</span>，即 <span class="arithmatex">\(\alpha = \pm m\pi \ (m = 1, 2, 3, \dots)\)</span>，给出 <span class="arithmatex">\(I = 0\)</span>。</li>
-<li><strong>中央主极大</strong>：<span class="arithmatex">\(\lim_{\alpha \to 0}\dfrac{\alpha\cos\alpha - \sin\alpha}{\alpha^3} = -\dfrac{1}{3}\)</span>，同时 <span class="arithmatex">\(\sin\alpha/\alpha \to 1\)</span>，确为极大值 <span class="arithmatex">\(I(0) = I_{\max}\)</span>。</li>
-<li><strong>次极大（Secondary maxima）</strong>：由 <span class="arithmatex">\(\alpha\cos\alpha - \sin\alpha = 0\)</span>（且 <span class="arithmatex">\(\cos\alpha \neq 0\)</span>）得超越方程：
-  $$
-  \tan\alpha = \alpha
-  $$</li>
+<li><strong>暗纹（极小）</strong>：<span class="arithmatex">\(\sin\alpha = 0\)</span>（<span class="arithmatex">\(\alpha \neq 0\)</span>），即 <span class="arithmatex">\(\alpha = \pm k\pi\)</span>（<span class="arithmatex">\(k=1,2,\dots\)</span>），此时 <span class="arithmatex">\(I=0\)</span>。</li>
+<li><strong>中央主极大</strong>：<span class="arithmatex">\(\alpha \to 0\)</span> 时 <span class="arithmatex">\(\sin\alpha/\alpha \to 1\)</span>，取全局极大 <span class="arithmatex">\(I(0) = I_m\)</span>。</li>
+<li><strong>次极大</strong>：由 <span class="arithmatex">\(\alpha\cos\alpha - \sin\alpha = 0\)</span>（且 <span class="arithmatex">\(\cos\alpha\neq 0\)</span>）得：</li>
 </ul>
-<h4 id="2">2. 精确光强化简恒等式<a class="headerlink" href="#2" title="Permanent link">&para;</a></h4>
-<p>在满足 <span class="arithmatex">\(\tan\alpha_m = \alpha_m\)</span> 的次极大点处，利用 <span class="arithmatex">\(\sin^2\alpha_m = \dfrac{\tan^2\alpha_m}{1 + \tan^2\alpha_m} = \dfrac{\alpha_m^2}{1 + \alpha_m^2}\)</span>，可直接消去三角函数得到次极大的<strong>精确相对光强</strong>：</p>
 <div class="arithmatex">\[
-\frac{I(\alpha_m)}{I_{\max}} = \left(\frac{\sin\alpha_m}{\alpha_m}\right)^2 = \frac{1}{1 + \alpha_m^2}
+\tan\alpha = \alpha
 \]</div>
-<h4 id="3">3. 数值求解（牛顿迭代法）<a class="headerlink" href="#3" title="Permanent link">&para;</a></h4>
-<p>该超越方程无法用初等函数显式解出，可通过<strong>图解法</strong>（寻找 <span class="arithmatex">\(y = \tan\alpha\)</span> 与直线 <span class="arithmatex">\(y = \alpha\)</span> 的交点）确定初值 <span class="arithmatex">\(\alpha^{(0)} = \left(m + \frac{1}{2}\right)\pi\)</span> 略向左偏的位置，再令 <span class="arithmatex">\(f(\alpha) = \tan\alpha - \alpha\)</span>、<span class="arithmatex">\(f'(\alpha) = \sec^2\alpha - 1 = \tan^2\alpha\)</span>，使用牛顿法（或变体 <span class="arithmatex">\(g(\alpha) = \sin\alpha - \alpha\cos\alpha\)</span>，避免渐近线附近发散）迭代：</p>
-<div class="arithmatex">\[
-\alpha^{(k+1)} = \alpha^{(k)} - \frac{\sin\alpha^{(k)} - \alpha^{(k)}\cos\alpha^{(k)}}{\alpha^{(k)}\sin\alpha^{(k)}}
-\]</div>
-<p><em>(注：前几项渐近展开为 <span class="arithmatex">\(\alpha_m \approx \beta - \dfrac{1}{\beta} - \dfrac{2}{3\beta^3} - \cdots\)</span>，其中 <span class="arithmatex">\(\beta = \left(m + \frac{1}{2}\right)\pi\)</span>；由此可见随着 <span class="arithmatex">\(m\)</span> 增大，精确次极大位置越来越逼近两暗纹正中点 <span class="arithmatex">\(\left(m + \frac{1}{2}\right)\pi\)</span>，但总是<strong>略微偏向中央主极大一侧</strong>。)</em></p>
-<h4 id="4-vs">4. 前三级次极大精确值 vs. 中点近似对比表<a class="headerlink" href="#4-vs" title="Permanent link">&para;</a></h4>
+<p><em>(实用恒等式：在根 <span class="arithmatex">\(\alpha_k\)</span> 处利用 <span class="arithmatex">\(\sin^2\alpha_k = \dfrac{\tan^2\alpha_k}{1+\tan^2\alpha_k} = \dfrac{\alpha_k^2}{1+\alpha_k^2}\)</span>，立得精确相对光强 <span class="arithmatex">\(\dfrac{I(\alpha_k)}{I_m} = \dfrac{1}{1+\alpha_k^2}\)</span>！)</em></p>
+<p><strong>(b)–(g) 数值求解（牛顿迭代）</strong>：
+令 <span class="arithmatex">\(f(\alpha) = \tan\alpha - \alpha\)</span>，<span class="arithmatex">\(f'(\alpha) = \sec^2\alpha - 1 = \tan^2\alpha\)</span>（或更稳健的 <span class="arithmatex">\(g(\alpha) = \sin\alpha - \alpha\cos\alpha\)</span>，避免渐近线附近发散）。以 <span class="arithmatex">\(\alpha^{(0)} = \left(k + \frac{1}{2}\right)\pi - 0.1\)</span> 为初值迭代，再由 <span class="arithmatex">\(m = \dfrac{\alpha}{\pi} - \dfrac{1}{2}\)</span> 反解 <span class="arithmatex">\(m\)</span>：</p>
 <table>
 <thead>
 <tr>
-<th style="text-align: center;">次极大级次 <span class="arithmatex">\(m\)</span></th>
-<th style="text-align: center;">精确解 <span class="arithmatex">\(\alpha_m\)</span> (rad)</th>
-<th style="text-align: center;"><span class="arithmatex">\(\alpha_m / \pi\)</span></th>
-<th style="text-align: center;">精确光强 <span class="arithmatex">\(I_m/I_{\max} = \dfrac{1}{1+\alpha_m^2}\)</span></th>
-<th style="text-align: center;">中点近似 <span class="arithmatex">\((m+\frac{1}{2})\pi\)</span></th>
-<th style="text-align: center;">近似光强 <span class="arithmatex">\(\dfrac{4}{(2m+1)^2\pi^2}\)</span></th>
+<th style="text-align: center;">次极大</th>
+<th style="text-align: center;">对应小问</th>
+<th style="text-align: center;">精确根 <span class="arithmatex">\(\alpha\)</span> (rad)</th>
+<th style="text-align: center;"><span class="arithmatex">\(\alpha\)</span> (度)</th>
+<th style="text-align: center;"><span class="arithmatex">\(m = \frac{\alpha}{\pi} - \frac{1}{2}\)</span></th>
+<th style="text-align: center;">精确光强 <span class="arithmatex">\(I/I_m = \frac{1}{1+\alpha^2}\)</span></th>
+<th style="text-align: center;">中点近似 <span class="arithmatex">\((k+\frac{1}{2})\pi\)</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: center;"><span class="arithmatex">\(0\)</span>（中央主极大）</td>
-<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
-<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
-<td style="text-align: center;"><span class="arithmatex">\(100\%\)</span></td>
-<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
-<td style="text-align: center;"><span class="arithmatex">\(100\%\)</span></td>
+<td style="text-align: center;">第 1 级</td>
+<td style="text-align: center;"><strong>(b)(c)</strong></td>
+<td style="text-align: center;"><strong><code>4.49341</code></strong></td>
+<td style="text-align: center;"><code>257.45°</code></td>
+<td style="text-align: center;"><strong><code>0.9303</code></strong></td>
+<td style="text-align: center;"><strong><code>4.72%</code></strong></td>
+<td style="text-align: center;"><code>4.7124</code> (<span class="arithmatex">\(m=1\)</span>)</td>
 </tr>
 <tr>
-<td style="text-align: center;"><strong><span class="arithmatex">\(1\)</span></strong></td>
-<td style="text-align: center;"><strong><span class="arithmatex">\(4.4934\)</span></strong></td>
-<td style="text-align: center;"><span class="arithmatex">\(1.4303\)</span></td>
-<td style="text-align: center;"><strong><span class="arithmatex">\(4.72\%\)</span></strong></td>
-<td style="text-align: center;"><span class="arithmatex">\(4.7124\)</span> (<span class="arithmatex">\(1.5\pi\)</span>)</td>
-<td style="text-align: center;"><span class="arithmatex">\(4.50\%\)</span></td>
+<td style="text-align: center;">第 2 级</td>
+<td style="text-align: center;"><strong>(d)(e)</strong></td>
+<td style="text-align: center;"><strong><code>7.72525</code></strong></td>
+<td style="text-align: center;"><code>442.62°</code></td>
+<td style="text-align: center;"><strong><code>1.9590</code></strong></td>
+<td style="text-align: center;"><strong><code>1.65%</code></strong></td>
+<td style="text-align: center;"><code>7.8540</code> (<span class="arithmatex">\(m=2\)</span>)</td>
 </tr>
 <tr>
-<td style="text-align: center;"><strong><span class="arithmatex">\(2\)</span></strong></td>
-<td style="text-align: center;"><strong><span class="arithmatex">\(7.7253\)</span></strong></td>
-<td style="text-align: center;"><span class="arithmatex">\(2.4590\)</span></td>
-<td style="text-align: center;"><strong><span class="arithmatex">\(1.65\%\)</span></strong></td>
-<td style="text-align: center;"><span class="arithmatex">\(7.8540\)</span> (<span class="arithmatex">\(2.5\pi\)</span>)</td>
-<td style="text-align: center;"><span class="arithmatex">\(1.62\%\)</span></td>
-</tr>
-<tr>
-<td style="text-align: center;"><strong><span class="arithmatex">\(3\)</span></strong></td>
-<td style="text-align: center;"><strong><span class="arithmatex">\(10.9041\)</span></strong></td>
-<td style="text-align: center;"><span class="arithmatex">\(3.4709\)</span></td>
-<td style="text-align: center;"><strong><span class="arithmatex">\(0.834\%\)</span></strong></td>
-<td style="text-align: center;"><span class="arithmatex">\(10.9956\)</span> (<span class="arithmatex">\(3.5\pi\)</span>)</td>
-<td style="text-align: center;"><span class="arithmatex">\(0.827\%\)</span></td>
+<td style="text-align: center;">第 3 级</td>
+<td style="text-align: center;"><strong>(f)(g)</strong></td>
+<td style="text-align: center;"><strong><code>10.90412</code></strong></td>
+<td style="text-align: center;"><code>624.76°</code></td>
+<td style="text-align: center;"><strong><code>2.9709</code></strong></td>
+<td style="text-align: center;"><strong><code>0.834%</code></strong></td>
+<td style="text-align: center;"><code>10.9956</code> (<span class="arithmatex">\(m=3\)</span>)</td>
 </tr>
 </tbody>
 </table>
+<blockquote>
+<p><strong>物理洞察</strong>：三级次极大的 <span class="arithmatex">\(m\)</span> 依次为 <strong><code>0.930</code>、<code>1.959</code>、<code>2.971</code></strong>，都略小于整数 <span class="arithmatex">\(1, 2, 3\)</span>——说明次极大<strong>总是略微偏向中央主极大一侧</strong>，且级次越高越接近暗纹中点。</p>
+</blockquote>
 </details>
 
 

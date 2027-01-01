@@ -3344,11 +3344,11 @@
 \]</div>
 <ul>
 <li><strong>耗散衰减时间（<span class="arithmatex">\(\tau_C\)</span> 与 <span class="arithmatex">\(\tau_L\)</span>）</strong>：在 RC 和 RL 电路中，由于包含耗能元件电阻 <span class="arithmatex">\(R\)</span>，电荷与电流随时间作单调的指数增长或指数衰减，经过几个 <span class="arithmatex">\(\tau_C\)</span> 或 <span class="arithmatex">\(\tau_L\)</span> 后暂态过程即告终结。</li>
-<li><strong>无损振荡周期尺度（<span class="arithmatex">\(\tau_{LC}\)</span>）</strong>：理想 LC 电路不含电阻，没有任何能量耗散。电容器储存电场能（<span class="arithmatex">\(\propto q^2\)</span>），电感器储存磁场能（<span class="arithmatex">\(\propto i^2 = \dot{q}^2\)</span>）。因此 <span class="arithmatex">\(\tau_{LC} = \sqrt{LC}\)</span> 不再代表衰减时间，而是决定了能量在电场与磁场之间周期性往复转换的<strong>振荡时间尺度</strong>，对应的固有振荡周期为 <span class="arithmatex">\(T = 2\pi\tau_{LC} = 2\pi\sqrt{LC}\)</span>，<strong>固有角频率</strong>（Natural angular frequency）为：
-  $$
-  \omega_0 = \frac{1}{\tau_{LC}} = \frac{1}{\sqrt{LC}}
-  $$</li>
+<li><strong>无损振荡周期尺度（<span class="arithmatex">\(\tau_{LC}\)</span>）</strong>：理想 LC 电路不含电阻，没有任何能量耗散。电容器储存电场能（<span class="arithmatex">\(\propto q^2\)</span>），电感器储存磁场能（<span class="arithmatex">\(\propto i^2 = \dot{q}^2\)</span>）。因此 <span class="arithmatex">\(\tau_{LC} = \sqrt{LC}\)</span> 不再代表衰减时间，而是决定了能量在电场与磁场之间周期性往复转换的<strong>振荡时间尺度</strong>，对应的固有振荡周期为 <span class="arithmatex">\(T = 2\pi\tau_{LC} = 2\pi\sqrt{LC}\)</span>，<strong>固有角频率</strong>（Natural angular frequency）为：</li>
 </ul>
+<div class="arithmatex">\[
+\omega_0 = \frac{1}{\tau_{LC}} = \frac{1}{\sqrt{LC}}
+\]</div>
 <h3 id="12-the-electrical-mechanical-analogy">1.2 电-力类比 (The Electrical-Mechanical Analogy)<a class="headerlink" href="#12-the-electrical-mechanical-analogy" title="Permanent link">&para;</a></h3>
 <p>理想 LC 电路中的<strong>电磁振荡</strong>（Electromagnetic oscillations）与经典力学中的<strong>弹簧-物块简谐振子</strong>（Block-spring harmonic oscillator）在数学形式与物理内涵上一一对应：</p>
 <table>
@@ -3425,9 +3425,9 @@ L\frac{d^2q}{dt^2} + \frac{1}{C}q = 0 \iff \frac{d^2q}{dt^2} + \omega_0^2 q = 0 
 <div class="arithmatex">\[
 q(t) = Q\cos(\omega_0 t + \phi)
 \]</div>
-<p>$$
-i(t) = \frac{dq}{dt} = -\omega_0 Q\sin(\omega_0 t + \phi) = -I\sin(\omega_0 t + \phi) = I\cos\left(\omega_0 t + \phi + \frac{\pi}{2}\right)</p>
-<p>$$</p>
+<div class="arithmatex">\[
+i(t) = \frac{dq}{dt} = -\omega_0 Q\sin(\omega_0 t + \phi) = -I\sin(\omega_0 t + \phi) = I\cos\left(\omega_0 t + \phi + \frac{\pi}{2}\right)
+\]</div>
 <p><img alt="LC 电磁振荡与波形" src="../assets/13/lc_oscillation.svg" /></p>
 <p><em>图 13.1　无阻尼 LC 振荡电路及电荷 q(t)、电流 i(t) 相位差 π/2</em></p>
 <p>其中电流振幅为 <span class="arithmatex">\(I = \omega_0 Q = \frac{Q}{\sqrt{LC}}\)</span>，且<strong>电流 <span class="arithmatex">\(i(t)\)</span> 在相位上超前于极板电荷 <span class="arithmatex">\(q(t)\)</span>（及电容端电压 <span class="arithmatex">\(v_C = q/C\)</span>）<span class="arithmatex">\(\dfrac{\pi}{2}\)</span>（即 <span class="arithmatex">\(90^\circ\)</span>）</strong>。</p>
@@ -3515,16 +3515,18 @@ q(t) = \mathfrak{R}\left[\tilde{Q} e^{i\tilde{\omega}t}\right]
 \]</div>
 <p>（我国民用市电频率为 <span class="arithmatex">\(f = 50\text{ Hz}\)</span>，每秒电流方向反转 <span class="arithmatex">\(100\)</span> 次，驱动角频率 <span class="arithmatex">\(\omega_d = 2\pi f = 100\pi\text{ rad/s}\)</span>）。</p>
 <ul>
-<li><strong>自由振荡（Free oscillations）vs. 受迫振荡（Forced / Driven oscillations）</strong>：无外源时，电路按自身固有频率 <span class="arithmatex">\(\omega_0 = 1/\sqrt{LC}\)</span> 自由振荡；接入交流电源后，具有固有频率的暂态项在几个阻尼时间 <span class="arithmatex">\(\tau_d = 2L/R\)</span> 内衰减殆尽，电路进入<strong>正弦稳态</strong>（Steady state），此时电荷、电压与电流全部以<strong>外源的驱动角频率 <span class="arithmatex">\(\omega_d\)</span></strong> 作受迫振荡：
-  $$
-  i(t) = I\cos(\omega_d t - \phi) \qquad (\phi \text{ 定义为电流滞后于驱动电动势的相位角})
-  $$</li>
-<li><strong>峰值（Peak）与有效值 / 均方根值（Root-Mean-Square, RMS）</strong>：
-  本章公式中的 <span class="arithmatex">\(\mathcal{E}_m, |\tilde{V}|, I\)</span> 默认代表<strong>峰值振幅</strong>。工程与市电额定值（如 <span class="arithmatex">\(220\text{ V}\)</span>）通常使用<strong>有效值</strong>（RMS value），定义为正弦量平方在一个周期内平均值的平方根：
-  $$
-  V_{\text{rms}} = \sqrt{\langle v^2(t) \rangle} = \frac{V_{\text{peak}}}{\sqrt{2}}, \qquad I_{\text{rms}} = \frac{I_{\text{peak}}}{\sqrt{2}}, \qquad P_{\text{avg}} = \langle i^2(t)R \rangle = \frac{1}{2}I_{\text{peak}}^2 R = I_{\text{rms}}^2 R
-  $$</li>
+<li><strong>自由振荡（Free oscillations）vs. 受迫振荡（Forced / Driven oscillations）</strong>：无外源时，电路按自身固有频率 <span class="arithmatex">\(\omega_0 = 1/\sqrt{LC}\)</span> 自由振荡；接入交流电源后，具有固有频率的暂态项在几个阻尼时间 <span class="arithmatex">\(\tau_d = 2L/R\)</span> 内衰减殆尽，电路进入<strong>正弦稳态</strong>（Steady state），此时电荷、电压与电流全部以<strong>外源的驱动角频率 <span class="arithmatex">\(\omega_d\)</span></strong> 作受迫振荡：</li>
 </ul>
+<div class="arithmatex">\[
+i(t) = I\cos(\omega_d t - \phi) \qquad (\phi \text{ 定义为电流滞后于驱动电动势的相位角})
+\]</div>
+<ul>
+<li><strong>峰值（Peak）与有效值 / 均方根值（Root-Mean-Square, RMS）</strong>：
+  本章公式中的 <span class="arithmatex">\(\mathcal{E}_m, |\tilde{V}|, I\)</span> 默认代表<strong>峰值振幅</strong>。工程与市电额定值（如 <span class="arithmatex">\(220\text{ V}\)</span>）通常使用<strong>有效值</strong>（RMS value），定义为正弦量平方在一个周期内平均值的平方根：</li>
+</ul>
+<div class="arithmatex">\[
+V_{\text{rms}} = \sqrt{\langle v^2(t) \rangle} = \frac{V_{\text{peak}}}{\sqrt{2}}, \qquad I_{\text{rms}} = \frac{I_{\text{peak}}}{\sqrt{2}}, \qquad P_{\text{avg}} = \langle i^2(t)R \rangle = \frac{1}{2}I_{\text{peak}}^2 R = I_{\text{rms}}^2 R
+\]</div>
 <h3 id="32-the-complex-impedance-method">3.2 复阻抗方法 (The Complex Impedance Method)<a class="headerlink" href="#32-the-complex-impedance-method" title="Permanent link">&para;</a></h3>
 <p>在稳态交流电路中，将任意元件两端的电压（电流流入端电势减去流出端电势）与流过元件的电流表示为复指数的实部：</p>
 <div class="arithmatex">\[
@@ -3582,9 +3584,9 @@ v(t) = \mathfrak{R}\left(\tilde{V} e^{i\omega_d t}\right), \qquad i(t) = \mathfr
 \tilde{Z} = \tilde{Z}_R + \tilde{Z}_L + \tilde{Z}_C = R + i\left(\omega_d L - \frac{1}{\omega_d C}\right) = Z e^{i\phi}
 \]</div>
 <p>由复数的实部 <span class="arithmatex">\(Z\cos\phi = R\)</span> 与虚部 <span class="arithmatex">\(Z\sin\phi = \omega_d L - \frac{1}{\omega_d C}\)</span>，立即得到<strong>串联 RLC 电路的总阻抗大小 <span class="arithmatex">\(Z\)</span>、相位角 <span class="arithmatex">\(\phi\)</span> 及稳态电流振幅 <span class="arithmatex">\(I\)</span></strong>：</p>
-<p>$$
-Z = \sqrt{R^2 + \left(\omega_d L - \frac{1}{\omega_d C}\right)^2}, \qquad \tan\phi = \frac{\omega_d L - \dfrac{1}{\omega_d C}}{R}, \qquad I = \frac{\mathcal{E}_m}{Z} = \frac{\mathcal{E}_m}{\sqrt{R^2 + \left(\omega_d L - \dfrac{1}{\omega_d C}\right)^2}}</p>
-<p>$$</p>
+<div class="arithmatex">\[
+Z = \sqrt{R^2 + \left(\omega_d L - \frac{1}{\omega_d C}\right)^2}, \qquad \tan\phi = \frac{\omega_d L - \dfrac{1}{\omega_d C}}{R}, \qquad I = \frac{\mathcal{E}_m}{Z} = \frac{\mathcal{E}_m}{\sqrt{R^2 + \left(\omega_d L - \dfrac{1}{\omega_d C}\right)^2}}
+\]</div>
 <p><img alt="RLC 串联相量图与阻抗三角形" src="../assets/13/rlc_phasor_diagram.svg" /></p>
 <p><em>图 13.2　串联 RLC 交流电路相量图（感性情形 VL &gt; VC）</em></p>
 <p><strong>2. 串联谐振（Series Resonance）与选频特性</strong></p>
@@ -3639,63 +3641,74 @@ Z = \sqrt{R^2 + \left(\omega_d L - \frac{1}{\omega_d C}\right)^2}, \qquad \tan\p
 </table>
 <div class="admonition tip">
 <p class="admonition-title">对偶模型对比：理想并联 LC 回路的反谐振（Parallel LC Tank Circuit）</p>
-<p>若将理想电感 <span class="arithmatex">\(L\)</span> 与电容 <span class="arithmatex">\(C\)</span> <strong>并联</strong>，其总复导纳与总复阻抗为：
-$$
-\frac{1}{\tilde{Z}} = \frac{1}{i\omega_d L} + i\omega_d C = i\left(\omega_d C - \frac{1}{\omega_d L}\right) \implies \tilde{Z} = \frac{i\omega_d L}{1 - \omega_d^2 LC}
-$$
-当驱动频率达到 <span class="arithmatex">\(\omega_d = \omega_0 = \frac{1}{\sqrt{LC}}\)</span> 时，分母为零，<strong>并联总阻抗趋于无穷大（<span class="arithmatex">\(|\tilde{Z}| \to \infty\)</span>，对外电路相当于开路断路）</strong>！这是因为电感支路与电容支路的电流振幅相等但相位相反（相差 <span class="arithmatex">\(\pi\)</span>），干路总电流完全抵消为零，能量在并联 LC 内部循环吞吐（若计入电感线圈内阻 <span class="arithmatex">\(r\)</span>，详见 Exercise 13.8）。</p>
+<p>若将理想电感 <span class="arithmatex">\(L\)</span> 与电容 <span class="arithmatex">\(C\)</span> <strong>并联</strong>，其总复导纳与总复阻抗为：</p>
 </div>
+<div class="arithmatex">\[
+\frac{1}{\tilde{Z}} = \frac{1}{i\omega_d L} + i\omega_d C = i\left(\omega_d C - \frac{1}{\omega_d L}\right) \implies \tilde{Z} = \frac{i\omega_d L}{1 - \omega_d^2 LC}
+\]</div>
+<div class="highlight"><pre><span></span><code>当驱动频率达到 $\omega_d = \omega_0 = \frac{1}{\sqrt{LC}}$ 时，分母为零，**并联总阻抗趋于无穷大（$|\tilde{Z}| \to \infty$，对外电路相当于开路断路）**！这是因为电感支路与电容支路的电流振幅相等但相位相反（相差 $\pi$），干路总电流完全抵消为零，能量在并联 LC 内部循环吞吐（若计入电感线圈内阻 $r$，详见 Exercise 13.8）。
+</code></pre></div>
 <hr />
 <h2 id="4-chapter-13-selected-exercises">4 Chapter 13 核心课后习题精解 (Selected Exercises)<a class="headerlink" href="#4-chapter-13-selected-exercises" title="Permanent link">&para;</a></h2>
 <details>
 <summary>Exercise 13.1, 13.2 &amp; 13.3: Series RL, Mixed RLC Network &amp; LC Voltage Divider（串联 RL、混联 RLC 电流与 LC 分压滤波器）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 13.1</strong>: Consider a series RL circuit with <span class="arithmatex">\(R = 300\ \Omega\)</span> and <span class="arithmatex">\(L = 0.9\text{ H}\)</span>, driven in the steady state by an emf of fixed magnitude <span class="arithmatex">\(50\text{ V}\)</span> and fixed angular frequency of <span class="arithmatex">\(1000\text{ rad/s}\)</span>. (a) Calculate the impedance <span class="arithmatex">\(Z\)</span> of the circuit. (b) Calculate the amplitude of the current. (c) Calculate the angle <span class="arithmatex">\(\phi\)</span> by which the current lags the emf.
-- <strong>Ex 13.2</strong>: In the steady state, calculate the amplitude of the current through the resistor in the RLC circuit of <code>Figure 13.2</code> (<span class="arithmatex">\(\mathcal{E}_m = 150\text{ V}\)</span>, <span class="arithmatex">\(f = 60\text{ Hz}\)</span>; series branch has <span class="arithmatex">\(C = 3\ \mu\text{F}\)</span> and <span class="arithmatex">\(L_1 = 0.2\text{ H}\)</span>; parallel branch has <span class="arithmatex">\(L_2 = 1\text{ H}\)</span> and <span class="arithmatex">\(R = 100\ \Omega\)</span>).
-- <strong>Ex 13.3</strong>: Consider the circuit of <code>Figure 13.3</code> in the steady state (<span class="arithmatex">\(f = 60\text{ Hz}\)</span>, input voltage <span class="arithmatex">\(U_1\)</span>, parallel <span class="arithmatex">\(10\ \mu\text{F}\)</span> capacitor, series inductor <span class="arithmatex">\(L\)</span>, and output parallel <span class="arithmatex">\(10\ \mu\text{F}\)</span> capacitor with open terminals <span class="arithmatex">\(U_2\)</span>). If the amplitude of the output voltage <span class="arithmatex">\(U_2\)</span> is to be <span class="arithmatex">\(1/10\)</span> of the amplitude of the input voltage <span class="arithmatex">\(U_1\)</span>, what is the value of the self-inductance <span class="arithmatex">\(L\)</span>?</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 13.1</strong>: Consider a series RL circuit with <span class="arithmatex">\(R = 300\ \Omega\)</span> and <span class="arithmatex">\(L = 0.9\text{ H}\)</span>, driven in the steady state by an emf of fixed magnitude <span class="arithmatex">\(50\text{ V}\)</span> and fixed angular frequency of <span class="arithmatex">\(1000\text{ rad/s}\)</span>. (a) Calculate the impedance <span class="arithmatex">\(Z\)</span> of the circuit. (b) Calculate the amplitude of the current. (c) Calculate the angle <span class="arithmatex">\(\phi\)</span> by which the current lags the emf.</li>
+<li><strong>Ex 13.2</strong>: In the steady state, calculate the amplitude of the current through the resistor in the RLC circuit of <code>Figure 13.2</code> (<span class="arithmatex">\(\mathcal{E}_m = 150\text{ V}\)</span>, <span class="arithmatex">\(f = 60\text{ Hz}\)</span>; series branch has <span class="arithmatex">\(C = 3\ \mu\text{F}\)</span> and <span class="arithmatex">\(L_1 = 0.2\text{ H}\)</span>; parallel branch has <span class="arithmatex">\(L_2 = 1\text{ H}\)</span> and <span class="arithmatex">\(R = 100\ \Omega\)</span>).</li>
+<li><strong>Ex 13.3</strong>: Consider the circuit of <code>Figure 13.3</code> in the steady state (<span class="arithmatex">\(f = 60\text{ Hz}\)</span>, input voltage <span class="arithmatex">\(U_1\)</span>, parallel <span class="arithmatex">\(10\ \mu\text{F}\)</span> capacitor, series inductor <span class="arithmatex">\(L\)</span>, and output parallel <span class="arithmatex">\(10\ \mu\text{F}\)</span> capacitor with open terminals <span class="arithmatex">\(U_2\)</span>). If the amplitude of the output voltage <span class="arithmatex">\(U_2\)</span> is to be <span class="arithmatex">\(1/10\)</span> of the amplitude of the input voltage <span class="arithmatex">\(U_1\)</span>, what is the value of the self-inductance <span class="arithmatex">\(L\)</span>?</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 串联 RL 交流电路的基本稳态计算（Exercise 13.1）</strong>：
 已知 <span class="arithmatex">\(R = 300\ \Omega\)</span>，<span class="arithmatex">\(L = 0.9\text{ H}\)</span>，<span class="arithmatex">\(\mathcal{E}_m = 50\text{ V}\)</span>，<span class="arithmatex">\(\omega_d = 1000\text{ rad/s}\)</span>。感抗为 <span class="arithmatex">\(X_L = \omega_d L = 1000 \times 0.9 = 900\ \Omega\)</span>。</p>
 <ul>
-<li><strong>(a) 总阻抗大小 <span class="arithmatex">\(Z\)</span></strong>：
-  $$
-  Z = \sqrt{R^2 + (\omega_d L)^2} = \sqrt{300^2 + 900^2} = 300\sqrt{10}\ \Omega \approx 948.7\ \Omega
-  $$</li>
-<li><strong>(b) 电流振幅 <span class="arithmatex">\(I\)</span></strong>：
-  $$
-  I = \frac{\mathcal{E}_m}{Z} = \frac{50}{300\sqrt{10}} = \frac{1}{6\sqrt{10}}\text{ A} \approx 0.0527\text{ A} = 52.7\text{ mA}
-  $$</li>
-<li><strong>(c) 电流滞后于电动势的相位角 <span class="arithmatex">\(\phi\)</span></strong>：
-  $$
-  \tan\phi = \frac{\omega_d L}{R} = \frac{900}{300} = 3 \implies \phi = \arctan(3) \approx 1.249\text{ rad} \approx 71.6^\circ
-  $$</li>
+<li><strong>(a) 总阻抗大小 <span class="arithmatex">\(Z\)</span></strong>：</li>
 </ul>
+<div class="arithmatex">\[
+Z = \sqrt{R^2 + (\omega_d L)^2} = \sqrt{300^2 + 900^2} = 300\sqrt{10}\ \Omega \approx 948.7\ \Omega
+\]</div>
+<ul>
+<li><strong>(b) 电流振幅 <span class="arithmatex">\(I\)</span></strong>：</li>
+</ul>
+<div class="arithmatex">\[
+I = \frac{\mathcal{E}_m}{Z} = \frac{50}{300\sqrt{10}} = \frac{1}{6\sqrt{10}}\text{ A} \approx 0.0527\text{ A} = 52.7\text{ mA}
+\]</div>
+<ul>
+<li><strong>(c) 电流滞后于电动势的相位角 <span class="arithmatex">\(\phi\)</span></strong>：</li>
+</ul>
+<div class="arithmatex">\[
+\tan\phi = \frac{\omega_d L}{R} = \frac{900}{300} = 3 \implies \phi = \arctan(3) \approx 1.249\text{ rad} \approx 71.6^\circ
+\]</div>
 <hr />
 <p><strong>2. 混联 RLC 网络中流过电阻支路的电流振幅（Exercise 13.2）</strong>：
 驱动角频率为 <span class="arithmatex">\(\omega = 2\pi f = 2\pi \times 60 = 120\pi\text{ rad/s} \approx 376.991\text{ rad/s}\)</span>。</p>
 <ol>
 <li><strong>计算串联干路复阻抗 <span class="arithmatex">\(\tilde{Z}_1\)</span></strong>：
-   干路包含 <span class="arithmatex">\(C = 3\times 10^{-6}\text{ F}\)</span> 与 <span class="arithmatex">\(L_1 = 0.2\text{ H}\)</span>，其复阻抗为纯虚数 <span class="arithmatex">\(\tilde{Z}_1 = i X_1\)</span>：
-   $$
-   X_1 = \omega L_1 - \frac{1}{\omega C} = 120\pi \times 0.2 - \frac{1}{120\pi \times 3 \times 10^{-6}} \approx 75.398 - 884.194 = -808.796\ \Omega
-   $$</li>
-<li><strong>计算右侧并联支路等效复阻抗 <span class="arithmatex">\(\tilde{Z}_p\)</span></strong>：
-   并联部分由 <span class="arithmatex">\(L_2 = 1\text{ H}\)</span>（感抗 <span class="arithmatex">\(X_2 = \omega L_2 = 120\pi \approx 376.991\ \Omega\)</span>，<span class="arithmatex">\(\tilde{Z}_{L2} = i X_2\)</span>）与电阻 <span class="arithmatex">\(R = 100\ \Omega\)</span> 组成：
-   $$
-   \tilde{Z}_p = \frac{R(i X_2)}{R + i X_2}
-   $$</li>
-<li><strong>计算电阻 <span class="arithmatex">\(R\)</span> 上的复电压 <span class="arithmatex">\(\tilde{V}_p\)</span> 与电流振幅 <span class="arithmatex">\(I_R\)</span></strong>：
-   由复阻抗分压公式，并联节点电压为 <span class="arithmatex">\(\tilde{V}_p = \mathcal{E}_m \frac{\tilde{Z}_p}{\tilde{Z}_1 + \tilde{Z}_p}\)</span>，故流过电阻 <span class="arithmatex">\(R\)</span> 的复电流为：
-   $$
-   \tilde{I}_R = \frac{\tilde{V}_p}{R} = \frac{\mathcal{E}_m}{R + \tilde{Z}_1\left(1 + \dfrac{R}{i X_2}\right)} = \frac{\mathcal{E}_m}{R\left(1 + \dfrac{X_1}{X_2}\right) + i X_1}
-   $$
-   代入数值计算分母实部与虚部：<span class="arithmatex">\(R\left(1 + \frac{X_1}{X_2}\right) = 100\left(1 - \frac{808.796}{376.991}\right) \approx -114.540\ \Omega\)</span>，虚部为 <span class="arithmatex">\(X_1 \approx -808.796\ \Omega\)</span>。
-   因此电阻电流的振幅为：
-   $$
-   I_R = |\tilde{I}_R| = \frac{\mathcal{E}_m}{\sqrt{R^2\left(1 + \dfrac{X_1}{X_2}\right)^2 + X_1^2}} = \frac{150}{\sqrt{(-114.540)^2 + (-808.796)^2}} = \frac{150}{816.867} \approx 0.184\text{ A}
-   $$</li>
+   干路包含 <span class="arithmatex">\(C = 3\times 10^{-6}\text{ F}\)</span> 与 <span class="arithmatex">\(L_1 = 0.2\text{ H}\)</span>，其复阻抗为纯虚数 <span class="arithmatex">\(\tilde{Z}_1 = i X_1\)</span>：</li>
 </ol>
+<div class="arithmatex">\[
+X_1 = \omega L_1 - \frac{1}{\omega C} = 120\pi \times 0.2 - \frac{1}{120\pi \times 3 \times 10^{-6}} \approx 75.398 - 884.194 = -808.796\ \Omega
+\]</div>
+<ol>
+<li><strong>计算右侧并联支路等效复阻抗 <span class="arithmatex">\(\tilde{Z}_p\)</span></strong>：
+   并联部分由 <span class="arithmatex">\(L_2 = 1\text{ H}\)</span>（感抗 <span class="arithmatex">\(X_2 = \omega L_2 = 120\pi \approx 376.991\ \Omega\)</span>，<span class="arithmatex">\(\tilde{Z}_{L2} = i X_2\)</span>）与电阻 <span class="arithmatex">\(R = 100\ \Omega\)</span> 组成：</li>
+</ol>
+<div class="arithmatex">\[
+\tilde{Z}_p = \frac{R(i X_2)}{R + i X_2}
+\]</div>
+<ol>
+<li><strong>计算电阻 <span class="arithmatex">\(R\)</span> 上的复电压 <span class="arithmatex">\(\tilde{V}_p\)</span> 与电流振幅 <span class="arithmatex">\(I_R\)</span></strong>：
+   由复阻抗分压公式，并联节点电压为 <span class="arithmatex">\(\tilde{V}_p = \mathcal{E}_m \frac{\tilde{Z}_p}{\tilde{Z}_1 + \tilde{Z}_p}\)</span>，故流过电阻 <span class="arithmatex">\(R\)</span> 的复电流为：</li>
+</ol>
+<div class="arithmatex">\[
+\tilde{I}_R = \frac{\tilde{V}_p}{R} = \frac{\mathcal{E}_m}{R + \tilde{Z}_1\left(1 + \dfrac{R}{i X_2}\right)} = \frac{\mathcal{E}_m}{R\left(1 + \dfrac{X_1}{X_2}\right) + i X_1}
+\]</div>
+<p>代入数值计算分母实部与虚部：<span class="arithmatex">\(R\left(1 + \frac{X_1}{X_2}\right) = 100\left(1 - \frac{808.796}{376.991}\right) \approx -114.540\ \Omega\)</span>，虚部为 <span class="arithmatex">\(X_1 \approx -808.796\ \Omega\)</span>。
+   因此电阻电流的振幅为：</p>
+<div class="arithmatex">\[
+I_R = |\tilde{I}_R| = \frac{\mathcal{E}_m}{\sqrt{R^2\left(1 + \dfrac{X_1}{X_2}\right)^2 + X_1^2}} = \frac{150}{\sqrt{(-114.540)^2 + (-808.796)^2}} = \frac{150}{816.867} \approx 0.184\text{ A}
+\]</div>
 <hr />
 <p><strong>3. Π 型 LC 滤波网络的分压电感求解（Exercise 13.3）</strong>：
 观察 <code>Figure 13.3</code> 电路：左侧第一个 <span class="arithmatex">\(10\ \mu\text{F}\)</span> 电容器直接并联在理想电压源 <span class="arithmatex">\(U_1\)</span> 两端，因此其两端电压恒等于输入电压 <span class="arithmatex">\(\tilde{U}_1\)</span>（不影响右侧支路的分压比）。
@@ -3715,230 +3728,282 @@ L = \frac{11}{\omega^2 C} = \frac{11}{(120\pi)^2 \times 10^{-5}} \approx 7.74\te
 </details>
 <details>
 <summary>Exercise 13.4, 13.5 &amp; 13.6: Coupled RLC Normal Modes, LC Switching Overvoltage &amp; Overdamped Decay（互感耦合简正模、断电转 LC 振荡高压与过阻尼极值分析）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 13.4</strong>: Two identical RLC circuits (<span class="arithmatex">\(L, C, R\)</span>) are coupled through a mutual inductance <span class="arithmatex">\(M\)</span> (<span class="arithmatex">\(0 &lt; M &lt; L\)</span>). (a) With capacitor charges <span class="arithmatex">\(q_1, q_2\)</span>, write down the coupled differential equations. (b) Introduce normal coordinates <span class="arithmatex">\(q_+ \equiv q_1 + q_2\)</span> and <span class="arithmatex">\(q_- \equiv q_1 - q_2\)</span>; show that the differential equations decouple into two independent damped oscillators. (c) Setting <span class="arithmatex">\(R = 0\)</span>, show that the normal mode frequencies are <span class="arithmatex">\(\omega_+ = \frac{1}{\sqrt{(L+M)C}}\)</span> and <span class="arithmatex">\(\omega_- = \frac{1}{\sqrt{(L-M)C}}\)</span>.
-- <strong>Ex 13.5</strong>: An ideal battery <span class="arithmatex">\(\mathcal{E} &gt; 0\)</span>, resistor <span class="arithmatex">\(r &gt; 0\)</span>, and a switch are in series between <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span> (<span class="arithmatex">\(+\)</span> terminal on side <span class="arithmatex">\(A\)</span>). An ideal inductor <span class="arithmatex">\(L\)</span> and a capacitor <span class="arithmatex">\(C\)</span> are also connected in parallel between <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span>. The switch has been closed for a long time and is opened at <span class="arithmatex">\(t = 0\)</span>. Let <span class="arithmatex">\(i_L\)</span> be the inductor current from <span class="arithmatex">\(A\)</span> to <span class="arithmatex">\(B\)</span>, and <span class="arithmatex">\(q\)</span> the charge on the <span class="arithmatex">\(A\)</span>-plate of <span class="arithmatex">\(C\)</span>.
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 13.4</strong>: Two identical RLC circuits (<span class="arithmatex">\(L, C, R\)</span>) are coupled through a mutual inductance <span class="arithmatex">\(M\)</span> (<span class="arithmatex">\(0 &lt; M &lt; L\)</span>). (a) With capacitor charges <span class="arithmatex">\(q_1, q_2\)</span>, write down the coupled differential equations. (b) Introduce normal coordinates <span class="arithmatex">\(q_+ \equiv q_1 + q_2\)</span> and <span class="arithmatex">\(q_- \equiv q_1 - q_2\)</span>; show that the differential equations decouple into two independent damped oscillators. (c) Setting <span class="arithmatex">\(R = 0\)</span>, show that the normal mode frequencies are <span class="arithmatex">\(\omega_+ = \frac{1}{\sqrt{(L+M)C}}\)</span> and <span class="arithmatex">\(\omega_- = \frac{1}{\sqrt{(L-M)C}}\)</span>.</li>
+<li>
+<p><strong>Ex 13.5</strong>: An ideal battery <span class="arithmatex">\(\mathcal{E} &gt; 0\)</span>, resistor <span class="arithmatex">\(r &gt; 0\)</span>, and a switch are in series between <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span> (<span class="arithmatex">\(+\)</span> terminal on side <span class="arithmatex">\(A\)</span>). An ideal inductor <span class="arithmatex">\(L\)</span> and a capacitor <span class="arithmatex">\(C\)</span> are also connected in parallel between <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span>. The switch has been closed for a long time and is opened at <span class="arithmatex">\(t = 0\)</span>. Let <span class="arithmatex">\(i_L\)</span> be the inductor current from <span class="arithmatex">\(A\)</span> to <span class="arithmatex">\(B\)</span>, and <span class="arithmatex">\(q\)</span> the charge on the <span class="arithmatex">\(A\)</span>-plate of <span class="arithmatex">\(C\)</span>.
   (a) Just before <span class="arithmatex">\(t = 0\)</span>, find <span class="arithmatex">\(i_L, q\)</span> and <span class="arithmatex">\(V_A - V_B\)</span>.
   (b) For <span class="arithmatex">\(t &gt; 0\)</span>, find <span class="arithmatex">\(q(t), i_L(t)\)</span> and <span class="arithmatex">\(V_A - V_B\)</span>. Write <span class="arithmatex">\(q(t) = Q\cos(\omega_0 t + \phi)\)</span> with <span class="arithmatex">\(Q &gt; 0\)</span>, and give <span class="arithmatex">\(Q, \omega_0, \phi\)</span>.
-  (c) Find the largest value of <span class="arithmatex">\(|V_A - V_B|\)</span> for <span class="arithmatex">\(t &gt; 0\)</span>, the first time it is reached, and which terminal is higher. Evaluate for <span class="arithmatex">\(\mathcal{E} = 12\text{ V}, r = 6.0\ \Omega, L = 0.20\text{ H}, C = 0.50\ \mu\text{F}\)</span>, and check by energy conservation.
-- <strong>Ex 13.6</strong>: A capacitor <span class="arithmatex">\(C\)</span> with initial charge <span class="arithmatex">\(Q_0 &gt; 0\)</span> is connected at <span class="arithmatex">\(t = 0\)</span> in series with <span class="arithmatex">\(R\)</span> and <span class="arithmatex">\(L\)</span> (<span class="arithmatex">\(i(0) = 0\)</span>). Let <span class="arithmatex">\(\omega_0 = 1/\sqrt{LC}\)</span>.
+  (c) Find the largest value of <span class="arithmatex">\(|V_A - V_B|\)</span> for <span class="arithmatex">\(t &gt; 0\)</span>, the first time it is reached, and which terminal is higher. Evaluate for <span class="arithmatex">\(\mathcal{E} = 12\text{ V}, r = 6.0\ \Omega, L = 0.20\text{ H}, C = 0.50\ \mu\text{F}\)</span>, and check by energy conservation.</p>
+</li>
+<li>
+<p><strong>Ex 13.6</strong>: A capacitor <span class="arithmatex">\(C\)</span> with initial charge <span class="arithmatex">\(Q_0 &gt; 0\)</span> is connected at <span class="arithmatex">\(t = 0\)</span> in series with <span class="arithmatex">\(R\)</span> and <span class="arithmatex">\(L\)</span> (<span class="arithmatex">\(i(0) = 0\)</span>). Let <span class="arithmatex">\(\omega_0 = 1/\sqrt{LC}\)</span>.
   (a) Take <span class="arithmatex">\(R &gt; 2\sqrt{L/C}\)</span>. Show that <span class="arithmatex">\(q(t) = Q_0\frac{a e^{-bt} - b e^{-at}}{a - b}\)</span>, and find <span class="arithmatex">\(a &gt; b &gt; 0\)</span>.
   (b) Find the leading forms of <span class="arithmatex">\(1/a\)</span> and <span class="arithmatex">\(1/b\)</span> when <span class="arithmatex">\(R \gg 2\sqrt{L/C}\)</span>, and compare <span class="arithmatex">\(1/b\)</span> with <span class="arithmatex">\(\tau_d = 2L/R\)</span>. Which time sets how long the capacitor takes to discharge?
   (c) Keep <span class="arithmatex">\(L, C\)</span> fixed and let <span class="arithmatex">\(R\)</span> vary. Show that the slowest decay rate of the system is largest at <span class="arithmatex">\(R = 2\sqrt{L/C}\)</span>, where it equals <span class="arithmatex">\(\omega_0\)</span>.</p>
+</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 互感耦合双 RLC 电路的简正模解耦（Exercise 13.4，经典理论模型）</strong>：</p>
 <ul>
 <li><strong>(a) 耦合微分方程组</strong>：
-  利用第十二章的电感矩阵关系及 <span class="arithmatex">\(i_1 = \frac{dq_1}{dt}, \ i_2 = \frac{dq_2}{dt}\)</span>，每个回路的基尔霍夫回路定律给出：
-  $$
-  \begin{cases}
-  L\dfrac{d^2 q_1}{dt^2} + M\dfrac{d^2 q_2}{dt^2} + R\dfrac{dq_1}{dt} + \dfrac{1}{C}q_1 = 0 \[8pt]
-  L\dfrac{d^2 q_2}{dt^2} + M\dfrac{d^2 q_1}{dt^2} + R\dfrac{dq_2}{dt} + \dfrac{1}{C}q_2 = 0
-  \end{cases}
-  $$</li>
-<li><strong>(b) 引入简正坐标（Normal coordinates）<span class="arithmatex">\(q_\pm = q_1 \pm q_2\)</span> 解耦</strong>：
-  将上面两式直接相加与相减，立即分解为两个彼此完全独立的单自由度阻尼振子方程：
-  $$
-  \begin{cases}
-  (L + M)\dfrac{d^2 q_+}{dt^2} + R\dfrac{dq_+}{dt} + \dfrac{1}{C}q_+ = 0 \quad (\text{对称模 Symmetric mode，等效电感 } L_+ = L + M) \[8pt]
-  (L - M)\dfrac{d^2 q_-}{dt^2} + R\dfrac{dq_-}{dt} + \dfrac{1}{C}q_- = 0 \quad (\text{反对称模 Antisymmetric mode，等效电感 } L_- = L - M)
-  \end{cases}
-  $$</li>
-<li><strong>(c) 无阻尼简正模频率（<span class="arithmatex">\(R = 0\)</span>）</strong>：
-  当 <span class="arithmatex">\(R = 0\)</span> 时，两个独立简谐振子的固有角频率分别为：
-  $$
-  \omega_+ = \frac{1}{\sqrt{(L + M)C}}, \qquad \omega_- = \frac{1}{\sqrt{(L - M)C}}
-  $$
-  由于 <span class="arithmatex">\(M &gt; 0\)</span>，对称同相模式 <span class="arithmatex">\(q_+\)</span> 的两线圈磁通同向相助，等效电感增大为 <span class="arithmatex">\(L + M\)</span>，因此振荡频率较低（<span class="arithmatex">\(\omega_+ &lt; \omega_-\)</span>）。</li>
+  利用第十二章的电感矩阵关系及 <span class="arithmatex">\(i_1 = \frac{dq_1}{dt}, \ i_2 = \frac{dq_2}{dt}\)</span>，每个回路的基尔霍夫回路定律给出：</li>
 </ul>
+<div class="arithmatex">\[
+\begin{cases}
+L\dfrac{d^2 q_1}{dt^2} + M\dfrac{d^2 q_2}{dt^2} + R\dfrac{dq_1}{dt} + \dfrac{1}{C}q_1 = 0 \\[8pt]
+L\dfrac{d^2 q_2}{dt^2} + M\dfrac{d^2 q_1}{dt^2} + R\dfrac{dq_2}{dt} + \dfrac{1}{C}q_2 = 0
+\end{cases}
+\]</div>
+<ul>
+<li><strong>(b) 引入简正坐标（Normal coordinates）<span class="arithmatex">\(q_\pm = q_1 \pm q_2\)</span> 解耦</strong>：
+  将上面两式直接相加与相减，立即分解为两个彼此完全独立的单自由度阻尼振子方程：</li>
+</ul>
+<div class="arithmatex">\[
+\begin{cases}
+(L + M)\dfrac{d^2 q_+}{dt^2} + R\dfrac{dq_+}{dt} + \dfrac{1}{C}q_+ = 0 \quad (\text{对称模 Symmetric mode，等效电感 } L_+ = L + M) \\[8pt]
+(L - M)\dfrac{d^2 q_-}{dt^2} + R\dfrac{dq_-}{dt} + \dfrac{1}{C}q_- = 0 \quad (\text{反对称模 Antisymmetric mode，等效电感 } L_- = L - M)
+\end{cases}
+\]</div>
+<ul>
+<li><strong>(c) 无阻尼简正模频率（<span class="arithmatex">\(R = 0\)</span>）</strong>：
+  当 <span class="arithmatex">\(R = 0\)</span> 时，两个独立简谐振子的固有角频率分别为：</li>
+</ul>
+<div class="arithmatex">\[
+\omega_+ = \frac{1}{\sqrt{(L + M)C}}, \qquad \omega_- = \frac{1}{\sqrt{(L - M)C}}
+\]</div>
+<p>由于 <span class="arithmatex">\(M &gt; 0\)</span>，对称同相模式 <span class="arithmatex">\(q_+\)</span> 的两线圈磁通同向相助，等效电感增大为 <span class="arithmatex">\(L + M\)</span>，因此振荡频率较低（<span class="arithmatex">\(\omega_+ &lt; \omega_-\)</span>）。</p>
 <hr />
 <p><strong>2. 直流稳态断电瞬间转入无损 LC 自由振荡的电压过冲（Exercise 13.5）</strong>：</p>
 <ul>
 <li><strong>(a) 断开开关前瞬间（<span class="arithmatex">\(t = 0^-\)</span>）</strong>：
-  开关长期闭合处于直流稳态，理想电感 <span class="arithmatex">\(L\)</span>（无内阻）将 <span class="arithmatex">\(A, B\)</span> 两点完全<strong>短路</strong>！因此 <span class="arithmatex">\(A, B\)</span> 间电势差为零，电容器不带电，全部电流由电池经电阻 <span class="arithmatex">\(r\)</span> 和电感 <span class="arithmatex">\(L\)</span> 流过：
-  $$
-  V_A(0^-) - V_B(0^-) = 0, \qquad q(0^-) = 0, \qquad i_L(0^-) = \frac{\mathcal{E}}{r}
-  $$</li>
-<li><strong>(b) 断开开关后（<span class="arithmatex">\(t &gt; 0\)</span>）的 LC 振荡</strong>：
+  开关长期闭合处于直流稳态，理想电感 <span class="arithmatex">\(L\)</span>（无内阻）将 <span class="arithmatex">\(A, B\)</span> 两点完全<strong>短路</strong>！因此 <span class="arithmatex">\(A, B\)</span> 间电势差为零，电容器不带电，全部电流由电池经电阻 <span class="arithmatex">\(r\)</span> 和电感 <span class="arithmatex">\(L\)</span> 流过：</li>
+</ul>
+<div class="arithmatex">\[
+V_A(0^-) - V_B(0^-) = 0, \qquad q(0^-) = 0, \qquad i_L(0^-) = \frac{\mathcal{E}}{r}
+\]</div>
+<ul>
+<li>
+<p><strong>(b) 断开开关后（<span class="arithmatex">\(t &gt; 0\)</span>）的 LC 振荡</strong>：
   开关断开后，<span class="arithmatex">\(L\)</span> 与 <span class="arithmatex">\(C\)</span> 构成闭合回路。由于 <span class="arithmatex">\(i_L\)</span> 从 <span class="arithmatex">\(A\)</span> 经 <span class="arithmatex">\(L\)</span> 流向 <span class="arithmatex">\(B\)</span>，然后从 <span class="arithmatex">\(B\)</span> 流向电容器的 <span class="arithmatex">\(A\)</span> 极板为其充电，故有 <span class="arithmatex">\(i_L(t) = -\frac{dq}{dt}\)</span>！
   初始条件为：<span class="arithmatex">\(q(0^+) = 0\)</span>，<span class="arithmatex">\(\left.\frac{dq}{dt}\right|_{t=0^+} = -i_L(0^+) = -\frac{\mathcal{E}}{r}\)</span>。
-  代入标准通解 <span class="arithmatex">\(q(t) = Q\cos(\omega_0 t + \phi)\)</span>（要求 <span class="arithmatex">\(Q &gt; 0\)</span>，其中 <span class="arithmatex">\(\omega_0 = \frac{1}{\sqrt{LC}}\)</span>）：</li>
-<li>由 <span class="arithmatex">\(q(0) = Q\cos\phi = 0\)</span> 且 <span class="arithmatex">\(\dot{q}(0) = -\omega_0 Q\sin\phi = -\frac{\mathcal{E}}{r} &lt; 0\)</span>，可知 <span class="arithmatex">\(\cos\phi = 0, \ \sin\phi = +1\)</span>，故：
-    $$
-    \omega_0 = \frac{1}{\sqrt{LC}}, \qquad \phi = +\frac{\pi}{2}, \qquad Q = \frac{\mathcal{E}}{\omega_0 r} = \frac{\mathcal{E}\sqrt{LC}}{r}
-    $$</li>
-<li>从而各物理量的时间演化表达式为：
-    $$
-    q(t) = \frac{\mathcal{E}\sqrt{LC}}{r}\cos\left(\omega_0 t + \frac{\pi}{2}\right) = -\frac{\mathcal{E}\sqrt{LC}}{r}\sin(\omega_0 t)
-    $$
-    $$
-    i_L(t) = -\frac{dq}{dt} = \frac{\mathcal{E}}{r}\cos(\omega_0 t), \qquad V_A(t) - V_B(t) = \frac{q(t)}{C} = -\frac{\mathcal{E}}{r}\sqrt{\frac{L}{C}}\sin(\omega_0 t)
-    $$</li>
-<li><strong>(c) 最大电压过冲、首次达到时刻与能量守恒检验</strong>：
-  当 <span class="arithmatex">\(\omega_0 t_1 = \frac{\pi}{2}\)</span> 时，即首次达到时刻：
-  $$
-  t_1 = \frac{\pi}{2\omega_0} = \frac{\pi}{2}\sqrt{LC}
-  $$
-  <span class="arithmatex">\(|V_A - V_B|\)</span> 达到最大值：
-  $$
-  |V_A - V_B|<em _max="\max">{\max} = \frac{\mathcal{E}}{r}\sqrt{\frac{L}{C}}
-  $$
-  此时 <span class="arithmatex">\(V_A - V_B &lt; 0\)</span>，故<strong>端子 <span class="arithmatex">\(B\)</span> 处于高电势</strong>。
-  代入数值 <span class="arithmatex">\(\mathcal{E} = 12\text{ V}, \ r = 6.0\ \Omega, \ L = 0.20\text{ H}, \ C = 0.50 \times 10^{-6}\text{ F}\)</span>（特征波阻抗 <span class="arithmatex">\(\sqrt{L/C} = \sqrt{0.20 / (0.50\times 10^{-6})} = 632.46\ \Omega\)</span>）：
-  $$
-  |V_A - V_B|</em> \approx 105
-  $$
-  } = \frac{12}{6.0} \times 632.46 \approx 1.26 \times 10^3\text{ V} = 1.26\text{ kV}, \qquad \frac{|V_A - V_B|_{\max}}{\mathcal{E}} = \frac{1}{r}\sqrt{\frac{L}{C}<strong>能量守恒检验</strong>：初态电感磁能为 <span class="arithmatex">\(U_B(0) = \frac{1}{2}Li_L^2(0) = \frac{1}{2}L\left(\frac{\mathcal{E}}{r}\right)^2\)</span>；在 <span class="arithmatex">\(t_1\)</span> 时刻电流为零，能量全部转化为电容电场能 <span class="arithmatex">\(U_E(t_1) = \frac{1}{2}CV_{\max}^2\)</span>。令 <span class="arithmatex">\(\frac{1}{2}CV_{\max}^2 = \frac{1}{2}L\left(\frac{\mathcal{E}}{r}\right)^2\)</span>，立即解得 <span class="arithmatex">\(V_{\max} = \frac{\mathcal{E}}{r}\sqrt{\frac{L}{C}}\)</span>，完全一致！</li>
+  代入标准通解 <span class="arithmatex">\(q(t) = Q\cos(\omega_0 t + \phi)\)</span>（要求 <span class="arithmatex">\(Q &gt; 0\)</span>，其中 <span class="arithmatex">\(\omega_0 = \frac{1}{\sqrt{LC}}\)</span>）：</p>
+</li>
+<li>
+<p>由 <span class="arithmatex">\(q(0) = Q\cos\phi = 0\)</span> 且 <span class="arithmatex">\(\dot{q}(0) = -\omega_0 Q\sin\phi = -\frac{\mathcal{E}}{r} &lt; 0\)</span>，可知 <span class="arithmatex">\(\cos\phi = 0, \ \sin\phi = +1\)</span>，故：</p>
+</li>
 </ul>
+<div class="arithmatex">\[
+\omega_0 = \frac{1}{\sqrt{LC}}, \qquad \phi = +\frac{\pi}{2}, \qquad Q = \frac{\mathcal{E}}{\omega_0 r} = \frac{\mathcal{E}\sqrt{LC}}{r}
+\]</div>
+<ul>
+<li>从而各物理量的时间演化表达式为：</li>
+</ul>
+<div class="arithmatex">\[
+q(t) = \frac{\mathcal{E}\sqrt{LC}}{r}\cos\left(\omega_0 t + \frac{\pi}{2}\right) = -\frac{\mathcal{E}\sqrt{LC}}{r}\sin(\omega_0 t)
+\]</div>
+<div class="arithmatex">\[
+i_L(t) = -\frac{dq}{dt} = \frac{\mathcal{E}}{r}\cos(\omega_0 t), \qquad V_A(t) - V_B(t) = \frac{q(t)}{C} = -\frac{\mathcal{E}}{r}\sqrt{\frac{L}{C}}\sin(\omega_0 t)
+\]</div>
+<ul>
+<li><strong>(c) 最大电压过冲、首次达到时刻与能量守恒检验</strong>：
+  当 <span class="arithmatex">\(\omega_0 t_1 = \frac{\pi}{2}\)</span> 时，即首次达到时刻：</li>
+</ul>
+<div class="arithmatex">\[
+t_1 = \frac{\pi}{2\omega_0} = \frac{\pi}{2}\sqrt{LC}
+\]</div>
+<p><span class="arithmatex">\(|V_A - V_B|\)</span> 达到最大值：</p>
+<div class="arithmatex">\[
+|V_A - V_B|_{\max} = \frac{\mathcal{E}}{r}\sqrt{\frac{L}{C}}
+\]</div>
+<p>此时 <span class="arithmatex">\(V_A - V_B &lt; 0\)</span>，故<strong>端子 <span class="arithmatex">\(B\)</span> 处于高电势</strong>。
+  代入数值 <span class="arithmatex">\(\mathcal{E} = 12\text{ V}, \ r = 6.0\ \Omega, \ L = 0.20\text{ H}, \ C = 0.50 \times 10^{-6}\text{ F}\)</span>（特征波阻抗 <span class="arithmatex">\(\sqrt{L/C} = \sqrt{0.20 / (0.50\times 10^{-6})} = 632.46\ \Omega\)</span>）：</p>
+<div class="arithmatex">\[
+|V_A - V_B|_{\max} = \frac{12}{6.0} \times 632.46 \approx 1.26 \times 10^3\text{ V} = 1.26\text{ kV}, \qquad \frac{|V_A - V_B|_{\max}}{\mathcal{E}} = \frac{1}{r}\sqrt{\frac{L}{C}} \approx 105
+\]</div>
+<p><strong>能量守恒检验</strong>：初态电感磁能为 <span class="arithmatex">\(U_B(0) = \frac{1}{2}Li_L^2(0) = \frac{1}{2}L\left(\frac{\mathcal{E}}{r}\right)^2\)</span>；在 <span class="arithmatex">\(t_1\)</span> 时刻电流为零，能量全部转化为电容电场能 <span class="arithmatex">\(U_E(t_1) = \frac{1}{2}CV_{\max}^2\)</span>。令 <span class="arithmatex">\(\frac{1}{2}CV_{\max}^2 = \frac{1}{2}L\left(\frac{\mathcal{E}}{r}\right)^2\)</span>，立即解得 <span class="arithmatex">\(V_{\max} = \frac{\mathcal{E}}{r}\sqrt{\frac{L}{C}}\)</span>，完全一致！</p>
 <hr />
 <p><strong>3. 过阻尼 RLC 放电的双指数衰减率与最快稳定判据（Exercise 13.6，核心数学物理题）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 当 <span class="arithmatex">\(R &gt; 2\sqrt{L/C}\)</span> 时，特征方程 <span class="arithmatex">\(L s^2 + R s + \frac{1}{C} = 0\)</span>（对 <span class="arithmatex">\(q \propto e^{st}\)</span>）有两个负实根 <span class="arithmatex">\(s_1 = -a, \ s_2 = -b\)</span>，其中衰减率 <span class="arithmatex">\(a &gt; b &gt; 0\)</span> 分别为：
-  $$
-  a = \frac{R}{2L} + \sqrt{\left(\frac{R}{2L}\right)^2 - \omega_0^2}, \qquad b = \frac{R}{2L} - \sqrt{\left(\frac{R}{2L}\right)^2 - \omega_0^2}
-  $$
-  通解为 <span class="arithmatex">\(q(t) = C_1 e^{-bt} + C_2 e^{-at}\)</span>。代入初始条件 <span class="arithmatex">\(q(0) = C_1 + C_2 = Q_0\)</span> 与 <span class="arithmatex">\(i(0) = \dot{q}(0) = -b C_1 - a C_2 = 0\)</span>，解得 <span class="arithmatex">\(C_1 = \frac{a Q_0}{a - b}, \ C_2 = -\frac{b Q_0}{a - b}\)</span>，即：
-  $$
-  q(t) = Q_0 \frac{a e^{-bt} - b e^{-at}}{a - b}
-  $$</li>
-<li><strong>(b) 强阻尼极限（<span class="arithmatex">\(R \gg 2\sqrt{L/C}\)</span>，即 <span class="arithmatex">\(\omega_0 \ll \frac{R}{2L}\)</span>）</strong>：
-  利用泰勒展开 <span class="arithmatex">\(\sqrt{\left(\frac{R}{2L}\right)^2 - \omega_0^2} = \frac{R}{2L}\sqrt{1 - \frac{4L}{R^2 C}} \approx \frac{R}{2L} - \frac{1}{RC}\)</span>：</li>
-<li>快衰减率：<span class="arithmatex">\(a \approx \frac{R}{L} \implies \dfrac{1}{a} \approx \dfrac{L}{R} = \tau_L = \dfrac{1}{2}\tau_d\)</span>；</li>
-<li>慢衰减率：<span class="arithmatex">\(b \approx \frac{1}{RC} \implies \dfrac{1}{b} \approx RC = \tau_C \gg \tau_d\)</span>。
-  由于 <span class="arithmatex">\(b \ll a\)</span>，快指数项 <span class="arithmatex">\(e^{-at}\)</span> 迅速消失，长期放电过程由<strong>较慢的衰减时间 <span class="arithmatex">\(\dfrac{1}{b} \approx RC\)</span> 主导</strong>（物理原因：电阻 <span class="arithmatex">\(R\)</span> 极大时限制了放电电流，使电容器放电变得极其缓慢）。</li>
-<li><strong>(c) 证明临界阻尼 <span class="arithmatex">\(R = 2\sqrt{L/C}\)</span> 给出最快回归速率</strong>：
-  定义控制长期衰减的“最慢衰减率” <span class="arithmatex">\(r_{\text{slow}}(R)\)</span>：</li>
-<li>当 <span class="arithmatex">\(R &lt; 2\sqrt{L/C}\)</span>（欠阻尼）时：包络衰减率为 <span class="arithmatex">\(r_{\text{slow}}(R) = \frac{1}{\tau_d} = \frac{R}{2L}\)</span>，它随 <span class="arithmatex">\(R\)</span> 的增大而<strong>单调递增</strong>，在 <span class="arithmatex">\(R \to 2\sqrt{L/C}\)</span> 时达到 <span class="arithmatex">\(\omega_0\)</span>；</li>
+<li><strong>(a)</strong> 当 <span class="arithmatex">\(R &gt; 2\sqrt{L/C}\)</span> 时，特征方程 <span class="arithmatex">\(L s^2 + R s + \frac{1}{C} = 0\)</span>（对 <span class="arithmatex">\(q \propto e^{st}\)</span>）有两个负实根 <span class="arithmatex">\(s_1 = -a, \ s_2 = -b\)</span>，其中衰减率 <span class="arithmatex">\(a &gt; b &gt; 0\)</span> 分别为：</li>
+</ul>
+<div class="arithmatex">\[
+a = \frac{R}{2L} + \sqrt{\left(\frac{R}{2L}\right)^2 - \omega_0^2}, \qquad b = \frac{R}{2L} - \sqrt{\left(\frac{R}{2L}\right)^2 - \omega_0^2}
+\]</div>
+<p>通解为 <span class="arithmatex">\(q(t) = C_1 e^{-bt} + C_2 e^{-at}\)</span>。代入初始条件 <span class="arithmatex">\(q(0) = C_1 + C_2 = Q_0\)</span> 与 <span class="arithmatex">\(i(0) = \dot{q}(0) = -b C_1 - a C_2 = 0\)</span>，解得 <span class="arithmatex">\(C_1 = \frac{a Q_0}{a - b}, \ C_2 = -\frac{b Q_0}{a - b}\)</span>，即：</p>
+<div class="arithmatex">\[
+q(t) = Q_0 \frac{a e^{-bt} - b e^{-at}}{a - b}
+\]</div>
+<ul>
+<li>
+<p><strong>(b) 强阻尼极限（<span class="arithmatex">\(R \gg 2\sqrt{L/C}\)</span>，即 <span class="arithmatex">\(\omega_0 \ll \frac{R}{2L}\)</span>）</strong>：
+  利用泰勒展开 <span class="arithmatex">\(\sqrt{\left(\frac{R}{2L}\right)^2 - \omega_0^2} = \frac{R}{2L}\sqrt{1 - \frac{4L}{R^2 C}} \approx \frac{R}{2L} - \frac{1}{RC}\)</span>：</p>
+</li>
+<li>
+<p>快衰减率：<span class="arithmatex">\(a \approx \frac{R}{L} \implies \dfrac{1}{a} \approx \dfrac{L}{R} = \tau_L = \dfrac{1}{2}\tau_d\)</span>；</p>
+</li>
+<li>
+<p>慢衰减率：<span class="arithmatex">\(b \approx \frac{1}{RC} \implies \dfrac{1}{b} \approx RC = \tau_C \gg \tau_d\)</span>。
+  由于 <span class="arithmatex">\(b \ll a\)</span>，快指数项 <span class="arithmatex">\(e^{-at}\)</span> 迅速消失，长期放电过程由<strong>较慢的衰减时间 <span class="arithmatex">\(\dfrac{1}{b} \approx RC\)</span> 主导</strong>（物理原因：电阻 <span class="arithmatex">\(R\)</span> 极大时限制了放电电流，使电容器放电变得极其缓慢）。</p>
+</li>
+<li>
+<p><strong>(c) 证明临界阻尼 <span class="arithmatex">\(R = 2\sqrt{L/C}\)</span> 给出最快回归速率</strong>：
+  定义控制长期衰减的“最慢衰减率” <span class="arithmatex">\(r_{\text{slow}}(R)\)</span>：</p>
+</li>
+<li>
+<p>当 <span class="arithmatex">\(R &lt; 2\sqrt{L/C}\)</span>（欠阻尼）时：包络衰减率为 <span class="arithmatex">\(r_{\text{slow}}(R) = \frac{1}{\tau_d} = \frac{R}{2L}\)</span>，它随 <span class="arithmatex">\(R\)</span> 的增大而<strong>单调递增</strong>，在 <span class="arithmatex">\(R \to 2\sqrt{L/C}\)</span> 时达到 <span class="arithmatex">\(\omega_0\)</span>；</p>
+</li>
 <li>当 <span class="arithmatex">\(R &gt; 2\sqrt{L/C}\)</span>（过阻尼）时：慢衰减率为 <span class="arithmatex">\(r_{\text{slow}}(R) = b = \frac{R}{2L} - \sqrt{\left(\frac{R}{2L}\right)^2 - \omega_0^2} = \dfrac{\omega_0^2}{\frac{R}{2L} + \sqrt{\left(\frac{R}{2L}\right)^2 - \omega_0^2}}\)</span>，由于分母随 <span class="arithmatex">\(R\)</span> 增大而严格增大，<span class="arithmatex">\(b(R)\)</span> 随 <span class="arithmatex">\(R\)</span> 的增大而<strong>单调递减</strong>！
   因此，最慢衰减率在分界点——<strong>临界阻尼 <span class="arithmatex">\(R = 2\sqrt{L/C}\)</span> 处取得全局最大值 <span class="arithmatex">\(r_{\text{slow, max}} = \omega_0 = \frac{1}{\sqrt{LC}}\)</span></strong>。</li>
 </ul>
 </details>
 <details>
 <summary>Exercise 13.7, 13.8 &amp; 13.9: AC Generator Torque, Practical Parallel Tank Circuit &amp; Series Resonance Energy（交流发电机转矩极值、含阻并联谐振槽路与串联谐振恒定总储能）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 13.7</strong>: An AC generator coil (<span class="arithmatex">\(N\)</span> turns, area <span class="arithmatex">\(A\)</span>) turns at constant <span class="arithmatex">\(\omega\)</span> about the <span class="arithmatex">\(y\)</span> axis in uniform <span class="arithmatex">\(\vec{B} = B\hat{z}\)</span> (<span class="arithmatex">\(B &gt; 0\)</span>). At <span class="arithmatex">\(t\)</span>, its unit normal is <span class="arithmatex">\(\hat{n} = \hat{x}\cos\omega t - \hat{z}\sin\omega t\)</span>. Slip rings connect it to a series <span class="arithmatex">\(R\)</span>-<span class="arithmatex">\(L\)</span> load. Write <span class="arithmatex">\(K = NAB\)</span>.
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li>
+<p><strong>Ex 13.7</strong>: An AC generator coil (<span class="arithmatex">\(N\)</span> turns, area <span class="arithmatex">\(A\)</span>) turns at constant <span class="arithmatex">\(\omega\)</span> about the <span class="arithmatex">\(y\)</span> axis in uniform <span class="arithmatex">\(\vec{B} = B\hat{z}\)</span> (<span class="arithmatex">\(B &gt; 0\)</span>). At <span class="arithmatex">\(t\)</span>, its unit normal is <span class="arithmatex">\(\hat{n} = \hat{x}\cos\omega t - \hat{z}\sin\omega t\)</span>. Slip rings connect it to a series <span class="arithmatex">\(R\)</span>-<span class="arithmatex">\(L\)</span> load. Write <span class="arithmatex">\(K = NAB\)</span>.
   (a) Find the generator's emf <span class="arithmatex">\(\mathcal{E}(t)\)</span>, the current amplitude <span class="arithmatex">\(I\)</span>, and the lag angle <span class="arithmatex">\(\phi\)</span>.
   (b) Find the <span class="arithmatex">\(y\)</span> component of the magnetic torque <span class="arithmatex">\(\tau_y(t)\)</span> on the winding, its average over one turn, and the average torque the driving agent must supply.
-  (c) For fixed <span class="arithmatex">\(K, R, L\)</span>, find <span class="arithmatex">\(\omega\)</span> at which the average supplied torque is largest, and its largest value. How does it behave for <span class="arithmatex">\(\omega \ll R/L\)</span> and <span class="arithmatex">\(\omega \gg R/L\)</span>?
-- <strong>Ex 13.8</strong>: A coil (inductor <span class="arithmatex">\(L\)</span> in series with resistor <span class="arithmatex">\(r &gt; 0\)</span>) is connected in parallel with a capacitor <span class="arithmatex">\(C\)</span>, driven by <span class="arithmatex">\(\mathcal{E}_m\cos\omega_d t\)</span>. Let <span class="arithmatex">\(\omega_0 = 1/\sqrt{LC}\)</span>.
+  (c) For fixed <span class="arithmatex">\(K, R, L\)</span>, find <span class="arithmatex">\(\omega\)</span> at which the average supplied torque is largest, and its largest value. How does it behave for <span class="arithmatex">\(\omega \ll R/L\)</span> and <span class="arithmatex">\(\omega \gg R/L\)</span>?</p>
+</li>
+<li>
+<p><strong>Ex 13.8</strong>: A coil (inductor <span class="arithmatex">\(L\)</span> in series with resistor <span class="arithmatex">\(r &gt; 0\)</span>) is connected in parallel with a capacitor <span class="arithmatex">\(C\)</span>, driven by <span class="arithmatex">\(\mathcal{E}_m\cos\omega_d t\)</span>. Let <span class="arithmatex">\(\omega_0 = 1/\sqrt{LC}\)</span>.
   (a) Find the complex impedance <span class="arithmatex">\(\tilde{Z}\)</span> of the parallel pair.
   (b) Find the driving frequency <span class="arithmatex">\(\omega_p &gt; 0\)</span> at which the current drawn from the source is in phase with the emf. Show that it exists only if <span class="arithmatex">\(r &lt; \sqrt{L/C}\)</span>, and that <span class="arithmatex">\(\omega_p &lt; \omega_0\)</span>.
-  (c) At <span class="arithmatex">\(\omega_d = \omega_p\)</span>, find the impedance <span class="arithmatex">\(Z(\omega_p)\)</span>, and the ratio of the current amplitude in the coil to that drawn from the source. What do both become as <span class="arithmatex">\(r \to 0\)</span>?
-- <strong>Ex 13.9</strong>: A series RLC circuit (<span class="arithmatex">\(R = 10.0\ \Omega, L = 0.100\text{ H}, C = 1.00\ \mu\text{F}\)</span>) is driven by an ideal ac source of <span class="arithmatex">\(10.0\text{ V rms}\)</span> at resonance <span class="arithmatex">\(\omega_0 = 1/\sqrt{LC}\)</span>.
+  (c) At <span class="arithmatex">\(\omega_d = \omega_p\)</span>, find the impedance <span class="arithmatex">\(Z(\omega_p)\)</span>, and the ratio of the current amplitude in the coil to that drawn from the source. What do both become as <span class="arithmatex">\(r \to 0\)</span>?</p>
+</li>
+<li>
+<p><strong>Ex 13.9</strong>: A series RLC circuit (<span class="arithmatex">\(R = 10.0\ \Omega, L = 0.100\text{ H}, C = 1.00\ \mu\text{F}\)</span>) is driven by an ideal ac source of <span class="arithmatex">\(10.0\text{ V rms}\)</span> at resonance <span class="arithmatex">\(\omega_0 = 1/\sqrt{LC}\)</span>.
   (a) Find the peak current and peak values of <span class="arithmatex">\(v_R, v_L, v_C\)</span> (algebraically and numerically), and compare with <span class="arithmatex">\(\mathcal{E}_{\text{peak}}\)</span>.
   (b) Show that <span class="arithmatex">\(v_L + v_C = 0\)</span> at every instant, so <span class="arithmatex">\(v_R = \mathcal{E}(t)\)</span>.
   (c) Show that the total stored energy <span class="arithmatex">\(U(t) = \frac{1}{2}Li^2 + \frac{q^2}{2C}\)</span> does not change in time, find it, and compare with the heat produced in <span class="arithmatex">\(R\)</span> in one period.</p>
+</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 交流发电机驱动 RL 负载的瞬时转矩、平均转矩与最佳负载转速（Exercise 13.7）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 穿过 <span class="arithmatex">\(N\)</span> 匝线圈的总磁通量为 <span class="arithmatex">\(N\Phi_B(t) = NA(\vec{B}\cdot\hat{n}) = -NAB\sin(\omega t) = -K\sin(\omega t)\)</span>。由法拉第定律得感应电动势：
-  $$
-  \mathcal{E}(t) = -\frac{d(N\Phi_B)}{dt} = K\omega\cos(\omega t) \qquad (\text{峰值 } \mathcal{E}_m = K\omega)
-  $$
-  外接串联 RL 负载的阻抗大小为 <span class="arithmatex">\(Z = \sqrt{R^2 + \omega^2 L^2}\)</span>，故稳态电流振幅 <span class="arithmatex">\(I\)</span> 与滞后角 <span class="arithmatex">\(\phi\)</span> 分别为：
-  $$
-  I = \frac{K\omega}{\sqrt{R^2 + \omega^2 L^2}}, \qquad \phi = \arctan\left(\frac{\omega L}{R}\right) \quad \left(\cos\phi = \frac{R}{\sqrt{R^2+\omega^2 L^2}}, \ \sin\phi = \frac{\omega L}{\sqrt{R^2+\omega^2 L^2}}\right)
-  $$
-  瞬时电流为 <span class="arithmatex">\(i(t) = I\cos(\omega t - \phi)\)</span>。</li>
+<li><strong>(a)</strong> 穿过 <span class="arithmatex">\(N\)</span> 匝线圈的总磁通量为 <span class="arithmatex">\(N\Phi_B(t) = NA(\vec{B}\cdot\hat{n}) = -NAB\sin(\omega t) = -K\sin(\omega t)\)</span>。由法拉第定律得感应电动势：</li>
+</ul>
+<div class="arithmatex">\[
+\mathcal{E}(t) = -\frac{d(N\Phi_B)}{dt} = K\omega\cos(\omega t) \qquad (\text{峰值 } \mathcal{E}_m = K\omega)
+\]</div>
+<p>外接串联 RL 负载的阻抗大小为 <span class="arithmatex">\(Z = \sqrt{R^2 + \omega^2 L^2}\)</span>，故稳态电流振幅 <span class="arithmatex">\(I\)</span> 与滞后角 <span class="arithmatex">\(\phi\)</span> 分别为：</p>
+<div class="arithmatex">\[
+I = \frac{K\omega}{\sqrt{R^2 + \omega^2 L^2}}, \qquad \phi = \arctan\left(\frac{\omega L}{R}\right) \quad \left(\cos\phi = \frac{R}{\sqrt{R^2+\omega^2 L^2}}, \ \sin\phi = \frac{\omega L}{\sqrt{R^2+\omega^2 L^2}}\right)
+\]</div>
+<p>瞬时电流为 <span class="arithmatex">\(i(t) = I\cos(\omega t - \phi)\)</span>。</p>
+<ul>
 <li><strong>(b) 磁力矩 <span class="arithmatex">\(y\)</span> 分量 <span class="arithmatex">\(\tau_y(t)\)</span> 与周期平均值</strong>：
   线圈的磁偶极矩为 <span class="arithmatex">\(\vec{\mu}(t) = NiA\hat{n} = i(t)\frac{K}{B}(\hat{x}\cos\omega t - \hat{z}\sin\omega t)\)</span>。
-  由磁力矩公式 <span class="arithmatex">\(\vec{\tau}_B = \vec{\mu} \times \vec{B} = i(t)\frac{K}{B}(\hat{x}\cos\omega t - \hat{z}\sin\omega t) \times (B\hat{z}) = -K i(t)\cos(\omega t)\,\hat{y}\)</span>，故 <span class="arithmatex">\(y\)</span> 分量为：
-  $$
-  \tau_{B, y}(t) = -K I \cos(\omega t)\cos(\omega t - \phi) = -\frac{1}{2}K I \big[\cos\phi + \cos(2\omega t - \phi)\big]
-  $$
-  在一个周期内对时间求平均，<span class="arithmatex">\(\cos(2\omega t - \phi)\)</span> 平均为零，<span class="arithmatex">\(\langle\cos(\omega t)\cos(\omega t - \phi)\rangle = \frac{1}{2}\cos\phi\)</span>：
-  $$
-  \langle\tau_{B, y}\rangle = -\frac{1}{2}K I \cos\phi = -\frac{K^2 \omega R}{2(R^2 + \omega^2 L^2)}
-  $$
-  负号表示磁力矩阻碍线圈绕 <span class="arithmatex">\(+y\)</span> 轴旋转；因此外力维持恒定角速度 <span class="arithmatex">\(\omega\)</span> 所需提供的平均驱动力矩为：
-  $$
-  \langle\tau_{\text{agent}}\rangle = -\langle\tau_{B, y}\rangle = +\frac{K^2 \omega R}{2(R^2 + \omega^2 L^2)}
-  $$
-  <em>（验证：平均机械功率 <span class="arithmatex">\(\langle\tau_{\text{agent}}\rangle\omega = \frac{1}{2}I^2 R\)</span>，恰好等于电阻的平均热耗散功率！）。</em></li>
-<li><strong>(c) 使平均驱动转矩最大的角速度 <span class="arithmatex">\(\omega\)</span></strong>：
-  将 <span class="arithmatex">\(\langle\tau_{\text{agent}}\rangle = \frac{K^2 R}{2\left(\frac{R^2}{\omega} + \omega L^2\right)}\)</span> 的分母用均值不等式分析：当 <span class="arithmatex">\(\frac{R^2}{\omega} = \omega L^2\)</span>，即：
-  $$
-  \omega = \frac{R}{L} = \frac{1}{\tau_L}
-  $$
-  时，平均转矩达到最大值，最大值为：
-  $$
-  \langle\tau_{\text{agent}}\rangle_{\max} = \frac{K^2}{4L}
-  $$
-  渐近行为：当 <span class="arithmatex">\(\omega \ll R/L\)</span> 时，<span class="arithmatex">\(\langle\tau_{\text{agent}}\rangle \approx \frac{K^2}{2R}\omega \propto \omega\)</span>（随转速线性增大）；当 <span class="arithmatex">\(\omega \gg R/L\)</span> 时，感抗主导使电流趋于饱和且相位滞后趋于 <span class="arithmatex">\(\pi/2\)</span>（功率因数 <span class="arithmatex">\(\cos\phi \approx \frac{R}{\omega L} \to 0\)</span>），故 <span class="arithmatex">\(\langle\tau_{\text{agent}}\rangle \approx \frac{K^2 R}{2L^2 \omega} \propto \frac{1}{\omega}\)</span>（随转速反比减小）！</li>
+  由磁力矩公式 <span class="arithmatex">\(\vec{\tau}_B = \vec{\mu} \times \vec{B} = i(t)\frac{K}{B}(\hat{x}\cos\omega t - \hat{z}\sin\omega t) \times (B\hat{z}) = -K i(t)\cos(\omega t)\,\hat{y}\)</span>，故 <span class="arithmatex">\(y\)</span> 分量为：</li>
 </ul>
+<div class="arithmatex">\[
+\tau_{B, y}(t) = -K I \cos(\omega t)\cos(\omega t - \phi) = -\frac{1}{2}K I \big[\cos\phi + \cos(2\omega t - \phi)\big]
+\]</div>
+<p>在一个周期内对时间求平均，<span class="arithmatex">\(\cos(2\omega t - \phi)\)</span> 平均为零，<span class="arithmatex">\(\langle\cos(\omega t)\cos(\omega t - \phi)\rangle = \frac{1}{2}\cos\phi\)</span>：</p>
+<div class="arithmatex">\[
+\langle\tau_{B, y}\rangle = -\frac{1}{2}K I \cos\phi = -\frac{K^2 \omega R}{2(R^2 + \omega^2 L^2)}
+\]</div>
+<p>负号表示磁力矩阻碍线圈绕 <span class="arithmatex">\(+y\)</span> 轴旋转；因此外力维持恒定角速度 <span class="arithmatex">\(\omega\)</span> 所需提供的平均驱动力矩为：</p>
+<div class="arithmatex">\[
+\langle\tau_{\text{agent}}\rangle = -\langle\tau_{B, y}\rangle = +\frac{K^2 \omega R}{2(R^2 + \omega^2 L^2)}
+\]</div>
+<p><em>（验证：平均机械功率 <span class="arithmatex">\(\langle\tau_{\text{agent}}\rangle\omega = \frac{1}{2}I^2 R\)</span>，恰好等于电阻的平均热耗散功率！）。</em></p>
+<ul>
+<li><strong>(c) 使平均驱动转矩最大的角速度 <span class="arithmatex">\(\omega\)</span></strong>：
+  将 <span class="arithmatex">\(\langle\tau_{\text{agent}}\rangle = \frac{K^2 R}{2\left(\frac{R^2}{\omega} + \omega L^2\right)}\)</span> 的分母用均值不等式分析：当 <span class="arithmatex">\(\frac{R^2}{\omega} = \omega L^2\)</span>，即：</li>
+</ul>
+<div class="arithmatex">\[
+\omega = \frac{R}{L} = \frac{1}{\tau_L}
+\]</div>
+<p>时，平均转矩达到最大值，最大值为：</p>
+<div class="arithmatex">\[
+\langle\tau_{\text{agent}}\rangle_{\max} = \frac{K^2}{4L}
+\]</div>
+<p>渐近行为：当 <span class="arithmatex">\(\omega \ll R/L\)</span> 时，<span class="arithmatex">\(\langle\tau_{\text{agent}}\rangle \approx \frac{K^2}{2R}\omega \propto \omega\)</span>（随转速线性增大）；当 <span class="arithmatex">\(\omega \gg R/L\)</span> 时，感抗主导使电流趋于饱和且相位滞后趋于 <span class="arithmatex">\(\pi/2\)</span>（功率因数 <span class="arithmatex">\(\cos\phi \approx \frac{R}{\omega L} \to 0\)</span>），故 <span class="arithmatex">\(\langle\tau_{\text{agent}}\rangle \approx \frac{K^2 R}{2L^2 \omega} \propto \frac{1}{\omega}\)</span>（随转速反比减小）！</p>
 <hr />
 <p><strong>2. 实际电感线圈（<span class="arithmatex">\(L\)</span> 串 <span class="arithmatex">\(r\)</span>）与电容 <span class="arithmatex">\(C\)</span> 并联谐振槽路（Practical Parallel Tank Circuit，Exercise 13.8）</strong>：</p>
 <ul>
 <li><strong>(a) 并联总复阻抗 <span class="arithmatex">\(\tilde{Z}\)</span></strong>：
-  线圈支路复阻抗为 <span class="arithmatex">\(\tilde{Z}_{\text{coil}} = r + i\omega_d L\)</span>，电容支路复阻抗为 <span class="arithmatex">\(\tilde{Z}_C = \frac{1}{i\omega_d C}\)</span>。由并联公式：
-  $$
-  \frac{1}{\tilde{Z}} = \frac{1}{r + i\omega_d L} + i\omega_d C = \frac{r - i\omega_d L}{r^2 + \omega_d^2 L^2} + i\omega_d C = \frac{r}{r^2 + \omega_d^2 L^2} + i\omega_d\left(C - \frac{L}{r^2 + \omega_d^2 L^2}\right)
-  $$
-  取倒数即得：
-  $$
-  \tilde{Z} = \frac{r + i\omega_d L}{(1 - \omega_d^2 LC) + i\omega_d r C}
-  $$</li>
-<li><strong>(b) 干路电流与电源同相的并联谐振角频率 <span class="arithmatex">\(\omega_p\)</span></strong>：
-  要使干路总电流与电动势同相，要求 <span class="arithmatex">\(\tilde{Z}\)</span>（或 <span class="arithmatex">\(1/\tilde{Z}\)</span>）的虚部为零：
-  $$
-  C - \frac{L}{r^2 + \omega_p^2 L^2} = 0 \implies r^2 + \omega_p^2 L^2 = \frac{L}{C} \implies \omega_p = \sqrt{\frac{1}{LC} - \frac{r^2}{L^2}} = \sqrt{\omega_0^2 - \left(\frac{r}{L}\right)^2}
-  $$
-  显然，要使根号内大于零从而存在实数解 <span class="arithmatex">\(\omega_p &gt; 0\)</span>，必须满足条件 <strong><span class="arithmatex">\(r &lt; \sqrt{\dfrac{L}{C}}\)</span></strong>，且恒有 <strong><span class="arithmatex">\(\omega_p &lt; \omega_0\)</span></strong>。</li>
-<li><strong>(c) 并联谐振时的纯阻阻抗 <span class="arithmatex">\(Z(\omega_p)\)</span> 与支路电流放大比</strong>：
-  在 <span class="arithmatex">\(\omega_d = \omega_p\)</span> 时，<span class="arithmatex">\(r^2 + \omega_p^2 L^2 = \frac{L}{C}\)</span> 且 <span class="arithmatex">\(1/\tilde{Z}\)</span> 的虚部为零，代入得此时的纯电阻阻抗：
-  $$
-  Z(\omega_p) = \frac{r^2 + \omega_p^2 L^2}{r} = \frac{L}{r C}
-  $$
-  此时干路电流振幅为 <span class="arithmatex">\(I_{\text{source}} = \frac{\mathcal{E}_m}{Z(\omega_p)} = \frac{\mathcal{E}_m r C}{L}\)</span>，而流过线圈支路的电流振幅为 <span class="arithmatex">\(I_{\text{coil}} = \frac{\mathcal{E}_m}{\sqrt{r^2 + \omega_p^2 L^2}} = \frac{\mathcal{E}_m}{\sqrt{L/C}}\)</span>。两者之比为：
-  $$
-  \frac{I_{\text{coil}}}{I_{\text{source}}} = \frac{Z(\omega_p)}{\sqrt{r^2 + \omega_p^2 L^2}} = \frac{L / (rC)}{\sqrt{L/C}} = \frac{1}{r}\sqrt{\frac{L}{C}}
-  $$
-  当 <span class="arithmatex">\(r \to 0\)</span> 时，<span class="arithmatex">\(\omega_p \to \omega_0\)</span>，谐振阻抗 <strong><span class="arithmatex">\(Z(\omega_p) = \frac{L}{rC} \to \infty\)</span></strong>，且电流比 <strong><span class="arithmatex">\(\frac{I_{\text{coil}}}{I_{\text{source}}} \to \infty\)</span></strong>（干路无需输入电流，而 LC 环路内部存在巨大的环流，退化为 §3.3 末尾的理想并联 LC 反谐振槽路）。</li>
+  线圈支路复阻抗为 <span class="arithmatex">\(\tilde{Z}_{\text{coil}} = r + i\omega_d L\)</span>，电容支路复阻抗为 <span class="arithmatex">\(\tilde{Z}_C = \frac{1}{i\omega_d C}\)</span>。由并联公式：</li>
 </ul>
+<div class="arithmatex">\[
+\frac{1}{\tilde{Z}} = \frac{1}{r + i\omega_d L} + i\omega_d C = \frac{r - i\omega_d L}{r^2 + \omega_d^2 L^2} + i\omega_d C = \frac{r}{r^2 + \omega_d^2 L^2} + i\omega_d\left(C - \frac{L}{r^2 + \omega_d^2 L^2}\right)
+\]</div>
+<p>取倒数即得：</p>
+<div class="arithmatex">\[
+\tilde{Z} = \frac{r + i\omega_d L}{(1 - \omega_d^2 LC) + i\omega_d r C}
+\]</div>
+<ul>
+<li><strong>(b) 干路电流与电源同相的并联谐振角频率 <span class="arithmatex">\(\omega_p\)</span></strong>：
+  要使干路总电流与电动势同相，要求 <span class="arithmatex">\(\tilde{Z}\)</span>（或 <span class="arithmatex">\(1/\tilde{Z}\)</span>）的虚部为零：</li>
+</ul>
+<div class="arithmatex">\[
+C - \frac{L}{r^2 + \omega_p^2 L^2} = 0 \implies r^2 + \omega_p^2 L^2 = \frac{L}{C} \implies \omega_p = \sqrt{\frac{1}{LC} - \frac{r^2}{L^2}} = \sqrt{\omega_0^2 - \left(\frac{r}{L}\right)^2}
+\]</div>
+<p>显然，要使根号内大于零从而存在实数解 <span class="arithmatex">\(\omega_p &gt; 0\)</span>，必须满足条件 <strong><span class="arithmatex">\(r &lt; \sqrt{\dfrac{L}{C}}\)</span></strong>，且恒有 <strong><span class="arithmatex">\(\omega_p &lt; \omega_0\)</span></strong>。</p>
+<ul>
+<li><strong>(c) 并联谐振时的纯阻阻抗 <span class="arithmatex">\(Z(\omega_p)\)</span> 与支路电流放大比</strong>：
+  在 <span class="arithmatex">\(\omega_d = \omega_p\)</span> 时，<span class="arithmatex">\(r^2 + \omega_p^2 L^2 = \frac{L}{C}\)</span> 且 <span class="arithmatex">\(1/\tilde{Z}\)</span> 的虚部为零，代入得此时的纯电阻阻抗：</li>
+</ul>
+<div class="arithmatex">\[
+Z(\omega_p) = \frac{r^2 + \omega_p^2 L^2}{r} = \frac{L}{r C}
+\]</div>
+<p>此时干路电流振幅为 <span class="arithmatex">\(I_{\text{source}} = \frac{\mathcal{E}_m}{Z(\omega_p)} = \frac{\mathcal{E}_m r C}{L}\)</span>，而流过线圈支路的电流振幅为 <span class="arithmatex">\(I_{\text{coil}} = \frac{\mathcal{E}_m}{\sqrt{r^2 + \omega_p^2 L^2}} = \frac{\mathcal{E}_m}{\sqrt{L/C}}\)</span>。两者之比为：</p>
+<div class="arithmatex">\[
+\frac{I_{\text{coil}}}{I_{\text{source}}} = \frac{Z(\omega_p)}{\sqrt{r^2 + \omega_p^2 L^2}} = \frac{L / (rC)}{\sqrt{L/C}} = \frac{1}{r}\sqrt{\frac{L}{C}}
+\]</div>
+<p>当 <span class="arithmatex">\(r \to 0\)</span> 时，<span class="arithmatex">\(\omega_p \to \omega_0\)</span>，谐振阻抗 <strong><span class="arithmatex">\(Z(\omega_p) = \frac{L}{rC} \to \infty\)</span></strong>，且电流比 <strong><span class="arithmatex">\(\frac{I_{\text{coil}}}{I_{\text{source}}} \to \infty\)</span></strong>（干路无需输入电流，而 LC 环路内部存在巨大的环流，退化为 §3.3 末尾的理想并联 LC 反谐振槽路）。</p>
 <hr />
 <p><strong>3. 串联 RLC 谐振时的电压放大（品质因数 <span class="arithmatex">\(Q\)</span>）与恒定总电磁储能（Exercise 13.9，必考重点）</strong>：</p>
 <ul>
 <li><strong>(a) 谐振时的峰值电流与各元件峰值电压</strong>：
   在谐振频率 <span class="arithmatex">\(\omega_0 = \frac{1}{\sqrt{LC}}\)</span> 下，总阻抗 <span class="arithmatex">\(Z = R\)</span>，电源峰值电动势为 <span class="arithmatex">\(\mathcal{E}_m = \sqrt{2}\,\mathcal{E}_{\text{rms}}\)</span>。
-  因此峰值电流及三个元件上的峰值电压分别为：
-  $$
-  I_{\text{peak}} = \frac{\sqrt{2}\,\mathcal{E}<em R_text_peak="R,\text{peak">{\text{rms}}}{R}, \qquad V</em>}} = I_{\text{peak}}R = \sqrt{2}\,\mathcal{E<em _text_peak="\text{peak">{\text{rms}} = \mathcal{E}<em L_text_peak="L,\text{peak">m
-  $$
-  $$
-  V</em> = I}</em>}}\omega_0 L = \frac{\sqrt{2}\,\mathcal{E<em C_text_peak="C,\text{peak">{\text{rms}}}{R}\sqrt{\frac{L}{C}}, \qquad V</em>}} = \frac{I_{\text{peak}}}{\omega_0 C} = \frac{\sqrt{2}\,\mathcal{E<em _text_peak="\text{peak">{\text{rms}}}{R}\sqrt{\frac{L}{C}}
-  $$
-  代入数值 <span class="arithmatex">\(R = 10.0\ \Omega, \ L = 0.100\text{ H}, \ C = 1.00 \times 10^{-6}\text{ F}, \ \mathcal{E}_{\text{rms}} = 10.0\text{ V}\)</span>（此时 <span class="arithmatex">\(\mathcal{E}_m = 10\sqrt{2} \approx 14.14\text{ V}\)</span>，<span class="arithmatex">\(\omega_0 = \frac{1}{\sqrt{10^{-7}}} = \sqrt{10}\times 10^3 \approx 3162.3\text{ rad/s}\)</span>，<span class="arithmatex">\(\sqrt{L/C} = 100\sqrt{10} \approx 316.23\ \Omega\)</span>）：
-  $$
-  I</em>
-  $$
-  $$
-  V_{L,\text{peak}} = V_{C,\text{peak}} = \sqrt{2} \times 100\sqrt{10} = 200\sqrt{5}\text{ V} \approx 447\text{ V}
-  $$
-  }} = \frac{10\sqrt{2}}{10.0} = \sqrt{2}\text{ A} \approx 1.41\text{ A}, \qquad V_{R,\text{peak}} = 10\sqrt{2}\text{ V} \approx 14.1\text{ V<strong>对比</strong>：电感与电容上的峰值电压是电源峰值电动势（<span class="arithmatex">\(14.1\text{ V}\)</span>）的 <span class="arithmatex">\(\frac{1}{R}\sqrt{\frac{L}{C}} = 10\sqrt{10} \approx 31.6\)</span> 倍（这一比值即为谐振电路的<strong>品质因数 Quality factor</strong>，体现了串联谐振的<strong>电压放大效应</strong>）！</li>
+  因此峰值电流及三个元件上的峰值电压分别为：</li>
+</ul>
+<div class="arithmatex">\[
+I_{\text{peak}} = \frac{\sqrt{2}\,\mathcal{E}_{\text{rms}}}{R}, \qquad V_{R,\text{peak}} = I_{\text{peak}}R = \sqrt{2}\,\mathcal{E}_{\text{rms}} = \mathcal{E}_m
+\]</div>
+<div class="arithmatex">\[
+V_{L,\text{peak}} = I_{\text{peak}}\omega_0 L = \frac{\sqrt{2}\,\mathcal{E}_{\text{rms}}}{R}\sqrt{\frac{L}{C}}, \qquad V_{C,\text{peak}} = \frac{I_{\text{peak}}}{\omega_0 C} = \frac{\sqrt{2}\,\mathcal{E}_{\text{rms}}}{R}\sqrt{\frac{L}{C}}
+\]</div>
+<p>代入数值 <span class="arithmatex">\(R = 10.0\ \Omega, \ L = 0.100\text{ H}, \ C = 1.00 \times 10^{-6}\text{ F}, \ \mathcal{E}_{\text{rms}} = 10.0\text{ V}\)</span>（此时 <span class="arithmatex">\(\mathcal{E}_m = 10\sqrt{2} \approx 14.14\text{ V}\)</span>，<span class="arithmatex">\(\omega_0 = \frac{1}{\sqrt{10^{-7}}} = \sqrt{10}\times 10^3 \approx 3162.3\text{ rad/s}\)</span>，<span class="arithmatex">\(\sqrt{L/C} = 100\sqrt{10} \approx 316.23\ \Omega\)</span>）：</p>
+<div class="arithmatex">\[
+I_{\text{peak}} = \frac{10\sqrt{2}}{10.0} = \sqrt{2}\text{ A} \approx 1.41\text{ A}, \qquad V_{R,\text{peak}} = 10\sqrt{2}\text{ V} \approx 14.1\text{ V}
+\]</div>
+<div class="arithmatex">\[
+V_{L,\text{peak}} = V_{C,\text{peak}} = \sqrt{2} \times 100\sqrt{10} = 200\sqrt{5}\text{ V} \approx 447\text{ V}
+\]</div>
+<p><strong>对比</strong>：电感与电容上的峰值电压是电源峰值电动势（<span class="arithmatex">\(14.1\text{ V}\)</span>）的 <span class="arithmatex">\(\frac{1}{R}\sqrt{\frac{L}{C}} = 10\sqrt{10} \approx 31.6\)</span> 倍（这一比值即为谐振电路的<strong>品质因数 Quality factor</strong>，体现了串联谐振的<strong>电压放大效应</strong>）！</p>
+<ul>
 <li><strong>(b) 证明任意时刻 <span class="arithmatex">\(v_L(t) + v_C(t) \equiv 0\)</span></strong>：
   在谐振状态下 <span class="arithmatex">\(\phi = 0\)</span>，设 <span class="arithmatex">\(\mathcal{E}(t) = \mathcal{E}_m\cos(\omega_0 t)\)</span>，则稳态电流为 <span class="arithmatex">\(i(t) = I_{\text{peak}}\cos(\omega_0 t)\)</span>，极板电荷为 <span class="arithmatex">\(q(t) = \int i(t)\,dt = \frac{I_{\text{peak}}}{\omega_0}\sin(\omega_0 t)\)</span>。
-  计算任意瞬时的电感压降与电容压降（利用 <span class="arithmatex">\(\omega_0 L = \frac{1}{\omega_0 C}\)</span>）：
-  $$
-  v_L(t) = L\frac{di}{dt} = -\omega_0 L I_{\text{peak}}\sin(\omega_0 t), \qquad v_C(t) = \frac{q(t)}{C} = +\frac{I_{\text{peak}}}{\omega_0 C}\sin(\omega_0 t) = +\omega_0 L I_{\text{peak}}\sin(\omega_0 t)
-  $$
-  相加立即得到 <strong><span class="arithmatex">\(v_L(t) + v_C(t) \equiv 0\)</span></strong>（在每一瞬间电感电压与电容电压都精确抵消），因此回路中永远有 <span class="arithmatex">\(v_R(t) = \mathcal{E}(t)\)</span>。</li>
-<li><strong>(c) 证明谐振时电磁场总储能 <span class="arithmatex">\(U(t)\)</span> 恒定不变并与单周期焦耳热对比</strong>：
-  计算任意时刻储存在电感与电容中的总电磁能（利用 <span class="arithmatex">\(\frac{1}{C\omega_0^2} = L\)</span>）：
-  $$
-  \begin{aligned}
-  U(t) &amp;= \frac{1}{2}Li^2(t) + \frac{q^2(t)}{2C} = \frac{1}{2}L I_{\text{peak}}^2\cos^2(\omega_0 t) + \frac{I_{\text{peak}}^2}{2C\omega_0^2}\sin^2(\omega_0 t) \
-  &amp;= \frac{1}{2}L I_{\text{peak}}^2\big[\cos^2(\omega_0 t) + \sin^2(\omega_0 t)\big] = \frac{1}{2}L I_{\text{peak}}^2 = \frac{L\mathcal{E}<em _text_avg="\text{avg">{\text{rms}}^2}{R^2} = \text{const}
-  \end{aligned}
-  $$
-  代入数值：<span class="arithmatex">\(U = \frac{1}{2} \times 0.100 \times (\sqrt{2})^2 = 0.100\text{ J}\)</span>。
-  因为总储能 <span class="arithmatex">\(U(t)\)</span> 在谐振时完全不随时间变化，电源在每一瞬间输出的功率全部直接供给电阻发热！在一个周期 <span class="arithmatex">\(T = \frac{2\pi}{\omega_0} = 2\pi\sqrt{LC}\)</span> 内，电阻上产生的焦耳热为：
-  $$
-  H_T = P</em>
-  $$
-  两者的比值为 }} T = \frac{\mathcal{E}_{\text{rms}}^2}{R} \cdot 2\pi\sqrt{LC} = 10.0\text{ W} \times 2\pi\times 10^{-3.5}\text{ s} \approx 0.0199\text{ J} = 19.9\text{ mJ<span class="arithmatex">\(\dfrac{U}{H_T} = \dfrac{1}{2\pi R}\sqrt{\dfrac{L}{C}} \approx 5.03\)</span>（即品质因数 <span class="arithmatex">\(Q = 2\pi\frac{U}{H_T} \approx 31.6\)</span>）。</li>
+  计算任意瞬时的电感压降与电容压降（利用 <span class="arithmatex">\(\omega_0 L = \frac{1}{\omega_0 C}\)</span>）：</li>
 </ul>
+<div class="arithmatex">\[
+v_L(t) = L\frac{di}{dt} = -\omega_0 L I_{\text{peak}}\sin(\omega_0 t), \qquad v_C(t) = \frac{q(t)}{C} = +\frac{I_{\text{peak}}}{\omega_0 C}\sin(\omega_0 t) = +\omega_0 L I_{\text{peak}}\sin(\omega_0 t)
+\]</div>
+<p>相加立即得到 <strong><span class="arithmatex">\(v_L(t) + v_C(t) \equiv 0\)</span></strong>（在每一瞬间电感电压与电容电压都精确抵消），因此回路中永远有 <span class="arithmatex">\(v_R(t) = \mathcal{E}(t)\)</span>。</p>
+<ul>
+<li><strong>(c) 证明谐振时电磁场总储能 <span class="arithmatex">\(U(t)\)</span> 恒定不变并与单周期焦耳热对比</strong>：
+  计算任意时刻储存在电感与电容中的总电磁能（利用 <span class="arithmatex">\(\frac{1}{C\omega_0^2} = L\)</span>）：</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+U(t) &amp;= \frac{1}{2}Li^2(t) + \frac{q^2(t)}{2C} = \frac{1}{2}L I_{\text{peak}}^2\cos^2(\omega_0 t) + \frac{I_{\text{peak}}^2}{2C\omega_0^2}\sin^2(\omega_0 t) \\
+&amp;= \frac{1}{2}L I_{\text{peak}}^2\big[\cos^2(\omega_0 t) + \sin^2(\omega_0 t)\big] = \frac{1}{2}L I_{\text{peak}}^2 = \frac{L\mathcal{E}_{\text{rms}}^2}{R^2} = \text{const}
+\end{aligned}
+\]</div>
+<p>代入数值：<span class="arithmatex">\(U = \frac{1}{2} \times 0.100 \times (\sqrt{2})^2 = 0.100\text{ J}\)</span>。
+  因为总储能 <span class="arithmatex">\(U(t)\)</span> 在谐振时完全不随时间变化，电源在每一瞬间输出的功率全部直接供给电阻发热！在一个周期 <span class="arithmatex">\(T = \frac{2\pi}{\omega_0} = 2\pi\sqrt{LC}\)</span> 内，电阻上产生的焦耳热为：</p>
+<div class="arithmatex">\[
+H_T = P_{\text{avg}} T = \frac{\mathcal{E}_{\text{rms}}^2}{R} \cdot 2\pi\sqrt{LC} = 10.0\text{ W} \times 2\pi\times 10^{-3.5}\text{ s} \approx 0.0199\text{ J} = 19.9\text{ mJ}
+\]</div>
+<p>两者的比值为 <span class="arithmatex">\(\dfrac{U}{H_T} = \dfrac{1}{2\pi R}\sqrt{\dfrac{L}{C}} \approx 5.03\)</span>（即品质因数 <span class="arithmatex">\(Q = 2\pi\frac{U}{H_T} \approx 31.6\)</span>）。</p>
 </details>
 
 

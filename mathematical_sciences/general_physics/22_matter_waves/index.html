@@ -3421,10 +3421,10 @@
 <p>对于非相对论电子（动能 <span class="arithmatex">\(E_K \ll m_e c^2 \approx 511\text{ keV}\)</span>），由 <span class="arithmatex">\(E_K = \dfrac{p^2}{2m_e}\)</span> 得：</p>
 <div class="arithmatex">\[\lambda = \frac{h}{\sqrt{2m_e E_K}} = \frac{hc}{\sqrt{2(m_e c^2)E_K}}\]</div>
 <ul>
-<li><strong>算例（电子束光刻分辨率，教材 §2.2）</strong>：将电子加速到动能 <span class="arithmatex">\(E_K = 10\text{ keV}\)</span>：
-  $<span class="arithmatex">\(\lambda = \frac{12400\text{ eV}\cdot\text{Å}}{\sqrt{2 \times 511{,}000\text{ eV} \times 10{,}000\text{ eV}}} \approx 0.12\text{ Å}\)</span>$
-  远小于可见光/极紫外光刻波长，因此电子束光刻（E-beam lithography）的分辨率几乎不受原子尺度衍射限制。</li>
+<li><strong>算例（电子束光刻分辨率，教材 §2.2）</strong>：将电子加速到动能 <span class="arithmatex">\(E_K = 10\text{ keV}\)</span>：</li>
 </ul>
+<div class="arithmatex">\[\lambda = \frac{12400\text{ eV}\cdot\text{Å}}{\sqrt{2 \times 511{,}000\text{ eV} \times 10{,}000\text{ eV}}} \approx 0.12\text{ Å}\]</div>
+<p>远小于可见光/极紫外光刻波长，因此电子束光刻（E-beam lithography）的分辨率几乎不受原子尺度衍射限制。</p>
 <h3 id="22">2.2 物质波关键实验里程碑对比<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
@@ -3516,17 +3516,15 @@
 <details>
 <summary>展开剖析：为何平面波必须是复指数 $e^{i(kx-\omega t)}$？$\delta$ 函数的傅里叶变换</summary>
 <ol>
-<li>
-<p><strong>排除实三角函数 <span class="arithmatex">\(\sin kx\)</span> 与 <span class="arithmatex">\(\cos kx\)</span></strong>：若用实数函数描述具有单一波数 <span class="arithmatex">\(k\)</span>（即确定动量 <span class="arithmatex">\(p_x = \hbar k\)</span>）的自由粒子，其概率密度为 <span class="arithmatex">\(\sin^2(kx)\)</span> 或 <span class="arithmatex">\(\cos^2(kx)\)</span>，会在空间中周期性地出现零点（波节）和波腹，与“动量完全确定时粒子在空间任何位置被发现的概率均相同”相矛盾。改用复指数波函数并结合欧拉公式：
-   $<span class="arithmatex">\(\psi(x, t) = e^{i(kx - \omega t)} = \cos(kx - \omega t) + i\sin(kx - \omega t)\)</span>$
-   其模平方 <span class="arithmatex">\(\lvert\psi(x, t)\rvert^2 = \cos^2(kx - \omega t) + \sin^2(kx - \omega t) = 1\)</span> 恰好处处恒定，同时保留波长 <span class="arithmatex">\(\lambda = 2\pi/k\)</span> 的振荡相位信息。</p>
-</li>
-<li>
-<p><strong><span class="arithmatex">\(\delta(x - x_0)\)</span> 的动量空间表示（傅里叶变换）</strong>：
-   $<span class="arithmatex">\(\tilde{\psi}(p) = \frac{1}{\sqrt{2\pi\hbar}}\int_{-\infty}^{\infty} \delta(x - x_0) e^{-ipx/\hbar}\,dx = \frac{1}{\sqrt{2\pi\hbar}} e^{-ipx_0/\hbar}\)</span>$
-   其模长 <span class="arithmatex">\(\lvert\tilde{\psi}(p)\rvert = \dfrac{1}{\sqrt{2\pi\hbar}}\)</span> 为<strong>与 <span class="arithmatex">\(p\)</span> 无关的常数</strong>（课件与教材简述为 <span class="arithmatex">\(\mathcal{F}[\delta] = \text{constant}\)</span>），故所有动量 <span class="arithmatex">\(p\)</span> 的概率密度 <span class="arithmatex">\(\lvert\tilde{\psi}(p)\rvert^2\)</span> 相等，对应 <span class="arithmatex">\(\Delta p_x = \infty\)</span>。</p>
-</li>
+<li><strong>排除实三角函数 <span class="arithmatex">\(\sin kx\)</span> 与 <span class="arithmatex">\(\cos kx\)</span></strong>：若用实数函数描述具有单一波数 <span class="arithmatex">\(k\)</span>（即确定动量 <span class="arithmatex">\(p_x = \hbar k\)</span>）的自由粒子，其概率密度为 <span class="arithmatex">\(\sin^2(kx)\)</span> 或 <span class="arithmatex">\(\cos^2(kx)\)</span>，会在空间中周期性地出现零点（波节）和波腹，与“动量完全确定时粒子在空间任何位置被发现的概率均相同”相矛盾。改用复指数波函数并结合欧拉公式：</li>
 </ol>
+<div class="arithmatex">\[\psi(x, t) = e^{i(kx - \omega t)} = \cos(kx - \omega t) + i\sin(kx - \omega t)\]</div>
+<p>其模平方 <span class="arithmatex">\(\lvert\psi(x, t)\rvert^2 = \cos^2(kx - \omega t) + \sin^2(kx - \omega t) = 1\)</span> 恰好处处恒定，同时保留波长 <span class="arithmatex">\(\lambda = 2\pi/k\)</span> 的振荡相位信息。</p>
+<ol>
+<li><strong><span class="arithmatex">\(\delta(x - x_0)\)</span> 的动量空间表示（傅里叶变换）</strong>：</li>
+</ol>
+<div class="arithmatex">\[\tilde{\psi}(p) = \frac{1}{\sqrt{2\pi\hbar}}\int_{-\infty}^{\infty} \delta(x - x_0) e^{-ipx/\hbar}\,dx = \frac{1}{\sqrt{2\pi\hbar}} e^{-ipx_0/\hbar}\]</div>
+<p>其模长 <span class="arithmatex">\(\lvert\tilde{\psi}(p)\rvert = \dfrac{1}{\sqrt{2\pi\hbar}}\)</span> 为<strong>与 <span class="arithmatex">\(p\)</span> 无关的常数</strong>（课件与教材简述为 <span class="arithmatex">\(\mathcal{F}[\delta] = \text{constant}\)</span>），故所有动量 <span class="arithmatex">\(p\)</span> 的概率密度 <span class="arithmatex">\(\lvert\tilde{\psi}(p)\rvert^2\)</span> 相等，对应 <span class="arithmatex">\(\Delta p_x = \infty\)</span>。</p>
 </details>
 <hr />
 <h2 id="5-wave-packet-25">5 自由粒子波包初探：相速度与群速度 (Wave Packet — 教材 §2.5)<a class="headerlink" href="#5-wave-packet-25" title="Permanent link">&para;</a></h2>
@@ -3534,92 +3532,66 @@
 <p><em>图 22.2　自由粒子波包：高频波纹相速度 vp 与包络群速度 vg</em></p>
 <p>单色平面波 <span class="arithmatex">\(\psi(x, t) = Ae^{i(kx - \omega t)}\)</span>（其中 <span class="arithmatex">\(\omega = \dfrac{E}{\hbar} = \dfrac{\hbar k^2}{2m}\)</span>）虽然满足 <span class="arithmatex">\(p = \hbar k\)</span>，但不能直接代表一个真实的经典自由粒子，原因有二：</p>
 <ol>
-<li><strong>相速度仅为经典速度的一半</strong>：
-   $<span class="arithmatex">\(v_{\text{ph}} = \frac{\omega}{k} = \frac{\hbar k}{2m} = \sqrt{\frac{E}{2m}} = \frac{1}{2}v_{\text{cl}} \qquad \left(v_{\text{cl}} = \sqrt{\frac{2E}{m}}\right)\)</span>$</li>
-<li><strong>波函数不可归一化</strong>：
-   $<span class="arithmatex">\(\int_{-\infty}^{\infty}\lvert\psi(x)\rvert^2\,dx = \lvert A\rvert^2 \int_{-\infty}^{\infty} 1\,dx = \infty\)</span>$</li>
+<li><strong>相速度仅为经典速度的一半</strong>：</li>
 </ol>
+<div class="arithmatex">\[v_{\text{ph}} = \frac{\omega}{k} = \frac{\hbar k}{2m} = \sqrt{\frac{E}{2m}} = \frac{1}{2}v_{\text{cl}} \qquad \left(v_{\text{cl}} = \sqrt{\frac{2E}{m}}\right)\]</div>
+<ol>
+<li><strong>波函数不可归一化</strong>：</li>
+</ol>
+<div class="arithmatex">\[\int_{-\infty}^{\infty}\lvert\psi(x)\rvert^2\,dx = \lvert A\rvert^2 \int_{-\infty}^{\infty} 1\,dx = \infty\]</div>
 <p><strong>解决方案——构建波包（Wave Packet）</strong>：将一系列波数 <span class="arithmatex">\(k\)</span> 略有差异的平面波按权重 <span class="arithmatex">\(\phi(k)\)</span>（通常取高斯函数）连续叠加：</p>
 <div class="arithmatex">\[\Psi(x, t) = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty} \phi(k) e^{i\left(kx - \frac{\hbar k^2}{2m}t\right)}\,dk\]</div>
 <ul>
 <li><strong>局域化与不确定度</strong>：叠加的平面波 <span class="arithmatex">\(k\)</span> 范围（<span class="arithmatex">\(\Delta k = \Delta p/\hbar\)</span>）越宽，空间波包宽度 <span class="arithmatex">\(\Delta x\)</span> 越窄，满足 <span class="arithmatex">\(\Delta x \Delta p \ge \hbar/2\)</span>。</li>
-<li><strong>群速度与经典粒子速度一致</strong>：波包<strong>包络峰值</strong>的传播速度称为<strong>群速度（Group velocity）</strong>：
-  $<span class="arithmatex">\(v_g = \frac{d\omega}{dk} = \frac{d}{dk}\!\left(\frac{\hbar k^2}{2m}\right) = \frac{\hbar k}{m} = \frac{p}{m} = \sqrt{\frac{2E}{m}} = v_{\text{cl}}\)</span>$</li>
+<li><strong>群速度与经典粒子速度一致</strong>：波包<strong>包络峰值</strong>的传播速度称为<strong>群速度（Group velocity）</strong>：</li>
 </ul>
+<div class="arithmatex">\[v_g = \frac{d\omega}{dk} = \frac{d}{dk}\!\left(\frac{\hbar k^2}{2m}\right) = \frac{\hbar k}{m} = \frac{p}{m} = \sqrt{\frac{2E}{m}} = v_{\text{cl}}\]</div>
 <p><em>(注：波包与时间演化将在第 23 章结合薛定谔方程进一步展开。)</em></p>
 <hr />
 <h2 id="6-homework-10-p10-7-p10-8">6 课后作业重点精解 (Homework 10: P10-7 &amp; P10-8)<a class="headerlink" href="#6-homework-10-p10-7-p10-8" title="Permanent link">&para;</a></h2>
-<div class="admonition tip">
-<p class="admonition-title">题面核对说明</p>
-<p>当前对话未重新附带 <code>homework10_25.pdf</code> 原件，仅保留此前记录的题型范围（P10-7：电子显微镜 vs. 光学显微镜分辨率能量对比；P10-8：原子轨道观测与测不准微扰分析）。下方提供完整的通用解析公式与典型数量级验算示例（如需核对原题具体参数，贴出题面即可补算）。</p>
-</div>
 <details>
-<summary>P10-7: 电子显微镜 vs. 光学显微镜同分辨率所需能量对比（通用公式与算例）</summary>
-<p>由瑞利判据 <span class="arithmatex">\(\theta_R \approx 1.22\lambda/a\)</span> 可知，要达到<strong>相同的空间分辨率</strong>（相同孔径下），电子显微镜的德布罗意波长 <span class="arithmatex">\(\lambda_e\)</span> 应等于光学（或 X 射线）显微镜的光子波长 <span class="arithmatex">\(\lambda_\gamma \equiv \lambda\)</span>。</p>
-<ol>
-<li><strong>光子能量</strong>：
-   $<span class="arithmatex">\(E_\gamma = \frac{hc}{\lambda}\)</span>$</li>
-<li><strong>电子动能（先按非相对论计算，再核验 <span class="arithmatex">\(K_e \ll m_e c^2 \approx 511\text{ keV}\)</span>）</strong>：
-   $<span class="arithmatex">\(K_e = \frac{p_e^2}{2m_e} = \frac{h^2}{2m_e\lambda^2} = \frac{(hc)^2}{2(m_e c^2)\lambda^2} = \frac{E_\gamma^2}{2m_e c^2}\)</span>$</li>
-<li><strong>两者能量比值（非相对论区）</strong>：
-   $<span class="arithmatex">\(\frac{E_\gamma}{K_e} = \frac{2m_e c^2}{E_\gamma} = \frac{2m_e c^2 \lambda}{hc} = \frac{2\lambda}{\lambda_C}\)</span>$
-   其中 <span class="arithmatex">\(\lambda_C = h/(m_e c) \approx 2.426\text{ pm}\)</span> 为电子康普顿波长。只要 <span class="arithmatex">\(\lambda \gg \lambda_C/2\)</span>（几乎涵盖所有可见光、紫外光与常规 X 射线），电子所需的动能就<strong>远小于</strong>同波长光子的能量。</li>
-<li><strong>若 <span class="arithmatex">\(\lambda\)</span> 极短进入相对论区（<span class="arithmatex">\(K_e\)</span> 可比或大于 <span class="arithmatex">\(m_e c^2\)</span>）</strong>：
-   由 <span class="arithmatex">\(p_e c = hc/\lambda = E_\gamma\)</span> 及 <span class="arithmatex">\(E_e^2 = (p_e c)^2 + (m_e c^2)^2\)</span>，改用精确相对论公式：
-   $<span class="arithmatex">\(K_e = \sqrt{\left(\frac{hc}{\lambda}\right)^2 + (m_e c^2)^2} - m_e c^2\)</span>$
-   （极限 <span class="arithmatex">\(E_\gamma \gg m_e c^2\)</span> 时，<span class="arithmatex">\(K_e \approx E_\gamma - m_e c^2\)</span>，电子能量优势逐渐消失。）</li>
-</ol>
-<p><strong>典型波长算例速查（仅供参考校验，非原题指定数据）</strong>：</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">目标波长 <span class="arithmatex">\(\lambda\)</span></th>
-<th style="text-align: center;">光子能量 <span class="arithmatex">\(E_\gamma\)</span></th>
-<th style="text-align: center;">电子动能 <span class="arithmatex">\(K_e\)</span></th>
-<th style="text-align: center;">能量比 <span class="arithmatex">\(E_\gamma / K_e\)</span></th>
-<th style="text-align: left;">备注</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(500\text{ nm}\)</span> (<span class="arithmatex">\(5000\text{ Å}\)</span>，绿光)</td>
-<td style="text-align: center;"><span class="arithmatex">\(2.48\text{ eV}\)</span></td>
-<td style="text-align: center;"><span class="arithmatex">\(6.02\text{ }\mu\text{eV}\)</span></td>
-<td style="text-align: center;"><span class="arithmatex">\(4.12 \times 10^5\)</span></td>
-<td style="text-align: left;">非相对论极准确</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(0.10\text{ nm}\)</span> (<span class="arithmatex">\(1.0\text{ Å}\)</span>，原子尺度)</td>
-<td style="text-align: center;"><span class="arithmatex">\(12.4\text{ keV}\)</span></td>
-<td style="text-align: center;"><span class="arithmatex">\(150\text{ eV}\)</span></td>
-<td style="text-align: center;"><span class="arithmatex">\(82.4\)</span></td>
-<td style="text-align: left;">非相对论近似适用</td>
-</tr>
-<tr>
-<td style="text-align: center;"><span class="arithmatex">\(10\text{ pm}\)</span> (<span class="arithmatex">\(0.10\text{ Å}\)</span>)</td>
-<td style="text-align: center;"><span class="arithmatex">\(124\text{ keV}\)</span></td>
-<td style="text-align: center;"><span class="arithmatex">\(14.8\text{ keV}\)</span>（相对论）</td>
-<td style="text-align: center;"><span class="arithmatex">\(8.36\)</span></td>
-<td style="text-align: left;">非相对论约 <span class="arithmatex">\(15.0\text{ keV}\)</span>，开始偏离</td>
-</tr>
-</tbody>
-</table>
+<summary>P10-7: 分辨 10 pm 原子内部细节：电子显微镜 vs. 光学显微镜所需能量</summary>
+<p><strong>题目（原题直译）</strong>：显微镜的极限分辨本领受所用波长限制（最小可分辨尺度约等于波长 <span class="arithmatex">\(\lambda\)</span>）。假设想“看清”直径为 <span class="arithmatex">\(100\text{ pm}\)</span> 的原子内部，需要分辨约 <strong><span class="arithmatex">\(\lambda = 10\text{ pm}\)</span></strong> 的宽度。求：</p>
+<ul>
+<li><strong>(a)</strong> 若使用<strong>电子显微镜</strong>，所需电子的最小动能是多少？</li>
+<li><strong>(b)</strong> 若使用<strong>光学（电磁波）显微镜</strong>，所需光子的最小能量是多少？</li>
+<li><strong>(c)</strong> 哪种显微镜更切实可行？为什么？</li>
+</ul>
+<p><strong>解题思路</strong>：两者波长同取 <span class="arithmatex">\(\lambda = 10\text{ pm}\)</span>，但光子能量与 <span class="arithmatex">\(1/\lambda\)</span> 成正比（<span class="arithmatex">\(E_\gamma = hc/\lambda\)</span>），而电子非相对论动能与 <span class="arithmatex">\(1/\lambda^2\)</span> 成正比（<span class="arithmatex">\(K_e = h^2/(2m_e\lambda^2)\)</span>），且一定要<strong>核验 <span class="arithmatex">\(K_e\)</span> 是否远小于 <span class="arithmatex">\(m_e c^2 = 511\text{ keV}\)</span></strong>！</p>
+<p><strong>详细解答</strong>：</p>
+<p><strong>(a) 电子显微镜所需最小动能</strong>：
+先按非相对论公式估算（<span class="arithmatex">\(p = h/\lambda\)</span>）：</p>
+<div class="arithmatex">\[
+K_e^{\text{nr}} = \frac{p^2}{2m_e} = \frac{h^2}{2m_e\lambda^2} = \frac{(6.6261\times 10^{-34})^2}{2\times 9.1094\times 10^{-31}\times (10\times 10^{-12})^2} \approx 2.410\times 10^{-15}\text{ J} \approx \mathbf{15.0\text{ keV}}
+\]</div>
+<p><em>(相对论精确核验：因 <span class="arithmatex">\(15.0\text{ keV} / 511\text{ keV} \approx 2.9\%\)</span>，可用 <span class="arithmatex">\(K_e = \sqrt{(pc)^2 + (m_e c^2)^2} - m_e c^2\)</span> 得精确值 <strong><span class="arithmatex">\(14.8\text{ keV}\)</span></strong>，偏差仅 <span class="arithmatex">\(1.4\%\)</span>，非相对论近似很好！)</em></p>
+<p><strong>(b) 光学显微镜所需最小光子能量</strong>：</p>
+<div class="arithmatex">\[
+E_\gamma = \frac{hc}{\lambda} = \frac{1239.84\text{ eV}\cdot\text{nm}}{0.010\text{ nm}} \approx \mathbf{124\text{ keV}} \quad (\text{硬 X 射线 / }\gamma\text{ 射线})
+\]</div>
+<p><strong>(c) 哪种更可行？</strong>
+<strong>电子显微镜</strong>实用得多！原因有二：① 所需电子能量（<code>15 keV</code>）比同分辨率光子（<code>124 keV</code>）低 <strong>8 倍以上</strong>，只需 15 kV 静电加速器即可产生；② 电子带电，可用电磁场（磁透镜）轻松偏转聚焦成像，而高能硬 X 射线极难用透镜聚焦且会强烈电离/破坏样品。</p>
 </details>
 <details>
-<summary>P10-8: 能否直接观测氢原子内电子的经典轨道？（不确定度微扰分析）</summary>
-<p><strong>物理问题</strong>：假设试图用光子“拍摄”氢原子基态（玻尔半径 <span class="arithmatex">\(a_B \approx 0.529\text{ Å}\)</span>，电子结合能 <span class="arithmatex">\(E_R = 13.6\text{ eV}\)</span>，基态轨道动量尺度 <span class="arithmatex">\(p_1 = \hbar/a_B\)</span>）内电子的运动轨道，分析探测过程带来的动量与能量扰动。</p>
-<ol>
-<li><strong>分辨率要求</strong>：若要把电子定位到不大于轨道尺寸（甚至更精细，如 <span class="arithmatex">\(\Delta x \ll a_B\)</span>）的范围，所用探测光的波长必须满足：
-   $<span class="arithmatex">\(\lambda \lesssim \Delta x\)</span>$</li>
-<li><strong>光子散射引入的动量与能量扰动</strong>：</li>
-<li>探测光子自身携带能量 <span class="arithmatex">\(E_\gamma = \dfrac{hc}{\lambda}\)</span> 与动量 <span class="arithmatex">\(p_\gamma = \dfrac{h}{\lambda}\)</span>。以 <span class="arithmatex">\(\Delta x = a_B = 0.529\text{ Å}\)</span> 为例：
-     $<span class="arithmatex">\(E_\gamma \gtrsim \frac{hc}{a_B} = \frac{12400\text{ eV}\cdot\text{Å}}{0.529\text{ Å}} \approx 23.4\text{ keV} \gg 13.6\text{ eV}\)</span>$</li>
-<li>即使按散射动量转移 <span class="arithmatex">\(\Delta p_e \sim p_\gamma = h/\lambda \gtrsim h/a_B = 2\pi p_1\)</span> 估算，电子获得的反冲动能扰动高达：
-     $<span class="arithmatex">\(\Delta K_e \sim \frac{(\Delta p_e)^2}{2m_e} \gtrsim \frac{(2\pi)^2\hbar^2}{2m_e a_B^2} = 4\pi^2 E_R \approx 537\text{ eV} \gg 13.6\text{ eV}\)</span>$</li>
-<li><strong>直接用不确定度下界 <span class="arithmatex">\(\Delta x \cdot \Delta p_x \ge \hbar/2\)</span> 检验</strong>：</li>
-<li>若仅要求 <span class="arithmatex">\(\Delta x \sim a_B\)</span>，则 <span class="arithmatex">\(\Delta p_x \ge \dfrac{\hbar}{2a_B} = \dfrac{1}{2}p_1\)</span>（相对动量不确定度已达 50%，相应 <span class="arithmatex">\(\dfrac{(\Delta p_x)^2}{2m_e} \ge \dfrac{1}{4}E_R = 3.4\text{ eV}\)</span>）；</li>
-<li>若要清晰分辨出轨道形状</li>
-</ol>
+<summary>P10-8: 能否用 10 pm 光子连续“观测”原子内电子的经典轨道？</summary>
+<p><strong>题目（原题直译）</strong>：为什么电子不能像行星绕太阳一样沿确定轨道运动？试着用波长 <span class="arithmatex">\(\lambda = 10\text{ pm}\)</span> 的光学显微镜把电子轨道位置测准到 <span class="arithmatex">\(10\text{ pm}\)</span>（典型原子半径约 <span class="arithmatex">\(100\text{ pm}\)</span>）：</p>
+<ul>
+<li><strong>(a)</strong> 该光子的能量是多少？</li>
+<li><strong>(b)</strong> 在一次<strong>正碰（180° 背散射）</strong>中，该光子会传递给电子多少能量？</li>
+<li><strong>(c)</strong> 结合“原子外层电子束缚能仅为几个 eV”的提示，分析能否在所谓轨道上<strong>连续观测到两个及以上位置</strong>？</li>
+</ul>
+<p><strong>解题思路</strong>：直接复用 P10-7(b) 的光子能量 <code>124 keV</code>，并代入 P10-6 已推导出的<strong>康普顿背散射最大反冲动能公式</strong> <span class="arithmatex">\(K_{\max} = \dfrac{E^2}{E + m_e c^2 / 2}\)</span>！</p>
+<p><strong>详细解答</strong>：</p>
+<p><strong>(a) 光子能量</strong>：</p>
+<div class="arithmatex">\[
+E = \frac{hc}{\lambda} = \frac{1239.84\text{ eV}\cdot\text{nm}}{0.010\text{ nm}} \approx \mathbf{124\text{ keV}}
+\]</div>
+<p><strong>(b) 正碰传递给电子的能量</strong>（<span class="arithmatex">\(m_e c^2 / 2 \approx 255.5\text{ keV}\)</span>）：</p>
+<div class="arithmatex">\[
+K_{\max} = \frac{E^2}{E + m_e c^2 / 2} = \frac{(123.98\text{ keV})^2}{123.98\text{ keV} + 255.50\text{ keV}} \approx \mathbf{40.5\text{ keV}}
+\]</div>
+<p><strong>(c) 能否连续观测两个轨道点？</strong>
+<strong>绝无可能！</strong> 仅仅做一次位置测量，光子就向电子砸入了高达 <strong><code>40.5 keV</code>（<span class="arithmatex">\(40{,}500\text{ eV}\)</span>）</strong>的反冲动能，这比原子外层电子仅<strong>几个 eV</strong> 的束缚能大了<strong>上万倍</strong>！因此第一次测量瞬间就会把电子直接从原子里“撞飞”（电离），根本不存在后续“沿原轨道继续观测第二点”的可能——这正是海森堡测不准原理的深刻物理体现。</p>
 </details>
 
 

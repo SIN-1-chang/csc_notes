@@ -3662,20 +3662,22 @@ i\hbar\frac{\partial\psi(x, t)}{\partial t} = -\frac{\hbar^2}{2m}\frac{\partial^
 U(x) = \begin{cases} 0, &amp; x &lt; 0 \quad (\text{区域 1}) \\ U_b, &amp; x &gt; 0 \quad (\text{区域 2}) \end{cases}
 \]</div>
 <ul>
-<li><strong>分区定态解</strong>（记 <span class="arithmatex">\(k = \dfrac{\sqrt{2mE}}{\hbar}\)</span>，<span class="arithmatex">\(k_b = \dfrac{\sqrt{2m(E - U_b)}}{\hbar}\)</span>）：
-  $$
-  \psi_1(x) = Ae^{ikx} + Be^{-ikx}, \qquad \psi_2(x) = Ce^{ik_b x} + De^{-ik_b x}
-  $$
-  因为电子源位于<strong>左侧</strong>（右侧无穷远处无入射源，故区域 2 中不可能有向左传播的波），令 <strong><span class="arithmatex">\(D = 0\)</span></strong>。</li>
-<li><strong>边界条件（<span class="arithmatex">\(x = 0\)</span> 处波函数值与一阶导数均连续）</strong>：
-  $$
-  A + B = C, \qquad ik(A - B) = ik_b C \implies k(A - B) = k_b C
-  $$
-  两个方程解出两个比值（绝对振幅由束流强度决定，不影响透射/反射概率）：
-  $$
-  \frac{B}{A} = \frac{k - k_b}{k + k_b}, \qquad \frac{C}{A} = \frac{2k}{k + k_b}
-  $$</li>
+<li><strong>分区定态解</strong>（记 <span class="arithmatex">\(k = \dfrac{\sqrt{2mE}}{\hbar}\)</span>，<span class="arithmatex">\(k_b = \dfrac{\sqrt{2m(E - U_b)}}{\hbar}\)</span>）：</li>
 </ul>
+<div class="arithmatex">\[
+\psi_1(x) = Ae^{ikx} + Be^{-ikx}, \qquad \psi_2(x) = Ce^{ik_b x} + De^{-ik_b x}
+\]</div>
+<p>因为电子源位于<strong>左侧</strong>（右侧无穷远处无入射源，故区域 2 中不可能有向左传播的波），令 <strong><span class="arithmatex">\(D = 0\)</span></strong>。</p>
+<ul>
+<li><strong>边界条件（<span class="arithmatex">\(x = 0\)</span> 处波函数值与一阶导数均连续）</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+A + B = C, \qquad ik(A - B) = ik_b C \implies k(A - B) = k_b C
+\]</div>
+<p>两个方程解出两个比值（绝对振幅由束流强度决定，不影响透射/反射概率）：</p>
+<div class="arithmatex">\[
+\frac{B}{A} = \frac{k - k_b}{k + k_b}, \qquad \frac{C}{A} = \frac{2k}{k + k_b}
+\]</div>
 <h3 id="22-r-t">2.2 概率流守恒、反射系数 <span class="arithmatex">\(R\)</span> 与透射系数 <span class="arithmatex">\(T\)</span><a class="headerlink" href="#22-r-t" title="Permanent link">&para;</a></h3>
 <p><img alt="一维势阶波函数对比" src="../assets/23/potential_step.svg" /></p>
 <p><em>图 23.1　一维势阶处 E &gt; Ub（部分反射）与 E &lt; Ub（全反射+衰减尾）对比</em></p>
@@ -3731,15 +3733,20 @@ U(x) = \begin{cases} 0, &amp; x &lt; 0 \quad (\text{区域 1}) \\ U_b, &amp; 0 &
 <p><em>图 23.2　一维方势垒量子隧穿三区波函数衔接（E &lt; Ub）</em></p>
 <ul>
 <li><strong>精确与近似透射系数</strong>（完整证明见 §5 <strong>P11-1</strong>）：</li>
-<li><strong>精确解（<span class="arithmatex">\(E &lt; U_b\)</span>）</strong>：
-    $$
-    T(E) = \frac{1}{1 + \dfrac{U_b^2}{4E(U_b - E)}\sinh^2(\kappa L)}
-    $$</li>
-<li><strong>厚/高势垒近似（<span class="arithmatex">\(\kappa L \gg 1\)</span>）</strong>：
-    $$
-    T(E) \approx \frac{16k_0^2\kappa^2}{(k_0^2 + \kappa^2)^2}e^{-2\kappa L} = 16\frac{E}{U_b}\left(1 - \frac{E}{U_b}\right)e^{-2\kappa L} \sim e^{-2\kappa L}
-    $$
-    核心敏感性：指数因子 <span class="arithmatex">\(e^{-2\kappa L}\)</span> 对<strong>势垒宽度 <span class="arithmatex">\(L\)</span>、粒子质量 <span class="arithmatex">\(m\)</span> 和势垒高度差 <span class="arithmatex">\(U_b - E\)</span></strong> 极其敏感；在 <span class="arithmatex">\(E &lt; U_b\)</span> 区间内，<span class="arithmatex">\(\ln T\)</span> 随 <span class="arithmatex">\(E/U_b\)</span> 近似线性增长。</li>
+<li><strong>精确解（<span class="arithmatex">\(E &lt; U_b\)</span>）</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+T(E) = \frac{1}{1 + \dfrac{U_b^2}{4E(U_b - E)}\sinh^2(\kappa L)}
+\]</div>
+<ul>
+<li><strong>厚/高势垒近似（<span class="arithmatex">\(\kappa L \gg 1\)</span>）</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+T(E) \approx \frac{16k_0^2\kappa^2}{(k_0^2 + \kappa^2)^2}e^{-2\kappa L} = 16\frac{E}{U_b}\left(1 - \frac{E}{U_b}\right)e^{-2\kappa L} \sim e^{-2\kappa L}
+\]</div>
+<div class="highlight"><pre><span></span><code>核心敏感性：指数因子 $e^{-2\kappa L}$ 对**势垒宽度 $L$、粒子质量 $m$ 和势垒高度差 $U_b - E$** 极其敏感；在 $E &lt; U_b$ 区间内，$\ln T$ 随 $E/U_b$ 近似线性增长。
+</code></pre></div>
+<ul>
 <li><strong>势垒上方（<span class="arithmatex">\(E &gt; U_b\)</span>）</strong>：令 <span class="arithmatex">\(\kappa = -ik_b\)</span>（<span class="arithmatex">\(k_b = \sqrt{2m(E - U_b)}/\hbar\)</span>），得 <span class="arithmatex">\(T(E) = \dfrac{1}{1 + \frac{U_b^2}{4E(E - U_b)}\sin^2(k_b L)}\)</span>；随 <span class="arithmatex">\(E/U_b\)</span> 增大，<span class="arithmatex">\(T(E)\)</span> 围绕 1 振荡并渐近趋于 1，且在 <strong><span class="arithmatex">\(k_b L = n\pi\)</span></strong>（<span class="arithmatex">\(n = 1, 2, \dots\)</span>）处达到 <strong>100% 透射</strong>。</li>
 </ul>
 <h3 id="32-scanning-tunneling-microscope-stm">3.2 扫描隧道显微镜 (Scanning Tunneling Microscope, STM)<a class="headerlink" href="#32-scanning-tunneling-microscope-stm" title="Permanent link">&para;</a></h3>
@@ -3772,34 +3779,38 @@ a_2 = b_3 e^{i\theta}, \qquad a_3 = b_2 e^{i\theta}
 <summary>展开推导：双势垒透射率（S 矩阵代数法 &amp; 多路径干涉级数法）</summary>
 <p>设仅从左侧单位振幅入射（<span class="arithmatex">\(a_1 = 1, \ a_4 = 0\)</span>）：</p>
 <ol>
-<li><strong>S 矩阵联立求解</strong>：
-   $$
-   b_2 = t_1 + r_1 a_2, \qquad b_3 = r_2 a_3 = r_2 b_2 e^{i\theta} \implies a_2 = r_2 b_2 e^{2i\theta}
-   $$
-   代回第一式得 <span class="arithmatex">\(b_2(1 - r_1 r_2 e^{2i\theta}) = t_1\)</span>，从而出射振幅为：
-   $$
-   b_4 = t_2 a_3 = t_2 b_2 e^{i\theta} = \frac{t_1 t_2 e^{i\theta}}{1 - r_1 r_2 e^{2i\theta}}
-   $$</li>
-<li><strong>多路径几何级数求和（物理等价视角）</strong>：每次碰到势垒 <span class="arithmatex">\(j\)</span> 分别以 <span class="arithmatex">\(t_j\)</span> 透射、<span class="arithmatex">\(r_j\)</span> 反射，将所有来回反弹 <span class="arithmatex">\(n\)</span> 次的路径振幅相加：
-   $$
-   b_4 = t_1 e^{i\theta} t_2 + t_1 e^{i\theta} r_2 e^{i\theta} r_1 e^{i\theta} t_2 + \cdots = t_1 e^{i\theta}\left[\sum_{n=0}^{\infty}\big(r_1 r_2 e^{2i\theta}\big)^n\right] t_2 = \frac{t_1 t_2 e^{i\theta}}{1 - r_1 r_2 e^{2i\theta}}
-   $$</li>
-<li><strong>计算总透射率 <span class="arithmatex">\(T = b_4^* b_4\)</span></strong>：将 <span class="arithmatex">\(r_1 r_2 = \sqrt{R_1 R_2}\,e^{i\arg(r_1 r_2)}\)</span> 代入，记往返一次的总相位为 <span class="arithmatex">\(\Theta \equiv 2\theta + \arg(r_1 r_2)\)</span>：
-   $$
-   T = \frac{T_1 T_2}{1 + R_1 R_2 - 2\sqrt{R_1 R_2}\cos\Theta}
-   $$</li>
+<li><strong>S 矩阵联立求解</strong>：</li>
 </ol>
+<div class="arithmatex">\[
+b_2 = t_1 + r_1 a_2, \qquad b_3 = r_2 a_3 = r_2 b_2 e^{i\theta} \implies a_2 = r_2 b_2 e^{2i\theta}
+\]</div>
+<p>代回第一式得 <span class="arithmatex">\(b_2(1 - r_1 r_2 e^{2i\theta}) = t_1\)</span>，从而出射振幅为：</p>
+<div class="arithmatex">\[
+b_4 = t_2 a_3 = t_2 b_2 e^{i\theta} = \frac{t_1 t_2 e^{i\theta}}{1 - r_1 r_2 e^{2i\theta}}
+\]</div>
+<ol>
+<li><strong>多路径几何级数求和（物理等价视角）</strong>：每次碰到势垒 <span class="arithmatex">\(j\)</span> 分别以 <span class="arithmatex">\(t_j\)</span> 透射、<span class="arithmatex">\(r_j\)</span> 反射，将所有来回反弹 <span class="arithmatex">\(n\)</span> 次的路径振幅相加：</li>
+</ol>
+<div class="arithmatex">\[
+b_4 = t_1 e^{i\theta} t_2 + t_1 e^{i\theta} r_2 e^{i\theta} r_1 e^{i\theta} t_2 + \cdots = t_1 e^{i\theta}\left[\sum_{n=0}^{\infty}\big(r_1 r_2 e^{2i\theta}\big)^n\right] t_2 = \frac{t_1 t_2 e^{i\theta}}{1 - r_1 r_2 e^{2i\theta}}
+\]</div>
+<ol>
+<li><strong>计算总透射率 <span class="arithmatex">\(T = b_4^* b_4\)</span></strong>：将 <span class="arithmatex">\(r_1 r_2 = \sqrt{R_1 R_2}\,e^{i\arg(r_1 r_2)}\)</span> 代入，记往返一次的总相位为 <span class="arithmatex">\(\Theta \equiv 2\theta + \arg(r_1 r_2)\)</span>：</li>
+</ol>
+<div class="arithmatex">\[
+T = \frac{T_1 T_2}{1 + R_1 R_2 - 2\sqrt{R_1 R_2}\cos\Theta}
+\]</div>
 </details>
 <ul>
 <li><strong>共振全透射现象</strong>：对两个相同势垒（<span class="arithmatex">\(R_1 = R_2 = R, \ T_1 = T_2 = 1 - R\)</span>）：</li>
 <li>当 <span class="arithmatex">\(\cos\Theta = 1\)</span>（相长干涉）时，分母化为 <span class="arithmatex">\((1 - R)^2 = T_1 T_2\)</span>，<strong>总透射率恒达 <span class="arithmatex">\(T = 1\)</span>（100% 共振隧穿）</strong>，哪怕单个势垒的透射率极低！</li>
 <li>当 <span class="arithmatex">\(\cos\Theta = -1\)</span>（相消干涉）时，透射率取极小值 <span class="arithmatex">\(T_{\min} = \left(\dfrac{1 - R}{1 + R}\right)^2\)</span>；单势垒反射率 <span class="arithmatex">\(R\)</span> 越高（例如教材 Fig. 3.7 中的 <span class="arithmatex">\(R = 0.10, 0.45, 0.70\)</span>），共振峰越<strong>尖锐</strong>，谷底越低。</li>
-<li><strong>量子化预告（与第 24 章衔接）</strong>：简化假设 <span class="arithmatex">\(\arg(r_1 r_2) = 0\)</span> 时，共振条件 <span class="arithmatex">\(\Theta = 2\theta = 2n\pi\)</span> 给出：
-  $$
-  \theta = kL = n\pi \iff n\frac{\lambda}{2} = L \implies E_n = \frac{n^2 h^2}{8mL^2}
-  $$
-  这表明双势垒就是一台<strong>电子版法布里-珀罗干涉仪</strong>；同时它再次预示了第 24 章的核心结论——<strong>把波限制在有限空间内必然导致驻波共振与能量量子化</strong>。</li>
+<li><strong>量子化预告（与第 24 章衔接）</strong>：简化假设 <span class="arithmatex">\(\arg(r_1 r_2) = 0\)</span> 时，共振条件 <span class="arithmatex">\(\Theta = 2\theta = 2n\pi\)</span> 给出：</li>
 </ul>
+<div class="arithmatex">\[
+\theta = kL = n\pi \iff n\frac{\lambda}{2} = L \implies E_n = \frac{n^2 h^2}{8mL^2}
+\]</div>
+<p>这表明双势垒就是一台<strong>电子版法布里-珀罗干涉仪</strong>；同时它再次预示了第 24 章的核心结论——<strong>把波限制在有限空间内必然导致驻波共振与能量量子化</strong>。</p>
 <hr />
 <h2 id="45-delta-2526-ccllk-lx">4.5 专题补强：一维狄拉克 <span class="arithmatex">\(\delta\)</span> 函数势（25–26 <code>cc/llk</code> &amp; <code>lx</code> 期末压轴考点！）<a class="headerlink" href="#45-delta-2526-ccllk-lx" title="Permanent link">&para;</a></h2>
 <div class="admonition warning">
@@ -3814,12 +3825,12 @@ U(x) = \gamma\,\delta(x)
 <h3 id="1-x-0">1. <span class="arithmatex">\(x = 0\)</span> 处的两条边界衔接条件<a class="headerlink" href="#1-x-0" title="Permanent link">&para;</a></h3>
 <ol>
 <li><strong>波函数连续</strong>：<span class="arithmatex">\(\psi(0^+) = \psi(0^-)\)</span>。</li>
-<li><strong>一阶导数发生跳跃</strong>（将定态薛定谔方程 <span class="arithmatex">\(-\frac{\hbar^2}{2m}\psi'' + \gamma\delta(x)\psi = E\psi\)</span> 在 <span class="arithmatex">\([-\varepsilon, +\varepsilon]\)</span> 上积分并令 <span class="arithmatex">\(\varepsilon \to 0^+\)</span>）：
-   $$
-   -\frac{\hbar^2}{2m}\big[\psi'(0^+) - \psi'(0^-)\big] + \gamma\psi(0) = 0 \implies \boxed{\psi'(0^+) - \psi'(0^-) = \frac{2m\gamma}{\hbar^2}\psi(0)}
-   $$
-   <em>(注：因为 <span class="arithmatex">\(E\psi\)</span> 有限，其积分在 <span class="arithmatex">\(\varepsilon \to 0\)</span> 时趋于零；只有 <span class="arithmatex">\(\delta(x)\)</span> 项保留下来。)</em></li>
+<li><strong>一阶导数发生跳跃</strong>（将定态薛定谔方程 <span class="arithmatex">\(-\frac{\hbar^2}{2m}\psi'' + \gamma\delta(x)\psi = E\psi\)</span> 在 <span class="arithmatex">\([-\varepsilon, +\varepsilon]\)</span> 上积分并令 <span class="arithmatex">\(\varepsilon \to 0^+\)</span>）：</li>
 </ol>
+<div class="arithmatex">\[
+-\frac{\hbar^2}{2m}\big[\psi'(0^+) - \psi'(0^-)\big] + \gamma\psi(0) = 0 \implies \boxed{\psi'(0^+) - \psi'(0^-) = \frac{2m\gamma}{\hbar^2}\psi(0)}
+\]</div>
+<p><em>(注：因为 <span class="arithmatex">\(E\psi\)</span> 有限，其积分在 <span class="arithmatex">\(\varepsilon \to 0\)</span> 时趋于零；只有 <span class="arithmatex">\(\delta(x)\)</span> 项保留下来。)</em></p>
 <h3 id="2-delta-gamma-alpha-0e-0">2. 吸引 <span class="arithmatex">\(\delta\)</span> 势阱（<span class="arithmatex">\(\gamma = -\alpha &lt; 0\)</span>）的唯一束缚态（<span class="arithmatex">\(E &lt; 0\)</span>）<a class="headerlink" href="#2-delta-gamma-alpha-0e-0" title="Permanent link">&para;</a></h3>
 <p>令 <span class="arithmatex">\(\kappa = \dfrac{\sqrt{-2mE}}{\hbar} &gt; 0\)</span>。要求无穷远处衰减，则：</p>
 <div class="arithmatex">\[
@@ -3827,12 +3838,12 @@ U(x) = \gamma\,\delta(x)
 \]</div>
 <ul>
 <li>导数跳跃：<span class="arithmatex">\(\psi'(0^+) - \psi'(0^-) = (-\kappa A) - (+\kappa A) = -2\kappa A = -\dfrac{2m\alpha}{\hbar^2}A \implies \kappa = \dfrac{m\alpha}{\hbar^2}\)</span>。</li>
-<li><strong>唯一束缚态能量与归一化波函数</strong>：
-  $$
-  E = -\frac{\hbar^2\kappa^2}{2m} = -\frac{m\alpha^2}{2\hbar^2}, \qquad \psi(x) = \frac{\sqrt{m\alpha}}{\hbar} e^{-\frac{m\alpha}{\hbar^2}\lvert x\rvert}
-  $$
-  <em>(排斥 <span class="arithmatex">\(\delta\)</span> 势 <span class="arithmatex">\(\gamma &gt; 0\)</span> 无束缚态。)</em></li>
+<li><strong>唯一束缚态能量与归一化波函数</strong>：</li>
 </ul>
+<div class="arithmatex">\[
+E = -\frac{\hbar^2\kappa^2}{2m} = -\frac{m\alpha^2}{2\hbar^2}, \qquad \psi(x) = \frac{\sqrt{m\alpha}}{\hbar} e^{-\frac{m\alpha}{\hbar^2}\lvert x\rvert}
+\]</div>
+<p><em>(排斥 <span class="arithmatex">\(\delta\)</span> 势 <span class="arithmatex">\(\gamma &gt; 0\)</span> 无束缚态。)</em></p>
 <p><img alt="一维吸引 Dirac δ 势阱束缚态" src="../assets/23/dirac_delta_potential.svg" /></p>
 <p><em>图 23.3　一维吸引 Dirac δ 势阱的唯一束缚态波函数及导数跳跃尖角</em></p>
 <h3 id="3-e-0-r-t">3. 散射态（<span class="arithmatex">\(E &gt; 0\)</span>）：反射率 <span class="arithmatex">\(R\)</span>、透射率 <span class="arithmatex">\(T\)</span> 与概率守恒<a class="headerlink" href="#3-e-0-r-t" title="Permanent link">&para;</a></h3>
@@ -3867,6 +3878,17 @@ R + T = \left\lvert\frac{B}{A}\right\rvert^2 + \left\lvert\frac{C}{A}\right\rver
 </div>
 <details>
 <summary>P11-1: 一维方势垒波函数衔接与透射率 $T$ 近似证明</summary>
+<p><strong>题目（原题直译）</strong>：考虑一维方势垒：</p>
+<div class="arithmatex">\[
+U(x) = \begin{cases} 0, &amp; x &lt; 0 \text{ (区域 1)} \\ U_b, &amp; 0 &lt; x &lt; L \text{ (区域 2)} \\ 0, &amp; x &gt; L \text{ (区域 3)} \end{cases}
+\]</div>
+<p>一束质量为 <span class="arithmatex">\(m\)</span> 的非相对论电子以能量 <span class="arithmatex">\(0 &lt; E &lt; U_b\)</span> 从 <span class="arithmatex">\(x = -\infty\)</span> 入射向势垒：</p>
+<ul>
+<li><strong>(a)</strong> 写出三个区域的空间定态试探波函数；</li>
+<li><strong>(b)</strong> 在 <span class="arithmatex">\(x = 0\)</span> 与 <span class="arithmatex">\(x = L\)</span> 处利用波函数值与斜率连续写出边界条件；</li>
+<li><strong>(c)</strong> 当势垒足够厚/高时，区域 2 内 <span class="arithmatex">\(x=0\)</span> 附近近似取 <span class="arithmatex">\(\psi_2(x) \propto e^{-x/\xi}\)</span>（其中 <span class="arithmatex">\(\xi = \dfrac{\hbar}{\sqrt{2m(U_b - E)}}\)</span>），证明透射系数近似为 <span class="arithmatex">\(T = 16\dfrac{E}{U_b}\left(1 - \dfrac{E}{U_b}\right)e^{-2L/\xi}\)</span>。</li>
+</ul>
+<hr />
 <p><strong>问题</strong>：能量为 <span class="arithmatex">\(E\)</span> 的非相对论粒子（质量 <span class="arithmatex">\(m\)</span>）从左侧入射到宽度为 <span class="arithmatex">\(L\)</span>、高度为 <span class="arithmatex">\(U_b &gt; E\)</span> 的一维方势垒（<span class="arithmatex">\(0 &lt; x &lt; L\)</span> 处 <span class="arithmatex">\(U = U_b\)</span>，其余处 <span class="arithmatex">\(U = 0\)</span>）。写出三区定态波函数与边界衔接条件，推导精确透射率 <span class="arithmatex">\(T(E)\)</span>，并证明厚/高势垒（<span class="arithmatex">\(\kappa L \gg 1\)</span>）下的近似公式：</p>
 <div class="arithmatex">\[
 T(E) \approx \frac{16k_0^2\kappa^2}{(k_0^2 + \kappa^2)^2}e^{-2\kappa L} \sim e^{-2\kappa L}
@@ -3901,41 +3923,41 @@ T(E) \approx \frac{16k_0^2\kappa^2}{(k_0^2 + \kappa^2)^2}e^{-2\kappa L} \sim e^{
    <em>(可见 <span class="arithmatex">\(C/D = \frac{\kappa + ik_0}{\kappa - ik_0}e^{-2\kappa L}\)</span>；当 <span class="arithmatex">\(\kappa L \gg 1\)</span> 时在 <span class="arithmatex">\(x = 0\)</span> 处 <span class="arithmatex">\(\lvert C\rvert \ll \lvert D\rvert\)</span>，但在 <span class="arithmatex">\(x = L\)</span> 处 <span class="arithmatex">\(\lvert Ce^{\kappa L}\rvert = \lvert De^{-\kappa L}\rvert\)</span> 两者严格同量级！)</em></p>
 </li>
 <li>
-<p>由 (1)、(2) 消去 <span class="arithmatex">\(B\)</span>，计算 <span class="arithmatex">\(ik_0 \times (1) + (2)\)</span>：
-   $$
-   2ik_0 A = (ik_0 + \kappa)C + (ik_0 - \kappa)D = (\kappa + ik_0)C - (\kappa - ik_0)D
-   $$
-   将 <span class="arithmatex">\(C, D\)</span> 代入：
-   $$
-   2ik_0 A = \frac{Fe^{ik_0 L}}{2\kappa}\Big[(\kappa + ik_0)^2 e^{-\kappa L} - (\kappa - ik_0)^2 e^{\kappa L}\Big]
-   $$
-   展开平方项 <span class="arithmatex">\((\kappa \pm ik_0)^2 = (\kappa^2 - k_0^2) \pm 2ik_0\kappa\)</span> 并合并为双曲函数：
-   $$
-   \begin{aligned}
-   (\kappa + ik_0)^2 e^{-\kappa L} - (\kappa - ik_0)^2 e^{\kappa L}
-   &amp;= (\kappa^2 - k_0^2)\big(e^{-\kappa L} - e^{\kappa L}\big) + 2ik_0\kappa\big(e^{-\kappa L} + e^{\kappa L}\big) \
-   &amp;= 2(k_0^2 - \kappa^2)\sinh(\kappa L) + 4ik_0\kappa\cosh(\kappa L)
-   \end{aligned}
-   $$
-   两边同除以 <span class="arithmatex">\(2ik_0\)</span> 得：
-   $$
-   \frac{A}{F} = e^{ik_0 L}\left[\cosh(\kappa L) - i\frac{k_0^2 - \kappa^2}{2k_0\kappa}\sinh(\kappa L)\right]
-   $$</p>
-</li>
-<li>
-<p>因区域 1 与区域 3 波矢均为 <span class="arithmatex">\(k_0\)</span>（粒子速率相同），透射率为 <span class="arithmatex">\(T = \lvert F/A\rvert^2\)</span>。取模平方并利用 <span class="arithmatex">\(\cosh^2(\kappa L) = 1 + \sinh^2(\kappa L)\)</span>：
-   $$
-   \begin{aligned}
-   \left\lvert\frac{A}{F}\right\rvert^2 &amp;= \cosh^2(\kappa L) + \frac{(k_0^2 - \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L) \
-   &amp;= 1 + \frac{4k_0^2\kappa^2 + (k_0^2 - \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L) = 1 + \frac{(k_0^2 + \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L)
-   \end{aligned}
-   $$
-   代回 <span class="arithmatex">\(k_0^2 + \kappa^2 = \dfrac{2mU_b}{\hbar^2}\)</span>、<span class="arithmatex">\(k_0^2\kappa^2 = \left(\dfrac{2m}{\hbar^2}\right)^2 E(U_b - E)\)</span>，即得<strong>精确透射率</strong>：
-   $$
-   T(E) = \frac{1}{1 + \dfrac{(k_0^2 + \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L)} = \frac{1}{1 + \dfrac{U_b^2}{4E(U_b - E)}\sinh^2(\kappa L)}
-   $$</p>
+<p>由 (1)、(2) 消去 <span class="arithmatex">\(B\)</span>，计算 <span class="arithmatex">\(ik_0 \times (1) + (2)\)</span>：</p>
 </li>
 </ol>
+<div class="arithmatex">\[
+2ik_0 A = (ik_0 + \kappa)C + (ik_0 - \kappa)D = (\kappa + ik_0)C - (\kappa - ik_0)D
+\]</div>
+<p>将 <span class="arithmatex">\(C, D\)</span> 代入：</p>
+<div class="arithmatex">\[
+2ik_0 A = \frac{Fe^{ik_0 L}}{2\kappa}\Big[(\kappa + ik_0)^2 e^{-\kappa L} - (\kappa - ik_0)^2 e^{\kappa L}\Big]
+\]</div>
+<p>展开平方项 <span class="arithmatex">\((\kappa \pm ik_0)^2 = (\kappa^2 - k_0^2) \pm 2ik_0\kappa\)</span> 并合并为双曲函数：</p>
+<div class="arithmatex">\[
+\begin{aligned}
+(\kappa + ik_0)^2 e^{-\kappa L} - (\kappa - ik_0)^2 e^{\kappa L}
+&amp;= (\kappa^2 - k_0^2)\big(e^{-\kappa L} - e^{\kappa L}\big) + 2ik_0\kappa\big(e^{-\kappa L} + e^{\kappa L}\big) \\
+&amp;= 2(k_0^2 - \kappa^2)\sinh(\kappa L) + 4ik_0\kappa\cosh(\kappa L)
+\end{aligned}
+\]</div>
+<p>两边同除以 <span class="arithmatex">\(2ik_0\)</span> 得：</p>
+<div class="arithmatex">\[
+\frac{A}{F} = e^{ik_0 L}\left[\cosh(\kappa L) - i\frac{k_0^2 - \kappa^2}{2k_0\kappa}\sinh(\kappa L)\right]
+\]</div>
+<ol>
+<li>因区域 1 与区域 3 波矢均为 <span class="arithmatex">\(k_0\)</span>（粒子速率相同），透射率为 <span class="arithmatex">\(T = \lvert F/A\rvert^2\)</span>。取模平方并利用 <span class="arithmatex">\(\cosh^2(\kappa L) = 1 + \sinh^2(\kappa L)\)</span>：</li>
+</ol>
+<div class="arithmatex">\[
+\begin{aligned}
+\left\lvert\frac{A}{F}\right\rvert^2 &amp;= \cosh^2(\kappa L) + \frac{(k_0^2 - \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L) \\
+&amp;= 1 + \frac{4k_0^2\kappa^2 + (k_0^2 - \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L) = 1 + \frac{(k_0^2 + \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L)
+\end{aligned}
+\]</div>
+<p>代回 <span class="arithmatex">\(k_0^2 + \kappa^2 = \dfrac{2mU_b}{\hbar^2}\)</span>、<span class="arithmatex">\(k_0^2\kappa^2 = \left(\dfrac{2m}{\hbar^2}\right)^2 E(U_b - E)\)</span>，即得<strong>精确透射率</strong>：</p>
+<div class="arithmatex">\[
+T(E) = \frac{1}{1 + \dfrac{(k_0^2 + \kappa^2)^2}{4k_0^2\kappa^2}\sinh^2(\kappa L)} = \frac{1}{1 + \dfrac{U_b^2}{4E(U_b - E)}\sinh^2(\kappa L)}
+\]</div>
 <h4 id="4-kappa-l-gg-1">4. 厚/高势垒近似（<span class="arithmatex">\(\kappa L \gg 1\)</span>）<a class="headerlink" href="#4-kappa-l-gg-1" title="Permanent link">&para;</a></h4>
 <p>当 <span class="arithmatex">\(\kappa L \gg 1\)</span> 时，<span class="arithmatex">\(\sinh(\kappa L) = \dfrac{e^{\kappa L} - e^{-\kappa L}}{2} \approx \dfrac{1}{2}e^{\kappa L}\)</span>，且分母中第二项远大于 1，因此：</p>
 <div class="arithmatex">\[

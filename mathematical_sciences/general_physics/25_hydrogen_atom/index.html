@@ -3335,33 +3335,35 @@ E_C = -\frac{e^2}{4\pi\epsilon_0 r} = -mv^2 = -2E_K \implies E = E_K + E_C = \fr
 <p>玻尔（Niels Bohr）在 1913 年提出两条假设（在当时缺乏理论依据，但成功解释了可见光谱与稳定性）：</p>
 <ol>
 <li>电子像行星绕太阳一样沿圆形轨道绕核运动；</li>
-<li>
-<p>电子轨道角动量的大小<strong>量子化</strong>为 <span class="arithmatex">\(\hbar\)</span> 的正整数倍：
-   $$
-   L = rmv = n\hbar, \qquad n = 1, 2, 3, \dots
-   $$</p>
-</li>
-<li>
-<p><strong>物理意义（德布罗意物质波驻波）</strong>：由 <span class="arithmatex">\(\lambda = h/p = h/(mv)\)</span> 可得 <span class="arithmatex">\(\lambda / r = h / (rmv) = h/L\)</span>，即：
-  $$
-  \frac{2\pi r}{\lambda} = \frac{L}{\hbar} = n \iff 2\pi r = n\lambda
-  $$
-  <strong><span class="arithmatex">\(L = n\hbar\)</span> 等价于轨道周长恰好包含整数个德布罗意波长</strong>，使电子波函数绕核一周后相位刚好回到初值（形成闭合驻波）。</p>
-</li>
+<li>电子轨道角动量的大小<strong>量子化</strong>为 <span class="arithmatex">\(\hbar\)</span> 的正整数倍：</li>
 </ol>
+<div class="arithmatex">\[
+L = rmv = n\hbar, \qquad n = 1, 2, 3, \dots
+\]</div>
+<ul>
+<li><strong>物理意义（德布罗意物质波驻波）</strong>：由 <span class="arithmatex">\(\lambda = h/p = h/(mv)\)</span> 可得 <span class="arithmatex">\(\lambda / r = h / (rmv) = h/L\)</span>，即：</li>
+</ul>
+<div class="arithmatex">\[
+\frac{2\pi r}{\lambda} = \frac{L}{\hbar} = n \iff 2\pi r = n\lambda
+\]</div>
+<p><strong><span class="arithmatex">\(L = n\hbar\)</span> 等价于轨道周长恰好包含整数个德布罗意波长</strong>，使电子波函数绕核一周后相位刚好回到初值（形成闭合驻波）。</p>
 <h3 id="22">2.2 量子化半径、能级与常用物理常数组合<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
 <p>联立经典向心力方程 <span class="arithmatex">\(\frac{e^2}{4\pi\epsilon_0 r^2} = \frac{mv^2}{r}\)</span> 与角动量量子化 <span class="arithmatex">\(v = \frac{n\hbar}{mr}\)</span>：</p>
 <ul>
-<li><strong>轨道半径</strong>：
-  $$
-  r_n = n^2 a_B, \qquad a_B = \frac{\hbar^2}{m e^2/(4\pi\epsilon_0)} = 0.529\text{ Å}
-  $$
-  其中 <strong><span class="arithmatex">\(a_B\)</span>（玻尔半径，Bohr radius）</strong>是氢原子最小可能轨道（<span class="arithmatex">\(n = 1\)</span>）的半径。禁止取 <span class="arithmatex">\(n = 0\)</span>，防止电子坍缩进核内。</li>
-<li><strong>量子化能级</strong>：
-  $$
-  E_n = \frac{1}{2}mv^2 - \frac{e^2}{4\pi\epsilon_0 r_n} = -\frac{E_R}{n^2}, \qquad E_R = \frac{\hbar^2}{2ma_B^2} = \frac{m\big[e^2/(4\pi\epsilon_0)\big]^2}{2\hbar^2} = 13.6\text{ eV}
-  $$
-  其中 <strong><span class="arithmatex">\(E_R\)</span>（里德伯能量，Rydberg）</strong>是氢原子基态结合能；每个轨道仍满足 <span class="arithmatex">\(E = E_C/2 = -E_K\)</span>。</li>
+<li><strong>轨道半径</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+r_n = n^2 a_B, \qquad a_B = \frac{\hbar^2}{m e^2/(4\pi\epsilon_0)} = 0.529\text{ Å}
+\]</div>
+<p>其中 <strong><span class="arithmatex">\(a_B\)</span>（玻尔半径，Bohr radius）</strong>是氢原子最小可能轨道（<span class="arithmatex">\(n = 1\)</span>）的半径。禁止取 <span class="arithmatex">\(n = 0\)</span>，防止电子坍缩进核内。</p>
+<ul>
+<li><strong>量子化能级</strong>：</li>
+</ul>
+<div class="arithmatex">\[
+E_n = \frac{1}{2}mv^2 - \frac{e^2}{4\pi\epsilon_0 r_n} = -\frac{E_R}{n^2}, \qquad E_R = \frac{\hbar^2}{2ma_B^2} = \frac{m\big[e^2/(4\pi\epsilon_0)\big]^2}{2\hbar^2} = 13.6\text{ eV}
+\]</div>
+<p>其中 <strong><span class="arithmatex">\(E_R\)</span>（里德伯能量，Rydberg）</strong>是氢原子基态结合能；每个轨道仍满足 <span class="arithmatex">\(E = E_C/2 = -E_K\)</span>。</p>
+<ul>
 <li><strong>常用物理常数组合速查</strong>（微观计算极省力）：</li>
 <li><span class="arithmatex">\(hc = 12400\text{ eV}\cdot\text{Å}\)</span>，<span class="arithmatex">\(\hbar c = hc/(2\pi) = 1973\text{ eV}\cdot\text{Å}\)</span></li>
 <li><span class="arithmatex">\(e^2/(4\pi\epsilon_0) = 14.4\text{ eV}\cdot\text{Å}\)</span></li>
@@ -3462,16 +3464,18 @@ E_{\min} = \frac{\hbar^2}{2m a_B^2} - \frac{e^2}{4\pi\epsilon_0 a_B} = -\frac{m\
 </ul>
 <h3 id="42">4.2 基态波函数、径向概率密度与激发态<a class="headerlink" href="#42" title="Permanent link">&para;</a></h3>
 <ul>
-<li><strong><span class="arithmatex">\(1s\)</span> 基态归一化波函数</strong>（单简并，球对称）：
-  $$
-  \psi_{100}(\vec{r}) = R_{10}(r) = \frac{1}{\sqrt{\pi}\,a_B^{3/2}} e^{-r/a_B}
-  $$</li>
-<li><strong>径向概率密度 <span class="arithmatex">\(P(r)\)</span></strong>：球壳体积元 <span class="arithmatex">\(dV = 4\pi r^2 dr\)</span>，因此发现电子在半径 <span class="arithmatex">\(r\)</span> 到 <span class="arithmatex">\(r + dr\)</span> 球壳内的概率为 <span class="arithmatex">\(P(r)dr = \lvert\psi_{100}(\vec{r})\rvert^2 dV\)</span>：
-  $$
-  P(r) = 4\pi r^2 \lvert\psi_{100}(r)\rvert^2 = \frac{1}{a_B}\left(\frac{2r}{a_B}\right)^2 e^{-2r/a_B}
-  $$
-  求导 <span class="arithmatex">\(\frac{dP}{dr} = 0\)</span> 可验证 <strong><span class="arithmatex">\(P(r)\)</span> 在 <span class="arithmatex">\(r = a_B = 0.529\text{ Å}\)</span> 处取得极大值</strong>（但在原点 <span class="arithmatex">\(r = 0\)</span> 处 <span class="arithmatex">\(P(0) = 0\)</span>，尽管 <span class="arithmatex">\(\lvert\psi_{100}(0)\rvert^2\)</span> 最大）。</li>
+<li><strong><span class="arithmatex">\(1s\)</span> 基态归一化波函数</strong>（单简并，球对称）：</li>
 </ul>
+<div class="arithmatex">\[
+\psi_{100}(\vec{r}) = R_{10}(r) = \frac{1}{\sqrt{\pi}\,a_B^{3/2}} e^{-r/a_B}
+\]</div>
+<ul>
+<li><strong>径向概率密度 <span class="arithmatex">\(P(r)\)</span></strong>：球壳体积元 <span class="arithmatex">\(dV = 4\pi r^2 dr\)</span>，因此发现电子在半径 <span class="arithmatex">\(r\)</span> 到 <span class="arithmatex">\(r + dr\)</span> 球壳内的概率为 <span class="arithmatex">\(P(r)dr = \lvert\psi_{100}(\vec{r})\rvert^2 dV\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+P(r) = 4\pi r^2 \lvert\psi_{100}(r)\rvert^2 = \frac{1}{a_B}\left(\frac{2r}{a_B}\right)^2 e^{-2r/a_B}
+\]</div>
+<p>求导 <span class="arithmatex">\(\frac{dP}{dr} = 0\)</span> 可验证 <strong><span class="arithmatex">\(P(r)\)</span> 在 <span class="arithmatex">\(r = a_B = 0.529\text{ Å}\)</span> 处取得极大值</strong>（但在原点 <span class="arithmatex">\(r = 0\)</span> 处 <span class="arithmatex">\(P(0) = 0\)</span>，尽管 <span class="arithmatex">\(\lvert\psi_{100}(0)\rvert^2\)</span> 最大）。</p>
 <p><img alt="氢原子径向概率密度曲线" src="../assets/25/hydrogen_radial_prob.svg" /></p>
 <p><em>图 25.2　氢原子 1s、2s、2p 态径向概率密度 P(r)（1s 极大位于 r = aB）</em></p>
 <ul>
@@ -3486,15 +3490,19 @@ E_{\min} = \frac{\hbar^2}{2m a_B^2} - \frac{e^2}{4\pi\epsilon_0 a_B} = -\frac{m\
 <ol>
 <li><strong>平均位置 <span class="arithmatex">\(\bar{x}\)</span></strong>：因 <span class="arithmatex">\(\lvert\psi_{100}(r)\rvert^2\)</span> 为偶函数（球对称），<span class="arithmatex">\(x\lvert\psi_{100}\rvert^2\)</span> 为奇函数，故 <strong><span class="arithmatex">\(\bar{x} = 0\)</span></strong>。</li>
 <li><strong>平均动量 <span class="arithmatex">\(\bar{p}_x\)</span></strong>：因 <span class="arithmatex">\(\psi_{100}\)</span> 为实偶函数，其导数 <span class="arithmatex">\(\partial\psi_{100}/\partial x\)</span> 为奇函数，故 <span class="arithmatex">\(\bar{p}_x = \int \psi_{100}(-i\hbar\frac{\partial}{\partial x}\psi_{100})\,dV = \mathbf{0}\)</span>。</li>
-<li><strong>位置不确定度 <span class="arithmatex">\(\Delta x\)</span></strong>：由球对称性 <span class="arithmatex">\(\overline{x^2} = \overline{y^2} = \overline{z^2} = \dfrac{1}{3}\overline{r^2}\)</span>。利用伽马积分 <span class="arithmatex">\(\int_0^\infty u^n e^{-u}\,du = n!\)</span>（令 <span class="arithmatex">\(u = 2r/a_B\)</span>）：
-   $$
-   \overline{r^2} = \int_0^\infty r^2 P(r)\,dr = \frac{4}{a_B^3}\int_0^\infty r^4 e^{-2r/a_B}\,dr = \frac{4}{a_B^3}\left(\frac{a_B}{2}\right)^5 \cdot 4! = 3a_B^2
-   $$
-   故 <span class="arithmatex">\(\overline{x^2} = \dfrac{1}{3}(3a_B^2) = a_B^2 \implies \mathbf{\Delta x = \sqrt{\overline{x^2} - \bar{x}^2} = a_B}\)</span>。</li>
-<li><strong>动量不确定度 <span class="arithmatex">\(\Delta p_x\)</span></strong>：利用维里关系 <span class="arithmatex">\(\overline{E_K} = -E_1 = E_R = \dfrac{\hbar^2}{2ma_B^2}\)</span> 及球对称性 <span class="arithmatex">\(\overline{p_x^2} = \dfrac{1}{3}\overline{p^2} = \dfrac{2m}{3}\overline{E_K}\)</span>：
-   $$
-   \overline{p_x^2} = \frac{2m}{3}\cdot\frac{\hbar^2}{2ma_B^2} = \frac{\hbar^2}{3a_B^2} \implies \mathbf{\Delta p_x = \frac{\hbar}{\sqrt{3}\,a_B}}
-   $$</li>
+<li><strong>位置不确定度 <span class="arithmatex">\(\Delta x\)</span></strong>：由球对称性 <span class="arithmatex">\(\overline{x^2} = \overline{y^2} = \overline{z^2} = \dfrac{1}{3}\overline{r^2}\)</span>。利用伽马积分 <span class="arithmatex">\(\int_0^\infty u^n e^{-u}\,du = n!\)</span>（令 <span class="arithmatex">\(u = 2r/a_B\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+\overline{r^2} = \int_0^\infty r^2 P(r)\,dr = \frac{4}{a_B^3}\int_0^\infty r^4 e^{-2r/a_B}\,dr = \frac{4}{a_B^3}\left(\frac{a_B}{2}\right)^5 \cdot 4! = 3a_B^2
+\]</div>
+<p>故 <span class="arithmatex">\(\overline{x^2} = \dfrac{1}{3}(3a_B^2) = a_B^2 \implies \mathbf{\Delta x = \sqrt{\overline{x^2} - \bar{x}^2} = a_B}\)</span>。</p>
+<ol>
+<li><strong>动量不确定度 <span class="arithmatex">\(\Delta p_x\)</span></strong>：利用维里关系 <span class="arithmatex">\(\overline{E_K} = -E_1 = E_R = \dfrac{\hbar^2}{2ma_B^2}\)</span> 及球对称性 <span class="arithmatex">\(\overline{p_x^2} = \dfrac{1}{3}\overline{p^2} = \dfrac{2m}{3}\overline{E_K}\)</span>：</li>
+</ol>
+<div class="arithmatex">\[
+\overline{p_x^2} = \frac{2m}{3}\cdot\frac{\hbar^2}{2ma_B^2} = \frac{\hbar^2}{3a_B^2} \implies \mathbf{\Delta p_x = \frac{\hbar}{\sqrt{3}\,a_B}}
+\]</div>
+<ol>
 <li><strong>检验海森堡不确定度</strong>：<span class="arithmatex">\(\Delta x \cdot \Delta p_x = a_B \cdot \dfrac{\hbar}{\sqrt{3}\,a_B} = \dfrac{\hbar}{\sqrt{3}} \approx 0.577\hbar &gt; \dfrac{\hbar}{2}\)</span>，严格满足不确定度原理！</li>
 </ol>
 </details>
@@ -3511,23 +3519,25 @@ E_{\min} = \frac{\hbar^2}{2m a_B^2} - \frac{e^2}{4\pi\epsilon_0 a_B} = -\frac{m\
 <p><strong>详细解答</strong>：</p>
 <ol>
 <li><strong>先确定下能级 <span class="arithmatex">\(n\)</span></strong>：
-   将公式改写为：
-   $$
-   \frac{1}{n^2} - \frac{1}{m^2} = \frac{hc}{E_R}\cdot\frac{1}{\lambda} = \frac{91.2\text{ nm}}{\lambda}
-   $$
-   由于 <span class="arithmatex">\(m &gt; n\)</span> 满足 <span class="arithmatex">\(0 &lt; \frac{1}{m^2} &lt; \frac{1}{n^2}\)</span>，故对 <span class="arithmatex">\(n\)</span> 的取值范围作检验：</li>
+   将公式改写为：</li>
+</ol>
+<div class="arithmatex">\[
+\frac{1}{n^2} - \frac{1}{m^2} = \frac{hc}{E_R}\cdot\frac{1}{\lambda} = \frac{91.2\text{ nm}}{\lambda}
+\]</div>
+<p>由于 <span class="arithmatex">\(m &gt; n\)</span> 满足 <span class="arithmatex">\(0 &lt; \frac{1}{m^2} &lt; \frac{1}{n^2}\)</span>，故对 <span class="arithmatex">\(n\)</span> 的取值范围作检验：</p>
+<ul>
 <li>若 <span class="arithmatex">\(n = 1\)</span>：最短可能波长（<span class="arithmatex">\(m \to \infty\)</span>）为 <span class="arithmatex">\(91.2\text{ nm}\)</span>，最长波长（<span class="arithmatex">\(m = 2\)</span>）为 <span class="arithmatex">\(\frac{4}{3}\times 91.2 = 121.6\text{ nm}\)</span>，全落在<strong>紫外区</strong>；</li>
 <li>若 <span class="arithmatex">\(n = 3\)</span>：最短可能波长（<span class="arithmatex">\(m \to \infty\)</span>）为 <span class="arithmatex">\(9 \times 91.2 = 820.8\text{ nm}\)</span>，全落在<strong>红外区</strong>；</li>
 <li>
 <p>因此四条可见光（410–656 nm）的下能级<strong>唯一确定为 <span class="arithmatex">\(n = 2\)</span></strong>（巴耳末系）。</p>
 </li>
 <li>
-<p><strong>代入 <span class="arithmatex">\(n = 2\)</span> 反解上能级 <span class="arithmatex">\(m\)</span></strong>：
-   $$
-   \frac{1}{m^2} = \frac{1}{4} - \frac{91.2\text{ nm}}{\lambda}
-   $$</p>
+<p><strong>代入 <span class="arithmatex">\(n = 2\)</span> 反解上能级 <span class="arithmatex">\(m\)</span></strong>：</p>
 </li>
-</ol>
+</ul>
+<div class="arithmatex">\[
+\frac{1}{m^2} = \frac{1}{4} - \frac{91.2\text{ nm}}{\lambda}
+\]</div>
 <table>
 <thead>
 <tr>
@@ -3581,29 +3591,27 @@ E_{\min} = \frac{\hbar^2}{2m a_B^2} - \frac{e^2}{4\pi\epsilon_0 a_B} = -\frac{m\
 <hr />
 <p><strong>详细解答</strong>：</p>
 <ol>
-<li>
-<p><strong>建立能量估算式</strong>：设粒子基态波函数的空间尺度（位置不确定度）为 <span class="arithmatex">\(\Delta x\)</span>。按课程估算方法取 <strong><span class="arithmatex">\(\Delta p \sim \hbar / \Delta x\)</span></strong>，则动能与势能的典型值分别为 <span class="arithmatex">\(K \sim \frac{(\Delta p)^2}{2m} = \frac{\hbar^2}{2m(\Delta x)^2}\)</span> 与 <span class="arithmatex">\(V \sim \frac{1}{2}k(\Delta x)^2\)</span>：
-   $$
-   E(\Delta x) \sim \frac{\hbar^2}{2m(\Delta x)^2} + \frac{1}{2}k(\Delta x)^2
-   $$</p>
-</li>
-<li>
-<p><strong>对 <span class="arithmatex">\(\Delta x\)</span> 求导求极小值</strong>：
-   $$
-   \frac{dE}{d(\Delta x)} = -\frac{\hbar^2}{m(\Delta x)^3} + k\Delta x = 0 \implies (\Delta x)^4 = \frac{\hbar^2}{mk}
-   $$
-   引入谐振子固有角频率 <span class="arithmatex">\(\omega \equiv \sqrt{k/m}\)</span>，得到基态波函数尺度估计：
-   $$
-   \Delta x = \left(\frac{\hbar^2}{mk}\right)^{1/4} = \sqrt{\frac{\hbar}{m\omega}}
-   $$</p>
-</li>
-<li>
-<p><strong>代回求基态能量估计</strong>：
-   $$
-   E_0 \sim \frac{\hbar^2}{2m}\sqrt{\frac{mk}{\hbar^2}} + \frac{1}{2}k\sqrt{\frac{\hbar^2}{mk}} = \frac{1}{2}\hbar\sqrt{\frac{k}{m}} + \frac{1}{2}\hbar\sqrt{\frac{k}{m}} = \hbar\sqrt{\frac{k}{m}} = \hbar\omega
-   $$</p>
-</li>
+<li><strong>建立能量估算式</strong>：设粒子基态波函数的空间尺度（位置不确定度）为 <span class="arithmatex">\(\Delta x\)</span>。按课程估算方法取 <strong><span class="arithmatex">\(\Delta p \sim \hbar / \Delta x\)</span></strong>，则动能与势能的典型值分别为 <span class="arithmatex">\(K \sim \frac{(\Delta p)^2}{2m} = \frac{\hbar^2}{2m(\Delta x)^2}\)</span> 与 <span class="arithmatex">\(V \sim \frac{1}{2}k(\Delta x)^2\)</span>：</li>
 </ol>
+<div class="arithmatex">\[
+E(\Delta x) \sim \frac{\hbar^2}{2m(\Delta x)^2} + \frac{1}{2}k(\Delta x)^2
+\]</div>
+<ol>
+<li><strong>对 <span class="arithmatex">\(\Delta x\)</span> 求导求极小值</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+\frac{dE}{d(\Delta x)} = -\frac{\hbar^2}{m(\Delta x)^3} + k\Delta x = 0 \implies (\Delta x)^4 = \frac{\hbar^2}{mk}
+\]</div>
+<p>引入谐振子固有角频率 <span class="arithmatex">\(\omega \equiv \sqrt{k/m}\)</span>，得到基态波函数尺度估计：</p>
+<div class="arithmatex">\[
+\Delta x = \left(\frac{\hbar^2}{mk}\right)^{1/4} = \sqrt{\frac{\hbar}{m\omega}}
+\]</div>
+<ol>
+<li><strong>代回求基态能量估计</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+E_0 \sim \frac{\hbar^2}{2m}\sqrt{\frac{mk}{\hbar^2}} + \frac{1}{2}k\sqrt{\frac{\hbar^2}{mk}} = \frac{1}{2}\hbar\sqrt{\frac{k}{m}} + \frac{1}{2}\hbar\sqrt{\frac{k}{m}} = \hbar\sqrt{\frac{k}{m}} = \hbar\omega
+\]</div>
 <p><em>(严谨下界说明：若改用严格标准差下界 <span class="arithmatex">\(\Delta x \cdot \Delta p \ge \hbar / 2\)</span>，即 <span class="arithmatex">\(\Delta p \ge \dfrac{\hbar}{2\Delta x}\)</span>，代入 <span class="arithmatex">\(E \ge \dfrac{\hbar^2}{8m(\Delta x)^2} + \dfrac{1}{2}k(\Delta x)^2\)</span> 极小化后，可得 <span class="arithmatex">\(\Delta x = \sqrt{\dfrac{\hbar}{2m\omega}}\)</span> 以及精确的一维谐振子零点能 <strong><span class="arithmatex">\(E_0 = \dfrac{1}{2}\hbar\omega = \dfrac{1}{2}\hbar\sqrt{\dfrac{k}{m}}\)</span></strong>，恰好等于高斯基态波函数的严格结果！)</em></p>
 </details>
 

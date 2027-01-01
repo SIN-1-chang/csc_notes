@@ -3414,13 +3414,14 @@ d\phi = \frac{\partial\phi}{\partial x}dx + \frac{\partial\phi}{\partial y}dy + 
 <li><strong>散度的两种几何成因（Lecture 4 Slides 19–20）</strong>：判断某点散度是否为零，需同时考察<strong>场线的张开程度（Spreading out）</strong>与<strong>场矢量模长的沿线变化（Changing length）</strong>：</li>
 <li>即使场线彼此平行（如 <span class="arithmatex">\(\vec{A} = A_z(z)\hat{z}\)</span>），若箭头沿流动方向变长（<span class="arithmatex">\(\partial_z A_z &gt; 0\)</span>），则流出大于流入，散度依然为正（<span class="arithmatex">\(\nabla\cdot\vec{A} &gt; 0\)</span>）；若箭头变短则散度为负。</li>
 <li>在球对称径向场 <span class="arithmatex">\(\vec{E} = f(r)\hat{r}\)</span> 中，虽然场线向外张开（贡献正项 <span class="arithmatex">\(\frac{2}{r}f(r)\)</span>），但如果场强模长随 <span class="arithmatex">\(r\)</span> 按 <span class="arithmatex">\(1/r^2\)</span> 快速衰减（贡献负项 <span class="arithmatex">\(f'(r) = -\frac{2}{r^3}\)</span>），两者在 <span class="arithmatex">\(r &gt; 0\)</span> 处恰好抵消，使得无电荷空间 <span class="arithmatex">\(\nabla\cdot\vec{E} = 0\)</span>！</li>
-<li><strong>散度定理 / 高斯公式（Divergence Theorem / Gauss' Theorem）</strong>：对任意光滑矢量场 <span class="arithmatex">\(\vec{v}\)</span>，穿过闭合曲面 <span class="arithmatex">\(S\)</span> 的总通量恒等于其散度在内部体积 <span class="arithmatex">\(V\)</span> 上的体积分：
-  $$
-  \oint_S \vec{v} \cdot d\vec{A} = \int_V (\nabla \cdot \vec{v})\,dV
-  $$
-  利用散度定理，可将积分形式的高斯定理瞬间转化为微分形式：<span class="arithmatex">\(\int_V (\nabla\cdot\vec{E})\,dV = \oint_S \vec{E}\cdot d\vec{A} = \int_V \frac{\rho}{\epsilon_0}\,dV \implies \nabla\cdot\vec{E} = \frac{\rho}{\epsilon_0}\)</span>。</li>
+<li><strong>散度定理 / 高斯公式（Divergence Theorem / Gauss' Theorem）</strong>：对任意光滑矢量场 <span class="arithmatex">\(\vec{v}\)</span>，穿过闭合曲面 <span class="arithmatex">\(S\)</span> 的总通量恒等于其散度在内部体积 <span class="arithmatex">\(V\)</span> 上的体积分：</li>
 </ul>
 </div>
+<div class="arithmatex">\[
+\oint_S \vec{v} \cdot d\vec{A} = \int_V (\nabla \cdot \vec{v})\,dV
+\]</div>
+<div class="highlight"><pre><span></span><code>  利用散度定理，可将积分形式的高斯定理瞬间转化为微分形式：$\int_V (\nabla\cdot\vec{E})\,dV = \oint_S \vec{E}\cdot d\vec{A} = \int_V \frac{\rho}{\epsilon_0}\,dV \implies \nabla\cdot\vec{E} = \frac{\rho}{\epsilon_0}$。
+</code></pre></div>
 <h3 id="22">2.2 拉普拉斯算符、泊松方程与拉普拉斯方程<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
 <p>对标量场连续作用两次 <span class="arithmatex">\(\nabla\)</span>（即先取梯度再取散度 <span class="arithmatex">\(\nabla\cdot\nabla\)</span>），得到二阶标量微分算符 <strong><span class="arithmatex">\(\nabla^2\)</span></strong>，称为<strong>拉普拉斯算符</strong>（Laplacian）：</p>
 <div class="arithmatex">\[
@@ -3536,81 +3537,101 @@ d\phi = \frac{\partial\phi}{\partial x}dx + \frac{\partial\phi}{\partial y}dy + 
 <h2 id="5-chapter-4-selected-exercises">5 Chapter 4 核心课后习题精解 (Selected Exercises)<a class="headerlink" href="#5-chapter-4-selected-exercises" title="Permanent link">&para;</a></h2>
 <details>
 <summary>Exercise 4.1 &amp; 4.2: Vector Identities Proof &amp; Quadratic Potential Analysis（矢量恒等式证明与二次型电势的场及电荷密度）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 4.1</strong>: Prove equations (a) and (d) in Section 4.1.3, where <span class="arithmatex">\(f\)</span> and <span class="arithmatex">\(g\)</span> are scalar functions and <span class="arithmatex">\(\vec{v}\)</span> and <span class="arithmatex">\(\vec{w}\)</span> are vector functions, namely:
-  $<span class="arithmatex">\(\nabla(fg) = (\nabla f)g + f(\nabla g) \quad \text{and} \quad \nabla\cdot(\vec{v}\times\vec{w}) = \vec{w}\cdot(\nabla\times\vec{v}) - \vec{v}\cdot(\nabla\times\vec{w})\)</span>$
-- <strong>Ex 4.2</strong>: An electric potential is given in Cartesian coordinates: <span class="arithmatex">\(V = A(x^2 + y^2) + Bz^2\)</span>, where <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span> are positive constants. (a) Find the electric field <span class="arithmatex">\(\vec{E}\)</span>. (b) Show that the electric field satisfies the fundamental property <span class="arithmatex">\(\nabla\times\vec{E} = \vec{0}\)</span>. (c) Find the charge density <span class="arithmatex">\(\rho(x, y, z)\)</span> using the differential form of Gauss' law <span class="arithmatex">\(\nabla\cdot\vec{E} = \rho/\epsilon_0\)</span>.</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 4.1</strong>: Prove equations (a) and (d) in Section 4.1.3, where <span class="arithmatex">\(f\)</span> and <span class="arithmatex">\(g\)</span> are scalar functions and <span class="arithmatex">\(\vec{v}\)</span> and <span class="arithmatex">\(\vec{w}\)</span> are vector functions, namely:</li>
+</ul>
+<div class="arithmatex">\[\nabla(fg) = (\nabla f)g + f(\nabla g) \quad \text{and} \quad \nabla\cdot(\vec{v}\times\vec{w}) = \vec{w}\cdot(\nabla\times\vec{v}) - \vec{v}\cdot(\nabla\times\vec{w})\]</div>
+<ul>
+<li><strong>Ex 4.2</strong>: An electric potential is given in Cartesian coordinates: <span class="arithmatex">\(V = A(x^2 + y^2) + Bz^2\)</span>, where <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span> are positive constants. (a) Find the electric field <span class="arithmatex">\(\vec{E}\)</span>. (b) Show that the electric field satisfies the fundamental property <span class="arithmatex">\(\nabla\times\vec{E} = \vec{0}\)</span>. (c) Find the charge density <span class="arithmatex">\(\rho(x, y, z)\)</span> using the differential form of Gauss' law <span class="arithmatex">\(\nabla\cdot\vec{E} = \rho/\epsilon_0\)</span>.</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 矢量恒等式 (a) 与 (d) 的分量证明（Exercise 4.1）</strong>：</p>
 <ul>
 <li><strong>证明 (a) <span class="arithmatex">\(\nabla(fg) = (\nabla f)g + f(\nabla g)\)</span></strong>：
-  由梯度定义及一元函数乘积求导法则 <span class="arithmatex">\(\frac{\partial(fg)}{\partial x} = \frac{\partial f}{\partial x}g + f\frac{\partial g}{\partial x}\)</span>，展开得：
-  $$
-  \begin{aligned}
-  \nabla(fg) &amp;= \hat{x}\frac{\partial(fg)}{\partial x} + \hat{y}\frac{\partial(fg)}{\partial y} + \hat{z}\frac{\partial(fg)}{\partial z} \
-  &amp;= \left(\hat{x}\frac{\partial f}{\partial x} + \hat{y}\frac{\partial f}{\partial y} + \hat{z}\frac{\partial f}{\partial z}\right)g + f\left(\hat{x}\frac{\partial g}{\partial x} + \hat{y}\frac{\partial g}{\partial y} + \hat{z}\frac{\partial g}{\partial z}\right) = (\nabla f)g + f(\nabla g)
-  \end{aligned}
-  $$</li>
-<li><strong>证明 (d) <span class="arithmatex">\(\nabla\cdot(\vec{v}\times\vec{w}) = \vec{w}\cdot(\nabla\times\vec{v}) - \vec{v}\cdot(\nabla\times\vec{w})\)</span></strong>：
-  先写出叉乘 <span class="arithmatex">\(\vec{v}\times\vec{w} = \hat{x}(v_y w_z - v_z w_y) + \hat{y}(v_z w_x - v_x w_z) + \hat{z}(v_x w_y - v_y w_x)\)</span>。代入散度定义并按乘积法则展开导数：
-  $$
-  \begin{aligned}
-  \nabla\cdot(\vec{v}\times\vec{w}) &amp;= \frac{\partial}{\partial x}(v_y w_z - v_z w_y) + \frac{\partial}{\partial y}(v_z w_x - v_x w_z) + \frac{\partial}{\partial z}(v_x w_y - v_y w_x) \
-  &amp;= w_x\left(\frac{\partial v_z}{\partial y} - \frac{\partial v_y}{\partial z}\right) + w_y\left(\frac{\partial v_x}{\partial z} - \frac{\partial v_z}{\partial x}\right) + w_z\left(\frac{\partial v_y}{\partial x} - \frac{\partial v_x}{\partial y}\right) \
-  &amp;\quad - \left[ v_x\left(\frac{\partial w_z}{\partial y} - \frac{\partial w_y}{\partial z}\right) + v_y\left(\frac{\partial w_x}{\partial z} - \frac{\partial w_z}{\partial x}\right) + v_z\left(\frac{\partial w_y}{\partial x} - \frac{\partial w_x}{\partial y}\right) \right] \
-  &amp;= \vec{w}\cdot(\nabla\times\vec{v}) - \vec{v}\cdot(\nabla\times\vec{w})
-  \end{aligned}
-  $$</li>
+  由梯度定义及一元函数乘积求导法则 <span class="arithmatex">\(\frac{\partial(fg)}{\partial x} = \frac{\partial f}{\partial x}g + f\frac{\partial g}{\partial x}\)</span>，展开得：</li>
 </ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\nabla(fg) &amp;= \hat{x}\frac{\partial(fg)}{\partial x} + \hat{y}\frac{\partial(fg)}{\partial y} + \hat{z}\frac{\partial(fg)}{\partial z} \\
+&amp;= \left(\hat{x}\frac{\partial f}{\partial x} + \hat{y}\frac{\partial f}{\partial y} + \hat{z}\frac{\partial f}{\partial z}\right)g + f\left(\hat{x}\frac{\partial g}{\partial x} + \hat{y}\frac{\partial g}{\partial y} + \hat{z}\frac{\partial g}{\partial z}\right) = (\nabla f)g + f(\nabla g)
+\end{aligned}
+\]</div>
+<ul>
+<li><strong>证明 (d) <span class="arithmatex">\(\nabla\cdot(\vec{v}\times\vec{w}) = \vec{w}\cdot(\nabla\times\vec{v}) - \vec{v}\cdot(\nabla\times\vec{w})\)</span></strong>：
+  先写出叉乘 <span class="arithmatex">\(\vec{v}\times\vec{w} = \hat{x}(v_y w_z - v_z w_y) + \hat{y}(v_z w_x - v_x w_z) + \hat{z}(v_x w_y - v_y w_x)\)</span>。代入散度定义并按乘积法则展开导数：</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\nabla\cdot(\vec{v}\times\vec{w}) &amp;= \frac{\partial}{\partial x}(v_y w_z - v_z w_y) + \frac{\partial}{\partial y}(v_z w_x - v_x w_z) + \frac{\partial}{\partial z}(v_x w_y - v_y w_x) \\
+&amp;= w_x\left(\frac{\partial v_z}{\partial y} - \frac{\partial v_y}{\partial z}\right) + w_y\left(\frac{\partial v_x}{\partial z} - \frac{\partial v_z}{\partial x}\right) + w_z\left(\frac{\partial v_y}{\partial x} - \frac{\partial v_x}{\partial y}\right) \\
+&amp;\quad - \left[ v_x\left(\frac{\partial w_z}{\partial y} - \frac{\partial w_y}{\partial z}\right) + v_y\left(\frac{\partial w_x}{\partial z} - \frac{\partial w_z}{\partial x}\right) + v_z\left(\frac{\partial w_y}{\partial x} - \frac{\partial w_x}{\partial y}\right) \right] \\
+&amp;= \vec{w}\cdot(\nabla\times\vec{v}) - \vec{v}\cdot(\nabla\times\vec{w})
+\end{aligned}
+\]</div>
 <hr />
 <p><strong>2. 二次型电势的电场、无旋性验证与体电荷密度（Exercise 4.2）</strong>：</p>
 <ul>
-<li><strong>(a) 求电场 <span class="arithmatex">\(\vec{E}\)</span></strong>：
-  $$
-  \vec{E} = -\nabla V = -\left(\hat{x}\frac{\partial V}{\partial x} + \hat{y}\frac{\partial V}{\partial y} + \hat{z}\frac{\partial V}{\partial z}\right) = -2Ax\hat{x} - 2Ay\hat{y} - 2Bz\hat{z}
-  $$</li>
-<li><strong>(b) 验证 <span class="arithmatex">\(\nabla\times\vec{E} = \vec{0}\)</span></strong>：
-  由于 <span class="arithmatex">\(E_x = -2Ax\)</span>（仅依赖 <span class="arithmatex">\(x\)</span>）、<span class="arithmatex">\(E_y = -2Ay\)</span>（仅依赖 <span class="arithmatex">\(y\)</span>）、<span class="arithmatex">\(E_z = -2Bz\)</span>（仅依赖 <span class="arithmatex">\(z\)</span>），所有交叉偏导数均为零：
-  $$
-  \nabla\times\vec{E} = \hat{x}\left(\frac{\partial E_z}{\partial y} - \frac{\partial E_y}{\partial z}\right) + \hat{y}\left(\frac{\partial E_x}{\partial z} - \frac{\partial E_z}{\partial x}\right) + \hat{z}\left(\frac{\partial E_y}{\partial x} - \frac{\partial E_x}{\partial y}\right) = \vec{0}
-  $$</li>
-<li><strong>(c) 求体电荷密度 <span class="arithmatex">\(\rho(x, y, z)\)</span></strong>：
-  由高斯定理微分形式 <span class="arithmatex">\(\rho = \epsilon_0(\nabla\cdot\vec{E})\)</span>：
-  $$
-  \rho(x, y, z) = \epsilon_0\left(\frac{\partial E_x}{\partial x} + \frac{\partial E_y}{\partial y} + \frac{\partial E_z}{\partial z}\right) = \epsilon_0(-2A - 2A - 2B) = -2\epsilon_0(2A + B)
-  $$
-  即该电势对应全空间均匀分布的负体电荷密度。</li>
+<li><strong>(a) 求电场 <span class="arithmatex">\(\vec{E}\)</span></strong>：</li>
 </ul>
+<div class="arithmatex">\[
+\vec{E} = -\nabla V = -\left(\hat{x}\frac{\partial V}{\partial x} + \hat{y}\frac{\partial V}{\partial y} + \hat{z}\frac{\partial V}{\partial z}\right) = -2Ax\hat{x} - 2Ay\hat{y} - 2Bz\hat{z}
+\]</div>
+<ul>
+<li><strong>(b) 验证 <span class="arithmatex">\(\nabla\times\vec{E} = \vec{0}\)</span></strong>：
+  由于 <span class="arithmatex">\(E_x = -2Ax\)</span>（仅依赖 <span class="arithmatex">\(x\)</span>）、<span class="arithmatex">\(E_y = -2Ay\)</span>（仅依赖 <span class="arithmatex">\(y\)</span>）、<span class="arithmatex">\(E_z = -2Bz\)</span>（仅依赖 <span class="arithmatex">\(z\)</span>），所有交叉偏导数均为零：</li>
+</ul>
+<div class="arithmatex">\[
+\nabla\times\vec{E} = \hat{x}\left(\frac{\partial E_z}{\partial y} - \frac{\partial E_y}{\partial z}\right) + \hat{y}\left(\frac{\partial E_x}{\partial z} - \frac{\partial E_z}{\partial x}\right) + \hat{z}\left(\frac{\partial E_y}{\partial x} - \frac{\partial E_x}{\partial y}\right) = \vec{0}
+\]</div>
+<ul>
+<li><strong>(c) 求体电荷密度 <span class="arithmatex">\(\rho(x, y, z)\)</span></strong>：
+  由高斯定理微分形式 <span class="arithmatex">\(\rho = \epsilon_0(\nabla\cdot\vec{E})\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+\rho(x, y, z) = \epsilon_0\left(\frac{\partial E_x}{\partial x} + \frac{\partial E_y}{\partial y} + \frac{\partial E_z}{\partial z}\right) = \epsilon_0(-2A - 2A - 2B) = -2\epsilon_0(2A + B)
+\]</div>
+<p>即该电势对应全空间均匀分布的负体电荷密度。</p>
 </details>
 <details>
 <summary>Exercise 4.3 &amp; 4.4: Circulation/Curl Connection &amp; Charged Sphere Divergence（微元环流与旋度关系及带电球散度悖论解析）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 4.3</strong>: In Chapter 3 the electrostatic field was shown to satisfy <span class="arithmatex">\(\oint \vec{E}\cdot d\vec{l} = 0\)</span> around every closed path. This exercise connects that statement with <span class="arithmatex">\(\nabla\times\vec{E} = \vec{0}\)</span>.
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li>
+<p><strong>Ex 4.3</strong>: In Chapter 3 the electrostatic field was shown to satisfy <span class="arithmatex">\(\oint \vec{E}\cdot d\vec{l} = 0\)</span> around every closed path. This exercise connects that statement with <span class="arithmatex">\(\nabla\times\vec{E} = \vec{0}\)</span>.
   (a) A small rectangle lies in the plane <span class="arithmatex">\(z = z_0\)</span>, centered at <span class="arithmatex">\((x_0, y_0, z_0)\)</span>, with sides <span class="arithmatex">\(\Delta x\)</span> and <span class="arithmatex">\(\Delta y\)</span> parallel to the <span class="arithmatex">\(x\)</span> and <span class="arithmatex">\(y\)</span> axes, traversed counterclockwise as seen from <span class="arithmatex">\(+z\)</span>. Show that, to leading order in <span class="arithmatex">\(\Delta x\)</span> and <span class="arithmatex">\(\Delta y\)</span>, <span class="arithmatex">\(\oint \vec{E}\cdot d\vec{l} = \left(\frac{\partial E_y}{\partial x} - \frac{\partial E_x}{\partial y}\right)\Delta x\Delta y\)</span>.
-  (b) A field is proposed as <span class="arithmatex">\(\vec{E} = E_0(y/a)\hat{x}\)</span> everywhere (<span class="arithmatex">\(E_0, a &gt; 0\)</span>). Find <span class="arithmatex">\(\nabla\times\vec{E}\)</span>. Then calculate <span class="arithmatex">\(\oint \vec{E}\cdot d\vec{l}\)</span> directly around the square with corners <span class="arithmatex">\((0,0,0), (L,0,0), (L,L,0), (0,L,0)\)</span>, compare with (a), and state whether any arrangement of charges at rest can produce this field.
-- <strong>Ex 4.4</strong>: A ball of radius <span class="arithmatex">\(R\)</span> centered at the origin carries a total charge <span class="arithmatex">\(Q\)</span> spread uniformly through its volume, with <span class="arithmatex">\(\vec{E} = \frac{Q\vec{r}}{4\pi\epsilon_0 R^3}\)</span> (<span class="arithmatex">\(r &lt; R\)</span>) and <span class="arithmatex">\(\vec{E} = \frac{Q\vec{r}}{4\pi\epsilon_0 r^3}\)</span> (<span class="arithmatex">\(r &gt; R\)</span>).
+  (b) A field is proposed as <span class="arithmatex">\(\vec{E} = E_0(y/a)\hat{x}\)</span> everywhere (<span class="arithmatex">\(E_0, a &gt; 0\)</span>). Find <span class="arithmatex">\(\nabla\times\vec{E}\)</span>. Then calculate <span class="arithmatex">\(\oint \vec{E}\cdot d\vec{l}\)</span> directly around the square with corners <span class="arithmatex">\((0,0,0), (L,0,0), (L,L,0), (0,L,0)\)</span>, compare with (a), and state whether any arrangement of charges at rest can produce this field.</p>
+</li>
+<li>
+<p><strong>Ex 4.4</strong>: A ball of radius <span class="arithmatex">\(R\)</span> centered at the origin carries a total charge <span class="arithmatex">\(Q\)</span> spread uniformly through its volume, with <span class="arithmatex">\(\vec{E} = \frac{Q\vec{r}}{4\pi\epsilon_0 R^3}\)</span> (<span class="arithmatex">\(r &lt; R\)</span>) and <span class="arithmatex">\(\vec{E} = \frac{Q\vec{r}}{4\pi\epsilon_0 r^3}\)</span> (<span class="arithmatex">\(r &gt; R\)</span>).
   (a) Calculate <span class="arithmatex">\(\nabla\cdot\vec{E}\)</span> for <span class="arithmatex">\(r &lt; R\)</span>, and compare with <span class="arithmatex">\(\rho/\epsilon_0\)</span>.
   (b) Calculate <span class="arithmatex">\(\nabla\cdot\vec{E}\)</span> for <span class="arithmatex">\(r &gt; R\)</span>, using identity (b) of Sec. 4.1.3 with <span class="arithmatex">\(f = r^{-3}\)</span> and <span class="arithmatex">\(\vec{v} = \vec{r}\)</span>.
   (c) The flux of <span class="arithmatex">\(\vec{E}\)</span> through a sphere of radius <span class="arithmatex">\(b &gt; R\)</span> is <span class="arithmatex">\(Q/\epsilon_0\)</span>, although <span class="arithmatex">\(\nabla\cdot\vec{E} = 0\)</span> at every point of that sphere and everywhere else outside the ball. Explain why this does not contradict Gauss' theorem.</p>
+</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 微元矩形环流与旋度 <span class="arithmatex">\(z\)</span> 分量的推导及非保守场判别（Exercise 4.3）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 逆时针沿矩形四条边积分：下边（<span class="arithmatex">\(y = y_0 - \frac{\Delta y}{2}\)</span>，沿 <span class="arithmatex">\(+\hat{x}\)</span>）与上边（<span class="arithmatex">\(y = y_0 + \frac{\Delta y}{2}\)</span>，沿 <span class="arithmatex">\(-\hat{x}\)</span>）的贡献之和为：
-  $$
-  \left[E_x\left(x_0, y_0 - \frac{\Delta y}{2}, z_0\right) - E_x\left(x_0, y_0 + \frac{\Delta y}{2}, z_0\right)\right]\Delta x \approx -\frac{\partial E_x}{\partial y}\Delta x\Delta y
-  $$
-  右边（<span class="arithmatex">\(x = x_0 + \frac{\Delta x}{2}\)</span>，沿 <span class="arithmatex">\(+\hat{y}\)</span>）与左边（<span class="arithmatex">\(x = x_0 - \frac{\Delta x}{2}\)</span>，沿 <span class="arithmatex">\(-\hat{y}\)</span>）的贡献之和为：
-  $$
-  \left[E_y\left(x_0 + \frac{\Delta x}{2}, y_0, z_0\right) - E_y\left(x_0 - \frac{\Delta x}{2}, y_0, z_0\right)\right]\Delta y \approx +\frac{\partial E_y}{\partial x}\Delta x\Delta y
-  $$
-  相加即得 <span class="arithmatex">\(\oint \vec{E}\cdot d\vec{l} \approx \left(\dfrac{\partial E_y}{\partial x} - \dfrac{\partial E_x}{\partial y}\right)\Delta x\Delta y = (\nabla\times\vec{E})_z \Delta S\)</span>。</li>
-<li><strong>(b)</strong> 对 <span class="arithmatex">\(\vec{E} = E_0\frac{y}{a}\hat{x}\)</span>，直接求旋度得：
-  $$
-  \nabla\times\vec{E} = -\hat{z}\frac{\partial E_x}{\partial y} = -\frac{E_0}{a}\hat{z} \neq \vec{0}
-  $$
-  沿顶点为 <span class="arithmatex">\((0,0,0) \to (L,0,0) \to (L,L,0) \to (0,L,0) \to (0,0,0)\)</span> 的正方形直接计算环流：</li>
+<li><strong>(a)</strong> 逆时针沿矩形四条边积分：下边（<span class="arithmatex">\(y = y_0 - \frac{\Delta y}{2}\)</span>，沿 <span class="arithmatex">\(+\hat{x}\)</span>）与上边（<span class="arithmatex">\(y = y_0 + \frac{\Delta y}{2}\)</span>，沿 <span class="arithmatex">\(-\hat{x}\)</span>）的贡献之和为：</li>
+</ul>
+<div class="arithmatex">\[
+\left[E_x\left(x_0, y_0 - \frac{\Delta y}{2}, z_0\right) - E_x\left(x_0, y_0 + \frac{\Delta y}{2}, z_0\right)\right]\Delta x \approx -\frac{\partial E_x}{\partial y}\Delta x\Delta y
+\]</div>
+<p>右边（<span class="arithmatex">\(x = x_0 + \frac{\Delta x}{2}\)</span>，沿 <span class="arithmatex">\(+\hat{y}\)</span>）与左边（<span class="arithmatex">\(x = x_0 - \frac{\Delta x}{2}\)</span>，沿 <span class="arithmatex">\(-\hat{y}\)</span>）的贡献之和为：</p>
+<div class="arithmatex">\[
+\left[E_y\left(x_0 + \frac{\Delta x}{2}, y_0, z_0\right) - E_y\left(x_0 - \frac{\Delta x}{2}, y_0, z_0\right)\right]\Delta y \approx +\frac{\partial E_y}{\partial x}\Delta x\Delta y
+\]</div>
+<p>相加即得 <span class="arithmatex">\(\oint \vec{E}\cdot d\vec{l} \approx \left(\dfrac{\partial E_y}{\partial x} - \dfrac{\partial E_x}{\partial y}\right)\Delta x\Delta y = (\nabla\times\vec{E})_z \Delta S\)</span>。</p>
+<ul>
+<li><strong>(b)</strong> 对 <span class="arithmatex">\(\vec{E} = E_0\frac{y}{a}\hat{x}\)</span>，直接求旋度得：</li>
+</ul>
+<div class="arithmatex">\[
+\nabla\times\vec{E} = -\hat{z}\frac{\partial E_x}{\partial y} = -\frac{E_0}{a}\hat{z} \neq \vec{0}
+\]</div>
+<p>沿顶点为 <span class="arithmatex">\((0,0,0) \to (L,0,0) \to (L,L,0) \to (0,L,0) \to (0,0,0)\)</span> 的正方形直接计算环流：</p>
+<ul>
 <li>底边 <span class="arithmatex">\(y=0\)</span>：<span class="arithmatex">\(E_x = 0 \implies \int = 0\)</span>；</li>
 <li>右边 <span class="arithmatex">\(x=L\)</span> 与左边 <span class="arithmatex">\(x=0\)</span>：<span class="arithmatex">\(d\vec{l} = \pm dy\,\hat{y} \perp \hat{x} \implies \int = 0\)</span>；</li>
 <li>顶边 <span class="arithmatex">\(y=L\)</span>（从 <span class="arithmatex">\(x=L\)</span> 到 <span class="arithmatex">\(x=0\)</span>，<span class="arithmatex">\(d\vec{l} = dx\,\hat{x}\)</span>）：<span class="arithmatex">\(\int_L^0 \frac{E_0 L}{a}\,dx = -\dfrac{E_0 L^2}{a}\)</span>。
@@ -3619,100 +3640,130 @@ d\phi = \frac{\partial\phi}{\partial x}dx + \frac{\partial\phi}{\partial y}dy + 
 <hr />
 <p><strong>2. 均匀带电实心球内外的散度计算与散度定理辨析（Exercise 4.4）</strong>：</p>
 <ul>
-<li><strong>(a) 球内（<span class="arithmatex">\(r &lt; R\)</span>）</strong>：因 <span class="arithmatex">\(\vec{r} = x\hat{x} + y\hat{y} + z\hat{z}\)</span>，有 <span class="arithmatex">\(\nabla\cdot\vec{r} = \frac{\partial x}{\partial x} + \frac{\partial y}{\partial y} + \frac{\partial z}{\partial z} = 3\)</span>。故：
-  $$
-  \nabla\cdot\vec{E} = \frac{Q}{4\pi\epsilon_0 R^3}\nabla\cdot\vec{r} = \frac{3Q}{4\pi\epsilon_0 R^3} = \frac{Q / \left(\frac{4}{3}\pi R^3\right)}{\epsilon_0} = \frac{\rho}{\epsilon_0}
-  $$</li>
-<li><strong>(b) 球外（<span class="arithmatex">\(r &gt; R\)</span>）</strong>：利用恒等式 (b) <span class="arithmatex">\(\nabla\cdot(f\vec{v}) = (\nabla f)\cdot\vec{v} + f(\nabla\cdot\vec{v})\)</span>，取 <span class="arithmatex">\(f = r^{-3}, \ \vec{v} = \vec{r}\)</span>。注意到 <span class="arithmatex">\(\nabla(r^{-3}) = -3r^{-4}\nabla r = -3r^{-4}\hat{r} = -3r^{-5}\vec{r}\)</span>，且 <span class="arithmatex">\(\vec{r}\cdot\vec{r} = r^2\)</span>，<span class="arithmatex">\(\nabla\cdot\vec{r} = 3\)</span>：
-  $$
-  \nabla\cdot\left(\frac{\vec{r}}{r^3}\right) = \left(-3r^{-5}\vec{r}\right)\cdot\vec{r} + r^{-3}(3) = -3r^{-3} + 3r^{-3} = 0 \implies \nabla\cdot\vec{E} = 0 \quad (r &gt; R)
-  $$</li>
+<li><strong>(a) 球内（<span class="arithmatex">\(r &lt; R\)</span>）</strong>：因 <span class="arithmatex">\(\vec{r} = x\hat{x} + y\hat{y} + z\hat{z}\)</span>，有 <span class="arithmatex">\(\nabla\cdot\vec{r} = \frac{\partial x}{\partial x} + \frac{\partial y}{\partial y} + \frac{\partial z}{\partial z} = 3\)</span>。故：</li>
+</ul>
+<div class="arithmatex">\[
+\nabla\cdot\vec{E} = \frac{Q}{4\pi\epsilon_0 R^3}\nabla\cdot\vec{r} = \frac{3Q}{4\pi\epsilon_0 R^3} = \frac{Q / \left(\frac{4}{3}\pi R^3\right)}{\epsilon_0} = \frac{\rho}{\epsilon_0}
+\]</div>
+<ul>
+<li><strong>(b) 球外（<span class="arithmatex">\(r &gt; R\)</span>）</strong>：利用恒等式 (b) <span class="arithmatex">\(\nabla\cdot(f\vec{v}) = (\nabla f)\cdot\vec{v} + f(\nabla\cdot\vec{v})\)</span>，取 <span class="arithmatex">\(f = r^{-3}, \ \vec{v} = \vec{r}\)</span>。注意到 <span class="arithmatex">\(\nabla(r^{-3}) = -3r^{-4}\nabla r = -3r^{-4}\hat{r} = -3r^{-5}\vec{r}\)</span>，且 <span class="arithmatex">\(\vec{r}\cdot\vec{r} = r^2\)</span>，<span class="arithmatex">\(\nabla\cdot\vec{r} = 3\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+\nabla\cdot\left(\frac{\vec{r}}{r^3}\right) = \left(-3r^{-5}\vec{r}\right)\cdot\vec{r} + r^{-3}(3) = -3r^{-3} + 3r^{-3} = 0 \implies \nabla\cdot\vec{E} = 0 \quad (r &gt; R)
+\]</div>
+<ul>
 <li><strong>(c) 为什么不违背散度定理？</strong>
   散度定理 <span class="arithmatex">\(\oint_{r=b} \vec{E}\cdot d\vec{S} = \int_{r \le b} (\nabla\cdot\vec{E})\,dV\)</span> 右侧的体积分<strong>必须遍及球面 <span class="arithmatex">\(r = b\)</span> 所包围的整个内部体积 <span class="arithmatex">\(0 \le r \le b\)</span></strong>，而不仅仅是在球面 <span class="arithmatex">\(r = b\)</span> 表面或外部区域 <span class="arithmatex">\(R &lt; r \le b\)</span>。虽然在 <span class="arithmatex">\(R &lt; r \le b\)</span> 的无电荷球壳层内 <span class="arithmatex">\(\nabla\cdot\vec{E} = 0\)</span>，但在核心区域 <span class="arithmatex">\(0 \le r &lt; R\)</span> 内 <span class="arithmatex">\(\nabla\cdot\vec{E} = \frac{\rho}{\epsilon_0} \neq 0\)</span>，对该核心球体积分恰好给出 <span class="arithmatex">\(\int_{r &lt; R} \frac{\rho}{\epsilon_0}\,dV = \frac{Q}{\epsilon_0}\)</span>，与散度定理完全一致！</li>
 </ul>
 </details>
 <details>
 <summary>Exercise 4.5, 4.6 &amp; 4.7: Box Flux Verification, 1D Poisson Equation &amp; Earnshaw's Theorem（长方体散度定理验证、一维泊松方程与恩绍定理）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 4.5</strong>: Take <span class="arithmatex">\(\vec{E}(x, y, z) = E_0\left[\left(1 + \frac{xy}{a^2}\right)\hat{x} + \frac{x^2}{2a^2}\hat{y}\right]\)</span> (<span class="arithmatex">\(E_0, a &gt; 0\)</span>).
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li>
+<p><strong>Ex 4.5</strong>: Take <span class="arithmatex">\(\vec{E}(x, y, z) = E_0\left[\left(1 + \frac{xy}{a^2}\right)\hat{x} + \frac{x^2}{2a^2}\hat{y}\right]\)</span> (<span class="arithmatex">\(E_0, a &gt; 0\)</span>).
   (a) Use <span class="arithmatex">\(\nabla\cdot\vec{E} = \rho/\epsilon_0\)</span> to find <span class="arithmatex">\(\rho(x, y, z)\)</span>, and evaluate both <span class="arithmatex">\(\rho\)</span> and <span class="arithmatex">\(\vec{E}\)</span> at the origin.
   (b) Let <span class="arithmatex">\(S\)</span> be the closed surface of the rectangular box <span class="arithmatex">\(0 \le x \le a, \ 0 \le y \le b, \ 0 \le z \le c\)</span>. Calculate the total electric flux <span class="arithmatex">\(\Phi\)</span> through <span class="arithmatex">\(S\)</span> directly from its six faces.
-  (c) Calculate <span class="arithmatex">\(q_{\text{enc}}\)</span> by integrating <span class="arithmatex">\(\rho\)</span> over the box, and verify Gauss' theorem and Gauss' law.
-- <strong>Ex 4.6</strong>: A volume charge distribution has <span class="arithmatex">\(\rho(x) = \rho_0\frac{x}{a}\)</span> (<span class="arithmatex">\(\rho_0, a &gt; 0\)</span>). Assume <span class="arithmatex">\(V\)</span> depends only on <span class="arithmatex">\(x\)</span>, with <span class="arithmatex">\(V(0) = V_c\)</span> and <span class="arithmatex">\(E_x(0) = E_c &lt; 0\)</span>.
+  (c) Calculate <span class="arithmatex">\(q_{\text{enc}}\)</span> by integrating <span class="arithmatex">\(\rho\)</span> over the box, and verify Gauss' theorem and Gauss' law.</p>
+</li>
+<li>
+<p><strong>Ex 4.6</strong>: A volume charge distribution has <span class="arithmatex">\(\rho(x) = \rho_0\frac{x}{a}\)</span> (<span class="arithmatex">\(\rho_0, a &gt; 0\)</span>). Assume <span class="arithmatex">\(V\)</span> depends only on <span class="arithmatex">\(x\)</span>, with <span class="arithmatex">\(V(0) = V_c\)</span> and <span class="arithmatex">\(E_x(0) = E_c &lt; 0\)</span>.
   (a) Solve Poisson's equation for <span class="arithmatex">\(V(x)\)</span> and find <span class="arithmatex">\(\vec{E}(x)\)</span>.
   (b) Explain separately the physical roles of <span class="arithmatex">\(V_c\)</span> and <span class="arithmatex">\(E_c\)</span>.
-  (c) Find the two planes on which <span class="arithmatex">\(\vec{E} = \vec{0}\)</span>, and evaluate <span class="arithmatex">\(\rho\)</span> on each plane.
-- <strong>Ex 4.7 (Earnshaw's Theorem)</strong>: Poisson's equation limits where a charged particle can rest in stable equilibrium.
+  (c) Find the two planes on which <span class="arithmatex">\(\vec{E} = \vec{0}\)</span>, and evaluate <span class="arithmatex">\(\rho\)</span> on each plane.</p>
+</li>
+<li>
+<p><strong>Ex 4.7 (Earnshaw's Theorem)</strong>: Poisson's equation limits where a charged particle can rest in stable equilibrium.
   (a) Show that at any point of a region that contains no charge, <span class="arithmatex">\(\partial^2 V/\partial x^2\)</span>, <span class="arithmatex">\(\partial^2 V/\partial y^2\)</span>, and <span class="arithmatex">\(\partial^2 V/\partial z^2\)</span> cannot all be positive.
   (b) Four point charges, each <span class="arithmatex">\(Q &gt; 0\)</span>, are fixed at <span class="arithmatex">\((\pm a, 0, 0)\)</span> and <span class="arithmatex">\((0, \pm a, 0)\)</span>. Show that <span class="arithmatex">\(\nabla V = \vec{0}\)</span> at the origin, and calculate the three second derivatives of <span class="arithmatex">\(V\)</span> there.
   (c) A small particle of charge <span class="arithmatex">\(q &gt; 0\)</span> is placed at the origin. Is its equilibrium stable against a small displacement along <span class="arithmatex">\(x\)</span>? Along <span class="arithmatex">\(z\)</span>? Use (a) to show that, at a point where there is no other charge, no arrangement of fixed charges can make the second derivatives of a positive charge's potential energy positive along all three axes.</p>
+</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 长方体六面电通量与散度定理直接验证（Exercise 4.5）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 计算散度：<span class="arithmatex">\(\frac{\partial E_x}{\partial x} = \frac{E_0 y}{a^2}\)</span>，<span class="arithmatex">\(\frac{\partial E_y}{\partial y} = 0\)</span>，<span class="arithmatex">\(\frac{\partial E_z}{\partial z} = 0\)</span>。故体电荷密度为：
-  $$
-  \rho(x, y, z) = \epsilon_0 \nabla\cdot\vec{E} = \frac{\epsilon_0 E_0 y}{a^2}
-  $$
-  在原点 <span class="arithmatex">\((0, 0, 0)\)</span> 处：<span class="arithmatex">\(\rho(0, 0, 0) = 0\)</span>，但电场 <span class="arithmatex">\(\vec{E}(0, 0, 0) = E_0\hat{x} \neq \vec{0}\)</span>。</li>
+<li><strong>(a)</strong> 计算散度：<span class="arithmatex">\(\frac{\partial E_x}{\partial x} = \frac{E_0 y}{a^2}\)</span>，<span class="arithmatex">\(\frac{\partial E_y}{\partial y} = 0\)</span>，<span class="arithmatex">\(\frac{\partial E_z}{\partial z} = 0\)</span>。故体电荷密度为：</li>
+</ul>
+<div class="arithmatex">\[
+\rho(x, y, z) = \epsilon_0 \nabla\cdot\vec{E} = \frac{\epsilon_0 E_0 y}{a^2}
+\]</div>
+<p>在原点 <span class="arithmatex">\((0, 0, 0)\)</span> 处：<span class="arithmatex">\(\rho(0, 0, 0) = 0\)</span>，但电场 <span class="arithmatex">\(\vec{E}(0, 0, 0) = E_0\hat{x} \neq \vec{0}\)</span>。</p>
+<ul>
 <li><strong>(b)</strong> 分别计算六个面的通量：</li>
 <li>垂直于 <span class="arithmatex">\(z\)</span> 轴的上下两面（<span class="arithmatex">\(z=0, c\)</span>）：因 <span class="arithmatex">\(E_z = 0\)</span>，通量为 <span class="arithmatex">\(0\)</span>；</li>
 <li>垂直于 <span class="arithmatex">\(y\)</span> 轴的前后两面（<span class="arithmatex">\(y=0\)</span> 与 <span class="arithmatex">\(y=b\)</span>）：因 <span class="arithmatex">\(E_y = E_0\frac{x^2}{2a^2}\)</span> 与 <span class="arithmatex">\(y\)</span> 无关，两面法线相反（<span class="arithmatex">\(-\hat{y}\)</span> 与 <span class="arithmatex">\(+\hat{y}\)</span>），通量精确抵消为 <span class="arithmatex">\(0\)</span>；</li>
-<li>垂直于 <span class="arithmatex">\(x\)</span> 轴的左面（<span class="arithmatex">\(x=0\)</span>，<span class="arithmatex">\(\hat{n}=-\hat{x}\)</span>）与右面（<span class="arithmatex">\(x=a\)</span>，<span class="arithmatex">\(\hat{n}=+\hat{x}\)</span>）：
-    $$
-    \Phi = \int_0^c dz \int_0^b \left[E_x(a, y, z) - E_x(0, y, z)\right] dy = c \int_0^b E_0\left[\left(1 + \frac{ay}{a^2}\right) - 1\right] dy = \frac{E_0 c}{a}\left[\frac{y^2}{2}\right]_0^b = \frac{E_0 b^2 c}{2a}
-    $$</li>
-<li><strong>(c)</strong> 对体积分求包围总电荷：
-  $$
-  q_{\text{enc}} = \int_0^c dz \int_0^a dx \int_0^b \frac{\epsilon_0 E_0 y}{a^2}\,dy = c \cdot a \cdot \frac{\epsilon_0 E_0}{a^2}\frac{b^2}{2} = \frac{\epsilon_0 E_0 b^2 c}{2a} = \epsilon_0 \Phi
-  $$
-  散度定理与高斯定理得到严格验证。</li>
+<li>垂直于 <span class="arithmatex">\(x\)</span> 轴的左面（<span class="arithmatex">\(x=0\)</span>，<span class="arithmatex">\(\hat{n}=-\hat{x}\)</span>）与右面（<span class="arithmatex">\(x=a\)</span>，<span class="arithmatex">\(\hat{n}=+\hat{x}\)</span>）：</li>
 </ul>
+<div class="arithmatex">\[
+\Phi = \int_0^c dz \int_0^b \left[E_x(a, y, z) - E_x(0, y, z)\right] dy = c \int_0^b E_0\left[\left(1 + \frac{ay}{a^2}\right) - 1\right] dy = \frac{E_0 c}{a}\left[\frac{y^2}{2}\right]_0^b = \frac{E_0 b^2 c}{2a}
+\]</div>
+<ul>
+<li><strong>(c)</strong> 对体积分求包围总电荷：</li>
+</ul>
+<div class="arithmatex">\[
+q_{\text{enc}} = \int_0^c dz \int_0^a dx \int_0^b \frac{\epsilon_0 E_0 y}{a^2}\,dy = c \cdot a \cdot \frac{\epsilon_0 E_0}{a^2}\frac{b^2}{2} = \frac{\epsilon_0 E_0 b^2 c}{2a} = \epsilon_0 \Phi
+\]</div>
+<p>散度定理与高斯定理得到严格验证。</p>
 <hr />
 <p><strong>2. 一维泊松方程求解与积分常数的物理意义（Exercise 4.6）</strong>：</p>
 <ul>
 <li><strong>(a)</strong> 一维泊松方程为 <span class="arithmatex">\(\frac{d^2 V}{dx^2} = -\frac{\rho(x)}{\epsilon_0} = -\frac{\rho_0}{\epsilon_0 a}x\)</span>。
-  第一次积分求电场 <span class="arithmatex">\(E_x(x) = -\frac{dV}{dx}\)</span>：
-  $$
-  \frac{dE_x}{dx} = \frac{\rho_0}{\epsilon_0 a}x \implies E_x(x) = \frac{\rho_0}{2\epsilon_0 a}x^2 + C_1
-  $$
-  代入初始条件 <span class="arithmatex">\(E_x(0) = E_c\)</span> 得 <span class="arithmatex">\(C_1 = E_c\)</span>，故 <span class="arithmatex">\(\vec{E}(x) = \left(E_c + \dfrac{\rho_0 x^2}{2\epsilon_0 a}\right)\hat{x}\)</span>。
-  再积分求电势 <span class="arithmatex">\(V(x) = -\int E_x(x)\,dx\)</span> 并代入 <span class="arithmatex">\(V(0) = V_c\)</span>：
-  $$
-  V(x) = V_c - E_c x - \frac{\rho_0}{6\epsilon_0 a}x^3
-  $$</li>
-<li><strong>(b) <span class="arithmatex">\(V_c\)</span> 与 <span class="arithmatex">\(E_c\)</span> 的物理角色</strong>：<span class="arithmatex">\(V_c\)</span> 仅代表<strong>电势零点（参考点）的选取</strong>，改变 <span class="arithmatex">\(V_c\)</span> 不会对电场 <span class="arithmatex">\(\vec{E}\)</span> 或电荷密度 <span class="arithmatex">\(\rho\)</span> 产生任何物理影响；<span class="arithmatex">\(E_c\)</span> 则代表<strong>叠加在系统上的背景匀强外电场</strong>（由无穷远处的边界条件或外部电荷平面产生），由于匀强电场的散度为零（<span class="arithmatex">\(\frac{dE_c}{dx} = 0\)</span>），求二阶导数 <span class="arithmatex">\(-\epsilon_0\frac{d^2 V}{dx^2}\)</span> 时 <span class="arithmatex">\(V_c\)</span> 与 <span class="arithmatex">\(E_c x\)</span> 均消去，总是给出同一个局域电荷密度 <span class="arithmatex">\(\rho(x)\)</span>。</li>
-<li><strong>(c) 零电场平面</strong>：令 <span class="arithmatex">\(E_x(x) = 0\)</span>（注意 <span class="arithmatex">\(E_c &lt; 0\)</span>，故 <span class="arithmatex">\(-E_c = |E_c| &gt; 0\)</span>）：
-  $$
-  \frac{\rho_0}{2\epsilon_0 a}x^2 + E_c = 0 \implies x = \pm\sqrt{\frac{-2\epsilon_0 a E_c}{\rho_0}}
-  $$
-  在这两个平面上的电荷密度分别为 <span class="arithmatex">\(\rho = \pm\rho_0\sqrt{\dfrac{-2\epsilon_0 E_c}{\rho_0 a}}\)</span>。</li>
+  第一次积分求电场 <span class="arithmatex">\(E_x(x) = -\frac{dV}{dx}\)</span>：</li>
 </ul>
+<div class="arithmatex">\[
+\frac{dE_x}{dx} = \frac{\rho_0}{\epsilon_0 a}x \implies E_x(x) = \frac{\rho_0}{2\epsilon_0 a}x^2 + C_1
+\]</div>
+<p>代入初始条件 <span class="arithmatex">\(E_x(0) = E_c\)</span> 得 <span class="arithmatex">\(C_1 = E_c\)</span>，故 <span class="arithmatex">\(\vec{E}(x) = \left(E_c + \dfrac{\rho_0 x^2}{2\epsilon_0 a}\right)\hat{x}\)</span>。
+  再积分求电势 <span class="arithmatex">\(V(x) = -\int E_x(x)\,dx\)</span> 并代入 <span class="arithmatex">\(V(0) = V_c\)</span>：</p>
+<div class="arithmatex">\[
+V(x) = V_c - E_c x - \frac{\rho_0}{6\epsilon_0 a}x^3
+\]</div>
+<ul>
+<li><strong>(b) <span class="arithmatex">\(V_c\)</span> 与 <span class="arithmatex">\(E_c\)</span> 的物理角色</strong>：<span class="arithmatex">\(V_c\)</span> 仅代表<strong>电势零点（参考点）的选取</strong>，改变 <span class="arithmatex">\(V_c\)</span> 不会对电场 <span class="arithmatex">\(\vec{E}\)</span> 或电荷密度 <span class="arithmatex">\(\rho\)</span> 产生任何物理影响；<span class="arithmatex">\(E_c\)</span> 则代表<strong>叠加在系统上的背景匀强外电场</strong>（由无穷远处的边界条件或外部电荷平面产生），由于匀强电场的散度为零（<span class="arithmatex">\(\frac{dE_c}{dx} = 0\)</span>），求二阶导数 <span class="arithmatex">\(-\epsilon_0\frac{d^2 V}{dx^2}\)</span> 时 <span class="arithmatex">\(V_c\)</span> 与 <span class="arithmatex">\(E_c x\)</span> 均消去，总是给出同一个局域电荷密度 <span class="arithmatex">\(\rho(x)\)</span>。</li>
+<li><strong>(c) 零电场平面</strong>：令 <span class="arithmatex">\(E_x(x) = 0\)</span>（注意 <span class="arithmatex">\(E_c &lt; 0\)</span>，故 <span class="arithmatex">\(-E_c = |E_c| &gt; 0\)</span>）：</li>
+</ul>
+<div class="arithmatex">\[
+\frac{\rho_0}{2\epsilon_0 a}x^2 + E_c = 0 \implies x = \pm\sqrt{\frac{-2\epsilon_0 a E_c}{\rho_0}}
+\]</div>
+<p>在这两个平面上的电荷密度分别为 <span class="arithmatex">\(\rho = \pm\rho_0\sqrt{\dfrac{-2\epsilon_0 E_c}{\rho_0 a}}\)</span>。</p>
 <hr />
 <p><strong>3. 恩绍定理（Earnshaw's Theorem）：静电场中不存在稳定平衡点（Exercise 4.7，经典名题）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 在无电荷区域（<span class="arithmatex">\(\rho = 0\)</span>），电势满足拉普拉斯方程：
-  $$
-  \nabla^2 V = \frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2} = 0
-  $$
-  三个实数之和为零，显然<strong>不可能三个二阶偏导数同时为正</strong>（若三个均 <span class="arithmatex">\(&gt;0\)</span>，其和必 <span class="arithmatex">\(&gt;0\)</span>，矛盾）。</li>
-<li><strong>(b)</strong> 四个正电荷 <span class="arithmatex">\(Q\)</span> 位于 <span class="arithmatex">\((\pm a, 0, 0)\)</span> 和 <span class="arithmatex">\((0, \pm a, 0)\)</span>，空间点 <span class="arithmatex">\((x, y, z)\)</span> 的电势为：
-  $$
-  V(x, y, z) = \frac{Q}{4\pi\epsilon_0}\left[ \frac{1}{\sqrt{(x-a)^2+y^2+z^2}} + \frac{1}{\sqrt{(x+a)^2+y^2+z^2}} + \frac{1}{\sqrt{x^2+(y-a)^2+z^2}} + \frac{1}{\sqrt{x^2+(y+a)^2+z^2}} \right]
-  $$
-  由对称性（关于 <span class="arithmatex">\(x, y, z\)</span> 均为偶函数），在原点 <span class="arithmatex">\((0, 0, 0)\)</span> 处一阶偏导数全为零，即 <span class="arithmatex">\(\nabla V(0,0,0) = \vec{0}\)</span>。
-  分别沿 <span class="arithmatex">\(x\)</span> 轴、<span class="arithmatex">\(y\)</span> 轴和 <span class="arithmatex">\(z\)</span> 轴在原点附近作二阶泰勒展开（或直接求二阶偏导）：</li>
-<li>在 <span class="arithmatex">\(z\)</span> 轴上 <span class="arithmatex">\((0, 0, z)\)</span>：<span class="arithmatex">\(V(0, 0, z) = \frac{4Q}{4\pi\epsilon_0(a^2+z^2)^{1/2}} \approx \frac{4Q}{4\pi\epsilon_0 a}\left(1 - \frac{z^2}{2a^2}\right)\)</span>，故：
-    $$
-    \left.\frac{\partial^2 V}{\partial z^2}\right|_0 = -\frac{4Q}{4\pi\epsilon_0 a^3} = -\frac{Q}{\pi\epsilon_0 a^3} &lt; 0
-    $$</li>
-<li>由 <span class="arithmatex">\(x, y\)</span> 的完全对称性 <span class="arithmatex">\(\left.\frac{\partial^2 V}{\partial x^2}\right|_0 = \left.\frac{\partial^2 V}{\partial y^2}\right|_0\)</span>，结合拉普拉斯方程 <span class="arithmatex">\(\partial_x^2 V + \partial_y^2 V + \partial_z^2 V = 0\)</span>（或直接对 <span class="arithmatex">\(V(x, 0, 0)\)</span> 求二阶导：前两项贡献 <span class="arithmatex">\(+\frac{4Q}{4\pi\epsilon_0 a^3}\)</span>，后两项贡献 <span class="arithmatex">\(-\frac{2Q}{4\pi\epsilon_0 a^3}\)</span>），立即得到：
-    $$
-    \left.\frac{\partial^2 V}{\partial x^2}\right|_0 = \left.\frac{\partial^2 V}{\partial y^2}\right|_0 = +\frac{2Q}{4\pi\epsilon_0 a^3} = +\frac{Q}{2\pi\epsilon_0 a^3} &gt; 0
-    $$</li>
-<li><strong>(c) 稳定性判别与恩绍定理</strong>：
-  正电荷 <span class="arithmatex">\(q &gt; 0\)</span> 的电势能为 <span class="arithmatex">\(U = qV\)</span>。在原点处：</li>
-<li>沿 <span class="arithmatex">\(x\)</span>（或 <span class="arithmatex">\(y\)</span>）方向：<span class="arithmatex">\(\frac{\partial^2 U}{\partial x^2} = q\frac{\partial^2 V}{\partial x^2} &gt; 0\)</span>，势能处于极小值，故<strong>沿 <span class="arithmatex">\(x\)</span>（及 <span class="arithmatex">\(y\)</span>）方向是稳定平衡（Stable）</strong>；</li>
+<li><strong>(a)</strong> 在无电荷区域（<span class="arithmatex">\(\rho = 0\)</span>），电势满足拉普拉斯方程：</li>
+</ul>
+<div class="arithmatex">\[
+\nabla^2 V = \frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2} = 0
+\]</div>
+<p>三个实数之和为零，显然<strong>不可能三个二阶偏导数同时为正</strong>（若三个均 <span class="arithmatex">\(&gt;0\)</span>，其和必 <span class="arithmatex">\(&gt;0\)</span>，矛盾）。</p>
+<ul>
+<li><strong>(b)</strong> 四个正电荷 <span class="arithmatex">\(Q\)</span> 位于 <span class="arithmatex">\((\pm a, 0, 0)\)</span> 和 <span class="arithmatex">\((0, \pm a, 0)\)</span>，空间点 <span class="arithmatex">\((x, y, z)\)</span> 的电势为：</li>
+</ul>
+<div class="arithmatex">\[
+V(x, y, z) = \frac{Q}{4\pi\epsilon_0}\left[ \frac{1}{\sqrt{(x-a)^2+y^2+z^2}} + \frac{1}{\sqrt{(x+a)^2+y^2+z^2}} + \frac{1}{\sqrt{x^2+(y-a)^2+z^2}} + \frac{1}{\sqrt{x^2+(y+a)^2+z^2}} \right]
+\]</div>
+<p>由对称性（关于 <span class="arithmatex">\(x, y, z\)</span> 均为偶函数），在原点 <span class="arithmatex">\((0, 0, 0)\)</span> 处一阶偏导数全为零，即 <span class="arithmatex">\(\nabla V(0,0,0) = \vec{0}\)</span>。
+  分别沿 <span class="arithmatex">\(x\)</span> 轴、<span class="arithmatex">\(y\)</span> 轴和 <span class="arithmatex">\(z\)</span> 轴在原点附近作二阶泰勒展开（或直接求二阶偏导）：</p>
+<ul>
+<li>在 <span class="arithmatex">\(z\)</span> 轴上 <span class="arithmatex">\((0, 0, z)\)</span>：<span class="arithmatex">\(V(0, 0, z) = \frac{4Q}{4\pi\epsilon_0(a^2+z^2)^{1/2}} \approx \frac{4Q}{4\pi\epsilon_0 a}\left(1 - \frac{z^2}{2a^2}\right)\)</span>，故：</li>
+</ul>
+<div class="arithmatex">\[
+\left.\frac{\partial^2 V}{\partial z^2}\right|_0 = -\frac{4Q}{4\pi\epsilon_0 a^3} = -\frac{Q}{\pi\epsilon_0 a^3} &lt; 0
+\]</div>
+<ul>
+<li>由 <span class="arithmatex">\(x, y\)</span> 的完全对称性 <span class="arithmatex">\(\left.\frac{\partial^2 V}{\partial x^2}\right|_0 = \left.\frac{\partial^2 V}{\partial y^2}\right|_0\)</span>，结合拉普拉斯方程 <span class="arithmatex">\(\partial_x^2 V + \partial_y^2 V + \partial_z^2 V = 0\)</span>（或直接对 <span class="arithmatex">\(V(x, 0, 0)\)</span> 求二阶导：前两项贡献 <span class="arithmatex">\(+\frac{4Q}{4\pi\epsilon_0 a^3}\)</span>，后两项贡献 <span class="arithmatex">\(-\frac{2Q}{4\pi\epsilon_0 a^3}\)</span>），立即得到：</li>
+</ul>
+<div class="arithmatex">\[
+\left.\frac{\partial^2 V}{\partial x^2}\right|_0 = \left.\frac{\partial^2 V}{\partial y^2}\right|_0 = +\frac{2Q}{4\pi\epsilon_0 a^3} = +\frac{Q}{2\pi\epsilon_0 a^3} &gt; 0
+\]</div>
+<ul>
+<li>
+<p><strong>(c) 稳定性判别与恩绍定理</strong>：
+  正电荷 <span class="arithmatex">\(q &gt; 0\)</span> 的电势能为 <span class="arithmatex">\(U = qV\)</span>。在原点处：</p>
+</li>
+<li>
+<p>沿 <span class="arithmatex">\(x\)</span>（或 <span class="arithmatex">\(y\)</span>）方向：<span class="arithmatex">\(\frac{\partial^2 U}{\partial x^2} = q\frac{\partial^2 V}{\partial x^2} &gt; 0\)</span>，势能处于极小值，故<strong>沿 <span class="arithmatex">\(x\)</span>（及 <span class="arithmatex">\(y\)</span>）方向是稳定平衡（Stable）</strong>；</p>
+</li>
 <li>沿 <span class="arithmatex">\(z\)</span> 方向：<span class="arithmatex">\(\frac{\partial^2 U}{\partial z^2} = q\frac{\partial^2 V}{\partial z^2} &lt; 0\)</span>，势能处于极大值，一旦沿 <span class="arithmatex">\(z\)</span> 轴有微小偏移就会被推离原点，故<strong>沿 <span class="arithmatex">\(z\)</span> 方向是不稳定平衡（Unstable）</strong>（原点是电势的鞍点 Saddle point）。</li>
 <li><strong>普遍结论（Earnshaw's Theorem）</strong>：要使正电荷 <span class="arithmatex">\(q &gt; 0\)</span> 在无源自由空间某点处于三维全方向稳定平衡，其势能 <span class="arithmatex">\(U = qV\)</span> 在该点必须取得严格局部极小值，这要求 <span class="arithmatex">\(\frac{\partial^2 V}{\partial x^2}, \frac{\partial^2 V}{\partial y^2}, \frac{\partial^2 V}{\partial z^2}\)</span> 在三个方向上同时为正；但由 (a) 中的拉普拉斯方程 <span class="arithmatex">\(\nabla^2 V = 0\)</span> 知这在数学上绝无可能。因此，<strong>仅靠静电力作用，任何带电粒子都无法在无电荷的自由空间中实现稳定的静态悬浮平衡</strong>。</li>
 </ul>

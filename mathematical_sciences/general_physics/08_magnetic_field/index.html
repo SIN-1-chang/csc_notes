@@ -3390,12 +3390,12 @@
 <p>设质量为 <span class="arithmatex">\(m\)</span>、带电量为 <span class="arithmatex">\(q\)</span> 的粒子以初速度 <span class="arithmatex">\(\vec{v}\)</span> 进入匀强磁场 <span class="arithmatex">\(\vec{B}\)</span>（速度与磁场夹角为 <span class="arithmatex">\(\phi\)</span>）。将速度分解为平行于磁场的分量 <span class="arithmatex">\(v_\parallel = v\cos\phi\)</span> 和垂直于磁场的分量 <span class="arithmatex">\(v_\perp = v\sin\phi\)</span>：</p>
 <ol>
 <li><strong>平行方向（匀速直线运动）</strong>：沿 <span class="arithmatex">\(\vec{B}\)</span> 方向不受磁场力，<span class="arithmatex">\(v_\parallel\)</span> 保持恒定不变。</li>
-<li><strong>垂直平面（匀速圆周运动）</strong>：洛伦兹力大小恒为 <span class="arithmatex">\(F_B = |q|v_\perp B\)</span>，方向始终垂直于 <span class="arithmatex">\(\vec{v}_\perp\)</span> 并指向圆心，充当向心力：
-   $$
-   |q|v_\perp B = \frac{mv_\perp^2}{R}
-   $$
-   结合 <span class="arithmatex">\(v_\perp = \omega R\)</span>，立即解得圆周运动的<strong>回旋半径</strong>（Cyclotron radius, <span class="arithmatex">\(R\)</span> or <span class="arithmatex">\(r\)</span>）、<strong>回旋角频率</strong>（Cyclotron angular frequency, <span class="arithmatex">\(\omega\)</span>）及<strong>螺距</strong>（Pitch, <span class="arithmatex">\(p\)</span>，即每旋转一周沿磁场方向前进的距离）：</li>
+<li><strong>垂直平面（匀速圆周运动）</strong>：洛伦兹力大小恒为 <span class="arithmatex">\(F_B = |q|v_\perp B\)</span>，方向始终垂直于 <span class="arithmatex">\(\vec{v}_\perp\)</span> 并指向圆心，充当向心力：</li>
 </ol>
+<div class="arithmatex">\[
+|q|v_\perp B = \frac{mv_\perp^2}{R}
+\]</div>
+<p>结合 <span class="arithmatex">\(v_\perp = \omega R\)</span>，立即解得圆周运动的<strong>回旋半径</strong>（Cyclotron radius, <span class="arithmatex">\(R\)</span> or <span class="arithmatex">\(r\)</span>）、<strong>回旋角频率</strong>（Cyclotron angular frequency, <span class="arithmatex">\(\omega\)</span>）及<strong>螺距</strong>（Pitch, <span class="arithmatex">\(p\)</span>，即每旋转一周沿磁场方向前进的距离）：</p>
 <div class="arithmatex">\[
 R = \frac{mv_\perp}{|q|B} = \frac{v_\perp}{\omega}, \qquad \omega = \frac{|q|B}{m} \quad \left(\text{矢量形式 }\vec{\omega} = -\frac{q\vec{B}}{m}\right), \qquad p = v_\parallel T = \frac{2\pi m v_\parallel}{|q|B}
 \]</div>
@@ -3438,51 +3438,62 @@ x(t) = \frac{E}{\omega B}\big(1 - \cos(\omega t)\big), \qquad y(t) = \frac{E}{\o
 <p class="admonition-title">核心物理结论：<span class="arithmatex">\(\vec{E}\times\vec{B}\)</span> 漂移速度与运动参考系消场法</p>
 <ol>
 <li><strong>与电荷、质量均无关的 <span class="arithmatex">\(\vec{E}\times\vec{B}\)</span> 漂移</strong>：
-   在正交电磁场中，粒子除了以回旋频率 <span class="arithmatex">\(\omega\)</span> 作圆周回旋外，其导心还沿着同时垂直于 <span class="arithmatex">\(\vec{E}\)</span> 和 <span class="arithmatex">\(\vec{B}\)</span> 的方向作匀速漂移，平均漂移速度矢量为：
-   $$
-   \vec{v}_d = \frac{\vec{E} \times \vec{B}}{B^2}, \qquad |\vec{v}_d| = \frac{E}{B}
-   $$
-   极其奇妙的是，该漂移速度<strong>既不依赖于粒子的质量 <span class="arithmatex">\(m\)</span>，也不依赖于电荷量 <span class="arithmatex">\(q\)</span> 的大小和正负号</strong>（正负电荷向同一个方向漂移）！</li>
-<li><strong>参考系变换法（Reference Frame Boost）</strong>：
-   将观测参考系变换到以恒定速度 <span class="arithmatex">\(\vec{v}_0 = \frac{\vec{E}\times\vec{B}}{B^2}\)</span>（在上述坐标系下即 <span class="arithmatex">\(\vec{v}_0 = -\frac{E}{B}\hat{y}\)</span>）运动的动参考系中。令实验室速度为 <span class="arithmatex">\(\vec{v} = \vec{u} + \vec{v}_0\)</span>（<span class="arithmatex">\(\vec{u}\)</span> 为相对动系的速度），代入总电磁力：
-   $$
-   \vec{F} = q\vec{E} + q(\vec{u} + \vec{v}_0)\times\vec{B} = q\vec{u}\times\vec{B} + \underbrace{q\left(\vec{E} + \vec{v}<em>0\times\vec{B}\right)}</em>
-   $$
-   可以看到，在以 }} = q\vec{u}\times\vec{B<span class="arithmatex">\(\vec{v}_0\)</span> 运动的参考系中，<strong>电场被完全抵消（只要满足非相对论条件 <span class="arithmatex">\(E &lt; cB\)</span>）</strong>，粒子仅感受到纯磁场并以初速度 <span class="arithmatex">\(-\vec{v}_0\)</span> 作匀速圆周运动！将动系中的匀速圆周运动叠加参考系自身的匀速直线运动 <span class="arithmatex">\(\vec{v}_0\)</span>，在实验室系中看到的就是完美的摆线轨迹。</li>
+   在正交电磁场中，粒子除了以回旋频率 <span class="arithmatex">\(\omega\)</span> 作圆周回旋外，其导心还沿着同时垂直于 <span class="arithmatex">\(\vec{E}\)</span> 和 <span class="arithmatex">\(\vec{B}\)</span> 的方向作匀速漂移，平均漂移速度矢量为：</li>
 </ol>
 </div>
+<div class="arithmatex">\[
+\vec{v}_d = \frac{\vec{E} \times \vec{B}}{B^2}, \qquad |\vec{v}_d| = \frac{E}{B}
+\]</div>
+<div class="highlight"><pre><span></span><code>   极其奇妙的是，该漂移速度**既不依赖于粒子的质量 $m$，也不依赖于电荷量 $q$ 的大小和正负号**（正负电荷向同一个方向漂移）！
+
+2. **参考系变换法（Reference Frame Boost）**：
+   将观测参考系变换到以恒定速度 $\vec{v}_0 = \frac{\vec{E}\times\vec{B}}{B^2}$（在上述坐标系下即 $\vec{v}_0 = -\frac{E}{B}\hat{y}$）运动的动参考系中。令实验室速度为 $\vec{v} = \vec{u} + \vec{v}_0$（$\vec{u}$ 为相对动系的速度），代入总电磁力：
+</code></pre></div>
+<div class="arithmatex">\[
+\vec{F} = q\vec{E} + q(\vec{u} + \vec{v}_0)\times\vec{B} = q\vec{u}\times\vec{B} + \underbrace{q\left(\vec{E} + \vec{v}_0\times\vec{B}\right)}_{=\,\vec{0}} = q\vec{u}\times\vec{B}
+\]</div>
+<div class="highlight"><pre><span></span><code>   可以看到，在以 $\vec{v}_0$ 运动的参考系中，**电场被完全抵消（只要满足非相对论条件 $E &lt; cB$）**，粒子仅感受到纯磁场并以初速度 $-\vec{v}_0$ 作匀速圆周运动！将动系中的匀速圆周运动叠加参考系自身的匀速直线运动 $\vec{v}_0$，在实验室系中看到的就是完美的摆线轨迹。
+</code></pre></div>
 <h3 id="23-discovery-of-the-electron-1897-the-hall-effect-1879">2.3 汤姆孙发现电子 (Discovery of the Electron, 1897) 与霍尔效应 (The Hall Effect, 1879)<a class="headerlink" href="#23-discovery-of-the-electron-1897-the-hall-effect-1879" title="Permanent link">&para;</a></h3>
 <p><img alt="霍尔效应示意图" src="../assets/08/hall_effect.svg" /></p>
 <p><em>图 8.2　霍尔效应：洛伦兹力偏转电荷形成横向霍尔电场与霍尔电压</em></p>
 <p><strong>1. 汤姆孙阴极射线管测定电子荷质比（J. J. Thomson's Experiment）</strong></p>
 <p>1897 年，J. J. Thomson 利用阴极射线管（Cathode ray tube）测量了当时未知的阴极射线粒子的荷质比，发现其质量比氢原子轻一千倍以上（现代精确值为 <span class="arithmatex">\(1/1836.15\)</span>），从而发现了<strong>电子</strong>（Electron）：</p>
 <ol>
-<li><strong>加速阶段</strong>：热灯丝（Filament）发射出的电子经电势差 <span class="arithmatex">\(V\)</span> 加速后穿过狭缝，由能量守恒 <span class="arithmatex">\(\frac{1}{2}mv^2 = |q|V\)</span> 获得速率：
-   $$
-   v = \sqrt{\frac{2|q|V}{m}}
-   $$</li>
-<li><strong>正交场速度选择阶段</strong>：电子束进入正交的匀强电场 <span class="arithmatex">\(\vec{E}\)</span> 与匀强磁场 <span class="arithmatex">\(\vec{B}\)</span> 区域。调节场强使荧光屏（Fluorescent screen）上的光斑不发生偏转，此时静电力与洛伦兹力精确平衡：
-   $$
-   |q|E = |q|vB \implies v = \frac{E}{B}
-   $$</li>
-<li><strong>联立求荷质比</strong>：消去速率 <span class="arithmatex">\(v\)</span>，即得荷质比测量公式：
-   $$
-   \frac{|q|}{m} = \frac{1}{2V}\left(\frac{E}{B}\right)^2
-   $$</li>
+<li><strong>加速阶段</strong>：热灯丝（Filament）发射出的电子经电势差 <span class="arithmatex">\(V\)</span> 加速后穿过狭缝，由能量守恒 <span class="arithmatex">\(\frac{1}{2}mv^2 = |q|V\)</span> 获得速率：</li>
 </ol>
+<div class="arithmatex">\[
+v = \sqrt{\frac{2|q|V}{m}}
+\]</div>
+<ol>
+<li><strong>正交场速度选择阶段</strong>：电子束进入正交的匀强电场 <span class="arithmatex">\(\vec{E}\)</span> 与匀强磁场 <span class="arithmatex">\(\vec{B}\)</span> 区域。调节场强使荧光屏（Fluorescent screen）上的光斑不发生偏转，此时静电力与洛伦兹力精确平衡：</li>
+</ol>
+<div class="arithmatex">\[
+|q|E = |q|vB \implies v = \frac{E}{B}
+\]</div>
+<ol>
+<li><strong>联立求荷质比</strong>：消去速率 <span class="arithmatex">\(v\)</span>，即得荷质比测量公式：</li>
+</ol>
+<div class="arithmatex">\[
+\frac{|q|}{m} = \frac{1}{2V}\left(\frac{E}{B}\right)^2
+\]</div>
 <p><strong>2. 霍尔效应（The Hall Effect, 1879）与量子霍尔效应</strong></p>
 <p>设宽度为 <span class="arithmatex">\(d\)</span>、横截面积为 <span class="arithmatex">\(A\)</span> 的导电薄带沿 <span class="arithmatex">\(x\)</span> 方向通有电流 <span class="arithmatex">\(i\)</span>（电流密度 <span class="arithmatex">\(\vec{j} = nq\vec{v}_d\)</span>，其中 <span class="arithmatex">\(n\)</span> 为载流子数密度，<span class="arithmatex">\(q\)</span> 为带符号的单个载流子电荷），并置于垂直于薄带平面的匀强磁场 <span class="arithmatex">\(\vec{B} = B_z\hat{z}\)</span> 中：</p>
 <ol>
-<li><strong>横向霍尔电场与平衡条件</strong>：磁场对漂移载流子施加横向洛伦兹力，使其向薄带一侧边缘偏转堆积，从而在薄带两侧建立起横向<strong>霍尔电场</strong> <span class="arithmatex">\(\vec{E}_H\)</span> 及<strong>霍尔电压</strong>（Hall voltage, <span class="arithmatex">\(V_H = E_H d\)</span>）。达到动态平衡时，横向静电力与洛伦兹力平衡：
-   $$
-   \vec{E}_H + \vec{v}_d \times \vec{B} = \vec{0} \implies \vec{E}_H = -\vec{v}_d \times \vec{B} = -\frac{1}{nq}\vec{j} \times \vec{B}
-   $$</li>
+<li><strong>横向霍尔电场与平衡条件</strong>：磁场对漂移载流子施加横向洛伦兹力，使其向薄带一侧边缘偏转堆积，从而在薄带两侧建立起横向<strong>霍尔电场</strong> <span class="arithmatex">\(\vec{E}_H\)</span> 及<strong>霍尔电压</strong>（Hall voltage, <span class="arithmatex">\(V_H = E_H d\)</span>）。达到动态平衡时，横向静电力与洛伦兹力平衡：</li>
+</ol>
+<div class="arithmatex">\[
+\vec{E}_H + \vec{v}_d \times \vec{B} = \vec{0} \implies \vec{E}_H = -\vec{v}_d \times \vec{B} = -\frac{1}{nq}\vec{j} \times \vec{B}
+\]</div>
+<ol>
 <li><strong>霍尔电阻率与霍尔系数</strong>：
-   定义横向电场与纵向电流密度之比为<strong>霍尔电阻率</strong>（Hall resistivity, <span class="arithmatex">\(\rho_H\)</span> 或 <span class="arithmatex">\(\rho_{xy}\)</span>），进一步除以磁场 <span class="arithmatex">\(B\)</span> 定义为<strong>霍尔系数</strong>（Hall coefficient, <span class="arithmatex">\(R_H\)</span>）：
-   $$
-   \rho_H = \rho_{xy} = \frac{E_y}{j_x} = \frac{B}{nq}, \qquad R_H = \frac{E_y}{B_z j_x} = \frac{1}{nq}, \qquad |V_H| = E_H d = \frac{iBd}{n|q|A}
-   $$
-   <strong>核心物理用途</strong>：由于 <span class="arithmatex">\(q\)</span> 带有正负号，通过测量霍尔电压的正负（即哪一侧边缘电势更高），可以直接<strong>判定导体中的载流子是正电荷（空穴）还是负电荷（电子，<span class="arithmatex">\(q = -e \implies R_H = -1/(ne) &lt; 0\)</span>）</strong>；同时由 <span class="arithmatex">\(|R_H|\)</span> 可直接测出导体内的<strong>载流子数密度 <span class="arithmatex">\(n\)</span></strong>。</li>
+   定义横向电场与纵向电流密度之比为<strong>霍尔电阻率</strong>（Hall resistivity, <span class="arithmatex">\(\rho_H\)</span> 或 <span class="arithmatex">\(\rho_{xy}\)</span>），进一步除以磁场 <span class="arithmatex">\(B\)</span> 定义为<strong>霍尔系数</strong>（Hall coefficient, <span class="arithmatex">\(R_H\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+\rho_H = \rho_{xy} = \frac{E_y}{j_x} = \frac{B}{nq}, \qquad R_H = \frac{E_y}{B_z j_x} = \frac{1}{nq}, \qquad |V_H| = E_H d = \frac{iBd}{n|q|A}
+\]</div>
+<p><strong>核心物理用途</strong>：由于 <span class="arithmatex">\(q\)</span> 带有正负号，通过测量霍尔电压的正负（即哪一侧边缘电势更高），可以直接<strong>判定导体中的载流子是正电荷（空穴）还是负电荷（电子，<span class="arithmatex">\(q = -e \implies R_H = -1/(ne) &lt; 0\)</span>）</strong>；同时由 <span class="arithmatex">\(|R_H|\)</span> 可直接测出导体内的<strong>载流子数密度 <span class="arithmatex">\(n\)</span></strong>。</p>
+<ol>
 <li><strong>量子霍尔效应（Quantum Hall Effect, 1980 &amp; 1982）</strong>：
    在极低温和强磁场下的二维电子气中，由于量子力学朗道能级分立化（Level discretization），横向霍尔电阻 <span class="arithmatex">\(R_{xy}\)</span> 不再随磁场线性增长，而是出现一系列极其平坦的量子化平台 <span class="arithmatex">\(R_{xy} = \frac{h}{\nu e^2}\)</span>（其中电阻量子 <span class="arithmatex">\(h/e^2 = 25,812.807449(86)\ \Omega\)</span>，<span class="arithmatex">\(\nu\)</span> 取整数或特定分数），同时在平台区纵向电阻 <span class="arithmatex">\(R_{xx}\)</span> 降为零。</li>
 </ol>
@@ -3499,12 +3510,13 @@ d\vec{F} = i\,d\vec{l} \times \vec{B} \implies \vec{F} = \int_{\text{wire}} i\,d
 \]</div>
 <div class="admonition note">
 <p class="admonition-title">重要推论：匀强磁场中弯曲导线的等效弦长定理</p>
-<p>若磁场 <span class="arithmatex">\(\vec{B}\)</span> 是<strong>匀强磁场</strong>（常矢量），可将 <span class="arithmatex">\(\vec{B}\)</span> 提到积分号外：
-$$
-\vec{F} = i\left(\int_A^B d\vec{l}\right) \times \vec{B} = i\vec{L}_{\text{AB}} \times \vec{B}
-$$
-其中 <span class="arithmatex">\(\vec{L}_{\text{AB}}\)</span> 是直接从导线起点 <span class="arithmatex">\(A\)</span> 指向终点 <span class="arithmatex">\(B\)</span> 的有向直线段矢量（等效弦矢量）！特别地，<strong>任意闭合载流线圈在匀强磁场中所受的净安培力恒为零</strong>（<span class="arithmatex">\(\oint d\vec{l} = \vec{0} \implies \vec{F}_{\text{net}} = \vec{0}\)</span>）。</p>
+<p>若磁场 <span class="arithmatex">\(\vec{B}\)</span> 是<strong>匀强磁场</strong>（常矢量），可将 <span class="arithmatex">\(\vec{B}\)</span> 提到积分号外：</p>
 </div>
+<div class="arithmatex">\[
+\vec{F} = i\left(\int_A^B d\vec{l}\right) \times \vec{B} = i\vec{L}_{\text{AB}} \times \vec{B}
+\]</div>
+<div class="highlight"><pre><span></span><code>其中 $\vec{L}_{\text{AB}}$ 是直接从导线起点 $A$ 指向终点 $B$ 的有向直线段矢量（等效弦矢量）！特别地，**任意闭合载流线圈在匀强磁场中所受的净安培力恒为零**（$\oint d\vec{l} = \vec{0} \implies \vec{F}_{\text{net}} = \vec{0}$）。
+</code></pre></div>
 <hr />
 <h2 id="4-torque-on-a-current-loop-and-magnetic-dipole">4 载流线圈的磁力矩与磁偶极矩 (Torque on a Current Loop and Magnetic Dipole)<a class="headerlink" href="#4-torque-on-a-current-loop-and-magnetic-dipole" title="Permanent link">&para;</a></h2>
 <h3 id="41">4.1 矩形线圈力矩推导与磁偶极矩定义<a class="headerlink" href="#41" title="Permanent link">&para;</a></h3>
@@ -3512,19 +3524,22 @@ $$
 <ul>
 <li><strong>净平动力为零</strong>：矩形四条边所受安培力两两等大反向（<span class="arithmatex">\(\vec{F}_1 = -\vec{F}_3, \ \vec{F}_2 = -\vec{F}_4\)</span>），故合力 <span class="arithmatex">\(\vec{F}_{\text{net}} = \vec{0}\)</span>。</li>
 <li><strong>合力矩（Net Torque）推导</strong>：</li>
-<li><strong>方法 1（力臂法）</strong>：长为 <span class="arithmatex">\(b\)</span> 的两条边所受安培力共线且平行于转轴，不产生力矩；长为 <span class="arithmatex">\(a\)</span> 的两条边始终垂直于 <span class="arithmatex">\(\vec{B}\)</span>，各自受安培力大小 <span class="arithmatex">\(F_1 = F_3 = iaB\)</span>，方向相反且作用线相距力臂（Lever arm）<span class="arithmatex">\(b\sin\theta\)</span>，构成一对力偶（Couple），总力矩大小为：
-    $$
-    \tau = (iaB)(b\sin\theta) = i(ab)B\sin\theta = iAB\sin\theta
-    $$</li>
-<li><strong>方法 2（矢量三重积法，Lecture 8 Slides 24–25 &amp; Appendix 8A）</strong>：设沿边 2（长 <span class="arithmatex">\(b\)</span>）和边 3（长 <span class="arithmatex">\(a\)</span>）顺着电流方向的边长矢量为 <span class="arithmatex">\(\vec{L}_2\)</span> 和 <span class="arithmatex">\(\vec{L}_3\)</span>（满足 <span class="arithmatex">\(\vec{L}_2\cdot\vec{L}_3 = 0\)</span> 且 <span class="arithmatex">\(\vec{L}_3\cdot\vec{B} = 0\)</span>）。利用<strong>矢量三重积公式</strong>（Vector triple product）：
-    $$
-    \vec{A}\times(\vec{B}\times\vec{C}) = \vec{B}(\vec{A}\cdot\vec{C}) - \vec{C}(\vec{A}\cdot\vec{B}), \qquad (\vec{A}\times\vec{B})\times\vec{C} = -\vec{A}(\vec{B}\cdot\vec{C}) + \vec{B}(\vec{A}\cdot\vec{C})
-    $$
-    可直接将力矩矢量展开化简为：
-    $$
-    \vec{\tau} = \vec{L}_2 \times \vec{F}_3 = i\vec{L}_2 \times (\vec{L}_3 \times \vec{B}) = i(\vec{L}_2 \times \vec{L}_3) \times \vec{B} = i\vec{A} \times \vec{B}
-    $$</li>
+<li><strong>方法 1（力臂法）</strong>：长为 <span class="arithmatex">\(b\)</span> 的两条边所受安培力共线且平行于转轴，不产生力矩；长为 <span class="arithmatex">\(a\)</span> 的两条边始终垂直于 <span class="arithmatex">\(\vec{B}\)</span>，各自受安培力大小 <span class="arithmatex">\(F_1 = F_3 = iaB\)</span>，方向相反且作用线相距力臂（Lever arm）<span class="arithmatex">\(b\sin\theta\)</span>，构成一对力偶（Couple），总力矩大小为：</li>
 </ul>
+<div class="arithmatex">\[
+\tau = (iaB)(b\sin\theta) = i(ab)B\sin\theta = iAB\sin\theta
+\]</div>
+<ul>
+<li><strong>方法 2（矢量三重积法，Lecture 8 Slides 24–25 &amp; Appendix 8A）</strong>：设沿边 2（长 <span class="arithmatex">\(b\)</span>）和边 3（长 <span class="arithmatex">\(a\)</span>）顺着电流方向的边长矢量为 <span class="arithmatex">\(\vec{L}_2\)</span> 和 <span class="arithmatex">\(\vec{L}_3\)</span>（满足 <span class="arithmatex">\(\vec{L}_2\cdot\vec{L}_3 = 0\)</span> 且 <span class="arithmatex">\(\vec{L}_3\cdot\vec{B} = 0\)</span>）。利用<strong>矢量三重积公式</strong>（Vector triple product）：</li>
+</ul>
+<div class="arithmatex">\[
+\vec{A}\times(\vec{B}\times\vec{C}) = \vec{B}(\vec{A}\cdot\vec{C}) - \vec{C}(\vec{A}\cdot\vec{B}), \qquad (\vec{A}\times\vec{B})\times\vec{C} = -\vec{A}(\vec{B}\cdot\vec{C}) + \vec{B}(\vec{A}\cdot\vec{C})
+\]</div>
+<div class="highlight"><pre><span></span><code>可直接将力矩矢量展开化简为：
+</code></pre></div>
+<div class="arithmatex">\[
+\vec{\tau} = \vec{L}_2 \times \vec{F}_3 = i\vec{L}_2 \times (\vec{L}_3 \times \vec{B}) = i(\vec{L}_2 \times \vec{L}_3) \times \vec{B} = i\vec{A} \times \vec{B}
+\]</div>
 <p>虽然上述推导针对矩形线圈，但由于任意形状的平面闭合回路均可被无限细分为无数个微小矩形网格（内部公共边电流正反抵消，仅剩外边界电流），因此 <span class="arithmatex">\(\vec{\tau} = i\vec{A}\times\vec{B}\)</span> <strong>对匀强磁场中任意形状的平面载流线圈均严格成立</strong>。</p>
 <p>若平面线圈共有 <span class="arithmatex">\(N\)</span> 匝（Turns），则总力矩放大 <span class="arithmatex">\(N\)</span> 倍。为此定义 <span class="arithmatex">\(N\)</span> 匝载流线圈的<strong>磁偶极矩</strong>（Magnetic Dipole Moment，简称<strong>磁矩</strong>，记作 <span class="arithmatex">\(\vec{\mu}\)</span>，SI 单位为 <span class="arithmatex">\(\text{A}\cdot\text{m}^2\)</span> 或 <span class="arithmatex">\(\text{J/T}\)</span>）为：</p>
 <div class="arithmatex">\[
@@ -3569,10 +3584,12 @@ $$
 <h2 id="5-chapter-8-selected-exercises">5 Chapter 8 核心课后习题精解 (Selected Exercises)<a class="headerlink" href="#5-chapter-8-selected-exercises" title="Permanent link">&para;</a></h2>
 <details>
 <summary>Exercise 8.1, 8.2 &amp; 8.3: Helical Pitch, Copper Strip Hall Effect &amp; Partial Loop in B Field（螺旋螺距、铜带霍尔效应测算与半平面磁场中的载流圆环）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 8.1</strong>: A particle with mass <span class="arithmatex">\(m\)</span> and charge <span class="arithmatex">\(q\)</span> enters a region of uniform magnetic field <span class="arithmatex">\(B\)</span> large enough to contain at least one full turn of the helix. The initial velocity has magnitude <span class="arithmatex">\(v\)</span> and makes an angle of <span class="arithmatex">\(30^\circ\)</span> with the magnetic field direction; ignore gravity. (a) Describe the resulting motion (discuss separately the component of velocity parallel/perpendicular to the field). (b) Calculate the pitch (distance traveled along the field direction per revolution) of the helical path.
-- <strong>Ex 8.2</strong>: A thin copper strip with thickness <span class="arithmatex">\(t = 0.50\text{ mm}\)</span> and width <span class="arithmatex">\(w = 2.0\text{ cm}\)</span> carries a current of <span class="arithmatex">\(I = 15\text{ A}\)</span> in the <span class="arithmatex">\(+x\)</span> direction. The strip is placed in a uniform magnetic field of magnitude <span class="arithmatex">\(B = 1.5\text{ T}\)</span> pointing in the <span class="arithmatex">\(+z\)</span> direction (perpendicular to the flat face of the strip). A Hall voltage of magnitude <span class="arithmatex">\(V_H = 3.3\ \mu\text{V}\)</span> is measured across the width of the strip. Assume that each carrier has a charge of magnitude <span class="arithmatex">\(e\)</span>. (a) Calculate the drift velocity <span class="arithmatex">\(v_d\)</span> of the charge carriers. (b) Determine the number density <span class="arithmatex">\(n\)</span> (charge carriers per unit volume) in the copper.
-- <strong>Ex 8.3</strong>: A magnetic field <span class="arithmatex">\(B\)</span> along the <span class="arithmatex">\(+z\)</span> axis is present in the <span class="arithmatex">\(y \ge a\)</span> region of the <span class="arithmatex">\(xy\)</span>-plane. If we put a circular loop of radius <span class="arithmatex">\(R \ (0 \le a &lt; R)\)</span> and current <span class="arithmatex">\(I\)</span> (counterclockwise seen from <span class="arithmatex">\(+z\)</span>) in the <span class="arithmatex">\(xy\)</span> plane with its center located at the origin, what would the total force be on the loop?</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 8.1</strong>: A particle with mass <span class="arithmatex">\(m\)</span> and charge <span class="arithmatex">\(q\)</span> enters a region of uniform magnetic field <span class="arithmatex">\(B\)</span> large enough to contain at least one full turn of the helix. The initial velocity has magnitude <span class="arithmatex">\(v\)</span> and makes an angle of <span class="arithmatex">\(30^\circ\)</span> with the magnetic field direction; ignore gravity. (a) Describe the resulting motion (discuss separately the component of velocity parallel/perpendicular to the field). (b) Calculate the pitch (distance traveled along the field direction per revolution) of the helical path.</li>
+<li><strong>Ex 8.2</strong>: A thin copper strip with thickness <span class="arithmatex">\(t = 0.50\text{ mm}\)</span> and width <span class="arithmatex">\(w = 2.0\text{ cm}\)</span> carries a current of <span class="arithmatex">\(I = 15\text{ A}\)</span> in the <span class="arithmatex">\(+x\)</span> direction. The strip is placed in a uniform magnetic field of magnitude <span class="arithmatex">\(B = 1.5\text{ T}\)</span> pointing in the <span class="arithmatex">\(+z\)</span> direction (perpendicular to the flat face of the strip). A Hall voltage of magnitude <span class="arithmatex">\(V_H = 3.3\ \mu\text{V}\)</span> is measured across the width of the strip. Assume that each carrier has a charge of magnitude <span class="arithmatex">\(e\)</span>. (a) Calculate the drift velocity <span class="arithmatex">\(v_d\)</span> of the charge carriers. (b) Determine the number density <span class="arithmatex">\(n\)</span> (charge carriers per unit volume) in the copper.</li>
+<li><strong>Ex 8.3</strong>: A magnetic field <span class="arithmatex">\(B\)</span> along the <span class="arithmatex">\(+z\)</span> axis is present in the <span class="arithmatex">\(y \ge a\)</span> region of the <span class="arithmatex">\(xy\)</span>-plane. If we put a circular loop of radius <span class="arithmatex">\(R \ (0 \le a &lt; R)\)</span> and current <span class="arithmatex">\(I\)</span> (counterclockwise seen from <span class="arithmatex">\(+z\)</span>) in the <span class="arithmatex">\(xy\)</span> plane with its center located at the origin, what would the total force be on the loop?</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 匀强磁场中的螺旋线运动与螺距计算（Exercise 8.1）</strong>：</p>
@@ -3580,26 +3597,28 @@ $$
 <li><strong>(a)</strong> 将初速度分解为平行于磁场的分量 <span class="arithmatex">\(v_\parallel = v\cos 30^\circ = \frac{\sqrt{3}}{2}v\)</span> 和垂直于磁场的分量 <span class="arithmatex">\(v_\perp = v\sin 30^\circ = \frac{1}{2}v\)</span>：</li>
 <li>沿磁场方向不受洛伦兹力，粒子以恒定速度 <span class="arithmatex">\(v_\parallel = \frac{\sqrt{3}}{2}v\)</span> 作匀速直线运动；</li>
 <li>在垂直于磁场的平面内，粒子受洛伦兹力作用作匀速圆周运动，轨道半径为 <span class="arithmatex">\(R = \frac{mv_\perp}{|q|B} = \dfrac{mv}{2|q|B}\)</span>，回旋角频率为 <span class="arithmatex">\(\omega = \dfrac{|q|B}{m}\)</span>。两者合成为等距螺旋运动（Helical motion）。</li>
-<li><strong>(b)</strong> 回旋周期为 <span class="arithmatex">\(T = \frac{2\pi}{\omega} = \frac{2\pi m}{|q|B}\)</span>，故螺旋线的螺距（Pitch）为：
-  $$
-  p = v_\parallel T = \left(\frac{\sqrt{3}}{2}v\right)\left(\frac{2\pi m}{|q|B}\right) = \frac{\sqrt{3}\pi m v}{|q|B}
-  $$</li>
+<li><strong>(b)</strong> 回旋周期为 <span class="arithmatex">\(T = \frac{2\pi}{\omega} = \frac{2\pi m}{|q|B}\)</span>，故螺旋线的螺距（Pitch）为：</li>
 </ul>
+<div class="arithmatex">\[
+p = v_\parallel T = \left(\frac{\sqrt{3}}{2}v\right)\left(\frac{2\pi m}{|q|B}\right) = \frac{\sqrt{3}\pi m v}{|q|B}
+\]</div>
 <hr />
 <p><strong>2. 铜薄带霍尔效应的漂移速率与载流子浓度计算（Exercise 8.2）</strong>：
 统一化为国际单位：<span class="arithmatex">\(t = 5.0 \times 10^{-4}\text{ m}\)</span>，<span class="arithmatex">\(w = 2.0 \times 10^{-2}\text{ m}\)</span>，<span class="arithmatex">\(I = 15\text{ A}\)</span>，<span class="arithmatex">\(B = 1.5\text{ T}\)</span>，<span class="arithmatex">\(V_H = 3.3 \times 10^{-6}\text{ V}\)</span>。</p>
 <ul>
 <li><strong>(a) 求载流子漂移速率 <span class="arithmatex">\(v_d\)</span></strong>：
-  霍尔平衡时横向电场 <span class="arithmatex">\(E_H = \frac{V_H}{w} = v_d B\)</span>，故：
-  $$
-  v_d = \frac{V_H}{Bw} = \frac{3.3 \times 10^{-6}\text{ V}}{1.5\text{ T} \times 2.0 \times 10^{-2}\text{ m}} = 1.1 \times 10^{-4}\text{ m/s}
-  $$</li>
-<li><strong>(b) 求载流子数密度 <span class="arithmatex">\(n\)</span></strong>：
-  横截面积为 <span class="arithmatex">\(A = tw\)</span>，由 <span class="arithmatex">\(I = nev_d A = nev_d tw\)</span> 得：
-  $$
-  n = \frac{I}{e v_d t w} = \frac{IB}{e t V_H} = \frac{15 \times 1.5}{1.602 \times 10^{-19} \times 5.0 \times 10^{-4} \times 3.3 \times 10^{-6}} \approx 8.5 \times 10^{28}\text{ m}^{-3}
-  $$</li>
+  霍尔平衡时横向电场 <span class="arithmatex">\(E_H = \frac{V_H}{w} = v_d B\)</span>，故：</li>
 </ul>
+<div class="arithmatex">\[
+v_d = \frac{V_H}{Bw} = \frac{3.3 \times 10^{-6}\text{ V}}{1.5\text{ T} \times 2.0 \times 10^{-2}\text{ m}} = 1.1 \times 10^{-4}\text{ m/s}
+\]</div>
+<ul>
+<li><strong>(b) 求载流子数密度 <span class="arithmatex">\(n\)</span></strong>：
+  横截面积为 <span class="arithmatex">\(A = tw\)</span>，由 <span class="arithmatex">\(I = nev_d A = nev_d tw\)</span> 得：</li>
+</ul>
+<div class="arithmatex">\[
+n = \frac{I}{e v_d t w} = \frac{IB}{e t V_H} = \frac{15 \times 1.5}{1.602 \times 10^{-19} \times 5.0 \times 10^{-4} \times 3.3 \times 10^{-6}} \approx 8.5 \times 10^{28}\text{ m}^{-3}
+\]</div>
 <hr />
 <p><strong>3. 局部半平面磁场中载流圆环所受的总安培力（Exercise 8.3）</strong>：
 圆环只有位于 <span class="arithmatex">\(y \ge a\)</span> 区域内的圆弧段受到磁场 <span class="arithmatex">\(\vec{B} = B\hat{z}\)</span> 的作用。圆环方程为 <span class="arithmatex">\(x^2 + y^2 = R^2\)</span>，与边界直线 <span class="arithmatex">\(y = a\)</span> 的两个交点坐标为 <span class="arithmatex">\((\pm\sqrt{R^2 - a^2}, a, 0)\)</span>。
@@ -3612,9 +3631,11 @@ $$
 </details>
 <details>
 <summary>Exercise 8.4 &amp; 8.5: Rotating Charged Disk Torque &amp; Cyclotron Orbit Analysis（旋转带电圆盘磁力矩与回旋加速器能量及加速次数）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 8.4</strong>: A plastic disk is rotating with angular velocity <span class="arithmatex">\(\omega\)</span> in a uniform magnetic field <span class="arithmatex">\(\vec{B}\)</span> that is perpendicular to the disk's rotating axis (<code>Figure 8.4</code>). The disk has radius <span class="arithmatex">\(R\)</span>, and it has a uniform surface charge density <span class="arithmatex">\(\sigma\)</span>. Compute the magnitude of the total torque exerted by the magnetic field on the disk.
-- <strong>Ex 8.5</strong>: In a cyclotron the two dees have radius <span class="arithmatex">\(R\)</span> and lie in a uniform magnetic field of magnitude <span class="arithmatex">\(B\)</span> perpendicular to the plane of the orbits. A particle of mass <span class="arithmatex">\(m\)</span> and charge <span class="arithmatex">\(q &gt; 0\)</span> starts from rest at the center and is accelerated across the gap between the dees every time it crosses, by a potential difference of magnitude <span class="arithmatex">\(V\)</span>. Neglect the time spent in the gap and any relativistic correction. (a) Find the kinetic energy of the particle when its orbit has grown to radius <span class="arithmatex">\(R\)</span>, and show that it does not depend on <span class="arithmatex">\(V\)</span>. (b) Find the number of gap crossings needed to reach that energy, assuming <span class="arithmatex">\(V\)</span> is such that this number comes out whole. Say in one line what limits the energy the machine delivers when it does not.</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 8.4</strong>: A plastic disk is rotating with angular velocity <span class="arithmatex">\(\omega\)</span> in a uniform magnetic field <span class="arithmatex">\(\vec{B}\)</span> that is perpendicular to the disk's rotating axis (<code>Figure 8.4</code>). The disk has radius <span class="arithmatex">\(R\)</span>, and it has a uniform surface charge density <span class="arithmatex">\(\sigma\)</span>. Compute the magnitude of the total torque exerted by the magnetic field on the disk.</li>
+<li><strong>Ex 8.5</strong>: In a cyclotron the two dees have radius <span class="arithmatex">\(R\)</span> and lie in a uniform magnetic field of magnitude <span class="arithmatex">\(B\)</span> perpendicular to the plane of the orbits. A particle of mass <span class="arithmatex">\(m\)</span> and charge <span class="arithmatex">\(q &gt; 0\)</span> starts from rest at the center and is accelerated across the gap between the dees every time it crosses, by a potential difference of magnitude <span class="arithmatex">\(V\)</span>. Neglect the time spent in the gap and any relativistic correction. (a) Find the kinetic energy of the particle when its orbit has grown to radius <span class="arithmatex">\(R\)</span>, and show that it does not depend on <span class="arithmatex">\(V\)</span>. (b) Find the number of gap crossings needed to reach that energy, assuming <span class="arithmatex">\(V\)</span> is such that this number comes out whole. Say in one line what limits the energy the machine delivers when it does not.</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 旋转均匀带电绝缘圆盘在磁场中所受的总力矩（Exercise 8.4，经典必考题）</strong>：
@@ -3636,98 +3657,116 @@ di = \frac{dq}{T} = \frac{2\pi\sigma r\,dr}{2\pi / \omega} = \sigma\omega r\,dr
 <hr />
 <p><strong>2. 回旋加速器的最大动能与狭缝加速次数（Exercise 8.5）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 当粒子轨道半径增长到 D 形盒的最大半径 <span class="arithmatex">\(R\)</span> 时，由向心力公式 <span class="arithmatex">\(qv_{\max}B = \frac{mv_{\max}^2}{R}\)</span> 解得最大速率 <span class="arithmatex">\(v_{\max} = \frac{qBR}{m}\)</span>。此时的最终动能为：
-  $$
-  K = \frac{1}{2}mv_{\max}^2 = \frac{q^2 B^2 R^2}{2m}
-  $$
-  可见最终动能仅由加速器的磁感应强度 <span class="arithmatex">\(B\)</span>、D 形盒半径 <span class="arithmatex">\(R\)</span> 以及粒子的属性 <span class="arithmatex">\(q, m\)</span> 决定，<strong>与加速电压 <span class="arithmatex">\(V\)</span> 的大小完全无关</strong>（<span class="arithmatex">\(V\)</span> 较小只会导致粒子需要绕行更多圈才能达到半径 <span class="arithmatex">\(R\)</span>）。</li>
-<li><strong>(b)</strong> 粒子每穿过一次狭缝，电场力做功使其动能增加 <span class="arithmatex">\(\Delta K = qV\)</span>。因此达到最大动能所需的狭缝穿越次数为：
-  $$
-  N = \frac{K}{\Delta K} = \frac{q B^2 R^2}{2mV}
-  $$
-  若该比值不是整数，则粒子所能达到的能量受限于轨道半径不超过 <span class="arithmatex">\(R\)</span> 的最大整数次加速（即 <span class="arithmatex">\(\lfloor N \rfloor qV\)</span>，因为下一次加速后轨道半径将超出 D 形盒边界 <span class="arithmatex">\(R\)</span> 而撞壁或被引出）。</li>
+<li><strong>(a)</strong> 当粒子轨道半径增长到 D 形盒的最大半径 <span class="arithmatex">\(R\)</span> 时，由向心力公式 <span class="arithmatex">\(qv_{\max}B = \frac{mv_{\max}^2}{R}\)</span> 解得最大速率 <span class="arithmatex">\(v_{\max} = \frac{qBR}{m}\)</span>。此时的最终动能为：</li>
 </ul>
+<div class="arithmatex">\[
+K = \frac{1}{2}mv_{\max}^2 = \frac{q^2 B^2 R^2}{2m}
+\]</div>
+<p>可见最终动能仅由加速器的磁感应强度 <span class="arithmatex">\(B\)</span>、D 形盒半径 <span class="arithmatex">\(R\)</span> 以及粒子的属性 <span class="arithmatex">\(q, m\)</span> 决定，<strong>与加速电压 <span class="arithmatex">\(V\)</span> 的大小完全无关</strong>（<span class="arithmatex">\(V\)</span> 较小只会导致粒子需要绕行更多圈才能达到半径 <span class="arithmatex">\(R\)</span>）。</p>
+<ul>
+<li><strong>(b)</strong> 粒子每穿过一次狭缝，电场力做功使其动能增加 <span class="arithmatex">\(\Delta K = qV\)</span>。因此达到最大动能所需的狭缝穿越次数为：</li>
+</ul>
+<div class="arithmatex">\[
+N = \frac{K}{\Delta K} = \frac{q B^2 R^2}{2mV}
+\]</div>
+<p>若该比值不是整数，则粒子所能达到的能量受限于轨道半径不超过 <span class="arithmatex">\(R\)</span> 的最大整数次加速（即 <span class="arithmatex">\(\lfloor N \rfloor qV\)</span>，因为下一次加速后轨道半径将超出 D 形盒边界 <span class="arithmatex">\(R\)</span> 而撞壁或被引出）。</p>
 </details>
 <details>
 <summary>Exercise 8.6, 8.7, 8.8 &amp; 8.9: Crossed/Parallel E-B Trajectories, Mass Spectrometer &amp; Motional Rod Work Paradox（复合场轨迹、质谱仪与滑杆安培力做功佯谬）</summary>
-<p><strong>Problem Statement:</strong>
-- <strong>Ex 8.6</strong>: Uniform, time-independent fields <span class="arithmatex">\(\vec{E} = E\hat{z}\)</span> and <span class="arithmatex">\(\vec{B} = B\hat{z}\)</span> (<span class="arithmatex">\(E, B &gt; 0\)</span>) fill all of space. At <span class="arithmatex">\(t = 0\)</span> a particle (<span class="arithmatex">\(m, q &gt; 0\)</span>) is at the origin with <span class="arithmatex">\(\vec{v}(0) = v_\perp\hat{x} - u\hat{z}\)</span> (<span class="arithmatex">\(v_\perp, u &gt; 0\)</span>). (a) Find the position and velocity of the particle at the first time <span class="arithmatex">\(t_* &gt; 0\)</span> at which it returns to the plane <span class="arithmatex">\(z = 0\)</span>. (b) Find the values of <span class="arithmatex">\(E\)</span> for which it returns to the origin itself at that moment.
-- <strong>Ex 8.7</strong>: Uniform fields <span class="arithmatex">\(\vec{E} = E\hat{x}\)</span> and <span class="arithmatex">\(\vec{B} = B\hat{z}\)</span> (<span class="arithmatex">\(E, B &gt; 0\)</span>) fill all of space. At <span class="arithmatex">\(t = 0\)</span> a particle (<span class="arithmatex">\(m, q \neq 0\)</span>) is released from rest at the origin. (a) Find the average velocity over one cyclotron period <span class="arithmatex">\(T = 2\pi m/(|q|B)\)</span>, and show it is the same for every <span class="arithmatex">\(q\)</span> and <span class="arithmatex">\(m\)</span>. (b) Find the largest value of <span class="arithmatex">\(|x|\)</span> that the particle reaches, and state for which sign of <span class="arithmatex">\(q\)</span> it moves toward <span class="arithmatex">\(+x\)</span>.
-- <strong>Ex 8.8</strong>: A beam of positive ions (<span class="arithmatex">\(q &gt; 0\)</span>) travels along <span class="arithmatex">\(-\hat{y}\)</span> into a velocity selector with <span class="arithmatex">\(\vec{E}_1 = E_1\hat{x}\)</span> and <span class="arithmatex">\(\vec{B}_1 = B_1\hat{z}\)</span> (<span class="arithmatex">\(E_1, B_1 &gt; 0\)</span>). Undeflected ions pass through a slit at the origin into a second region with uniform <span class="arithmatex">\(\vec{B}_2 = B_2\hat{z}\)</span> (<span class="arithmatex">\(B_2 &gt; 0\)</span>), turn through a half circle, and strike a detector on <span class="arithmatex">\(x &lt; 0, y = 0\)</span>. (a) Find the speed the selector transmits. (b) Two isotopes of masses <span class="arithmatex">\(m_1, m_2\)</span> cross the selector; find the distance between the two points at which they strike the detector.
-- <strong>Ex 8.9</strong>: A straight conducting rod of length <span class="arithmatex">\(L\)</span> slides without friction along two horizontal rails a distance <span class="arithmatex">\(L\)</span> apart, in a uniform magnetic field <span class="arithmatex">\(B\)</span> perpendicular to the rails. A source maintains a steady current <span class="arithmatex">\(i = nqv_d A\)</span> (<span class="arithmatex">\(q &gt; 0\)</span>) in the rod. At the instant considered the rod moves along the rails with speed <span class="arithmatex">\(u\)</span> in the direction of the Ampère force. (a) Find the rate at which the Ampère force <span class="arithmatex">\(i\vec{L}\times\vec{B}\)</span> does work on the rod. (b) Each carrier moves with drift velocity <span class="arithmatex">\(\vec{v}_d\)</span> along the rod and with velocity <span class="arithmatex">\(\vec{u}\)</span> along the rails. Find the total rate at which the magnetic force does work on all the carriers in the rod, and reconcile it with your answer to (a).</p>
+<p><strong>Problem Statement:</strong></p>
+<ul>
+<li><strong>Ex 8.6</strong>: Uniform, time-independent fields <span class="arithmatex">\(\vec{E} = E\hat{z}\)</span> and <span class="arithmatex">\(\vec{B} = B\hat{z}\)</span> (<span class="arithmatex">\(E, B &gt; 0\)</span>) fill all of space. At <span class="arithmatex">\(t = 0\)</span> a particle (<span class="arithmatex">\(m, q &gt; 0\)</span>) is at the origin with <span class="arithmatex">\(\vec{v}(0) = v_\perp\hat{x} - u\hat{z}\)</span> (<span class="arithmatex">\(v_\perp, u &gt; 0\)</span>). (a) Find the position and velocity of the particle at the first time <span class="arithmatex">\(t_* &gt; 0\)</span> at which it returns to the plane <span class="arithmatex">\(z = 0\)</span>. (b) Find the values of <span class="arithmatex">\(E\)</span> for which it returns to the origin itself at that moment.</li>
+<li><strong>Ex 8.7</strong>: Uniform fields <span class="arithmatex">\(\vec{E} = E\hat{x}\)</span> and <span class="arithmatex">\(\vec{B} = B\hat{z}\)</span> (<span class="arithmatex">\(E, B &gt; 0\)</span>) fill all of space. At <span class="arithmatex">\(t = 0\)</span> a particle (<span class="arithmatex">\(m, q \neq 0\)</span>) is released from rest at the origin. (a) Find the average velocity over one cyclotron period <span class="arithmatex">\(T = 2\pi m/(|q|B)\)</span>, and show it is the same for every <span class="arithmatex">\(q\)</span> and <span class="arithmatex">\(m\)</span>. (b) Find the largest value of <span class="arithmatex">\(|x|\)</span> that the particle reaches, and state for which sign of <span class="arithmatex">\(q\)</span> it moves toward <span class="arithmatex">\(+x\)</span>.</li>
+<li><strong>Ex 8.8</strong>: A beam of positive ions (<span class="arithmatex">\(q &gt; 0\)</span>) travels along <span class="arithmatex">\(-\hat{y}\)</span> into a velocity selector with <span class="arithmatex">\(\vec{E}_1 = E_1\hat{x}\)</span> and <span class="arithmatex">\(\vec{B}_1 = B_1\hat{z}\)</span> (<span class="arithmatex">\(E_1, B_1 &gt; 0\)</span>). Undeflected ions pass through a slit at the origin into a second region with uniform <span class="arithmatex">\(\vec{B}_2 = B_2\hat{z}\)</span> (<span class="arithmatex">\(B_2 &gt; 0\)</span>), turn through a half circle, and strike a detector on <span class="arithmatex">\(x &lt; 0, y = 0\)</span>. (a) Find the speed the selector transmits. (b) Two isotopes of masses <span class="arithmatex">\(m_1, m_2\)</span> cross the selector; find the distance between the two points at which they strike the detector.</li>
+<li><strong>Ex 8.9</strong>: A straight conducting rod of length <span class="arithmatex">\(L\)</span> slides without friction along two horizontal rails a distance <span class="arithmatex">\(L\)</span> apart, in a uniform magnetic field <span class="arithmatex">\(B\)</span> perpendicular to the rails. A source maintains a steady current <span class="arithmatex">\(i = nqv_d A\)</span> (<span class="arithmatex">\(q &gt; 0\)</span>) in the rod. At the instant considered the rod moves along the rails with speed <span class="arithmatex">\(u\)</span> in the direction of the Ampère force. (a) Find the rate at which the Ampère force <span class="arithmatex">\(i\vec{L}\times\vec{B}\)</span> does work on the rod. (b) Each carrier moves with drift velocity <span class="arithmatex">\(\vec{v}_d\)</span> along the rod and with velocity <span class="arithmatex">\(\vec{u}\)</span> along the rails. Find the total rate at which the magnetic force does work on all the carriers in the rod, and reconcile it with your answer to (a).</li>
+</ul>
 <hr />
 <p><strong>中文解析：</strong></p>
 <p><strong>1. 平行电磁场中的折返运动与重回原点条件（Exercise 8.6）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 沿 <span class="arithmatex">\(z\)</span> 方向粒子受恒定电场力，加速度为 <span class="arithmatex">\(a_z = \frac{qE}{m} &gt; 0\)</span>，初速度为 <span class="arithmatex">\(v_z(0) = -u\)</span>。由 <span class="arithmatex">\(z(t) = -ut + \frac{1}{2}a_z t^2 = 0\)</span> 解得首次返回 <span class="arithmatex">\(z = 0\)</span> 平面的时刻为：
-  $$
-  t_* = \frac{2u}{a_z} = \frac{2mu}{qE}, \qquad \text{此时 } v_z(t_<em>) = -u + a_z t_</em> = +u
-  $$
-  在 <span class="arithmatex">\(xy\)</span> 平面内，初速度为 <span class="arithmatex">\(v_\perp\hat{x}\)</span>，初始洛伦兹力为 <span class="arithmatex">\(qv_\perp B(\hat{x}\times\hat{z}) = -qv_\perp B\hat{y}\)</span>，故粒子在 <span class="arithmatex">\(xy\)</span> 平面内绕圆心 <span class="arithmatex">\((0, -R, 0)\)</span>（其中 <span class="arithmatex">\(R = \frac{mv_\perp}{qB}\)</span>）以角频率 <span class="arithmatex">\(\omega = \frac{qB}{m}\)</span> 作顺时针匀速圆周运动：<span class="arithmatex">\(v_x(t) = v_\perp\cos(\omega t), \ v_y(t) = -v_\perp\sin(\omega t)\)</span>，<span class="arithmatex">\(x(t) = R\sin(\omega t), \ y(t) = R(\cos(\omega t) - 1)\)</span>。
-  将 <span class="arithmatex">\(t_* = \frac{2mu}{qE}\)</span> 代入（记旋转角 <span class="arithmatex">\(\theta_* = \omega t_* = \frac{2Bu}{E}\)</span>），得到该时刻的位置与速度矢量：
-  $$
-  \vec{r}(t_<em>) = \frac{mv_\perp}{qB}\left[ \sin\left(\frac{2Bu}{E}\right)\hat{x} + \left(\cos\left(\frac{2Bu}{E}\right) - 1\right)\hat{y} \right]
-  $$
-  $$
-  \vec{v}(t_</em>) = v_\perp\cos\left(\frac{2Bu}{E}\right)\hat{x} - v_\perp\sin\left(\frac{2Bu}{E}\right)\hat{y} + u\hat{z}
-  $$</li>
-<li><strong>(b)</strong> 要使粒子在 <span class="arithmatex">\(t_*\)</span> 时刻恰好回到原点 <span class="arithmatex">\((0, 0, 0)\)</span>，要求在 <span class="arithmatex">\(t_*\)</span> 时间内粒子在 <span class="arithmatex">\(xy\)</span> 平面内刚好完成整数圈回旋，即 <span class="arithmatex">\(\theta_* = \omega t_* = 2n\pi \ (n = 1, 2, 3, \dots)\)</span>：
-  $$
-  \frac{2Bu}{E} = 2n\pi \implies E = \frac{Bu}{n\pi}, \qquad n = 1, 2, 3, \dots
-  $$</li>
+<li><strong>(a)</strong> 沿 <span class="arithmatex">\(z\)</span> 方向粒子受恒定电场力，加速度为 <span class="arithmatex">\(a_z = \frac{qE}{m} &gt; 0\)</span>，初速度为 <span class="arithmatex">\(v_z(0) = -u\)</span>。由 <span class="arithmatex">\(z(t) = -ut + \frac{1}{2}a_z t^2 = 0\)</span> 解得首次返回 <span class="arithmatex">\(z = 0\)</span> 平面的时刻为：</li>
 </ul>
+<div class="arithmatex">\[
+t_* = \frac{2u}{a_z} = \frac{2mu}{qE}, \qquad \text{此时 } v_z(t_*) = -u + a_z t_* = +u
+\]</div>
+<p>在 <span class="arithmatex">\(xy\)</span> 平面内，初速度为 <span class="arithmatex">\(v_\perp\hat{x}\)</span>，初始洛伦兹力为 <span class="arithmatex">\(qv_\perp B(\hat{x}\times\hat{z}) = -qv_\perp B\hat{y}\)</span>，故粒子在 <span class="arithmatex">\(xy\)</span> 平面内绕圆心 <span class="arithmatex">\((0, -R, 0)\)</span>（其中 <span class="arithmatex">\(R = \frac{mv_\perp}{qB}\)</span>）以角频率 <span class="arithmatex">\(\omega = \frac{qB}{m}\)</span> 作顺时针匀速圆周运动：<span class="arithmatex">\(v_x(t) = v_\perp\cos(\omega t), \ v_y(t) = -v_\perp\sin(\omega t)\)</span>，<span class="arithmatex">\(x(t) = R\sin(\omega t), \ y(t) = R(\cos(\omega t) - 1)\)</span>。
+  将 <span class="arithmatex">\(t_* = \frac{2mu}{qE}\)</span> 代入（记旋转角 <span class="arithmatex">\(\theta_* = \omega t_* = \frac{2Bu}{E}\)</span>），得到该时刻的位置与速度矢量：</p>
+<div class="arithmatex">\[
+\vec{r}(t_*) = \frac{mv_\perp}{qB}\left[ \sin\left(\frac{2Bu}{E}\right)\hat{x} + \left(\cos\left(\frac{2Bu}{E}\right) - 1\right)\hat{y} \right]
+\]</div>
+<div class="arithmatex">\[
+\vec{v}(t_*) = v_\perp\cos\left(\frac{2Bu}{E}\right)\hat{x} - v_\perp\sin\left(\frac{2Bu}{E}\right)\hat{y} + u\hat{z}
+\]</div>
+<ul>
+<li><strong>(b)</strong> 要使粒子在 <span class="arithmatex">\(t_*\)</span> 时刻恰好回到原点 <span class="arithmatex">\((0, 0, 0)\)</span>，要求在 <span class="arithmatex">\(t_*\)</span> 时间内粒子在 <span class="arithmatex">\(xy\)</span> 平面内刚好完成整数圈回旋，即 <span class="arithmatex">\(\theta_* = \omega t_* = 2n\pi \ (n = 1, 2, 3, \dots)\)</span>：</li>
+</ul>
+<div class="arithmatex">\[
+\frac{2Bu}{E} = 2n\pi \implies E = \frac{Bu}{n\pi}, \qquad n = 1, 2, 3, \dots
+\]</div>
 <hr />
 <p><strong>2. 正交电磁场中摆线运动的周期平均速度与最大横向位移（Exercise 8.7）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 由 §2.2（Example 8.1）的解，设带符号的 <span class="arithmatex">\(\omega = \frac{qB}{m}\)</span>，则 <span class="arithmatex">\(v_x(t) = \frac{E}{B}\sin(\omega t)\)</span>，<span class="arithmatex">\(v_y(t) = \frac{E}{B}(\cos(\omega t) - 1)\)</span>。在一个完整回旋周期 <span class="arithmatex">\(T = \frac{2\pi}{|\omega|} = \frac{2\pi m}{|q|B}\)</span> 内，<span class="arithmatex">\(\sin(\omega t)\)</span> 与 <span class="arithmatex">\(\cos(\omega t)\)</span> 的积分平均值均为零，因此平均速度为：
-  $$
-  \langle\vec{v}\rangle = \frac{1}{T}\int_0^T \vec{v}(t)\,dt = -\frac{E}{B}\hat{y} = \frac{\vec{E}\times\vec{B}}{B^2}
-  $$
-  它仅由外场 <span class="arithmatex">\(E, B\)</span> 决定，对任何电荷 <span class="arithmatex">\(q\)</span>（无论正负）和质量 <span class="arithmatex">\(m\)</span> 均完全相同。</li>
-<li><strong>(b)</strong> 对 <span class="arithmatex">\(v_x(t)\)</span> 积分得 <span class="arithmatex">\(x(t) = \frac{E}{\omega B}(1 - \cos(\omega t)) = \frac{mE}{qB^2}(1 - \cos(\omega t))\)</span>。
-  当 <span class="arithmatex">\(\cos(\omega t) = -1\)</span> 时，<span class="arithmatex">\(|x|\)</span> 达到最大值：
-  $$
-  |x|_{\max} = \frac{2mE}{|q|B^2}
-  $$
-  由于 <span class="arithmatex">\(1 - \cos(\omega t) \ge 0\)</span>，当 <strong><span class="arithmatex">\(q &gt; 0\)</span>（正电荷）</strong>时，<span class="arithmatex">\(x(t) \ge 0\)</span>，粒子向 <span class="arithmatex">\(+x\)</span> 方向偏移运动。</li>
+<li><strong>(a)</strong> 由 §2.2（Example 8.1）的解，设带符号的 <span class="arithmatex">\(\omega = \frac{qB}{m}\)</span>，则 <span class="arithmatex">\(v_x(t) = \frac{E}{B}\sin(\omega t)\)</span>，<span class="arithmatex">\(v_y(t) = \frac{E}{B}(\cos(\omega t) - 1)\)</span>。在一个完整回旋周期 <span class="arithmatex">\(T = \frac{2\pi}{|\omega|} = \frac{2\pi m}{|q|B}\)</span> 内，<span class="arithmatex">\(\sin(\omega t)\)</span> 与 <span class="arithmatex">\(\cos(\omega t)\)</span> 的积分平均值均为零，因此平均速度为：</li>
 </ul>
+<div class="arithmatex">\[
+\langle\vec{v}\rangle = \frac{1}{T}\int_0^T \vec{v}(t)\,dt = -\frac{E}{B}\hat{y} = \frac{\vec{E}\times\vec{B}}{B^2}
+\]</div>
+<p>它仅由外场 <span class="arithmatex">\(E, B\)</span> 决定，对任何电荷 <span class="arithmatex">\(q\)</span>（无论正负）和质量 <span class="arithmatex">\(m\)</span> 均完全相同。</p>
+<ul>
+<li><strong>(b)</strong> 对 <span class="arithmatex">\(v_x(t)\)</span> 积分得 <span class="arithmatex">\(x(t) = \frac{E}{\omega B}(1 - \cos(\omega t)) = \frac{mE}{qB^2}(1 - \cos(\omega t))\)</span>。
+  当 <span class="arithmatex">\(\cos(\omega t) = -1\)</span> 时，<span class="arithmatex">\(|x|\)</span> 达到最大值：</li>
+</ul>
+<div class="arithmatex">\[
+|x|_{\max} = \frac{2mE}{|q|B^2}
+\]</div>
+<p>由于 <span class="arithmatex">\(1 - \cos(\omega t) \ge 0\)</span>，当 <strong><span class="arithmatex">\(q &gt; 0\)</span>（正电荷）</strong>时，<span class="arithmatex">\(x(t) \ge 0\)</span>，粒子向 <span class="arithmatex">\(+x\)</span> 方向偏移运动。</p>
 <hr />
 <p><strong>3. 速度选择器（Velocity Selector）与质谱仪（Mass Spectrometer）同位素分离（Exercise 8.8）</strong>：</p>
 <ul>
-<li><strong>(a)</strong> 正离子沿 <span class="arithmatex">\(-\hat{y}\)</span> 进入速度选择器（<span class="arithmatex">\(\vec{v} = -v\hat{y}\)</span>），所受电场力为 <span class="arithmatex">\(+qE_1\hat{x}\)</span>，洛伦兹力为 <span class="arithmatex">\(q(-v\hat{y})\times(B_1\hat{z}) = -qvB_1\hat{x}\)</span>。不偏转通过狭缝要求二力平衡：
-  $$
-  qE_1 - qvB_1 = 0 \implies v = \frac{E_1}{B_1} \qquad (\text{与离子的质量 } m \text{ 和电荷 } q \text{ 均无关})
-  $$</li>
-<li><strong>(b)</strong> 进入只有匀强磁场 <span class="arithmatex">\(\vec{B}_2 = B_2\hat{z}\)</span> 的第二区域后，质量为 <span class="arithmatex">\(m_i\)</span> 的同位素向左偏转（<span class="arithmatex">\(-x\)</span> 方向）作半圆周运动，打在探测器平面 <span class="arithmatex">\(y = 0\)</span> 上的位置距原点（狭缝）的距离等于圆轨道直径 <span class="arithmatex">\(D_i = 2R_i = \frac{2m_i v}{qB_2}\)</span>。因此两种同位素落点之间的距离为：
-  $$
-  \Delta x = |D_1 - D_2| = \frac{2|m_1 - m_2|v}{qB_2} = \frac{2|m_1 - m_2|E_1}{q B_1 B_2}
-  $$</li>
+<li><strong>(a)</strong> 正离子沿 <span class="arithmatex">\(-\hat{y}\)</span> 进入速度选择器（<span class="arithmatex">\(\vec{v} = -v\hat{y}\)</span>），所受电场力为 <span class="arithmatex">\(+qE_1\hat{x}\)</span>，洛伦兹力为 <span class="arithmatex">\(q(-v\hat{y})\times(B_1\hat{z}) = -qvB_1\hat{x}\)</span>。不偏转通过狭缝要求二力平衡：</li>
 </ul>
+<div class="arithmatex">\[
+qE_1 - qvB_1 = 0 \implies v = \frac{E_1}{B_1} \qquad (\text{与离子的质量 } m \text{ 和电荷 } q \text{ 均无关})
+\]</div>
+<ul>
+<li><strong>(b)</strong> 进入只有匀强磁场 <span class="arithmatex">\(\vec{B}_2 = B_2\hat{z}\)</span> 的第二区域后，质量为 <span class="arithmatex">\(m_i\)</span> 的同位素向左偏转（<span class="arithmatex">\(-x\)</span> 方向）作半圆周运动，打在探测器平面 <span class="arithmatex">\(y = 0\)</span> 上的位置距原点（狭缝）的距离等于圆轨道直径 <span class="arithmatex">\(D_i = 2R_i = \frac{2m_i v}{qB_2}\)</span>。因此两种同位素落点之间的距离为：</li>
+</ul>
+<div class="arithmatex">\[
+\Delta x = |D_1 - D_2| = \frac{2|m_1 - m_2|v}{qB_2} = \frac{2|m_1 - m_2|E_1}{q B_1 B_2}
+\]</div>
 <hr />
 <p><strong>4. 导轨滑杆模型：宏观安培力做功与微观洛伦兹力不做功的调和（Exercise 8.9，深度概念压轴题）</strong>：</p>
 <ul>
 <li><strong>(a) 宏观安培力对滑杆做功的功率</strong>：
-  滑杆受宏观安培力大小为 <span class="arithmatex">\(F_{\text{Amp}} = iLB\)</span>，方向与滑杆沿导轨的运动速度 <span class="arithmatex">\(\vec{u}\)</span> 相同。因此安培力对滑杆做功的功率（机械功率）为：
-  $$
-  P_{\text{mech}} = F_{\text{Amp}} u = iLBu
-  $$</li>
-<li><strong>(b) 微观洛伦兹力对所有载流子做功的总功率及佯谬调和</strong>：
-  每个正载流子 <span class="arithmatex">\(q &gt; 0\)</span> 同时具有沿导杆方向的漂移速度 <span class="arithmatex">\(\vec{v}_d\)</span> 和随导杆沿导轨运动的速度 <span class="arithmatex">\(\vec{u}\)</span>（二者相互垂直：<span class="arithmatex">\(\vec{v}_d \perp \vec{u}\)</span>），故载流子的总速度为 <span class="arithmatex">\(\vec{v}_{\text{tot}} = \vec{v}_d + \vec{u}\)</span>。
-  对应的微观洛伦兹力 <span class="arithmatex">\(\vec{F}_B = q(\vec{v}_d + \vec{u})\times\vec{B}\)</span> 可分解为两个正交分量：</li>
-<li><strong>沿导轨方向的分量</strong> <span class="arithmatex">\(\vec{F}_{\parallel\text{rail}} = q\vec{v}_d\times\vec{B}\)</span>（大小为 <span class="arithmatex">\(qv_d B\)</span>，与导杆速度 <span class="arithmatex">\(\vec{u}\)</span> 同向）：该分量通过霍尔侧面挤压传递给导杆晶格，宏观上表现为推动导杆前进的安培力，其做功功率为：
-     $$
-     P_{\text{rail}} = N(qv_d B)u = (nAL)qv_d Bu = (nqv_d A)LBu = +iLBu
-     $$</li>
-<li><strong>沿导杆方向的分量</strong> <span class="arithmatex">\(\vec{F}_{\parallel\text{rod}} = q\vec{u}\times\vec{B}\)</span>（大小为 <span class="arithmatex">\(quB\)</span>，方向与载流子漂移速度 <span class="arithmatex">\(\vec{v}_d\)</span> <strong>相反</strong>，即下一章的动生反电动势）：该分量阻碍载流子沿导杆的漂移运动，对载流子做<strong>负功</strong>，功率为：
-     $$
-     P_{\text{rod}} = N(-quB)v_d = -(nAL)quBv_d = -(nqv_d A)LBu = -iLBu
-     $$
-  将两部分相加，<strong>微观洛伦兹力对所有载流子做功的总功率恒等于零</strong>：
-  $$
-  P_{\text{total magnetic}} = P_{\text{rail}} + P_{\text{rod}} = +iLBu - iLBu = 0
-  $$
-  <strong>物理本质调和</strong>：由于 <span class="arithmatex">\(\vec{F}_B \perp \vec{v}_{\text{tot}}\)</span>，<strong>磁场本身绝不提供任何能量（总做功恒为零）</strong>！在这里，磁场扮演了一个纯粹的<strong>“能量中转站 / 换向器”</strong>：外部维持恒定电流 <span class="arithmatex">\(i\)</span> 的电源必须克服沿杆反向的磁力分量 <span class="arithmatex">\(quB\)</span>（反电动势 <span class="arithmatex">\(BLu\)</span>）额外输出电功率 <span class="arithmatex">\(P_{\text{source}} = iLBu\)</span>（通过 <span class="arithmatex">\(P_{\text{rod}} = -iLBu\)</span> 输入系统），而磁场通过另一个正交分量 <span class="arithmatex">\(P_{\text{rail}} = +iLBu\)</span> 将这部分由电源提供的电能一分不少地转化为了导杆宏观运动的机械能！</li>
+  滑杆受宏观安培力大小为 <span class="arithmatex">\(F_{\text{Amp}} = iLB\)</span>，方向与滑杆沿导轨的运动速度 <span class="arithmatex">\(\vec{u}\)</span> 相同。因此安培力对滑杆做功的功率（机械功率）为：</li>
 </ul>
+<div class="arithmatex">\[
+P_{\text{mech}} = F_{\text{Amp}} u = iLBu
+\]</div>
+<ul>
+<li>
+<p><strong>(b) 微观洛伦兹力对所有载流子做功的总功率及佯谬调和</strong>：
+  每个正载流子 <span class="arithmatex">\(q &gt; 0\)</span> 同时具有沿导杆方向的漂移速度 <span class="arithmatex">\(\vec{v}_d\)</span> 和随导杆沿导轨运动的速度 <span class="arithmatex">\(\vec{u}\)</span>（二者相互垂直：<span class="arithmatex">\(\vec{v}_d \perp \vec{u}\)</span>），故载流子的总速度为 <span class="arithmatex">\(\vec{v}_{\text{tot}} = \vec{v}_d + \vec{u}\)</span>。
+  对应的微观洛伦兹力 <span class="arithmatex">\(\vec{F}_B = q(\vec{v}_d + \vec{u})\times\vec{B}\)</span> 可分解为两个正交分量：</p>
+</li>
+<li>
+<p><strong>沿导轨方向的分量</strong> <span class="arithmatex">\(\vec{F}_{\parallel\text{rail}} = q\vec{v}_d\times\vec{B}\)</span>（大小为 <span class="arithmatex">\(qv_d B\)</span>，与导杆速度 <span class="arithmatex">\(\vec{u}\)</span> 同向）：该分量通过霍尔侧面挤压传递给导杆晶格，宏观上表现为推动导杆前进的安培力，其做功功率为：</p>
+</li>
+</ul>
+<div class="arithmatex">\[
+P_{\text{rail}} = N(qv_d B)u = (nAL)qv_d Bu = (nqv_d A)LBu = +iLBu
+\]</div>
+<ol>
+<li><strong>沿导杆方向的分量</strong> <span class="arithmatex">\(\vec{F}_{\parallel\text{rod}} = q\vec{u}\times\vec{B}\)</span>（大小为 <span class="arithmatex">\(quB\)</span>，方向与载流子漂移速度 <span class="arithmatex">\(\vec{v}_d\)</span> <strong>相反</strong>，即下一章的动生反电动势）：该分量阻碍载流子沿导杆的漂移运动，对载流子做<strong>负功</strong>，功率为：</li>
+</ol>
+<div class="arithmatex">\[
+P_{\text{rod}} = N(-quB)v_d = -(nAL)quBv_d = -(nqv_d A)LBu = -iLBu
+\]</div>
+<p>将两部分相加，<strong>微观洛伦兹力对所有载流子做功的总功率恒等于零</strong>：</p>
+<div class="arithmatex">\[
+P_{\text{total magnetic}} = P_{\text{rail}} + P_{\text{rod}} = +iLBu - iLBu = 0
+\]</div>
+<p><strong>物理本质调和</strong>：由于 <span class="arithmatex">\(\vec{F}_B \perp \vec{v}_{\text{tot}}\)</span>，<strong>磁场本身绝不提供任何能量（总做功恒为零）</strong>！在这里，磁场扮演了一个纯粹的<strong>“能量中转站 / 换向器”</strong>：外部维持恒定电流 <span class="arithmatex">\(i\)</span> 的电源必须克服沿杆反向的磁力分量 <span class="arithmatex">\(quB\)</span>（反电动势 <span class="arithmatex">\(BLu\)</span>）额外输出电功率 <span class="arithmatex">\(P_{\text{source}} = iLBu\)</span>（通过 <span class="arithmatex">\(P_{\text{rod}} = -iLBu\)</span> 输入系统），而磁场通过另一个正交分量 <span class="arithmatex">\(P_{\text{rail}} = +iLBu\)</span> 将这部分由电源提供的电能一分不少地转化为了导杆宏观运动的机械能！</p>
 </details>
 
 
