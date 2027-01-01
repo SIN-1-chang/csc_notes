@@ -23,6 +23,7 @@
 - **朴素递归的灾难（Trouble-maker: Explosive redundant calculations）**：
   若直接将递推式写为递归函数 `return Fib(N - 1) + Fib(N - 2);`，在计算 `Fib(N - 1)` 的过程中已经完整算出了 `Fib(N - 2)`，但返回后又会为右侧分支重新递归计算一遍 `Fib(N - 2)`（例如算 $F_6$ 时，$F_2$ 被重复计算了 $5$ 次）。
   设调用次数为 $T(N)$，则 $T(N) \ge T(N - 1) + T(N - 2) \implies T(N) \ge F(N) \approx \frac{1}{\sqrt{5}}\left(\frac{1+\sqrt{5}}{2}\right)^N$，时间复杂度呈**指数级爆炸**！
+
 - **动态规划解法（自底向上迭代填表与滚动变量优化）**：
   从小到大依次计算 $F(2), F(3), \dots, F(N)$，由于每次计算只需用到最近算出的前两项 `Last`（$F(i-1)$）和 `NextToLast`（$F(i-2)$），只需维护两个变量即可在 **$T(N) = O(N)$ 时间、$O(1)$ 空间**内完成计算：
 
@@ -56,7 +57,9 @@ int Fibonacci(int N) {
 - **四步法设计 DP（$O(n)$ 时间 + $O(n)$ 空间）**：
   1. **刻画最优子结构**：若到达第 `stage` 阶段（位于装配线 `line`）的路径是最快的，那么它前半段到达第 `stage - 1` 阶段（位于 `line` 或 `1 - line`）的子路径也必定是到达该前置状态的最快路径！（*An optimal solution contains an optimal solution of a sub-problem*，可通过剪切-粘贴 Cut-and-paste 反证法证明：若前置子路径不是最快，替换为更快的前置子路径会使全路径更快，矛盾）。
   2. **定义状态与递推方程**：设 `f[line][stage]` 表示完成第 `stage` 阶段且当前位于第 `line`（$\in \{0, 1\}$）条装配线时的最少总耗时；用 `L[line][stage]` 记录该状态的前一步来自哪条装配线：
-     $$f[\text{line}][\text{stage}] = \min\begin{cases} f[\text{line}][\text{stage}-1] + t_{\text{process}}[\text{line}][\text{stage}-1] & (\text{留在原线 }\text{stay}) \\ f[1-\text{line}][\text{stage}-1] + t_{\text{transit}}[1-\text{line}][\text{stage}-1] & (\text{从另一线转来 }\text{move}) \end{cases}$$
+
+$$f[\text{line}][\text{stage}] = \min\begin{cases} f[\text{line}][\text{stage}-1] + t_{\text{process}}[\text{line}][\text{stage}-1] & (\text{留在原线 }\text{stay}) \\ f[1-\text{line}][\text{stage}-1] + t_{\text{transit}}[1-\text{line}][\text{stage}-1] & (\text{从另一线转来 }\text{move}) \end{cases}$$
+
   3. **按 `stage = 1 .. n` 顺序填表并重构最优路径（Slide 16 完整代码）**：
 
 ```c
@@ -96,6 +99,7 @@ for (stage = n; stage > 0; stage--) {
 
 !!! warning "思考题（Discussion 11）：什么时候不能直接应用动态规划（When CAN'T we apply DP）？"
     **当子问题之间存在“历史依赖性（History-dependency）”从而破坏无后效性/最优子结构时！**
+
     - **典型反例 1（带历史路径约束的装配线，Slide 17 & 习题 8.5(2)）**：如果在装配线问题中增加一条全局历史规则：“凡是在第 1 阶段走了 `0` 号线的产品，由于某种物理损耗，在最后一个阶段享有特权（或被禁止从 `0` 号线换到 `1` 号线）”。此时，子问题不仅取决于当前到达了哪个节点 `(line, stage)`，还依赖于**过去是如何走到这里的（历史轨迹）**！单纯的状态 `f[line][stage]` 不再满足最优子结构（消除较浅层的历史依赖需要将历史信息扩充进状态维度，如改为三维状态 `f[line][stage][first_line]`）。
     - **典型反例 2（图中的无权最长简单路径问题 Longest Simple Path）**：虽然“最短路径”满足最优子结构，但“**最长简单路径**（要求不能重复经过顶点）”完全不满足最优子结构！因为两段局部最长简单路径拼在一起极大可能会共享内部顶点从而形成环（违背“简单路径”约束），子问题之间高度历史耦合（实际上最长简单路径是 **NP-Complete** 问题）。
 
@@ -110,12 +114,15 @@ for (stage = n; stage > 0; stage--) {
 **1. 问题背景与卡特兰数（Catalan Number）枚举爆炸（PPT Slides 4–5）**
 
 矩阵乘法满足结合律，但不同的加括号计算顺序会导致标量乘法次数相差悬殊（设矩阵 $P_{p \times q}$ 与 $Q_{q \times r}$ 相乘需执行 $p \cdot q \cdot r$ 次标量乘法）。
+
 - **课堂算例**：给定四个矩阵：$M_{1\,[10\times 20]}, \ M_{2\,[20\times 50]}, \ M_{3\,[50\times 1]}, \ M_{4\,[1\times 100]}$：
   - 若按 $M_1 * (M_2 * (M_3 * M_4))$ 顺序计算：总乘法次数为 $50\times 1\times 100 + 20\times 50\times 100 + 10\times 20\times 100 = \mathbf{125,000}$ 次；
   - 若按 $(M_1 * (M_2 * M_3)) * M_4$ 顺序计算：总乘法次数仅为 $20\times 50\times 1 + 10\times 20\times 1 + 10\times 1\times 100 = \mathbf{2,200}$ 次！（相差超過 $56$ 倍）。
 - **为什么不能暴力枚举所有加括号方式？**
   设对 $n$ 个矩阵的乘积 $M_1 \cdot M_2 \cdots M_n$ 共有 $b_n$ 种不同的完全加括号方式（其中 $b_1 = 1, \ b_2 = 1, \ b_3 = 2, \ b_4 = 5$）。若最后一次乘法发生在第 $i$ 个矩阵之后（即 $(M_1\cdots M_i) \cdot (M_{i+1}\cdots M_n)$），则左半部分有 $b_i$ 种加括号法，右半部分有 $b_{n-i}$ 种加括号法。因此 $b_n$ 满足**卡特兰数（Catalan Number）递推关系**：
-  $$b_n = \sum_{i=1}^{n-1} b_i b_{n-i} = \frac{1}{n}\binom{2n-2}{n-1} = O\left(\frac{4^n}{n\sqrt{n}}\right)$$
+
+$$b_n = \sum_{i=1}^{n-1} b_i b_{n-i} = \frac{1}{n}\binom{2n-2}{n-1} = O\left(\frac{4^n}{n\sqrt{n}}\right)$$
+
   方案数随 $n$ 呈指数级增长，暴力穷举完全不可行。
 
 **2. 状态转移方程与 $O(N^3)$ 填表算法（PPT Slides 5–6）**
@@ -165,6 +172,7 @@ $$T(N) = \sum_{i=1}^N p_i \cdot (1 + d_i)$$
 **2. 最优子结构与状态转移方程推导**
 
 考察由连续单词子集 $w_i, \dots, w_j \ (i \le j)$ 构成的局部最优二叉搜索树 $T_{ij}$，定义三个核心量（约定当 $j < i$ 空树时，$c_{ij} = 0$）：
+
 - $w_{ij} = \sum_{k=i}^j p_k$：子区间 $[i, j]$ 内所有单词的概率权重之和（Weight of $T_{ij}$）；
 - $r_{ij}$：最优子树 $T_{ij}$ 选定的根节点下标（Root of $T_{ij}$）；
 - $c_{ij}$：最优子树 $T_{ij}$ 的最小期望代价（Cost of $T_{ij}$）。
@@ -208,11 +216,15 @@ $$c_{ij} = \min_{i \le l \le j} \big\{ w_{ij} + c_{i, l-1} + c_{l+1, j} \big\} =
 1. **四边形不等式与最优根单调性定理（Monotonicity of Optimal Roots）**：
    由于区间权重和 $w_{ij} = \sum_{t=i}^j p_t$ 满足**区间包含单调性**（当 $[b, c] \subseteq [a, d]$ 时 $w_{bc} \le w_{ad}$）和**四边形不等式**（Quadrangle Inequality：对 $a \le b \le c \le d$，有 $w_{ac} + w_{bd} \le w_{ad} + w_{bc}$，此处实际上取等号），可以归纳证明最优代价表 $c_{ij}$ 也满足四边形不等式，进而推出子区间的最优根下标 $r_{ij}$ 具有**决策单调性**：
    **当区间向右扩展一个单词（$j \to j+1$）或从左端删去一个单词（$i \to i+1$）时，最优根的位置绝不会向左倒退**！即恒有：
-   $$r_{i, j-1} \le r_{i, j} \le r_{i+1, j}$$
+
+$$r_{i, j-1} \le r_{i, j} \le r_{i+1, j}$$
+
 2. **收缩枚举范围实现 $O(N^2)$ 复杂度**：
    在计算区间 $[i, j]$（设长度 $j - i = k$）的最优根时，我们不再需要盲目枚举 $l \in [i, j]$ 的全部 $k+1$ 个位置，而是**只需在上一层已算出的两个子区间最优根之间枚举：令 $l$ 从 $r_{i, j-1}$ 遍历到 $r_{i+1, j}$ 即可**！
    对同一长度 $k$ 的所有区间求和，内层循环的枚举次数构成**望远镜相消和（Telescoping sum）**：
-   $$\sum_{i=1}^{N-k} \big(r_{i+1, i+k} - r_{i, i+k-1} + 1\big) = r_{N-k+1, N} - r_{1, k} + (N - k) \le 2N = O(N)$$
+
+$$\sum_{i=1}^{N-k} \big(r_{i+1, i+k} - r_{i, i+k-1} + 1\big) = r_{N-k+1, N} - r_{1, k} + (N - k) \le 2N = O(N)$$
+
    每条对角线所有格子的内层循环加起来总共才执行 $O(N)$ 次，共有 $N$ 条对角线，因此总时间复杂度从 $O(N^3)$ 直接降至 **$O(N^2)$**！
 
 </details>
@@ -228,17 +240,21 @@ $$c_{ij} = \min_{i \le l \le j} \big\{ w_{ij} + c_{i, l-1} + c_{l+1, j} \big\} =
 
 - **Method 1（对每个顶点运行一次单源最短路算法）**：
   若边权非负，运行 $|V|$ 次线性扫描版 Dijkstra 耗时 $O(|V|^3)$（用二叉堆优化为 $O(|V||E|\log|V|)$，用斐波那契堆为 $O(|V|^2\log|V| + |V||E|)$，在**稀疏图 Sparse graph** 上很快）；若有负权边，运行 $|V|$ 次 Bellman-Ford 耗时 $O(|V|^2|E|)$，在稠密图上高达 $O(|V|^4)$。
+
 - **Method 2：Floyd-Warshall 动态规划算法（在稠密图 Dense graph 上极快，且支持负权边）**：
   **核心状态定义**：定义 **$D^k[i][j]$** 为从顶点 $i$ 到顶点 $j$、且**路径上所有中间内部顶点（Intermediate vertices，不含起点 $i$ 和终点 $j$）的编号均不超过 $k$（即内部顶点 $\in \{0, 1, \dots, k\}$）**的所有路径中的最短长度。
+
   - **初值（$k = -1$）**：不允许经过任何中间顶点，$D^{-1}[i][j] = \text{Cost}[i][j]$（即邻接矩阵 $A[i][j]$：有直接边则为边权，$i=j$ 时为 $0$，无边则为 $+\infty$）；
   - **状态转移（从 $D^{k-1}$ 递推 $D^k$，$k = 0, 1, \dots, N-1$）**：
     当新允许使用编号为 $k$ 的顶点作为中转点时，从 $i$ 到 $j$（中间顶点 $\le k$）的最短路径只有两种可能：
     ① **不经过顶点 $k$**：最短长度仍为 $D^{k-1}[i][j]$；
     ② **经过顶点 $k$**（在无负环图中简单路径至多经过 $k$ 一次）：路径在 $k$ 处拆分为 $i \to k$ 和 $k \to j$ 两段，每段内部顶点均 $\le k-1$，长度为 $D^{k-1}[i][k] + D^{k-1}[k][j]$。
     因此递推方程为：
-    $$
-    D^k[i][j] = \min\Big\{ D^{k-1}[i][j], \ \ D^{k-1}[i][k] + D^{k-1}[k][j] \Big\}, \qquad k = 0, 1, \dots, N-1
-    $$
+
+$$
+D^k[i][j] = \min\Big\{ D^{k-1}[i][j], \ \ D^{k-1}[i][k] + D^{k-1}[k][j] \Big\}, \qquad k = 0, 1, \dots, N-1
+$$
+
     最终 $D^{N-1}[i][j]$ 即为允许经过任意顶点的全局最短路径长度！
 
 ```c
@@ -264,10 +280,13 @@ void AllPairs(TwoDimArray A, TwoDimArray D, TwoDimArray Path, int N) {
 ```
 
 !!! note "Floyd-Warshall 算法的三大核心考点（Slide 11 & 习题 8.13）"
+
     1. **负权边与负权环（Negative-cost cycles）检测**：
        Floyd-Warshall 算法在图中存在**负权边（Negative edge costs）但不存在负权环**时完全正确。如果图中存在负权环，如何检测？只需在算法运行中或结束后检查主对角线元素：**图中存在负权环当且仅当存在某个顶点 $i$ 使得 `D[i][i] < 0`**（从 $i$ 出发绕一圈回到 $i$ 总代价为负）！
+
     2. **为什么可以直接用单个二维数组 `D[i][j]` 原地覆盖更新（省去上标 $k$）？**
        因为在计算第 $k$ 轮时，`D[i][k]` 和 `D[k][j]` 在第 $k$ 轮中自身不会被修改（因为 $D[i][k] = \min(D[i][k], D[i][k] + D[k][k])$，只要无负环即 $D[k][k] \ge 0$，它就不会变），所以原地覆盖绝不会污染本轮所需的旧值。
+
     3. **三层循环的顺序 `k -> i -> j` 能否交换为 `i -> j -> k`？**
        **绝对不能**！$k$ 是动态规划的“阶段（Stage）”变量，必须放在最外层。若把 $k$ 放在最内层，在计算 `D[i][j]` 时所依赖的 `D[i][k]` 和 `D[k][j]` 尚未解锁更高编号的中转点（见习题 8.13 反例）。
 
@@ -279,11 +298,14 @@ void AllPairs(TwoDimArray A, TwoDimArray D, TwoDimArray Path, int N) {
 **1. Bellman-Ford 单源含负权边最短路算法（讲义 §8.6.1）**
 
 给定有向图 $G = (V, E)$（$n = |V|, \ m = |E|$）与源点 $s$：
+
 - **状态定义**：设 $D_k[v]$ 为从源点 $s$ 出发、**至多经过 $k$ 条边**到达顶点 $v$ 的最短路径长度（初值 $D_0[s] = 0$，其余 $D_0[v] = +\infty$）。
 - **状态转移**：
-  $$
-  D_k[v] = \min\left\{ D_{k-1}[v], \ \ \min_{(u, v) \in E}\big\{ D_{k-1}[u] + w(u, v) \big\} \right\}, \qquad k = 1, 2, \dots, n
-  $$
+
+$$
+D_k[v] = \min\left\{ D_{k-1}[v], \ \ \min_{(u, v) \in E}\big\{ D_{k-1}[u] + w(u, v) \big\} \right\}, \qquad k = 1, 2, \dots, n
+$$
+
 - **负环判定定理**：若图中不含从 $s$ 可达的负环，则任意最短简单路径至多包含 $n - 1$ 条边，故算到 $D_{n-1}$ 即已收敛。**图中不存在从 $s$ 可达的负环，当且仅当第 $n$ 轮没有任何距离被更新（即对所有 $v \in V$ 均有 $D_n[v] = D_{n-1}[v]$）**！时间复杂度为 $O(nm)$。
 
 ---
@@ -292,6 +314,7 @@ void AllPairs(TwoDimArray A, TwoDimArray D, TwoDimArray Path, int N) {
 
 **问题**：给定 $N$ 个互异键值（中序遍历唯一确定，故只需枚举树形与染色），一共能构造出多少棵合法的红黑树？
 **状态设计**：为了在拼接左右子树时验证红黑树的性质 4（红节点无红孩子）和性质 5（各路径黑节点数相同），子问题的状态必须同时记录三个维度：
+
 - $n$：子树的内部节点总数（$0 \le n \le N$）；
 - $h$：从子树根到 `NIL` 路径上的**黑色内部节点个数**（含子树根自身，不含 `NIL`；由红黑树高度引理知 $h \le H = \lfloor\log_2(N+1)\rfloor$）；
 - 根的颜色：用 **$B[n, h]$** 表示根为**黑色**的合法子树方案数，用 **$R[n, h]$** 表示根为**红色**的合法子树方案数。
@@ -299,14 +322,18 @@ void AllPairs(TwoDimArray A, TwoDimArray D, TwoDimArray Path, int N) {
 **初值与状态转移方程**：
 空树（$n=0$）对应单个黑色 `NIL`，含 $0$ 个黑色内部节点，故初值为 $B[0, 0] = 1$，其余 $B[0, h] = R[0, h] = 0$。
 对于 $n \ge 1$，根节点占去 $1$ 个节点，枚举左子树分配 $a \ (0 \le a \le n-1)$ 个节点，则右子树分配 $b = n - 1 - a$ 个节点：
+
 1. **若当前根染黑色（计算 $B[n, h]$）**：根自身贡献了 $1$ 个黑节点，故左、右子树内部需各有 $h - 1$ 个黑节点，且**左右子树的根既可以是黑色也可以是红色**，由乘法原理：
-   $$
-   B[n, h] = \sum_{a=0}^{n-1} \big(B[a, h-1] + R[a, h-1]\big)\big(B[n-1-a, h-1] + R[n-1-a, h-1]\big)
-   $$
+
+$$
+B[n, h] = \sum_{a=0}^{n-1} \big(B[a, h-1] + R[a, h-1]\big)\big(B[n-1-a, h-1] + R[n-1-a, h-1]\big)
+$$
+
 2. **若当前根染红色（计算 $R[n, h]$）**：根不贡献黑节点，且由性质 4 知**左右子树的根必须都是黑色**，各含 $h$ 个黑节点：
-   $$
-   R[n, h] = \sum_{a=0}^{n-1} B[a, h] \cdot B[n-1-a, h]
-   $$
+
+$$
+R[n, h] = \sum_{a=0}^{n-1} B[a, h] \cdot B[n-1-a, h]
+$$
 
 整棵红黑树要求根必须为黑色，故最终答案为 $\sum_{h=0}^{\lfloor\log_2(N+1)\rfloor} B[N, h]$。共有 $O(N\log N)$ 个状态，每个状态枚举 $N$ 个分点，总时间复杂度为 **$O(N^2 \log N)$**。
 
@@ -353,18 +380,23 @@ void AllPairs(TwoDimArray A, TwoDimArray D, TwoDimArray Path, int N) {
    - 用两行滚动数组正向计算 $X[1..r]$ 与 $Y[1..n]$ 的最后一行 LCS 长度，记为 $L[j] = \text{LCSLen}(X[1..r], Y[1..j]) \ (0 \le j \le n)$；
    - 将后半段 $X[r+1..m]$ 与 $Y[1..n]$ 反转（Reverse），用两行滚动数组反向计算 $X[r+1..m]$ 与后缀 $Y[j+1..n]$ 的 LCS 长度，记为 $R[j] = \text{LCSLen}(X[r+1..m], Y[j+1..n])$；
    - 遍历 $j \in [0, n]$，找到使前后两段 LCS 长度之和最大的分界点 $j^*$：
-     $$
-     j^* = \arg\max_{0 \le j \le n} \big\{ L[j] + R[j] \big\}
-     $$
+
+$$
+j^* = \arg\max_{0 \le j \le n} \big\{ L[j] + R[j] \big\}
+$$
+
      这表明全局最优 LCS 必然在 $(r, j^*)$ 处穿过中线！
+
 3. **分治递归求解**：释放临时数组 $L, R$，分别递归调用 `Hirschberg(X[1..r], Y[1..j*])` 和 `Hirschberg(X[r+1..m], Y[j*+1..n])`（当子串行数 $m = 1$ 时直接扫描匹配输出）。
 4. **为什么时间复杂度依然是 $O(mn)$ 而没有多乘 $\log m$？**
    - 第 $0$ 层（根）扫描网格面积为 $m \times n$；
    - 第 $1$ 层两个子问题的网格面积分别为 $\frac{m}{2} \times j^*$ 和 $\frac{m}{2} \times (n - j^*)$，**面积之和恒等于 $\frac{m}{2}(j^* + n - j^*) = \frac{1}{2}mn$**！
    - 每向下一层，总计算面积严格减半！由等比级数求和：
-     $$
-     T(m, n) = O\left(mn + \frac{1}{2}mn + \frac{1}{4}mn + \cdots\right) = O(2mn) = O(mn)
-     $$
+
+$$
+T(m, n) = O\left(mn + \frac{1}{2}mn + \frac{1}{4}mn + \cdots\right) = O(2mn) = O(mn)
+$$
+
    空间复杂度仅为两行滚动数组 $O(n)$ 加上递归栈深度 $O(\log m)$ 及输入输出 $O(m+n)$，总空间严格为 **$O(m + n)$**！
 
 ---
@@ -375,6 +407,7 @@ void AllPairs(TwoDimArray A, TwoDimArray D, TwoDimArray Path, int N) {
 <summary>Exercise 8.1, 8.2, 8.3 & 8.4: Tree Independent Set, Coin Change, Decode Ways & Max Product（树的最大权独立集、零钱兑换、数字串解码与最大乘积子数组）</summary>
 
 **Problem Statement:**
+
 - **Ex 8.1**: 对任意无向图 $G = (V, E)$ 及顶点 $v \in V$（权 $w_v \ge 0$），令 $H = G - v$，且 $K = G - N[v]$（删去 $v$ 及其所有邻点）。递推式 $W_G = \max\{W_H, W_K + w_v\}$ 是否对任意图都正确？为什么它能对**树（Tree）**产生 $O(n)$ 时间的 DP 算法，却不能对一般图产生线性时间算法？
 - **Ex 8.2 (Coin Change)**: 给定正整数硬币面额数组 `coins[1..q]`（每种无限枚）和目标金额 `A`，求凑出金额 `A` 所需的最少硬币枚数。
 - **Ex 8.3 (Decode Ways)**: 字母 `A..Z` 编码为十进制串 `'0'..'25'`（两位编码不能有前导零，如 `07` 只能拆为 `0 | 7`）。给定长度为 $n$ 的数字串，设计 $O(n)$ DP 算法计算解码方式总数。
@@ -390,9 +423,11 @@ void AllPairs(TwoDimArray A, TwoDimArray D, TwoDimArray Path, int N) {
 - **为什么在一般图上不是线性时间，而在树上是 $O(n)$ 时间？**
   在一般无向图中，反复删去不同顶点及邻域会产生多达 $O(2^n)$ 个互不同构的导出子图状态（子问题数量呈指数级爆炸）。
   而在**树（Tree）**上，固定任意根节点后，删去父节点或子节点只会留下标准的**以各节点 $u$ 为根的子树 $T_u$**（全树总共只有 $n$ 棵子树）！对每个树节点 $u$ 仅需维护两个状态：$I[u]$（选 $u$ 时子树 $T_u$ 的最大独立集权和）与 $O[u]$（不选 $u$ 时子树 $T_u$ 的最大独立集权和），按后序遍历自底向上递推：
-  $$
-  I[u] = w_u + \sum_{v \in \text{children}(u)} O[v], \qquad O[u] = \sum_{v \in \text{children}(u)} \max\big\{I[v], \ O[v]\big\}
-  $$
+
+$$
+I[u] = w_u + \sum_{v \in \text{children}(u)} O[v], \qquad O[u] = \sum_{v \in \text{children}(u)} \max\big\{I[v], \ O[v]\big\}
+$$
+
   每个节点和每条树边仅被访问一次，总时间复杂度严格为 **$O(n)$**！
 
 ---
@@ -410,11 +445,14 @@ $$
 
 **3. 数字串解码方式计数（Decode Ways，Exercise 8.3）**：
 设数字串为 $s[1..n]$，令 $D[i]$ 表示前缀 $s[1..i]$ 的合法解码方式总数（初值 $D[0] = 1, \ D[1] = 1$）：
+
 - 最后一个数字 $s[i]$ 总是可以单独解码为一个字母（`'0'..'9'` $\to$ `A..J`），贡献 $D[i-1]$ 种方式；
 - 若倒数两个数字构成的十进制两位数满足 $s[i-1] \neq \text{'0'}$ 且 $10 \le \text{val}(s[i-1..i]) \le 25$，则最后两位可以合并解码为一个字母（`'10'..'25'` $\to$ `K..Z`），额外贡献 $D[i-2]$ 种方式：
-  $$
-  D[i] = D[i-1] + \mathbb{I}\big(10 \le \text{val}(s[i-1..i]) \le 25\big) \cdot D[i-2]
-  $$
+
+$$
+D[i] = D[i-1] + \mathbb{I}\big(10 \le \text{val}(s[i-1..i]) \le 25\big) \cdot D[i-2]
+$$
+
   时间复杂度为 $O(n)$。
 
 ---
@@ -423,6 +461,7 @@ $$
 **为什么不能像最大子序列和那样只记一个最大值 $E[i]$？**
 因为乘法具有**负负得正**的性质！如果当前元素 $a_i < 0$ 是负数，它乘以前面一个**最小的负乘积**反而会瞬间变成最大的正乘积！
 因此，对每个位置 $i$，必须**同时维护两个状态**：
+
 - $H[i]$：以 $a_i$ 结尾的连续子序列的**最大乘积**；
 - $L[i]$：以 $a_i$ 结尾的连续子序列的**最小乘积**（最负值）。
 初值 $H[1] = L[1] = a_1$。对 $i = 2 \dots n$，状态转移方程为：
@@ -442,6 +481,7 @@ $$
 <summary>Exercise 8.5, 8.6, 8.7, 8.8 & 8.9: Assembly History, Bread-Cream Pairing, Palindromes, LIS & Rod Cutting（历史依赖扩维、面包奶油配对、回文分割、LIS 与钢条切割）</summary>
 
 **Problem Statement:**
+
 - **Ex 8.5**: 在 §1.2 的双生产线问题中，若增加历史约束：“第一阶段在生产线 `0` 加工的产品，最后一步（第 $n$ 阶段）不能从生产线 `0` 换到生产线 `1`”，应如何修改状态设计以在 $O(n)$ 时间内求解？
 - **Ex 8.6 (Hand-made Cream)**: 给定 $n$ 片面包评分 $a[1..n]$ 和 $m$ 份奶油评分 $b[1..m]$（评分可正可负）。按原相对顺序挑选相同数量的面包和奶油一一配对，每对得分为 $a_i \cdot b_j$（允许一对都不选得 $0$ 分），求最大总得分。
 - **Ex 8.7 (Palindromes)**: 给定长度为 $n$ 的字符串 $s[1..n]$，设计 $O(n^2)$ DP 算法解决：(1) 求最长回文子串；(2) 将整个字符串切割为若干回文子串，求最少切割次数。
@@ -455,6 +495,7 @@ $$
 **1. 消除历史依赖的维度扩充技巧（Exercise 8.5）**：
 由于第 $n$ 步的转移合法性依赖于“第 1 阶段在哪条生产线上”，我们在状态中增加一个二元维度 $z \in \{0, 1\}$ 来记住起点！
 定义三维状态 **$F[l, j, z]$** 表示：**第 1 阶段固定在生产线 $z$ 加工**，且完成第 $j$ 阶段时位于生产线 $l$ 的最少总用时：
+
 - **初值（$j = 1$）**：对 $z \in \{0, 1\}$，$F[z, 1, z] = \min\{a_{z, 1}, b_{1-z, 1}\}$，$F[1-z, 1, z] = +\infty$；
 - **状态转移（$2 \le j \le n$）**：中间阶段 $2 \le j < n$ 照常转移；仅在最后一步 **$j = n$ 且 $z = 0, \ l = 1$** 时，禁止从 $(0, n-1)$ 转移过来，只允许留在 $1$ 号线：$F[1, n, 0] = F[1, n-1, 0] + a_{1, n}$。
 最终全局最优解为 $\min_{l, z \in \{0,1\}} F[l, n, z]$，状态数仅扩大 2 倍，时间复杂度仍为 **$O(n)$**！
@@ -476,15 +517,20 @@ $$
 
 - **(1) 最长回文子串**：
   定义布尔区间状态 $H[i, j]$ 表示子串 $s[i..j]$ 是否为回文串。按子串长度 $len = j - i + 1$ 从 $1$ 到 $n$ 递增填表：
-  $$
-  H[i, j] = \big(s[i] == s[j]\big) \land \big(j - i \le 1 \ \lor \ H[i+1, j-1]\big)
-  $$
+
+$$
+H[i, j] = \big(s[i] == s[j]\big) \land \big(j - i \le 1 \ \lor \ H[i+1, j-1]\big)
+$$
+
   所有满足 $H[i, j] = \text{true}$ 中长度 $j - i + 1$ 最大者即为最长回文子串，耗时 $O(n^2)$。
+
 - **(2) 最少回文切割次数**：
   先用 (1) 预处理出全表 $H[i, j]$。再令 $F[j]$ 表示前缀 $s[1..j]$ 最少能被分成多少段回文子串（初值 $F[0] = 0$，最少切割刀数为 $F[n] - 1$）。枚举最后一段回文子串的起点 $i \ (1 \le i \le j)$：
-  $$
-  F[j] = \min_{1 \le i \le j,\, H[i, j] = \text{true}} \big\{ F[i - 1] + 1 \big\}
-  $$
+
+$$
+F[j] = \min_{1 \le i \le j,\, H[i, j] = \text{true}} \big\{ F[i - 1] + 1 \big\}
+$$
+
   总时间复杂度为 $O(n^2)$。
 
 ---
@@ -492,14 +538,18 @@ $$
 **4. 最长严格递增子序列（LIS，Exercise 8.8）与钢条切割（Rod Cutting，Exercise 8.9）**：
 
 - **LIS（Exercise 8.8）**：令 $E[i]$ 表示**以 $a_i$ 结尾**的最长严格递增子序列长度。枚举倒数第二项的位置 $j < i$（需满足 $a_j < a_i$）：
-  $$
-  E[i] = 1 + \max\Big( \big\{ E[j] : 1 \le j < i \text{ and } a_j < a_i \big\} \cup \{0\} \Big)
-  $$
+
+$$
+E[i] = 1 + \max\Big( \big\{ E[j] : 1 \le j < i \text{ and } a_j < a_i \big\} \cup \{0\} \Big)
+$$
+
   全局 LIS 长度为 $\max_{1 \le i \le n} E[i]$，同步用 `prev[i]` 记录取到最大值的 $j$ 即可逆向恢复序列，时间 $O(n^2)$。
+
 - **钢条切割（Exercise 8.9）**：令 $R[j]$ 表示长度为 $j$ 的钢条的最大销售收益（$R[0] = 0$）。枚举切下的第一段长度 $i \ (1 \le i \le j)$：
-  $$
-  R[j] = \max_{1 \le i \le j} \big\{ p_i + R[j - i] \big\} \qquad (\text{时间复杂度 } O(n^2))
-  $$
+
+$$
+R[j] = \max_{1 \le i \le j} \big\{ p_i + R[j - i] \big\} \qquad (\text{时间复杂度 } O(n^2))
+$$
 
 </details>
 
@@ -507,6 +557,7 @@ $$
 <summary>Exercise 8.10, 8.11, 8.12 & 8.13: Batch Task Scheduling, Perfect Squares, RNA Pairing & Shortest Path Pitfalls（任务分批费用提前计算、完全平方数、RNA二级结构配对与最短路辨析）</summary>
 
 **Problem Statement:**
+
 - **Ex 8.10 (Manager of Tasks)**: 机器从时刻 $0$ 开始按顺序将任务 $1 \dots n$ 分成若干连续批次处理。每批启动需耗时 $S$，批内任务执行时间依次为 $T_k$，同批任务在整批全部做完的同一时刻 $d$ 才一起算作完成，任务 $k$ 的成本为 $d \cdot C_k$。设计 $O(n^2)$ DP 算法求最小总成本。
 - **Ex 8.11**: 将正整数 $n$ 写成若干个正整数平方之和（如 $13 = 4 + 9$ 需 2 项），求最少项数及复杂度。
 - **Ex 8.12 (RNA Secondary Structure Pairing)**: 给定由 `A, C, G, U` 组成的长度为 $n$ 的 RNA 序列 $s[1..n]$。配对规则：① 只允许 `A-U`、`C-G` 互补配对，每个位置至多配对一次；② 严禁急转弯：配对的 $(i, j)$ 必须满足 **$j - i \ge 5$**；③ 严禁假结（弧线不能交叉）：不能同时选 $i < k < j < l$。设计 DP 算法求最大配对数。
@@ -521,6 +572,7 @@ $$
 **巧妙解法（从后往前定义后缀状态 / 费用提前计算）**：
 定义 **$F[i]$** 为将后缀任务 $i, i+1, \dots, n$ 从时刻 $0$ 开始分批处理所能取得的最小总成本（边界 $F[n + 1] = 0$）。
 假设当前第一批包含了任务 $i, \dots, j \ (i \le j \le n)$：
+
 - 这一批任务本身的耗时为 $d = S + \sum_{k=i}^j T_k$；
 - 这一批任务不仅让本批内的任务 $i \dots j$ 在时刻 $d$ 完成（产生成本 $d \sum_{k=i}^j C_k$），而且**使后面所有的剩余任务 $j+1 \dots n$ 的完成时刻全都统一往后推迟了 $d$**（额外增加成本 $d \sum_{k=j+1}^n C_k$）！
 将这两部分合并，当前批次耗时 $d$ 对后续所有任务 $i \dots n$ 造成的总成本贡献恰好是 **$d \cdot \sum_{k=i}^n C_k$**！因此状态转移方程为：
@@ -547,13 +599,16 @@ $$
 **3. RNA 二级结构最大不交叉碱基配对（Exercise 8.12，Kleinberg & Tardos 经典区间 DP）**：
 定义区间状态 **$R[i, j]$** 为子序列 $s[i..j]$ 内部能形成的最大合法配对数（当 $j - i < 5$ 时 $R[i, j] = 0$）。
 考察区间右端点 $j$ 的碱基 $s[j]$：
+
 1. **若 $s[j]$ 不参与任何配对**：最大配对数为 $R[i, j - 1]$；
 2. **若 $s[j]$ 与区间内某个位置 $k \ (i \le k \le j - 5$，且 $s[k]$ 与 $s[j]$ 满足 `A-U` 或 `C-G` 互补) 配对**：
    由于弧线不能交叉，弧线 $(k, j)$ 将剩余位置严格隔离为**弧线左侧外部 $[i, k - 1]$** 和**弧线内部 $[k + 1, j - 1]$** 两个互不干扰的独立子区间！
    因此状态转移方程为：
-   $$
-   R[i, j] = \max\left\{ R[i, j - 1], \ \ \max_{\substack{i \le k \le j - 5 \\ s[k]\text{ pairs with }s[j]}} \big\{ 1 + R[i, k - 1] + R[k + 1, j - 1] \big\} \right\}
-   $$
+
+$$
+R[i, j] = \max\left\{ R[i, j - 1], \ \ \max_{\substack{i \le k \le j - 5 \\ s[k]\text{ pairs with }s[j]}} \big\{ 1 + R[i, k - 1] + R[k + 1, j - 1] \big\} \right\}
+$$
+
    按区间长度 $len = j - i$ 从 $5$ 到 $n-1$ 递增填表，共有 $O(n^2)$ 个区间，每个区间枚举 $O(n)$ 个配对点 $k$，总时间复杂度为 **$O(n^3)$**。
 
 ---

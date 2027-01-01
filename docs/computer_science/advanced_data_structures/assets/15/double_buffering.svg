@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 194" width="576" height="194" shape-rendering="geometricPrecision" style="background:#ffffff">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0.8 L 9.5 4 L 0 7.2 L 2.2 4 z" fill="#111111"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="576" height="194" fill="#ffffff"/>
+  <rect x="16.0" y="26.0" width="84.0" height="52.0" fill="#eeeeee" stroke="#111111" stroke-width="1.2" rx="4" ry="4"/>
+  <text x="58.0" y="56.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" fill="#111111">外存输入 1</text>
+  <rect x="16.0" y="100.0" width="84.0" height="52.0" fill="#eeeeee" stroke="#111111" stroke-width="1.2" rx="4" ry="4"/>
+  <text x="58.0" y="130.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" fill="#111111">外存输入 2</text>
+  <rect x="476.0" y="62.0" width="84.0" height="56.0" fill="#eeeeee" stroke="#111111" stroke-width="1.2" rx="4" ry="4"/>
+  <text x="518.0" y="94.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" fill="#111111">外存输出</text>
+  <rect x="134.0" y="16.0" width="308.0" height="148.0" fill="#ffffff" stroke="#111111" stroke-width="1.2" stroke-dasharray="5,3" rx="6" ry="6"/>
+  <text x="288.0" y="32.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" font-weight="bold" fill="#111111">内存（2-路归并双缓冲 = 4 输入 + 2 输出共 6 块）</text>
+  <rect x="146.0" y="44.0" width="88.0" height="22.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <text x="190.0" y="59.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="9.8" fill="#111111">In1-A (当前)</text>
+  <rect x="146.0" y="70.0" width="88.0" height="22.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.2"/>
+  <text x="190.0" y="85.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="9.8" fill="#111111">In1-B (预读)</text>
+  <rect x="146.0" y="104.0" width="88.0" height="22.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <text x="190.0" y="119.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="9.8" fill="#111111">In2-A (当前)</text>
+  <rect x="146.0" y="130.0" width="88.0" height="22.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.2"/>
+  <text x="190.0" y="145.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="9.8" fill="#111111">In2-B (预读)</text>
+  <rect x="256.0" y="74.0" width="70.0" height="44.0" fill="#e4e4e4" stroke="#111111" stroke-width="1.2" rx="4" ry="4"/>
+  <text x="291.0" y="93.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="11" font-weight="bold" fill="#111111">归并</text>
+  <text x="291.0" y="109.0" text-anchor="middle" font-family="STIX Two Text, Cambria Math, Times New Roman, Georgia, serif" font-size="10" fill="#111111">CPU</text>
+  <rect x="346.0" y="66.0" width="86.0" height="26.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+  <text x="389.0" y="83.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="9.6" fill="#111111">Out-A (写入中)</text>
+  <rect x="346.0" y="100.0" width="86.0" height="26.0" fill="#f0f0f0" stroke="#111111" stroke-width="1.2"/>
+  <text x="389.0" y="117.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="9.6" fill="#111111">Out-B (刷盘中)</text>
+  <line x1="100.0" y1="52.0" x2="146.0" y2="81.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arr)"/>
+  <line x1="100.0" y1="126.0" x2="146.0" y2="141.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arr)"/>
+  <line x1="234.0" y1="55.0" x2="256.0" y2="88.0" stroke="#111111" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="234.0" y1="115.0" x2="256.0" y2="104.0" stroke="#111111" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="326.0" y1="92.0" x2="346.0" y2="79.0" stroke="#111111" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="432.0" y1="113.0" x2="476.0" y2="92.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arr)"/>
+  <text x="288.0" y="182.0" text-anchor="middle" font-family="SimSun, Songti SC, Noto Serif SC, serif" font-size="10.5" fill="#111111">虚线 = 外存 I/O（后台并行）　　实线 = 内存比较（CPU 不等待刷盘/预读）</text>
+</svg>

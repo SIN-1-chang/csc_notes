@@ -80,6 +80,7 @@
 - **词频（Term Frequency, $tf(t, d)$）**：词项 $t$ 在单篇文档 $d$ 内部出现的次数（例如在 Doc 3 中，`silver` 出现在第 3 和第 7 个单词位置，故 $tf(\text{silver}, D_3) = 2$）。
 
 !!! question "课堂核心思考题（Slide 6 Q&A）：为什么要保存位置信息与 `Times`（文档频率 $df$）？"
+
     1. **Q1: 如何利用位置倒排表快速支持短语查询、打印包含检索词的句子并高亮（Highlight）关键词？**
        - **短语与邻近查询（Phrase & Proximity Queries）**：若用户查询精确短语 `"silver truck"`，仅靠文档级倒排表只能知道 Doc 1 和 Doc 3 同时含有这两个词，但无法判断它们是否紧挨着且顺序正确。有了位置列表后，在 Doc 1 中 `silver` 位于位置 `2`、`truck` 位于位置 `3`（$3 - 2 = 1$）；在 Doc 3 中 `silver` 位于 `3, 7`、`truck` 位于 `8`（$8 - 7 = 1$），立即判定两篇文档均包含连续短语 `"silver truck"`！
        - **上下文摘要提取与高亮（Snippet Extraction & Highlighting）**：返回搜索结果时，无需重新全文匹配，直接根据 `(DocID; WordPos)` 定位到原文档对应偏移量处，截取前后相邻单词生成摘要片段，并将对应位置直接高亮显示。
@@ -143,13 +144,16 @@ Write the inverted index to disk;               /* 模块 4: Memory Management *
 
 1. **分词与归一化（Tokenization & Normalization）**：
    识别标点、连字符与空格边界，将英文文本切分为独立单词并统一转换为小写（Case-folding，如 `Truck` $\to$ `truck`）；对于中文等无空格分隔的语言，则需借助词典（如最大匹配法）或统计语言模型进行中文分词（Word Segmentation）。
+
 2. **词干提取（Word Stemming）与词形还原（Lemmatization）**：
    剥离单词的词缀或曲折变化，只保留词根（Stem / Root form），使同一语义的不同语法形式归并到同一个词项下：
+
    - $\text{Process, processing, processes, processed} \implies \text{\textbf{process}}$
    - $\text{says, said, saying} \implies \text{\textbf{say}}$
    - **优缺点权衡**：能够显著缩减词典规模并提高召回率（Recall）；但基于简单规则的词干提取可能把本义不同的词错误归并（Over-stemming），降低查准率（Precision）。
 3. **停用词消除（Stop Words Removal）**：
    像 `"a"`, `"the"`, `"it"`, `"of"`, `"in"` 这类词在几乎所有文档中都高频出现，其倒排表极长但对区分文档主题毫无帮助。这类词称为**停用词**（Stop words），通常在建索引前直接从原文档流中滤除。
+
    - *位置索引中的细节*：即使滤除了停用词，**其余正常词项仍应保留其在原文中的真实位置编号**（例如 `"silver a truck"` 中 `silver` 在 1、`truck` 在 3，不能重编号为 1 和 2，否则会被误判为连续短语 `"silver truck"`）；若系统需支持 `"to be or not to be"` 等完全由停用词构成的短语查询，则不能简单丢弃停用词。
 
 ### 2.3 词典的数据结构选型：搜索树 vs. 哈希表
@@ -221,8 +225,10 @@ Merge all sorted block indices on disk into the final inverted index; /* 多路�
    ^     ^     ^      ^   ^   ^       ^     ^
    ```
    词典表项中只需用定长整数指针指向每个词在该长字符串中的起始偏移位置（下一个词的起点即为当前词的终点）。
+
 2. **倒排表压缩：差值编码 / 间距编码（Gap Encoding）**：
    倒排表中的文档编号是严格递增的正整数序列（如高频词 `computer` 的文档号序列可能跨度很大）。我们不直接存储原始的绝对文档号（如每个 ID 占 20 bits 或 32 bits），而是存储**相邻两个文档号之间的差值（Gaps）**：
+
    - **原始文档 ID 序列**：`2, 15, 47, ..., 58879, 58890, ...`
    - **差值（Gap）序列**：`2, 13, 32, ..., 11, ...`（其中 $13 = 15 - 2, \ 32 = 47 - 15, \ 11 = 58890 - 58879$）
    对于高频词，绝大多数相邻文档号的间距（Gap）都是极小的整数，配合**变长字节编码**（Variable-Byte encoding）或 $\gamma$ 编码，可以用远少于 20 bits 的位数表示每个间距；解码时只需从头累加差值即可还原全部文档 ID（为支持快速跳跃，可将倒排表分块并在块头记录绝对起始 ID）。
@@ -233,6 +239,7 @@ Merge all sorted block indices on disk into the final inverted index; /* 多路�
 
 1. **文档端截断（Document Thresholding）**：
    根据相关性权重（Weight）对文档排序，**仅检索并返回得分最高的前 $x$ 篇文档（Top-$x$ retrieval）**。
+
    - *局限性*：① **不适用于布尔查询**（Not feasible for Boolean queries，因为布尔查询只有满足与不满足，无权重等级之分）；② 由于提前截断（Truncation），可能会漏掉排在 $x$ 名之后的部分相关文档。
 2. **查询词端截断（Query Thresholding）**：
    当用户输入的查询包含较多词项（如长句查询 $T_1, T_2, \dots, T_{10}$）时，先将所有查询词按其**文档频率 $df$ 从小到大升序排列**（越靠前的词越稀有、信息量越大）。然后根据性能需求，**仅截取前 $p\%$（如前 $20\%, 40\%, 80\%$）最稀有的查询词进行检索**，忽略后面高频低区分度的词项。
