@@ -1906,6 +1906,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-schrodingers-equation" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3221,6 +3232,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-schrodingers-equation" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3593,6 +3615,17 @@
 <li>对应作业：<code>homework11_25.pdf</code>（P11-1：一维方势垒量子隧穿波函数衔接与透射率近似证明）</li>
 </ul>
 </div>
+<h2 id="0">0 本章在解决什么问题？（衔接与直觉地图）<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
+<p>第 22 章说电子是概率波 <span class="arithmatex">\(\psi(x, t)\)</span>，那它<strong>到底服从哪条运动方程</strong>（就像牛顿力学有 <span class="arithmatex">\(F = ma\)</span>、电磁学有麦克斯韦方程）？答案就是 1926 年的<strong>薛定谔方程</strong>。</p>
+<ul>
+<li><strong>整章万能套路（所有势场题都按这 4 步走）</strong>：</li>
+<li>分段写出势能 <span class="arithmatex">\(U(x)\)</span>；</li>
+<li>在每段写出定态薛定谔方程的通解（<span class="arithmatex">\(E &gt; U\)</span> 为振荡行波 <span class="arithmatex">\(e^{\pm ikx}\)</span>；<span class="arithmatex">\(E &lt; U\)</span> 为指数增减 <span class="arithmatex">\(e^{\pm \kappa x}\)</span>）；</li>
+<li>施加物理约束（无穷远不发散、无右方入射源）；</li>
+<li>在分界点套用<strong>波函数连续 <span class="arithmatex">\(\psi\)</span> 与一阶导数连续 <span class="arithmatex">\(\psi'\)</span></strong>（唯一例外：<span class="arithmatex">\(\delta\)</span> 函数势的导数有跃变，见 §4.5！）。</li>
+<li><strong>学习路线</strong>：薛定谔方程与定态（概率守恒）→ 势阶反射与透射 → 方势垒隧穿与 STM → S 矩阵与共振隧穿 → <span class="arithmatex">\(\delta\)</span> 函数势压轴专题。</li>
+</ul>
+<hr />
 <h2 id="1-schrodingers-equation">1 薛定谔方程与定态解 (Schrödinger's Equation)<a class="headerlink" href="#1-schrodingers-equation" title="Permanent link">&para;</a></h2>
 <h3 id="11">1.1 为何经典波动方程不适用于非相对论粒子？<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
 <p>经典波动方程 <span class="arithmatex">\(\dfrac{\partial^2 \psi}{\partial t^2} = v^2 \nabla^2 \psi\)</span> 对平面波 <span class="arithmatex">\(\psi = e^{i(kx - \omega t)}\)</span> 给出的是线性色散 <span class="arithmatex">\(\omega^2 = v^2 k^2\)</span>（即 <span class="arithmatex">\(E = vp\)</span>），与非相对论自由粒子的能量-动量关系 <strong><span class="arithmatex">\(E = \dfrac{p^2}{2m}\)</span></strong> 不符。</p>
@@ -3655,6 +3688,68 @@ i\hbar\frac{\partial\psi(x, t)}{\partial t} = -\frac{\hbar^2}{2m}\frac{\partial^
 </tbody>
 </table>
 <hr />
+<div class="admonition tip">
+<p class="admonition-title">为什么定态的概率密度 <span class="arithmatex">\(|\Psi(x, t)|^2\)</span> 不随时间变化？（概率守恒直觉）</p>
+<p>将含时薛定谔方程乘以 <span class="arithmatex">\(\psi^*\)</span>、其复共轭乘以 <span class="arithmatex">\(\psi\)</span> 后相减，可得<strong>概率连续性方程</strong>（形式与电荷守恒 <span class="arithmatex">\(\partial_t\rho + \nabla\cdot\vec{j} = 0\)</span> 完全一样！）：</p>
+<div class="arithmatex">\[
+\frac{\partial \rho}{\partial t} + \frac{\partial j}{\partial x} = 0, \qquad \rho = \lvert\psi\rvert^2, \qquad j = \frac{\hbar}{2mi}\!\left(\psi^*\frac{\partial\psi}{\partial x} - \psi\frac{\partial\psi^*}{\partial x}\right)
+\]</div>
+<ul>
+<li><strong>单个定态</strong> <span class="arithmatex">\(\psi_n(x, t) = \phi_n(x)e^{-iE_n t/\hbar}\)</span>：概率密度 <span class="arithmatex">\(\rho = \lvert\phi_n(x)\rvert^2\)</span> 处处与时间 <span class="arithmatex">\(t\)</span> 无关（<span class="arithmatex">\(\partial_t\rho = 0\)</span>），就像一根恒定发光的驻波弦，所以才叫<strong>「定态」</strong>。</li>
+<li><strong>两个定态的叠加</strong> <span class="arithmatex">\(\Psi(x, t) = c_1\phi_1 e^{-iE_1 t/\hbar} + c_2\phi_2 e^{-iE_2 t/\hbar}\)</span>：交叉项里会出现 <span class="arithmatex">\(e^{\pm i(E_2 - E_1)t/\hbar}\)</span>，于是概率密度以<strong>玻尔跃迁频率 <span class="arithmatex">\(\omega_{21} = \dfrac{E_2 - E_1}{\hbar}\)</span></strong> 左右来回晃动！这正是原子受激发光与量子拍频的根源。</li>
+</ul>
+</div>
+<details>
+<summary>手算模板：一维无限深势阱基态归一化与 $\langle x\rangle, \langle x^2\rangle, \langle p\rangle, \langle p^2\rangle, \Delta x\Delta p$ 全套演算</summary>
+<p><strong>背景</strong>：在量子力学中，力学量 <span class="arithmatex">\(A\)</span> 的期望值（多次独立测量的平均值）用算符夹心计算：<span class="arithmatex">\(\langle A\rangle = \int \psi^*\hat{A}\psi\,dx\)</span>，其中位置算符 <span class="arithmatex">\(\hat{x} = x\)</span>，动量算符 <span class="arithmatex">\(\hat{p} = -i\hbar\frac{d}{dx}\)</span>。以宽度为 <span class="arithmatex">\(L\)</span> 的无限深势阱基态（<span class="arithmatex">\(0 \le x \le L\)</span>）作为标准演练模板（详述见第 24 章）：</p>
+<div class="arithmatex">\[
+\psi_1(x) = A\sin\!\left(\frac{\pi x}{L}\right)
+\]</div>
+<p><strong>分步演算</strong>：</p>
+<ol>
+<li><strong>归一化求常数 <span class="arithmatex">\(A\)</span></strong>：</li>
+</ol>
+<div class="arithmatex">\[
+\int_0^L \lvert\psi_1(x)\rvert^2\,dx = \lvert A\rvert^2 \int_0^L \sin^2\!\left(\frac{\pi x}{L}\right)dx = \lvert A\rvert^2 \cdot \frac{L}{2} = 1 \implies A = \sqrt{\frac{2}{L}}
+\]</div>
+<ol>
+<li>
+<p><strong>平均位置 <span class="arithmatex">\(\langle x\rangle\)</span></strong>（对称性秒杀！）：
+   概率密度 <span class="arithmatex">\(\frac{2}{L}\sin^2(\frac{\pi x}{L})\)</span> 关于势阱中心 <span class="arithmatex">\(x = L/2\)</span> 左右对称，因此直接得 <strong><span class="arithmatex">\(\langle x\rangle = \dfrac{L}{2}\)</span></strong>。</p>
+</li>
+<li>
+<p><strong>位置平方期望值 <span class="arithmatex">\(\langle x^2\rangle\)</span> 与位置不确定度 <span class="arithmatex">\(\Delta x\)</span></strong>：
+   利用半角公式 <span class="arithmatex">\(\sin^2 u = \frac{1 - \cos 2u}{2}\)</span> 并令 <span class="arithmatex">\(u = \pi x / L\)</span>（<span class="arithmatex">\(dx = \frac{L}{\pi}du\)</span>）：</p>
+</li>
+</ol>
+<div class="arithmatex">\[
+\langle x^2\rangle = \frac{2}{L}\int_0^L x^2 \sin^2\!\left(\frac{\pi x}{L}\right)dx = \frac{L^2}{\pi^3}\int_0^\pi u^2(1 - \cos 2u)\,du
+\]</div>
+<p>其中 <span class="arithmatex">\(\int_0^\pi u^2 du = \frac{\pi^3}{3}\)</span>，分部积分两次得 <span class="arithmatex">\(\int_0^\pi u^2\cos 2u\,du = \left[\frac{u^2\sin 2u}{2} + \frac{u\cos 2u}{2} - \frac{\sin 2u}{4}\right]_0^\pi = \frac{\pi}{2}\)</span>，故：</p>
+<div class="arithmatex">\[
+\langle x^2\rangle = L^2\!\left(\frac{1}{3} - \frac{1}{2\pi^2}\right)
+\]</div>
+<div class="arithmatex">\[
+\Delta x = \sqrt{\langle x^2\rangle - \langle x\rangle^2} = L\sqrt{\frac{1}{3} - \frac{1}{2\pi^2} - \frac{1}{4}} = L\sqrt{\frac{1}{12} - \frac{1}{2\pi^2}} \approx \mathbf{0.181\,L}
+\]</div>
+<ol>
+<li><strong>平均动量 <span class="arithmatex">\(\langle p\rangle\)</span> 与 <span class="arithmatex">\(\langle p^2\rangle\)</span></strong>：</li>
+</ol>
+<div class="arithmatex">\[
+\langle p\rangle = \frac{2}{L}\int_0^L \sin\!\left(\frac{\pi x}{L}\right)\!\left[-i\hbar\frac{\pi}{L}\cos\!\left(\frac{\pi x}{L}\right)\right]dx = \left.-\frac{i\hbar}{L}\sin^2\!\left(\frac{\pi x}{L}\right)\right|_0^L = \mathbf{0}
+\]</div>
+<p>（物理意义：驻波是向右和向左等幅行波的叠加，平均动量为零！）对 <span class="arithmatex">\(\hat{p}^2 = -\hbar^2\frac{d^2}{dx^2}\)</span>：</p>
+<div class="arithmatex">\[
+\hat{p}^2\psi_1 = -\hbar^2\!\left(-\frac{\pi^2}{L^2}\right)\psi_1 = \left(\frac{\pi\hbar}{L}\right)^2\psi_1 \implies \langle p^2\rangle = \left(\frac{\pi\hbar}{L}\right)^2, \qquad \Delta p = \frac{\pi\hbar}{L}
+\]</div>
+<ol>
+<li><strong>检验海森堡不确定度</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+\Delta x \cdot \Delta p = L\sqrt{\frac{1}{12} - \frac{1}{2\pi^2}}\cdot\frac{\pi\hbar}{L} = \hbar\sqrt{\frac{\pi^2}{12} - \frac{1}{2}} \approx \mathbf{0.568\,\hbar} &gt; \frac{\hbar}{2}
+\]</div>
+<p><em>（注：仅高斯波包取等号 <span class="arithmatex">\(\hbar/2\)</span>，势阱驻波略大一点，完全自洽！)</em></p>
+</details>
 <h2 id="2-reflection-from-a-potential-step">2 一维势阶处的反射与透射 (Reflection from a Potential Step)<a class="headerlink" href="#2-reflection-from-a-potential-step" title="Permanent link">&para;</a></h2>
 <h3 id="21">2.1 模型设定与边值条件<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
 <p>考虑总能量为 <span class="arithmatex">\(E\)</span> 的非相对论电子（电荷 <span class="arithmatex">\(q = -e &lt; 0\)</span>）沿 <span class="arithmatex">\(+x\)</span> 方向入射，在 <span class="arithmatex">\(x = 0\)</span> 处遇到负电势阶跃 <span class="arithmatex">\(V_b &lt; 0\)</span>，对应的阶跃势能高度为 <span class="arithmatex">\(U_b = qV_b &gt; 0\)</span>：</p>
@@ -3744,8 +3839,7 @@ T(E) = \frac{1}{1 + \dfrac{U_b^2}{4E(U_b - E)}\sinh^2(\kappa L)}
 <div class="arithmatex">\[
 T(E) \approx \frac{16k_0^2\kappa^2}{(k_0^2 + \kappa^2)^2}e^{-2\kappa L} = 16\frac{E}{U_b}\left(1 - \frac{E}{U_b}\right)e^{-2\kappa L} \sim e^{-2\kappa L}
 \]</div>
-<div class="highlight"><pre><span></span><code>核心敏感性：指数因子 $e^{-2\kappa L}$ 对**势垒宽度 $L$、粒子质量 $m$ 和势垒高度差 $U_b - E$** 极其敏感；在 $E &lt; U_b$ 区间内，$\ln T$ 随 $E/U_b$ 近似线性增长。
-</code></pre></div>
+<p>核心敏感性：指数因子 <span class="arithmatex">\(e^{-2\kappa L}\)</span> 对<strong>势垒宽度 <span class="arithmatex">\(L\)</span>、粒子质量 <span class="arithmatex">\(m\)</span> 和势垒高度差 <span class="arithmatex">\(U_b - E\)</span></strong> 极其敏感；在 <span class="arithmatex">\(E &lt; U_b\)</span> 区间内，<span class="arithmatex">\(\ln T\)</span> 随 <span class="arithmatex">\(E/U_b\)</span> 近似线性增长。</p>
 <ul>
 <li><strong>势垒上方（<span class="arithmatex">\(E &gt; U_b\)</span>）</strong>：令 <span class="arithmatex">\(\kappa = -ik_b\)</span>（<span class="arithmatex">\(k_b = \sqrt{2m(E - U_b)}/\hbar\)</span>），得 <span class="arithmatex">\(T(E) = \dfrac{1}{1 + \frac{U_b^2}{4E(E - U_b)}\sin^2(k_b L)}\)</span>；随 <span class="arithmatex">\(E/U_b\)</span> 增大，<span class="arithmatex">\(T(E)\)</span> 围绕 1 振荡并渐近趋于 1，且在 <strong><span class="arithmatex">\(k_b L = n\pi\)</span></strong>（<span class="arithmatex">\(n = 1, 2, \dots\)</span>）处达到 <strong>100% 透射</strong>。</li>
 </ul>

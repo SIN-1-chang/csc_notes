@@ -1878,6 +1878,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-light-as-a-probability-wave" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3121,6 +3132,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-light-as-a-probability-wave" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3393,6 +3415,16 @@
 <li>对应作业：<code>homework10_25.pdf</code>（P10-7 ～ P10-8）</li>
 </ul>
 </div>
+<h2 id="0">0 本章在解决什么问题？（衔接与直觉地图）<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
+<p>第 21 章发现「原本以为是波的光，其实有粒子性」；德布罗意大胆对称地追问：<strong>「那原本以为是粒子的电子，会不会其实也有波动性？」</strong> 答案是肯定的，而且一切微观粒子都是<strong>概率波</strong>。</p>
+<ul>
+<li><strong>整章最颠覆直觉的三件事</strong>：</li>
+<li>即使把电子<strong>一颗一颗</strong>射过双缝，积累足够多后依然出现干涉条纹——说明单个电子自身同时带着两缝的<strong>概率幅</strong>；</li>
+<li>概率幅<strong>必须是复数</strong>（带相位），否则只能正正相加，永远不可能相消成暗纹；</li>
+<li>位置和动量天生不可能同时无限精确（<span class="arithmatex">\(\Delta x \Delta p_x \ge \hbar/2\)</span>），这是波的傅里叶本质，而非仪表不够精密。</li>
+<li><strong>学习路线</strong>：光的概率波诠释 → 德布罗意关系与电子衍射实验 → 概率幅三条规则与 Which-Way → 不确定度原理 → 自由粒子波包与群速度。</li>
+</ul>
+<hr />
 <h2 id="1-light-as-a-probability-wave">1 光的概率波诠释 (Light as a Probability Wave)<a class="headerlink" href="#1-light-as-a-probability-wave" title="Permanent link">&para;</a></h2>
 <h3 id="11">1.1 双缝干涉的两种版本与核心困惑<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
 <p>在经典波动理论中，光传播时是展开在空间中的波（可发生干涉和衍射，且干涉是<strong>非定域现象</strong>——总能量守恒，只是从暗纹位置重新分配到亮纹位置）；而在第 21 章的光电效应中，光发射和吸收时又表现为局域点上的光子。</p>
@@ -3458,6 +3490,44 @@
 </tbody>
 </table>
 <hr />
+<div class="admonition tip">
+<p class="admonition-title">为什么概率幅 <span class="arithmatex">\(\psi\)</span> 必须是复数？（一个极简直觉）</p>
+<ul>
+<li>如果 <span class="arithmatex">\(\psi\)</span> 只是非负实概率 <span class="arithmatex">\(P\)</span>，那双缝打开后只能 <span class="arithmatex">\(P_{12} = P_1 + P_2\)</span>，永远只会越加越亮，不可能出现「两缝都开反而某些地方打不到电子」的<strong>暗纹</strong>。</li>
+<li>就算退一步允许 <span class="arithmatex">\(\psi\)</span> 是<strong>正负实数</strong>，那一个自由粒子平面波 <span class="arithmatex">\(\cos(kx - \omega t)\)</span> 的概率密度 <span class="arithmatex">\(|\psi|^2 = \cos^2(kx - \omega t)\)</span> 也会在空间里出现一串周期性零点——可是自由电子在真空里处处等价，不应该凭空偏好某些位置！</li>
+<li>只有采用<strong>复指数</strong> <span class="arithmatex">\(\psi(x, t) = e^{i(kx - \omega t)} = \cos(kx-\omega t) + i\sin(kx-\omega t)\)</span>，才同时做到两件看似矛盾的事：① 模方 <span class="arithmatex">\(|\psi|^2 = \cos^2 + \sin^2 \equiv 1\)</span> 处处均匀；② 内部携带不断旋转的<strong>相位</strong> <span class="arithmatex">\((kx - \omega t)\)</span>，两束波相遇时就能通过 <span class="arithmatex">\(2\operatorname{Re}(\psi_1^*\psi_2)\)</span> 完美实现相长与相消！</li>
+</ul>
+</div>
+<details>
+<summary>手算示例：宏观棒球 vs 100 eV 电子的德布罗意波长对比</summary>
+<p><strong>题目</strong>：计算下列两个物体的德布罗意波长 <span class="arithmatex">\(\lambda = h / p\)</span>，并判断它们能否通过典型狭缝或晶体发生可观测的衍射：</p>
+<ol>
+<li>一颗质量 <span class="arithmatex">\(m = 0.145\text{ kg}\)</span>、以 <span class="arithmatex">\(v = 40.0\text{ m/s}\)</span> 飞行的棒球；</li>
+<li>一个经 <span class="arithmatex">\(V = 100\text{ V}\)</span> 加速电压静止加速（动能 <span class="arithmatex">\(K = 100\text{ eV}\)</span>）的电子。</li>
+</ol>
+<p><strong>分步演算</strong>：</p>
+<ol>
+<li><strong>宏观棒球</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+p_{\text{ball}} = mv = 0.145 \times 40.0 = 5.80\text{ kg}\cdot\text{m/s}
+\]</div>
+<div class="arithmatex">\[
+\lambda_{\text{ball}} = \frac{h}{p_{\text{ball}}} = \frac{6.626 \times 10^{-34}\text{ J}\cdot\text{s}}{5.80\text{ kg}\cdot\text{m/s}} \approx \mathbf{1.14 \times 10^{-34}\text{ m}}
+\]</div>
+<p>对比原子核尺度（<span class="arithmatex">\(\sim 10^{-15}\text{ m}\)</span>），棒球波长还要小 <strong>19 个数量级</strong>！地球上没有任何狭缝能逼近这个尺寸，所以宏观物体永远只表现为经典粒子轨迹。</p>
+<ol>
+<li><strong><span class="arithmatex">\(100\text{ eV}\)</span> 电子</strong>（先判非相对论：<span class="arithmatex">\(K = 100\text{ eV} \ll m_e c^2 = 511\text{ keV}\)</span>，可用 <span class="arithmatex">\(p = \sqrt{2m_e K}\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+p_e = \sqrt{2 \times (9.109 \times 10^{-31}\text{ kg}) \times (100 \times 1.602 \times 10^{-19}\text{ J})} \approx 5.402 \times 10^{-24}\text{ kg}\cdot\text{m/s}
+\]</div>
+<div class="arithmatex">\[
+\lambda_e = \frac{h}{p_e} = \frac{6.626 \times 10^{-34}}{5.402 \times 10^{-24}} \approx 1.226 \times 10^{-10}\text{ m} = \mathbf{1.226\text{ Å}}
+\]</div>
+<p><em>(速算口诀：非相对论电子经 <span class="arithmatex">\(V\)</span> 伏特加速后，直接用 <span class="arithmatex">\(\lambda_e \approx \dfrac{12.26}{\sqrt{V}}\text{ Å}\)</span>！代入 <span class="arithmatex">\(V = 100\)</span> 秒得 <span class="arithmatex">\(1.226\text{ Å}\)</span>。)</em></p>
+<p><strong>物理直觉检验</strong>：<span class="arithmatex">\(1.226\text{ Å}\)</span> 恰好与镍晶体原子面间距（<span class="arithmatex">\(\sim 1\text{–}2\text{ Å}\)</span>）同一量级，所以把晶体当成「天然原子光栅」就能轻松看到电子衍射峰（这正是戴维孙-革末实验！）——也解释了为什么电子显微镜分辨率能远超光学显微镜。</p>
+</details>
 <h2 id="3-rules-for-probability-amplitude">3 概率幅的三条规则与路径观测 (Rules for Probability Amplitude)<a class="headerlink" href="#3-rules-for-probability-amplitude" title="Permanent link">&para;</a></h2>
 <p>电子等微观粒子<strong>像粒子一样一颗颗到达探测器，其到达位置的统计概率又像波的光强一样分布</strong>。为同时刻画这两种属性，量子力学引入复值<strong>概率幅（波函数）<span class="arithmatex">\(\psi(\vec{r}, t)\)</span></strong>，遵循三条核心规则：</p>
 <h3 id="31-vs">3.1 经典粒子 vs. 量子概率幅叠加对比<a class="headerlink" href="#31-vs" title="Permanent link">&para;</a></h3>
@@ -3548,6 +3618,14 @@
 <div class="arithmatex">\[v_g = \frac{d\omega}{dk} = \frac{d}{dk}\!\left(\frac{\hbar k^2}{2m}\right) = \frac{\hbar k}{m} = \frac{p}{m} = \sqrt{\frac{2E}{m}} = v_{\text{cl}}\]</div>
 <p><em>(注：波包与时间演化将在第 23 章结合薛定谔方程进一步展开。)</em></p>
 <hr />
+<div class="admonition note">
+<p class="admonition-title">直觉补充：为什么自由电子的波包会「越走越宽」（波包色散）？</p>
+<p>对比真空中的<strong>光波包</strong>与<strong>自由电子波包</strong>：</p>
+<ul>
+<li>光满足<strong>线性色散</strong> <span class="arithmatex">\(\omega = ck\)</span>，所有频率成分的相速度 <span class="arithmatex">\(v_{\text{ph}} = c\)</span> 和群速度 <span class="arithmatex">\(v_g = c\)</span> 完全相等，齐步走，波包形状永远不散。</li>
+<li>自由电子满足<strong>二次色散</strong> <span class="arithmatex">\(\omega = \dfrac{\hbar k^2}{2m}\)</span>，不同波数 <span class="arithmatex">\(k\)</span> 的成分跑得快慢不一样（<span class="arithmatex">\(k\)</span> 大的高频成分跑得更快，<span class="arithmatex">\(k\)</span> 小的跑得慢！）。就像一群起跑速度略有差异的选手一起出发，队伍中心（群速度 <span class="arithmatex">\(v_g = \hbar k_0/m = v_{\text{cl}}\)</span>）照常按牛顿力学匀速前进，但队伍本身会随时间越拉越散——这就是<strong>波包展宽（Dispersion）</strong>。这在下一章中对应薛定谔方程 <span class="arithmatex">\(\partial_t\psi \propto i\partial_x^2\psi\)</span> 的扩散特性。</li>
+</ul>
+</div>
 <h2 id="6-homework-10-p10-7-p10-8">6 课后作业重点精解 (Homework 10: P10-7 &amp; P10-8)<a class="headerlink" href="#6-homework-10-p10-7-p10-8" title="Permanent link">&para;</a></h2>
 <details>
 <summary>P10-7: 分辨 10 pm 原子内部细节：电子显微镜 vs. 光学显微镜所需能量</summary>

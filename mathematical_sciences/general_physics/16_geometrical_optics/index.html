@@ -1710,6 +1710,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-plane-mirrors-parabolic-reflector" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3171,6 +3182,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-plane-mirrors-parabolic-reflector" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3492,6 +3514,14 @@
 <li>对应作业：<code>homework08_25.pdf</code>（P8-4 ～ P8-5）</li>
 </ul>
 </div>
+<h2 id="0">0 本章在解决什么问题？（衔接与直觉地图）<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
+<p>第 15 章给出了光线在单个界面上的反射和折射定律；本章问的是工程和生活中更实用的问题：<strong>把多个镜面或折射球面排成一列，怎么快速算出像在哪、多大、正倒、虚实？</strong></p>
+<ul>
+<li><strong>核心近似</strong>：始终站在<strong>旁轴近似</strong>（光线与光轴夹角极小，<span class="arithmatex">\(\sin\theta \approx \tan\theta \approx \theta\)</span>）的框架下，把复杂的三角函数化成极简的线性公式 <span class="arithmatex">\(\frac{1}{p} + \frac{1}{i} = \frac{1}{f}\)</span>。</li>
+<li><strong>最容易丢分的地方</strong>：不是公式难记，而是<strong>正负号混淆</strong>以及多元件组合时的<strong>虚物（<span class="arithmatex">\(p_2 &lt; 0\)</span>）</strong>处理。</li>
+<li><strong>学习路线</strong>：平面镜与抛物面镜 → 球面镜成像 → 球面折射与薄透镜（重点记住符号表）→ 多透镜组合、人眼与光学仪器。</li>
+</ul>
+<hr />
 <h2 id="1-plane-mirrors-parabolic-reflector">1 平面镜与理想抛物面反射镜 (Plane Mirrors &amp; Parabolic Reflector)<a class="headerlink" href="#1-plane-mirrors-parabolic-reflector" title="Permanent link">&para;</a></h2>
 <h3 id="11">1.1 平面镜成像与实/虚像判别<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
 <p>当点光源 <span class="arithmatex">\(O\)</span> 置于平面镜前垂直距离 <span class="arithmatex">\(p\)</span> 处时，发出的光线经平面镜遵循反射定律（<span class="arithmatex">\(\theta_r = \theta_i\)</span>）反射。将反射光线向镜后反向延长，交于镜后垂直距离 <span class="arithmatex">\(\lvert i \rvert = p\)</span> 的像点 <span class="arithmatex">\(I\)</span>。</p>
@@ -3795,6 +3825,56 @@ m \equiv \frac{h'}{h} = -\frac{i}{p}
 <div class="arithmatex">\[
 M = m_1 m_2 \cdots m_k
 \]</div>
+<div class="admonition tip">
+<p class="admonition-title">一句话符号直觉（防错口诀）</p>
+<p><strong>光从左向右传播</strong>时，记住六个字就够了：<strong>「实物、实像取正；虚物、虚像取负」</strong>。</p>
+<ul>
+<li><strong>物距 <span class="arithmatex">\(p\)</span></strong>：实物在入射侧（左侧），<span class="arithmatex">\(p &gt; 0\)</span>；虚物（上一元件会聚光束尚未汇聚就被下一元件截断）落在出射侧（右侧），<span class="arithmatex">\(p &lt; 0\)</span>。</li>
+<li><strong>像距 <span class="arithmatex">\(i\)</span></strong>：实像（真实出射光线会聚）落在出射侧，<span class="arithmatex">\(i &gt; 0\)</span>；虚像（反向延长线交点）落在入射侧，<span class="arithmatex">\(i &lt; 0\)</span>（注意：对反射镜而言，反射光回到左侧，所以<strong>左侧才是反射镜的出射侧</strong>！）。</li>
+<li><strong>放大率 <span class="arithmatex">\(m = -i/p\)</span></strong>：<span class="arithmatex">\(m &lt; 0\)</span> 倒立，<span class="arithmatex">\(m &gt; 0\)</span> 正立；<span class="arithmatex">\(\lvert m\rvert &gt; 1\)</span> 放大，<span class="arithmatex">\(\lvert m\rvert &lt; 1\)</span> 缩小。</li>
+</ul>
+</div>
+<details>
+<summary>手算示例：双薄透镜组合与「虚物」完整演算</summary>
+<p><strong>题目</strong>：两片共轴薄凸透镜 <span class="arithmatex">\(L_1, L_2\)</span> 的焦距分别为 <span class="arithmatex">\(f_1 = +10\text{ cm}\)</span>、<span class="arithmatex">\(f_2 = +15\text{ cm}\)</span>，间距 <span class="arithmatex">\(d = 20\text{ cm}\)</span>。一高度 <span class="arithmatex">\(h = 2.0\text{ cm}\)</span> 的物体置于 <span class="arithmatex">\(L_1\)</span> 左侧 <span class="arithmatex">\(p_1 = +15\text{ cm}\)</span> 处。求最终像的位置（相对于 <span class="arithmatex">\(L_2\)</span>）、总横向放大率 <span class="arithmatex">\(M\)</span>、像的大小以及正倒与虚实。</p>
+<p><strong>分步演算</strong>：</p>
+<ol>
+<li><strong>第一级成像（只看 <span class="arithmatex">\(L_1\)</span>，先假装 <span class="arithmatex">\(L_2\)</span> 不存在）</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+\frac{1}{p_1} + \frac{1}{i_1} = \frac{1}{f_1} \implies \frac{1}{i_1} = \frac{1}{10} - \frac{1}{15} = \frac{1}{30} \implies i_1 = +30.00\text{ cm}
+\]</div>
+<p>第一级像 <span class="arithmatex">\(I_1\)</span> 为<strong>实像</strong>，位于 <span class="arithmatex">\(L_1\)</span> 右侧 <span class="arithmatex">\(30.00\text{ cm}\)</span> 处，横向放大率为：</p>
+<div class="arithmatex">\[
+m_1 = -\frac{i_1}{p_1} = -\frac{30.00}{15.00} = -2.00
+\]</div>
+<p>即 <span class="arithmatex">\(I_1\)</span> 倒立、放大为原来的 2 倍（高 <span class="arithmatex">\(-4.0\text{ cm}\)</span>）。</p>
+<ol>
+<li><strong>确定 <span class="arithmatex">\(L_2\)</span> 的物距 <span class="arithmatex">\(p_2\)</span>（关键陷阱：出现虚物！）</strong>：
+   两透镜间距仅 <span class="arithmatex">\(d = 20\text{ cm}\)</span>，而 <span class="arithmatex">\(I_1\)</span> 原本想汇聚在 <span class="arithmatex">\(L_1\)</span> 右侧 <span class="arithmatex">\(30\text{ cm}\)</span> 处——也就是说，光束在到达 <span class="arithmatex">\(I_1\)</span> 之前 <span class="arithmatex">\(10\text{ cm}\)</span> 就被 <span class="arithmatex">\(L_2\)</span> 截住了！此时 <span class="arithmatex">\(I_1\)</span> 落在 <span class="arithmatex">\(L_2\)</span> 的<strong>右侧（出射侧）</strong>，对 <span class="arithmatex">\(L_2\)</span> 而言是一个<strong>虚物</strong>，代统一公式：</li>
+</ol>
+<div class="arithmatex">\[
+p_2 = d - i_1 = 20.00 - 30.00 = -10.00\text{ cm}
+\]</div>
+<ol>
+<li><strong>第二级成像（应用 <span class="arithmatex">\(L_2\)</span> 的薄透镜公式）</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+\frac{1}{p_2} + \frac{1}{i_2} = \frac{1}{f_2} \implies \frac{1}{i_2} = \frac{1}{15} - \frac{1}{-10} = \frac{2 + 3}{30} = \frac{5}{30} = \frac{1}{6} \implies i_2 = +6.00\text{ cm}
+\]</div>
+<p>因 <span class="arithmatex">\(i_2 &gt; 0\)</span>，最终像 <span class="arithmatex">\(I_2\)</span> 是位于 <strong><span class="arithmatex">\(L_2\)</span> 右侧 <span class="arithmatex">\(6.00\text{ cm}\)</span> 处的实像</strong>（可以拿光屏接到！）。</p>
+<ol>
+<li><strong>第二级与系统总放大率</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+m_2 = -\frac{i_2}{p_2} = -\frac{+6.00}{-10.00} = +0.60
+\]</div>
+<div class="arithmatex">\[
+M = m_1 m_2 = (-2.00)(+0.60) = -1.20
+\]</div>
+<p>负号说明最终像相对原物<strong>倒立</strong>，高度 <span class="arithmatex">\(h' = M h = (-1.20)(2.0\text{ cm}) = -2.40\text{ cm}\)</span>（放大 1.20 倍）。</p>
+<p><strong>物理直觉检验</strong>：<span class="arithmatex">\(L_1\)</span> 已经在向右会聚光束，再遇上一片凸透镜 <span class="arithmatex">\(L_2\)</span>，会聚能力变得更强，所以最终会聚点 <span class="arithmatex">\(I_2\)</span>（距 <span class="arithmatex">\(L_2\)</span> 右侧 <span class="arithmatex">\(6\text{ cm}\)</span>）必然比虚物 <span class="arithmatex">\(I_1\)</span>（距 <span class="arithmatex">\(L_2\)</span> 右侧 <span class="arithmatex">\(10\text{ cm}\)</span>）<strong>更贴近 <span class="arithmatex">\(L_2\)</span></strong>，且像高也从 <span class="arithmatex">\(4.0\text{ cm}\)</span> 被进一步压小至 <span class="arithmatex">\(2.4\text{ cm}\)</span>。</p>
+</details>
 <h3 id="43-compound-microscope">4.3 复式显微镜 (Compound Microscope)<a class="headerlink" href="#43-compound-microscope" title="Permanent link">&para;</a></h3>
 <p>复式显微镜由两片会聚透镜组成：<strong>物镜（Objective，焦距 <span class="arithmatex">\(f_{\text{ob}}\)</span>）</strong>与<strong>目镜（Eyepiece，焦距 <span class="arithmatex">\(f_{\text{ey}}\)</span>）</strong>，实现“<strong>先成放大倒立实像，再对实像成放大虚像</strong>”：</p>
 <ul>

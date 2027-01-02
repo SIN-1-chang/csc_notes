@@ -1738,6 +1738,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-ligo-superposition" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3082,6 +3093,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-ligo-superposition" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3314,6 +3336,16 @@
 <li>对应作业：<code>homework09_25.pdf</code>（P9-1 ～ P9-3）</li>
 </ul>
 </div>
+<h2 id="0">0 本章在解决什么问题？（衔接与直觉地图）<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
+<p>从本章开始，几何光学的「光线近似」不再够用——我们要直面光的<strong>波动本性</strong>。核心问题只有一个：<strong>当两束同频相干光相遇时，什么时候变亮（相长），什么时候变暗（相消）？</strong></p>
+<ul>
+<li><strong>统一判据</strong>：一切干涉题归根结底都在算两束光的<strong>总相位差 <span class="arithmatex">\(\Delta\phi\)</span></strong>（或等效光程差 <span class="arithmatex">\(\Delta L\)</span>）。相长要求 <span class="arithmatex">\(\Delta\phi = 2m\pi\)</span>（<span class="arithmatex">\(\Delta L = m\lambda\)</span>），相消要求 <span class="arithmatex">\(\Delta\phi = (2m+1)\pi\)</span>（<span class="arithmatex">\(\Delta L = (m + \frac{1}{2})\lambda\)</span>）。</li>
+<li><strong>两大高频模型</strong>：</li>
+<li><strong>分波阵面</strong>（杨氏双缝）：光程差来自几何路径差 <span class="arithmatex">\(d\sin\theta\)</span>；</li>
+<li><strong>分振幅</strong>（薄膜干涉、劈尖、牛顿环）：光程差来自介质内往返 <span class="arithmatex">\(2n_2 L\)</span>，<strong>千万别忘了检查半波损失！</strong></li>
+<li><strong>学习路线</strong>：波叠加与相量法 → 相干条件 → 杨氏双缝 → 薄膜干涉半波损失与牛顿环。</li>
+</ul>
+<hr />
 <h2 id="1-ligo-superposition">1 引力波探测引入与波的叠加原理 (LIGO &amp; Superposition)<a class="headerlink" href="#1-ligo-superposition" title="Permanent link">&para;</a></h2>
 <h3 id="11-advanced-ligo">1.1 干涉仪与引力波探测（Advanced LIGO）<a class="headerlink" href="#11-advanced-ligo" title="Permanent link">&para;</a></h3>
 <p>干涉的本质是利用两束几乎完全相同的光波叠加时对光程差的极度敏感性来测量微小变化：</p>
@@ -3478,6 +3510,60 @@ I = E_0^2\big[1 + \cos(2\beta)\big] = 2E_0^2\cos^2\beta = I_{\max}\cos^2\beta, \
 <li><strong>极薄薄膜发黑现象（<span class="arithmatex">\(L \ll \lambda\)</span>，如 <span class="arithmatex">\(L &lt; 0.1\lambda\)</span>）</strong>：对于空气中的肥皂膜（<span class="arithmatex">\(n_1 = n_3 = 1 &lt; n_2\)</span>），在重力作用下薄膜顶部越来越薄，当 <span class="arithmatex">\(2n_2 L \ll \lambda\)</span> 时几何光程差可忽略，两反射光之间仅剩一次半波损失（<span class="arithmatex">\(\pi\)</span> 相位差），故对<strong>所有波长</strong>均相消干涉，顶部呈现黑色（Regardless of <span class="arithmatex">\(\lambda\)</span> and intensity）。</li>
 <li><strong>增透膜（Anti-reflection coating）</strong>：在空气–<span class="arithmatex">\(\text{MgF}_2\)</span>–玻璃（<span class="arithmatex">\(1 &lt; 1.38 &lt; 1.52\)</span>）结构中，两次反射均有半波损失相互抵消，反射暗纹最小厚度为 <span class="arithmatex">\(L_{\min} = \dfrac{\lambda}{4n_2}\)</span>。</li>
 </ul>
+<div class="admonition tip">
+<p class="admonition-title">半波损失 3 步判定口诀（考场绝不出错）</p>
+<p>对三层介质 <span class="arithmatex">\(n_1 \mid n_2 \mid n_3\)</span>（垂直入射，求反射光干涉）：</p>
+<ol>
+<li><strong>标界面</strong>：写出上界面折射率对比（<span class="arithmatex">\(n_1\)</span> vs <span class="arithmatex">\(n_2\)</span>）和下界面折射率对比（<span class="arithmatex">\(n_2\)</span> vs <span class="arithmatex">\(n_3\)</span>）。</li>
+<li><strong>数「光疏 → 光密」的次数</strong>：每次从低 <span class="arithmatex">\(n\)</span> 反射回低 <span class="arithmatex">\(n\)</span> 且对面是高 <span class="arithmatex">\(n\)</span>（<span class="arithmatex">\(n_{\text{来}} &lt; n_{\text{对方}}\)</span>），就多一次半波损失（<span class="arithmatex">\(\pi\)</span> 相移，等价于额外光程 <span class="arithmatex">\(+\lambda/2\)</span>）。</li>
+<li><strong>算净次数</strong>：</li>
+<li><strong>净 1 次</strong>（如空气–水–空气、玻璃–空气–玻璃）：<span class="arithmatex">\(2n_2 L\)</span> 本身<strong>不带</strong> <span class="arithmatex">\(\lambda/2\)</span> 时反射<strong>相消</strong>（<span class="arithmatex">\(2n_2 L = m\lambda\)</span> 暗），带 <span class="arithmatex">\(\lambda/2\)</span> 时反射<strong>相长</strong>（明）。</li>
+<li><strong>净 0 次或 2 次</strong>（如空气–<span class="arithmatex">\(\text{MgF}_2\)</span>–玻璃）：两次相移抵消，<strong>只看纯几何光程差 <span class="arithmatex">\(2n_2 L\)</span></strong>（<span class="arithmatex">\(2n_2 L = m\lambda\)</span> 明，<span class="arithmatex">\((m+\frac{1}{2})\lambda\)</span> 暗）。</li>
+</ol>
+</div>
+<details>
+<summary>手算示例：MgF₂ 增透膜最小厚度 &amp; 牛顿环注水半径对比</summary>
+<p><strong>问题 (a)（增透膜）</strong>：在折射率 <span class="arithmatex">\(n_3 = 1.52\)</span> 的光学玻璃镜片表面镀一层折射率 <span class="arithmatex">\(n_2 = 1.38\)</span> 的氟化镁（<span class="arithmatex">\(\text{MgF}_2\)</span>）薄膜（置于空气 <span class="arithmatex">\(n_1 = 1.00\)</span> 中）。为使人眼最敏感的黄绿光 <span class="arithmatex">\(\lambda = 550\text{ nm}\)</span> 在垂直入射时反射最弱，求薄膜的最小厚度 <span class="arithmatex">\(L_{\min}\)</span>。</p>
+<p><strong>解答 (a)</strong>：</p>
+<ol>
+<li><strong>判定半波损失</strong>：<span class="arithmatex">\(n_1(1.00) &lt; n_2(1.38) &lt; n_3(1.52)\)</span>。上界面（空气→<span class="arithmatex">\(\text{MgF}_2\)</span>）是疏→密，有 1 次半波损失；下界面（<span class="arithmatex">\(\text{MgF}_2\)</span>→玻璃）也是疏→密，有 1 次半波损失。净相对半波损失为 <strong><span class="arithmatex">\(2 - 2 = 0\)</span></strong>（相互抵消）。</li>
+<li><strong>写反射相消条件</strong>（<span class="arithmatex">\(m = 0, 1, 2, \dots\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+2n_2 L = \left(m + \frac{1}{2}\right)\lambda
+\]</div>
+<ol>
+<li><strong>取最小非零厚度 <span class="arithmatex">\(m = 0\)</span></strong>：</li>
+</ol>
+<div class="arithmatex">\[
+L_{\min} = \frac{\lambda}{4n_2} = \frac{550\text{ nm}}{4 \times 1.38} \approx 99.6\text{ nm}
+\]</div>
+<p><em>(小贴士：由于增透膜专门消除了绿黄光，剩余的红光和蓝紫光反射相对较多，所以优质镀膜镜片看起来常泛紫红色！)</em></p>
+<hr />
+<p><strong>问题 (b)（牛顿环注水对比）</strong>：将曲率半径 <span class="arithmatex">\(R = 1.0\text{ m}\)</span> 的平凸透镜放在平板玻璃（两者 <span class="arithmatex">\(n_g = 1.52\)</span>）上，用波长 <span class="arithmatex">\(\lambda = 600\text{ nm}\)</span> 的单色光垂直照射。求反射光中第 <span class="arithmatex">\(m = 10\)</span> 级暗环的半径 <span class="arithmatex">\(r_{10}\)</span>：① 空气隙时；② 缝隙中注入水（<span class="arithmatex">\(n_w = 1.33\)</span>）后。</p>
+<p><strong>解答 (b)</strong>：</p>
+<ol>
+<li><strong>判定半波损失</strong>：玻璃 → 空气（或水）→ 玻璃，两端均为 <span class="arithmatex">\(n_g &gt; n_{\text{隙}}\)</span>。上界面无半波损失，下界面有 1 次半波损失，净 1 次。因此中心（<span class="arithmatex">\(L=0\)</span>）为暗斑，第 <span class="arithmatex">\(m\)</span> 级暗环满足 <span class="arithmatex">\(2n_{\text{隙}} L = m\lambda\)</span>。</li>
+<li><strong>代入球冠近似 <span class="arithmatex">\(L \approx \dfrac{r^2}{2R}\)</span></strong>：</li>
+</ol>
+<div class="arithmatex">\[
+2n_{\text{隙}}\frac{r_m^2}{2R} = m\lambda \implies r_m = \sqrt{\frac{m\lambda R}{n_{\text{隙}}}}
+\]</div>
+<ol>
+<li><strong>数值代入（<span class="arithmatex">\(m = 10, \ \lambda = 600\times 10^{-9}\text{ m}, \ R = 1.0\text{ m}\)</span>）</strong>：</li>
+<li>空气隙（<span class="arithmatex">\(n_{\text{隙}} = 1.00\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+r_{10,\text{air}} = \sqrt{10 \times 6.00 \times 10^{-7} \times 1.0} = \sqrt{6.00 \times 10^{-6}} \approx 2.449\times 10^{-3}\text{ m} = 2.449\text{ mm}
+\]</div>
+<ul>
+<li>注水后（<span class="arithmatex">\(n_{\text{隙}} = 1.33\)</span>，因为 <span class="arithmatex">\(n_w &lt; n_g\)</span>，半波损失次数不变，中心仍暗！）：</li>
+</ul>
+<div class="arithmatex">\[
+r_{10,\text{water}} = \frac{r_{10,\text{air}}}{\sqrt{1.33}} = \frac{2.449\text{ mm}}{1.1533} \approx 2.124\text{ mm}
+\]</div>
+<p><strong>物理直觉检验</strong>：介质中波长缩短为 <span class="arithmatex">\(\lambda / n_w\)</span>，只需更薄的空气/水层厚度就能凑够 <span class="arithmatex">\(10\)</span> 个完整波长光程差，因此所有牛顿环都会<strong>整体向中心收缩</strong>。<em>(思考：若注入的液体折射率大于玻璃折射率 <span class="arithmatex">\(n_{\text{liq}} &gt; n_g\)</span>，半波损失变成 0 或 2 次，中心会反过来变成亮斑！)</em></p>
+</details>
 <h3 id="43-newtons-rings">4.3 牛顿环 (Newton's Rings) 半径公式推导（回应课件思考题）<a class="headerlink" href="#43-newtons-rings" title="Permanent link">&para;</a></h3>
 <details>
 <summary>展开推导：牛顿环的明环与暗环半径（对应课件 p. 35）</summary>

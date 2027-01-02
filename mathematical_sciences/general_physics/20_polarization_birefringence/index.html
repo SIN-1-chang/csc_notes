@@ -1822,6 +1822,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-polarization-jones-representation" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3210,6 +3221,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-polarization-jones-representation" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3571,6 +3593,14 @@
 <li>对应作业：<code>homework10_25.pdf</code>（P10-1 ～ P10-3）</li>
 </ul>
 </div>
+<h2 id="0">0 本章在解决什么问题？（衔接与直觉地图）<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
+<p>前面 17–19 章讨论干涉和衍射时，我们几乎都把光当成标量波（只看相位差，不管电场往哪个方向振）。本章把<strong>光的矢量横波性</strong>请回舞台中央：电场在垂直传播方向的平面内怎么振动？怎么人为产生、旋转、检测和利用它？</p>
+<ul>
+<li><strong>为什么要学琼斯矢量？</strong> 二维复列矢量 <span class="arithmatex">\(\begin{pmatrix} E_x \\ E_y \end{pmatrix}\)</span> 不仅能一口气写清线/圆/椭圆偏振，更是衔接第 21 章<strong>光子自旋</strong>与第 26 章<strong>电子自旋二能级系统（量子比特）</strong>的数学热身！</li>
+<li><strong>考场核心陷阱</strong>：<strong>相位因子约定</strong>！本课程主流使用 <span class="arithmatex">\(e^{i(kz-\omega t)}\)</span>，而中文双折射补充教案用 <span class="arithmatex">\(e^{i(\omega t - \dots)}\)</span>，两者的左/右旋圆偏振符号刚好相反。做题一定把复矢量乘回时间因子取实部核验。</li>
+<li><strong>学习路线</strong>：偏振态与琼斯矢量 → 自然光与相干性 → 偏振片（马吕斯）与布儒斯特角 → 双折射与波片（含琼斯矩阵手算）→ 偏振光干涉与旋光效应。</li>
+</ul>
+<hr />
 <h2 id="1-polarization-jones-representation">1 偏振态与琼斯矢量描述 (Polarization &amp; Jones Representation)<a class="headerlink" href="#1-polarization-jones-representation" title="Permanent link">&para;</a></h2>
 <h3 id="11">1.1 横波性、线偏振与圆偏振<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
 <p>电磁波满足高斯定律约束 <span class="arithmatex">\(\vec{k}\cdot\vec{E} = 0\)</span>，因此是<strong>横波</strong>（Transverse wave），电场振幅的独立自由度落在垂直于传播方向 <span class="arithmatex">\(\vec{k}\)</span> 的二维平面内。以沿 <span class="arithmatex">\(+z\)</span> 方向传播的同频简谐平面波为例，可分解为两个正交分量：</p>
@@ -3949,6 +3979,94 @@ I_3 = I_2\cos^2 30^\circ = \frac{1}{8}I_0 \cdot \left(\frac{\sqrt{3}}{2}\right)^
 </ol>
 </details>
 <hr />
+<div class="admonition note">
+<p class="admonition-title">常用琼斯矩阵算符速查表（本课程约定：沿 <span class="arithmatex">\(+z\)</span> 传播，相位因子 <span class="arithmatex">\(e^{i(kz-\omega t)}\)</span>）</p>
+<p>光学元件的作用等价于用一个 <span class="arithmatex">\(2\times 2\)</span> 复矩阵左乘入射琼斯矢量：<span class="arithmatex">\(\lvert E_{\text{out}}\rangle = J \lvert E_{\text{in}}\rangle\)</span>。</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">光学元件（轴向约定）</th>
+<th style="text-align: center;">琼斯矩阵 <span class="arithmatex">\(J\)</span></th>
+<th style="text-align: left;">核心作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">水平偏振片（透光轴沿 <span class="arithmatex">\(x\)</span>）</td>
+<td style="text-align: center;"><span class="arithmatex">\(\begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 0 \end{pmatrix}\)</span></td>
+<td style="text-align: left;">只保留 <span class="arithmatex">\(E_x\)</span> 分量，消去 <span class="arithmatex">\(E_y\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">竖直偏振片（透光轴沿 <span class="arithmatex">\(y\)</span>）</td>
+<td style="text-align: center;"><span class="arithmatex">\(\begin{pmatrix} 0 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}\)</span></td>
+<td style="text-align: left;">只保留 <span class="arithmatex">\(E_y\)</span> 分量，消去 <span class="arithmatex">\(E_x\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">任意相位延迟波片（快轴沿 <span class="arithmatex">\(x\)</span>，慢轴延迟 <span class="arithmatex">\(\delta\)</span>）</td>
+<td style="text-align: center;"><span class="arithmatex">\(\begin{pmatrix} 1 &amp; 0 \\ 0 &amp; e^{+i\delta} \end{pmatrix}\)</span></td>
+<td style="text-align: left;">略去公共相位 <span class="arithmatex">\(e^{ikn_f d}\)</span>，慢轴 <span class="arithmatex">\(y\)</span> 多积累 <span class="arithmatex">\(+\delta\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><span class="arithmatex">\(\lambda/4\)</span> 波片</strong>（快轴沿 <span class="arithmatex">\(x\)</span>，<span class="arithmatex">\(\delta = \pi/2\)</span>）</td>
+<td style="text-align: center;"><span class="arithmatex">\(\begin{pmatrix} 1 &amp; 0 \\ 0 &amp; i \end{pmatrix}\)</span></td>
+<td style="text-align: left;">将 <span class="arithmatex">\(\pm 45^\circ\)</span> 线偏振与左/右旋圆偏振互转</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><span class="arithmatex">\(\lambda/2\)</span> 波片</strong>（快轴沿 <span class="arithmatex">\(x\)</span>，<span class="arithmatex">\(\delta = \pi\)</span>）</td>
+<td style="text-align: center;"><span class="arithmatex">\(\begin{pmatrix} 1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}\)</span></td>
+<td style="text-align: left;">将 <span class="arithmatex">\(y\)</span> 分量反相，相当于偏振方向关于 <span class="arithmatex">\(x\)</span> 轴镜像</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><span class="arithmatex">\(\lambda/2\)</span> 波片</strong>（快轴与 <span class="arithmatex">\(+x\)</span> 成角 <span class="arithmatex">\(\theta\)</span>）</td>
+<td style="text-align: center;"><span class="arithmatex">\(\begin{pmatrix} \cos 2\theta &amp; \sin 2\theta \\ \sin 2\theta &amp; -\cos 2\theta \end{pmatrix}\)</span></td>
+<td style="text-align: left;">线偏振方向相对快轴镜像翻转，总偏转角为 <span class="arithmatex">\(2\theta\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><em>(注：若题目采用 <span class="arithmatex">\(e^{i(\omega t - kz)}\)</span> 约定，则需将上表波片矩阵中的所有 <span class="arithmatex">\(i\)</span> 替换为 <span class="arithmatex">\(-i\)</span>，且 <span class="arithmatex">\(e^{+i\delta}\)</span> 改为 <span class="arithmatex">\(e^{-i\delta}\)</span>。)</em></p>
+</div>
+<details>
+<summary>手算琼斯矩阵演练：① $|D\rangle$ 过快轴水平 $\lambda/4$ 波片；② $|H\rangle$ 过倾角 $\theta$ 的 $\lambda/2$ 波片</summary>
+<p><strong>演练 ①：<span class="arithmatex">\(+45^\circ\)</span> 线偏振光 <span class="arithmatex">\(\lvert D\rangle\)</span> 穿过快轴沿 <span class="arithmatex">\(x\)</span> 轴的 <span class="arithmatex">\(\lambda/4\)</span> 波片</strong></p>
+<ol>
+<li><strong>矩阵乘法</strong>（<span class="arithmatex">\(e^{i(kz-\omega t)}\)</span> 约定，快轴 <span class="arithmatex">\(n_x &lt; n_y\)</span>，慢轴 <span class="arithmatex">\(y\)</span> 积累额外正相位 <span class="arithmatex">\(+\pi/2\)</span>）：</li>
+</ol>
+<div class="arithmatex">\[
+\lvert E_{\text{out}}\rangle = J_{\lambda/4, H}\,\lvert D\rangle = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; i \end{pmatrix}\cdot\frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ 1 \end{pmatrix} = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ i \end{pmatrix} = \lvert L\rangle
+\]</div>
+<ol>
+<li><strong>用实部验证旋向（考场保命检验！）</strong>：
+   乘回时间因子 <span class="arithmatex">\(e^{i(kz-\omega t)}\)</span> 并取实部：</li>
+</ol>
+<div class="arithmatex">\[
+E_x = E_0\cos(kz - \omega t), \qquad E_y = E_0\operatorname{Re}\!\left[i\,e^{i(kz-\omega t)}\right] = -E_0\sin(kz - \omega t)
+\]</div>
+<p>固定 <span class="arithmatex">\(z = 0\)</span>，随着时间 <span class="arithmatex">\(t\)</span> 增大：</p>
+<ul>
+<li><span class="arithmatex">\(\omega t = 0\)</span>：<span class="arithmatex">\((E_x, E_y) = (E_0, 0)\)</span>（指向 <span class="arithmatex">\(+x\)</span>，3 点钟方向）；</li>
+<li><span class="arithmatex">\(\omega t = \pi/2\)</span>：<span class="arithmatex">\((E_x, E_y) = (0, +E_0)\)</span>（指向 <span class="arithmatex">\(+y\)</span>，12 点钟方向）。</li>
+</ul>
+<p>迎着光（朝 <span class="arithmatex">\(-z\)</span>）观察，电场矢量从 3 点钟转到 12 点钟，为<strong>逆时针旋转 = 左旋圆偏振光（L-state）</strong>，与表 20.1 完全一致！</p>
+<hr />
+<p><strong>演练 ②：水平线偏振光 <span class="arithmatex">\(\lvert H\rangle\)</span> 穿过快轴与 <span class="arithmatex">\(+x\)</span> 轴成 <span class="arithmatex">\(\theta\)</span> 角的 <span class="arithmatex">\(\lambda/2\)</span> 波片</strong></p>
+<ol>
+<li><strong>构造旋转后的波片矩阵</strong>：坐标旋转矩阵 <span class="arithmatex">\(R(\theta) = \begin{pmatrix} \cos\theta &amp; \sin\theta \\ -\sin\theta &amp; \cos\theta \end{pmatrix}\)</span> 把实验室 <span class="arithmatex">\((x, y)\)</span> 投影到波片（快轴, 慢轴）基，作用 <span class="arithmatex">\(J_{\lambda/2}(0)\)</span> 后再用 <span class="arithmatex">\(R(-\theta) = R(\theta)^T\)</span> 转回实验室基：</li>
+</ol>
+<div class="arithmatex">\[
+J_{\lambda/2}(\theta) = \begin{pmatrix} \cos\theta &amp; -\sin\theta \\ \sin\theta &amp; \cos\theta \end{pmatrix}\begin{pmatrix} 1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}\begin{pmatrix} \cos\theta &amp; \sin\theta \\ -\sin\theta &amp; \cos\theta \end{pmatrix} = \begin{pmatrix} \cos\theta &amp; \sin\theta \\ \sin\theta &amp; -\cos\theta \end{pmatrix}\begin{pmatrix} \cos\theta &amp; \sin\theta \\ -\sin\theta &amp; \cos\theta \end{pmatrix}
+\]</div>
+<p>展开乘积并使用倍角公式 <span class="arithmatex">\(\cos^2\theta - \sin^2\theta = \cos 2\theta\)</span>、<span class="arithmatex">\(2\sin\theta\cos\theta = \sin 2\theta\)</span>：</p>
+<div class="arithmatex">\[
+J_{\lambda/2}(\theta) = \begin{pmatrix} \cos 2\theta &amp; \sin 2\theta \\ \sin 2\theta &amp; -\cos 2\theta \end{pmatrix}
+\]</div>
+<ol>
+<li><strong>作用于水平线偏振光 <span class="arithmatex">\(\lvert H\rangle = \begin{pmatrix} 1 \\ 0 \end{pmatrix}\)</span></strong>：</li>
+</ol>
+<div class="arithmatex">\[
+\lvert E_{\text{out}}\rangle = \begin{pmatrix} \cos 2\theta &amp; \sin 2\theta \\ \sin 2\theta &amp; -\cos 2\theta \end{pmatrix}\begin{pmatrix} 1 \\ 0 \end{pmatrix} = \begin{pmatrix} \cos 2\theta \\ \sin 2\theta \end{pmatrix} = \cos 2\theta\,\lvert H\rangle + \sin 2\theta\,\lvert V\rangle
+\]</div>
+<p><strong>物理结论</strong>：出射光依然是<strong>线偏振光</strong>，但偏振方向从原来的 <span class="arithmatex">\(0^\circ\)</span> 被旋转到了 <strong><span class="arithmatex">\(2\theta\)</span></strong>！特别地，当 <span class="arithmatex">\(\theta = 45^\circ\)</span> 时，<span class="arithmatex">\(2\theta = 90^\circ\)</span>，半波片把水平偏振 <span class="arithmatex">\(\lvert H\rangle\)</span> 干净利落地变成竖直偏振 <span class="arithmatex">\(\lvert V\rangle\)</span>（这是激光实验台上调节线偏振方向的常用手法）。</p>
+</details>
 <h2 id="5-interference-optical-effects">5 偏振光干涉、人为双折射与旋光效应 (Interference &amp; Optical Effects)<a class="headerlink" href="#5-interference-optical-effects" title="Permanent link">&para;</a></h2>
 <h3 id="51-p_1-p_2">5.1 偏振光的干涉 (<span class="arithmatex">\(P_1\)</span> — 波晶片 — <span class="arithmatex">\(P_2\)</span>)<a class="headerlink" href="#51-p_1-p_2" title="Permanent link">&para;</a></h3>
 <p>仅让两束相互正交的 o 光与 e 光直接相遇不会产生光强干涉条纹；在波晶片前后各放偏振片 <span class="arithmatex">\(P_1\)</span>（与光轴成角 <span class="arithmatex">\(\alpha\)</span>）和检偏器 <span class="arithmatex">\(P_2\)</span>（与光轴成角 <span class="arithmatex">\(\beta\)</span>），可将两者投影到同一偏振方向上实现<strong>相干干涉</strong>。设透过 <span class="arithmatex">\(P_1\)</span> 的线偏振光振幅为 <span class="arithmatex">\(A\)</span>（光强 <span class="arithmatex">\(I_1\)</span>），波片自身引入 <span class="arithmatex">\(\Delta\varphi = \frac{2\pi}{\lambda}\lvert n_o - n_e \rvert d\)</span>：</p>

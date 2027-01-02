@@ -1990,6 +1990,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-classical-loop-model" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3137,6 +3148,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-classical-loop-model" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3433,6 +3455,13 @@
 </ul>
 </div>
 <hr />
+<h2 id="0">0 本章在解决什么问题？（衔接与直觉地图）<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
+<p>第 25 章解出了氢原子的空间波函数，得到了轨道量子数 <span class="arithmatex">\((l, m_l)\)</span>，但实验发现银原子在非均匀磁场里竟劈裂成<strong>偶数（2）条</strong>——而 <span class="arithmatex">\(2l+1\)</span> 永远是奇数！本章揭开这个大秘密：<strong>电子天生自带一种没有经典对应的内禀角动量——自旋（Spin）</strong>，且它与磁场作用时直接变成最经典的<strong>量子二能级系统（量子比特 qubit）</strong>。</p>
+<ul>
+<li><strong>与光学第 20 章的惊人同构</strong>：电子自旋的 <span class="arithmatex">\(\lvert 0\rangle, \lvert 1\rangle, \lvert \pm\rangle, \lvert \pm i\rangle\)</span> 对应偏振光的 <span class="arithmatex">\(\lvert H\rangle, \lvert V\rangle, \lvert D/A\rangle, \lvert L/R\rangle\)</span>；级联施特恩-格拉赫装置就是电子版的「三偏振片实验」！</li>
+<li><strong>学习路线</strong>：经典电流环与磁旋比 → 轨道角动量空间量子化 → 拉莫尔进动与 SG 实验 → 电子自旋与五大量子数 → 核磁共振与自旋-轨道耦合 → 泡利矩阵与级联 SG 演练。</li>
+</ul>
+<hr />
 <h2 id="1-classical-loop-model">1 经典电流环模型与磁旋比 (Classical Loop Model)<a class="headerlink" href="#1-classical-loop-model" title="Permanent link">&para;</a></h2>
 <p>在玻尔模型中，质量为 <span class="arithmatex">\(m\)</span>、电荷为 <span class="arithmatex">\(-e\)</span> 的电子绕核作半径为 <span class="arithmatex">\(r\)</span>、速率为 <span class="arithmatex">\(v\)</span> 的匀速圆周运动：</p>
 <ol>
@@ -3667,6 +3696,53 @@ H_{\mathrm{SO}} = \xi_{n\ell}\,\vec{L}\cdot\vec{S} \qquad (\xi_{n\ell} &gt; 0)
 <li>电偶极跃迁选择定则：<span class="arithmatex">\(\Delta j = 0, \pm 1\)</span>，<span class="arithmatex">\(\Delta m_j = 0, \pm 1\)</span>（且 <span class="arithmatex">\(\Delta m_j = 0\)</span> 与 <span class="arithmatex">\(\pm 1\)</span> 对应不同偏振态），从而将钠 D 双线分别分裂为四线（<span class="arithmatex">\(3p_{1/2}\to 3s_{1/2}\)</span>）与六线（<span class="arithmatex">\(3p_{3/2}\to 3s_{1/2}\)</span>）。</li>
 </ul>
 <hr />
+<div class="admonition tip">
+<p class="admonition-title">两个必懂的角动量量子直觉</p>
+<ol>
+<li><strong>为什么角动量矢量不能「笔直指向上方 <span class="arithmatex">\(z\)</span> 轴」？</strong>
+   若角动量 <span class="arithmatex">\(\vec{L}\)</span> 完全沿着 <span class="arithmatex">\(z\)</span> 轴，就意味着我们<strong>同时</strong>精确知道了 <span class="arithmatex">\(L_z = L\)</span> 且 <span class="arithmatex">\(L_x = 0, \ L_y = 0\)</span>。但角动量三个分量互不对易（<span class="arithmatex">\([L_x, L_y] = i\hbar L_z\)</span>，对自旋同样有 <span class="arithmatex">\([S_x, S_y] = i\hbar S_z\)</span>），不能同时拥有确定值！所以即便取到最大投影 <span class="arithmatex">\(m_l = l\)</span>，矢量长度仍为 <span class="arithmatex">\(\sqrt{l(l+1)}\hbar &gt; l\hbar\)</span>，只能在以 <span class="arithmatex">\(z\)</span> 轴为轴的<strong>圆锥面上进动</strong>（留给 <span class="arithmatex">\(L_x, L_y\)</span> 不可消除的量子涨落）。</li>
+<li><strong>为什么 <span class="arithmatex">\(S_z\)</span> 与 <span class="arithmatex">\(S_x\)</span> 不能同时确定？用泡利矩阵一秒检验</strong>：
+   直接算矩阵乘积 <span class="arithmatex">\(XY - YX = \begin{pmatrix} i &amp; 0 \\ 0 &amp; -i \end{pmatrix} - \begin{pmatrix} -i &amp; 0 \\ 0 &amp; i \end{pmatrix} = 2iZ\)</span>，于是：</li>
+</ol>
+<div class="arithmatex">\[
+[S_x, S_y] = \frac{\hbar^2}{4}[X, Y] = \frac{\hbar^2}{4}(2iZ) = i\hbar S_z
+\]</div>
+<p>（循环置换 <span class="arithmatex">\(x \to y \to z \to x\)</span> 同样成立！）</p>
+</div>
+<details>
+<summary>进阶演练：求 $Y$ 矩阵本征态 $|\pm i\rangle$、计算任意叠加态期望值 $\langle S_x\rangle, \langle S_y\rangle, \langle S_z\rangle$ 及三级 SG 复活之谜</summary>
+<p><strong>演练 ①：求 <span class="arithmatex">\(Y = \begin{pmatrix} 0 &amp; -i \\ i &amp; 0 \end{pmatrix}\)</span> 的归一化本征态（即 <span class="arithmatex">\(S_y = \pm\hbar/2\)</span> 态）</strong></p>
+<p>设 <span class="arithmatex">\(Y\begin{pmatrix} a \\ b \end{pmatrix} = \lambda\begin{pmatrix} a \\ b \end{pmatrix}\)</span>，即 <span class="arithmatex">\(\begin{pmatrix} -ib \\ ia \end{pmatrix} = \lambda\begin{pmatrix} a \\ b \end{pmatrix}\)</span>：</p>
+<ul>
+<li><span class="arithmatex">\(\lambda = +1\)</span>：<span class="arithmatex">\(-ib = a \implies b = ia\)</span>，归一化得 <strong><span class="arithmatex">\(\lvert +i\rangle = \dfrac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ i \end{pmatrix} = \dfrac{1}{\sqrt{2}}(\lvert 0\rangle + i\lvert 1\rangle)\)</span></strong>；</li>
+<li><span class="arithmatex">\(\lambda = -1\)</span>：<span class="arithmatex">\(-ib = -a \implies b = -ia\)</span>，归一化得 <strong><span class="arithmatex">\(\lvert -i\rangle = \dfrac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -i \end{pmatrix} = \dfrac{1}{\sqrt{2}}(\lvert 0\rangle - i\lvert 1\rangle)\)</span></strong>。</li>
+</ul>
+<p><em>(速记：<span class="arithmatex">\(Z\)</span> 本征基是 <span class="arithmatex">\(\lvert 0\rangle, \lvert 1\rangle\)</span>；<span class="arithmatex">\(X\)</span> 本征基是 <span class="arithmatex">\(\lvert \pm\rangle = \frac{1}{\sqrt{2}}(\lvert 0\rangle \pm \lvert 1\rangle)\)</span>；<span class="arithmatex">\(Y\)</span> 本征基是 <span class="arithmatex">\(\lvert \pm i\rangle = \frac{1}{\sqrt{2}}(\lvert 0\rangle \pm i\lvert 1\rangle)\)</span>——与光学 <span class="arithmatex">\(\lvert H/V\rangle, \lvert D/A\rangle, \lvert L/R\rangle\)</span> 逐一对应！)</em></p>
+<hr />
+<p><strong>演练 ②：给定一般叠加态 <span class="arithmatex">\(\lvert\psi\rangle = \dfrac{3}{5}\lvert 0\rangle + \dfrac{4i}{5}\lvert 1\rangle\)</span>，求沿 <span class="arithmatex">\(z, x, y\)</span> 测自旋的概率与期望值</strong></p>
+<p>先检验归一化：<span class="arithmatex">\(\left\lvert\frac{3}{5}\right\rvert^2 + \left\lvert\frac{4i}{5}\right\rvert^2 = \frac{9}{25} + \frac{16}{25} = 1\)</span>（合法！）。</p>
+<ol>
+<li><strong>测 <span class="arithmatex">\(S_z\)</span></strong>：</li>
+<li><span class="arithmatex">\(P(+\hbar/2) = \lvert\langle 0\vert\psi\rangle\rvert^2 = \left(\frac{3}{5}\right)^2 = \mathbf{0.36}\)</span>，<span class="arithmatex">\(P(-\hbar/2) = \left(\frac{4}{5}\right)^2 = \mathbf{0.64}\)</span>；</li>
+<li><span class="arithmatex">\(\langle S_z\rangle = \left(+\frac{\hbar}{2}\right)(0.36) + \left(-\frac{\hbar}{2}\right)(0.64) = \mathbf{-0.14\,\hbar}\)</span>。</li>
+<li><strong>测 <span class="arithmatex">\(S_x\)</span></strong>（用 <span class="arithmatex">\(\langle +\vert = \frac{1}{\sqrt{2}}(1, 1)\)</span>）：</li>
+<li><span class="arithmatex">\(P(+\hbar/2) = \left\lvert\frac{1}{\sqrt{2}}\left(\frac{3}{5} + \frac{4i}{5}\right)\right\rvert^2 = \frac{1}{2}\cdot\frac{9 + 16}{25} = \mathbf{0.50}\)</span>，<span class="arithmatex">\(P(-\hbar/2) = \mathbf{0.50}\)</span>；</li>
+<li><span class="arithmatex">\(\langle S_x\rangle = \mathbf{0}\)</span>。</li>
+<li><strong>测 <span class="arithmatex">\(S_y\)</span></strong>（用 <span class="arithmatex">\(\langle +i\vert = \frac{1}{\sqrt{2}}(1, -i)\)</span>，注意取<strong>复共轭</strong>！）：</li>
+<li><span class="arithmatex">\(\langle +i\vert\psi\rangle = \frac{1}{\sqrt{2}}\left(\frac{3}{5} + (-i)\cdot\frac{4i}{5}\right) = \frac{1}{\sqrt{2}}\left(\frac{3}{5} + \frac{4}{5}\right) = \frac{7}{5\sqrt{2}}\)</span>；</li>
+<li><span class="arithmatex">\(P(+\hbar/2) = \left(\frac{7}{5\sqrt{2}}\right)^2 = \frac{49}{50} = \mathbf{0.98}\)</span>，<span class="arithmatex">\(P(-\hbar/2) = \frac{1}{50} = \mathbf{0.02}\)</span>；</li>
+<li><span class="arithmatex">\(\langle S_y\rangle = \frac{\hbar}{2}(0.98 - 0.02) = \mathbf{+0.48\,\hbar}\)</span>。</li>
+</ol>
+<p><em>(关键领悟：两个分量间的<strong>相对相位 <span class="arithmatex">\(i\)</span></strong> 完全不改变 <span class="arithmatex">\(S_z\)</span> 的测量结果，却让这个态几乎完全沿 <span class="arithmatex">\(+y\)</span> 方向极化——<span class="arithmatex">\(98\%\)</span> 概率测得 <span class="arithmatex">\(S_y = +\hbar/2\)</span>！)</em></p>
+<hr />
+<p><strong>演练 ③：为什么三级级联 SG 实验 <code>Z → X(仅留 |+⟩) → Z</code> 会重新「复活」出 <span class="arithmatex">\(S_z = -\hbar/2\)</span>？</strong></p>
+<ol>
+<li><strong>第一级 SG-Z</strong>（筛选出 <span class="arithmatex">\(\lvert 0\rangle\)</span>）：所有电子此时 <span class="arithmatex">\(100\%\)</span> 确定为 <span class="arithmatex">\(S_z = +\hbar/2\)</span>。</li>
+<li><strong>第二级 SG-X</strong>（挡住 <span class="arithmatex">\(\lvert -\rangle\)</span>，只留 <span class="arithmatex">\(\lvert +\rangle\)</span>）：由于 <span class="arithmatex">\(\lvert 0\rangle = \frac{1}{\sqrt{2}}(\lvert +\rangle + \lvert -\rangle)\)</span>，有一半电子通过并<strong>坍缩</strong>到纯态 <span class="arithmatex">\(\lvert +\rangle\)</span>。<strong>关键点</strong>：<span class="arithmatex">\(\lvert +\rangle\)</span> 是 <span class="arithmatex">\(S_x\)</span> 的本征态，它<strong>抹掉了原本关于 <span class="arithmatex">\(S_z\)</span> 的记忆</strong>！</li>
+<li><strong>第三级 SG-Z</strong>：把 <span class="arithmatex">\(\lvert +\rangle\)</span> 展开回 <span class="arithmatex">\(Z\)</span> 基，得到 <span class="arithmatex">\(\lvert +\rangle = \frac{1}{\sqrt{2}}(\lvert 0\rangle + \lvert 1\rangle)\)</span>！于是刚刚还被第一级彻底排除掉的 <strong><span class="arithmatex">\(S_z = -\hbar/2\)</span>（<span class="arithmatex">\(\lvert 1\rangle\)</span>）分量竟以 <span class="arithmatex">\(50\%\)</span> 概率（总入射的 <span class="arithmatex">\(25\%\)</span>）重新出现</strong>！</li>
+</ol>
+<p>这与光学里「在两片正交偏振片（0° 与 90°）之间斜插一片 45° 偏振片，原本全黑的屏幕立刻重新透光 <span class="arithmatex">\(I_0/8\)</span>」是<strong>完全同一个物理机制</strong>。</p>
+</details>
 <h2 id="7-homework-11-p11-4">7 课后作业重点精解 (Homework 11: P11-4)<a class="headerlink" href="#7-homework-11-p11-4" title="Permanent link">&para;</a></h2>
 <details>
 <summary>P11-4: 泡利矩阵、自旋本征态与级联施特恩-格拉赫实验（高频必考！）</summary>

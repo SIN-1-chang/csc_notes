@@ -1850,6 +1850,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-photoelectric-effect-photons" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3171,6 +3182,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-photoelectric-effect-photons" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3492,6 +3514,14 @@
 <li>对应作业：<code>homework10_25.pdf</code>（P10-4 ～ P10-6）</li>
 </ul>
 </div>
+<h2 id="0">0 本章在解决什么问题？（衔接与直觉地图）<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
+<p>在第 15–20 章，我们刚刚把「光是电磁波」这件事讲得滴水不漏；然而本章开头就要自己“拆台”：一旦光与<strong>单个电子</strong>一对一碰撞（光电效应、康普顿散射），光又表现出像台球一样的<strong>粒子性</strong>——携带着不可分割的能量量子 <span class="arithmatex">\(E = hf\)</span> 与动量 <span class="arithmatex">\(p = h/\lambda\)</span>。</p>
+<ul>
+<li><strong>什么时候看波动性，什么时候看粒子性？</strong> 传播、干涉、衍射时看波；发射、吸收、弹性散射（计数光子）时看粒子。</li>
+<li><strong>和第 20 章怎么无缝对接？</strong> 第 20 章的偏振琼斯矢量 <span class="arithmatex">\(\lvert H\rangle, \lvert V\rangle, \lvert L\rangle, \lvert R\rangle\)</span> 在本章直接升级为<strong>单个光子的量子态与自旋态</strong>，并成为 BB84 量子密钥分发的物理底座。</li>
+<li><strong>学习路线</strong>：光电效应三大反常与光子方程 → 康普顿散射（动量证据）→ 光子自旋与偏振概率诠释 → BB84 量子密钥分发。</li>
+</ul>
+<hr />
 <h2 id="1-photoelectric-effect-photons">1 光电效应与爱因斯坦光子假说 (Photoelectric Effect &amp; Photons)<a class="headerlink" href="#1-photoelectric-effect-photons" title="Permanent link">&para;</a></h2>
 <h3 id="11">1.1 历史背景与实验装置<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
 <p>19 世纪末电磁波理论看似已经彻底解决光的本性问题，但赫兹（Heinrich Hertz）在验证电磁波时偶然发现紫外线照射能增强金属电极放电能力。1900 年普朗克在解释黑体辐射谱时引入“量子”（quantum）概念（详见第 28 章），1905 年爱因斯坦将其推广到光与物质的相互作用中，成功解释了<strong>光电效应（Photoelectric Effect）</strong>。</p>
@@ -3586,8 +3616,7 @@ p = \frac{E}{c} = \frac{hf}{c} = \frac{h}{\lambda} = \hbar k
 <div class="arithmatex">\[
 \lambda_C = \frac{h}{m_e c} = \frac{hc}{m_e c^2} = \frac{12400\text{ eV}\cdot\text{Å}}{511{,}000\text{ eV}} \approx 2.426\text{ pm}
 \]</div>
-<div class="highlight"><pre><span></span><code>当 $\phi = 90^\circ$ 时 $\Delta\lambda = 2.426\text{ pm}$；$\phi = 180^\circ$（背散射）时达最大 $\Delta\lambda_{\max} = 2\lambda_C \approx 4.852\text{ pm}$。
-</code></pre></div>
+<p>当 <span class="arithmatex">\(\phi = 90^\circ\)</span> 时 <span class="arithmatex">\(\Delta\lambda = 2.426\text{ pm}\)</span>；<span class="arithmatex">\(\phi = 180^\circ\)</span>（背散射）时达最大 <span class="arithmatex">\(\Delta\lambda_{\max} = 2\lambda_C \approx 4.852\text{ pm}\)</span>。</p>
 <ul>
 <li><strong>紧束缚电子 / 整个碳原子</strong>（未频移峰）：12 个核子的碳原子质量约为电子的 <span class="arithmatex">\(12 \times m_u/m_e \approx 12 \times 1836 \approx 22{,}000\)</span> 倍（教材粗估为 <span class="arithmatex">\(12 \times 2000 = 24{,}000\)</span> 倍），康普顿波长小了四个数量级以上，频移小到可忽略，因此各角度都存在与入射波长重合的峰。</li>
 </ul>
@@ -3643,6 +3672,68 @@ y\text{ 动量：}\quad &amp; 0 = \frac{h}{\lambda'}\sin\phi - \gamma mv\sin\the
 </ul>
 </div>
 <hr />
+<div class="admonition tip">
+<p class="admonition-title">光电效应读图速查：改光强 vs 改频率，图像怎么变？</p>
+<p>把爱因斯坦方程改写成直线：<span class="arithmatex">\(V_{\text{stop}} = \dfrac{h}{e} f - \dfrac{W}{e}\)</span>。</p>
+<ul>
+<li><strong>换金属（逸出功 <span class="arithmatex">\(W\)</span> 变）</strong>：直线<strong>上下平移</strong>，斜率 <span class="arithmatex">\(h/e\)</span> <strong>永远不变</strong>（所有金属的 <span class="arithmatex">\(V_{\text{stop}}\)</span>–<span class="arithmatex">\(f\)</span> 线严格平行！），横截距 <span class="arithmatex">\(f_0 = W/h\)</span> 改变。</li>
+<li><strong>只增强光强（频率 <span class="arithmatex">\(f\)</span> 不变）</strong>：光子个数变多 <span class="arithmatex">\(\implies\)</span> <strong>饱和光电流 <span class="arithmatex">\(I_{\text{sat}}\)</span> 按比例变大</strong>，但单个光子能量 <span class="arithmatex">\(hf\)</span> 不变 <span class="arithmatex">\(\implies\)</span> <strong>遏止电压 <span class="arithmatex">\(V_{\text{stop}}\)</span> 丝毫不变</strong>！</li>
+<li><strong>常用数值神器</strong>：<span class="arithmatex">\(hc \approx 1240\text{ eV}\cdot\text{nm}\)</span>（即 <span class="arithmatex">\(12400\text{ eV}\cdot\text{Å}\)</span>），做光电效应与 X 射线波长题能省一半计算时间。</li>
+</ul>
+</div>
+<details>
+<summary>手算示例：0.100 nm X 射线的康普顿散射（90° 与 180°）及反冲电子动能</summary>
+<p><strong>题目</strong>：一束波长为 <span class="arithmatex">\(\lambda_0 = 0.100\text{ nm}\)</span> 的 X 射线照射石墨中的近似自由静止电子。已知电子康普顿波长 <span class="arithmatex">\(\lambda_C = \dfrac{h}{m_e c} \approx 2.426 \times 10^{-12}\text{ m} = 0.00243\text{ nm}\)</span>。求：</p>
+<ol>
+<li>入射光子能量 <span class="arithmatex">\(E_0\)</span> 与动量 <span class="arithmatex">\(p_0\)</span>；</li>
+<li>散射角 <span class="arithmatex">\(\theta = 90^\circ\)</span> 与 <span class="arithmatex">\(\theta = 180^\circ\)</span>（正碰反弹）处的波长偏移 <span class="arithmatex">\(\Delta\lambda\)</span> 与散射波长 <span class="arithmatex">\(\lambda'\)</span>；</li>
+<li>上述两个角度下反冲电子获得的动能 <span class="arithmatex">\(K_e\)</span> 及占入射光子能量的比例；</li>
+<li>若同一束光垂直射向理想全反射镜 vs 完全吸收黑体，光压动量转移差几倍？</li>
+</ol>
+<p><strong>分步演算</strong>：</p>
+<ol>
+<li><strong>入射光子能量与动量</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+E_0 = \frac{hc}{\lambda_0} = \frac{1239.84\text{ eV}\cdot\text{nm}}{0.100\text{ nm}} \approx 12.40\text{ keV}
+\]</div>
+<div class="arithmatex">\[
+p_0 = \frac{h}{\lambda_0} = \frac{6.626 \times 10^{-34}\text{ J}\cdot\text{s}}{0.100 \times 10^{-9}\text{ m}} = 6.626 \times 10^{-24}\text{ kg}\cdot\text{m/s}
+\]</div>
+<ol>
+<li>
+<p><strong>康普顿波长偏移公式</strong> <span class="arithmatex">\(\Delta\lambda = \lambda' - \lambda_0 = \lambda_C(1 - \cos\theta)\)</span>：</p>
+</li>
+<li>
+<p><strong><span class="arithmatex">\(\theta = 90^\circ\)</span></strong>（<span class="arithmatex">\(\cos 90^\circ = 0\)</span>）：</p>
+</li>
+</ol>
+<div class="arithmatex">\[
+\Delta\lambda_{90^\circ} = \lambda_C = 0.00243\text{ nm}, \qquad \lambda'_{90^\circ} = 0.10243\text{ nm}
+\]</div>
+<ul>
+<li><strong><span class="arithmatex">\(\theta = 180^\circ\)</span></strong>（<span class="arithmatex">\(\cos 180^\circ = -1\)</span>，最大偏移！）：</li>
+</ul>
+<div class="arithmatex">\[
+\Delta\lambda_{180^\circ} = 2\lambda_C = 0.00485\text{ nm}, \qquad \lambda'_{180^\circ} = 0.10485\text{ nm}
+\]</div>
+<ol>
+<li>
+<p><strong>由能量守恒求反冲电子动能</strong> <span class="arithmatex">\(K_e = E_0 - E' = hc\!\left(\dfrac{1}{\lambda_0} - \dfrac{1}{\lambda'}\right)\)</span>：</p>
+</li>
+<li>
+<p><strong><span class="arithmatex">\(\theta = 90^\circ\)</span></strong>：<span class="arithmatex">\(E' = \dfrac{1239.84}{0.10243} \approx 12.105\text{ keV} \implies K_e = 12.398 - 12.105 \approx \mathbf{293.7\text{ eV}}\)</span>（占 <span class="arithmatex">\(E_0\)</span> 的 <span class="arithmatex">\(2.37\%\)</span>）；</p>
+</li>
+<li>
+<p><strong><span class="arithmatex">\(\theta = 180^\circ\)</span></strong>：<span class="arithmatex">\(E' = \dfrac{1239.84}{0.10485} \approx 11.825\text{ keV} \implies K_e = 12.398 - 11.825 \approx \mathbf{573.8\text{ eV}}\)</span>（占 <span class="arithmatex">\(E_0\)</span> 的 <span class="arithmatex">\(4.63\%\)</span>）。</p>
+</li>
+<li>
+<p><strong>光压动量转移对比</strong>：
+   单个光子被黑体<strong>完全吸收</strong>时，交给表面的动量为 <span class="arithmatex">\(\Delta p_{\text{abs}} = p_0\)</span>；被理想镜面<strong>垂直全反射</strong>时（末动量 <span class="arithmatex">\(-p_0\)</span>），动量变化为 <span class="arithmatex">\(\Delta p_{\text{ref}} = p_0 - (-p_0) = \mathbf{2p_0}\)</span>，因此全反射镜面承受的光压是全吸收表面的 <strong>2 倍</strong>！</p>
+</li>
+</ol>
+<p><strong>物理直觉检验</strong>：为什么我们平时拿可见光（<span class="arithmatex">\(\lambda_0 \approx 550\text{ nm}\)</span>）做实验根本看不到康普顿效应？因为 <span class="arithmatex">\(\Delta\lambda\)</span> 永远只有 <span class="arithmatex">\(\sim 0.0024\text{ nm}\)</span>，对可见光而言相对偏移仅 <span class="arithmatex">\(0.0004\%\)</span>，几乎淹没在仪器误差里；只有波长接近 <span class="arithmatex">\(\lambda_C\)</span> 的 <strong>X 射线或 <span class="arithmatex">\(\gamma\)</span> 射线</strong>才能清晰观测到！</p>
+</details>
 <h2 id="3-photon-spin-polarization">3 光子角动量与偏振的量子概率诠释 (Photon Spin &amp; Polarization)<a class="headerlink" href="#3-photon-spin-polarization" title="Permanent link">&para;</a></h2>
 <h3 id="31">3.1 自旋角动量与光学/量子手性对应<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
 <p>量子力学中，单个光子除能量 <span class="arithmatex">\(hf\)</span> 与线动量 <span class="arithmatex">\(h/\lambda\)</span> 外，还携带内禀<strong>自旋角动量</strong>，其沿传播方向 <span class="arithmatex">\(\vec{k}\)</span> 的分量只能取 <strong><span class="arithmatex">\(+\hbar\)</span></strong> 或 <strong><span class="arithmatex">\(-\hbar\)</span></strong>（每当带电粒子发射或吸收一个光子，其角动量相应改变 <span class="arithmatex">\(\pm\hbar\)</span>）。</p>

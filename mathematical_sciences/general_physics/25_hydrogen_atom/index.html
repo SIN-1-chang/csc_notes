@@ -1962,6 +1962,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-mystery-of-the-hydrogen-atom" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2067,6 +2078,17 @@
     <span class="md-ellipsis">
       
         4.1 球坐标分离变量与三个量子数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#415" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.5 深度补充：径向薛定谔方程、有效势（离心势垒）与节点计数规则
       
     </span>
   </a>
@@ -3082,6 +3104,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-mystery-of-the-hydrogen-atom" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3187,6 +3220,17 @@
     <span class="md-ellipsis">
       
         4.1 球坐标分离变量与三个量子数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#415" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.5 深度补充：径向薛定谔方程、有效势（离心势垒）与节点计数规则
       
     </span>
   </a>
@@ -3315,6 +3359,14 @@
 <li>对应作业：<code>homework11_25.pdf</code>（P11-2：巴耳末系 <span class="arithmatex">\((n, m)\)</span> 提取；P11-3：不确定度原理估算一维谐振子基态能量）</li>
 </ul>
 </div>
+<h2 id="0">0 本章在解决什么问题？（衔接与直觉地图）<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
+<p>第 24 章的方势阱是人工简化的理想盒子；本章终于迎战自然界最真实的束缚系统——<strong>氢原子（质子 + 电子的库仑势 <span class="arithmatex">\(U(r) = -\frac{e^2}{4\pi\epsilon_0 r}\)</span>）</strong>！</p>
+<ul>
+<li><strong>为什么既有玻尔模型又要学薛定谔方程？</strong> 玻尔模型用「圆轨道 + 整数波长驻波」蒙对了氢原子能级 <span class="arithmatex">\(E_n = -13.6/n^2\text{ eV}\)</span> 和光谱公式，但它错把电子当扁平圆环、还误称基态角动量为 <span class="arithmatex">\(\hbar\)</span>；三维薛定谔方程给出了真正的<strong>电子云、<span class="arithmatex">\(n/l/m_l\)</span> 三个量子数、离心势垒和 <span class="arithmatex">\(1s\)</span> 零角动量</strong>。</li>
+<li><strong>最核心物理图像</strong>：径向方程里的<strong>有效势 <span class="arithmatex">\(U_{\text{eff}}(r)\)</span></strong> 多出了一项排斥性的「离心势垒」，一眼就能看穿为什么 <span class="arithmatex">\(p, d, f\)</span> 轨道在原子核处概率为零而 <span class="arithmatex">\(s\)</span> 轨道不为零！</li>
+<li><strong>学习路线</strong>：经典坍缩危机 → 玻尔模型与三大光谱线系 → 不确定度估算基态 → <strong>三维径向方程、有效势与节点计数规则</strong> → <span class="arithmatex">\(1s\)</span> 平均半径与 Quiz 演算。</li>
+</ul>
+<hr />
 <h2 id="1-mystery-of-the-hydrogen-atom">1 经典行星模型的困境与氢原子光谱 (Mystery of the Hydrogen Atom)<a class="headerlink" href="#1-mystery-of-the-hydrogen-atom" title="Permanent link">&para;</a></h2>
 <h3 id="11">1.1 经典库仑轨道与辐射坍缩危机<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
 <p>因为质子质量远大于电子质量（<span class="arithmatex">\(m_p / m_e \approx 1836\)</span>），可将质子（电荷 <span class="arithmatex">\(+e\)</span>）视为固定在原点的中心力场源，电子（电荷 <span class="arithmatex">\(-e\)</span>）在库仑引力下作圆周运动：</p>
@@ -3462,6 +3514,54 @@ E_{\min} = \frac{\hbar^2}{2m a_B^2} - \frac{e^2}{4\pi\epsilon_0 a_B} = -\frac{m\
 <ul>
 <li><strong>与玻尔模型的本质差异</strong>：玻尔模型中基态角动量为 <span class="arithmatex">\(\hbar\)</span>；薛定谔解中基态为 <strong><span class="arithmatex">\(1s\)</span> 态（<span class="arithmatex">\(l = 0\)</span>），角动量为零</strong>！此外每个能级 <span class="arithmatex">\(n\)</span> 的轨道简并度为 <span class="arithmatex">\(g_n = \sum_{l=0}^{n-1}(2l + 1) = n^2\)</span>（源自库仑势隐藏的 Runge–Lenz 矢量守恒对称性；多电子原子中该对称性破缺，能级开始依赖 <span class="arithmatex">\(l\)</span>）。</li>
 </ul>
+<h3 id="415">4.1.5 深度补充：径向薛定谔方程、有效势（离心势垒）与节点计数规则<a class="headerlink" href="#415" title="Permanent link">&para;</a></h3>
+<p>把 <span class="arithmatex">\(\Psi(r, \theta, \phi) = R(r)Y_l^{m_l}(\theta, \phi)\)</span> 代入三维球坐标定态薛定谔方程，角向部分恰好给出轨道角动量平方本征值 <span class="arithmatex">\(\hat{L}^2 Y_l^{m_l} = l(l+1)\hbar^2 Y_l^{m_l}\)</span>；再令 <span class="arithmatex">\(u(r) \equiv r R(r)\)</span>，径向方程竟被化简成一个<strong>长得和一维薛定谔方程一模一样</strong>的方程：</p>
+<div class="arithmatex">\[
+-\frac{\hbar^2}{2m}\frac{d^2 u(r)}{dr^2} + \underbrace{\left[-\frac{e^2}{4\pi\epsilon_0 r} + \frac{l(l+1)\hbar^2}{2mr^2}\right]}_{U_{\text{eff}}(r)} u(r) = E\,u(r) \qquad (r &gt; 0,\ u(0) = 0)
+\]</div>
+<ul>
+<li><strong>有效势 <span class="arithmatex">\(U_{\text{eff}}(r)\)</span> 的物理直觉</strong>：</li>
+<li>第一项 <span class="arithmatex">\(-\dfrac{e^2}{4\pi\epsilon_0 r} &lt; 0\)</span> 是库仑<strong>吸引</strong>；</li>
+<li>第二项 <span class="arithmatex">\(+\dfrac{l(l+1)\hbar^2}{2mr^2} &gt; 0\)</span> 是<strong>离心势垒（Centrifugal barrier）</strong>，就像经典物体有角动量就甩不进原点一样。</li>
+<li><strong>一眼看穿 <span class="arithmatex">\(s\)</span> 与 <span class="arithmatex">\(p/d\)</span> 的区别</strong>：<span class="arithmatex">\(s\)</span> 态（<span class="arithmatex">\(l = 0\)</span>）没有离心势垒，电子概率密度 <span class="arithmatex">\(\lvert\psi_{ns}(0)\rvert^2\)</span> 在原子核处<strong>最大</strong>（是电子俘获与超精细接触相互作用的来源）；而 <span class="arithmatex">\(l \ge 1\)</span> 的 <span class="arithmatex">\(p, d, f\)</span> 轨道在 <span class="arithmatex">\(r \to 0\)</span> 时被 <span class="arithmatex">\(\propto 1/r^2\)</span> 的高墙推开，波函数满足 <span class="arithmatex">\(R_{nl}(r) \propto r^l\)</span>，在核处严格为零！</li>
+<li><strong>三个量子数限制的由来（不用死背！）</strong>：</li>
+<li><strong><span class="arithmatex">\(m_l = -l, \dots, +l\)</span></strong>：来源于球面谐函数单值性（绕 <span class="arithmatex">\(z\)</span> 轴转 <span class="arithmatex">\(2\pi\)</span> 必须复原，<span class="arithmatex">\(e^{im_l(\phi+2\pi)} = e^{im_l\phi} \implies m_l \in \mathbb{Z}\)</span>）且投影不能超过总长（<span class="arithmatex">\(\lvert m_l\rvert \le l\)</span>）；</li>
+<li><strong><span class="arithmatex">\(l = 0, 1, \dots, n - 1\)</span></strong>：来源于径向方程无穷远收敛（波函数截断成有限阶多项式，需要 <span class="arithmatex">\(n - l - 1 \ge 0\)</span>！），而主量子数 <span class="arithmatex">\(n\)</span> 决定径向波峰数与总能量 <span class="arithmatex">\(E_n = -E_R/n^2\)</span>。</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">原子轨道节点计数速查表（高频概念判断）</p>
+<p>波函数 <span class="arithmatex">\(\psi_{nlm_l}(r, \theta, \phi) = 0\)</span> 的曲面称为节点（Node）。节点越多，波形弯折越剧烈，动能/总能量越高：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">节点类型</th>
+<th style="text-align: center;">个数公式</th>
+<th style="text-align: left;">形状</th>
+<th style="text-align: left;">典型例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>径向节点（Radial nodes）</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(n - l - 1\)</span></td>
+<td style="text-align: left;">同心球面</td>
+<td style="text-align: left;"><span class="arithmatex">\(1s\)</span>: <span class="arithmatex">\(0\)</span> 个；<span class="arithmatex">\(2s\)</span>: <span class="arithmatex">\(1\)</span> 个；<span class="arithmatex">\(3s\)</span>: <span class="arithmatex">\(2\)</span> 个；<span class="arithmatex">\(2p\)</span>: <span class="arithmatex">\(0\)</span> 个；<span class="arithmatex">\(3p\)</span>: <span class="arithmatex">\(1\)</span> 个</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>角节点（Angular nodes）</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(l\)</span></td>
+<td style="text-align: left;">过原点的平面或圆锥面</td>
+<td style="text-align: left;"><span class="arithmatex">\(s\)</span>: <span class="arithmatex">\(0\)</span> 个；<span class="arithmatex">\(p\)</span>: <span class="arithmatex">\(1\)</span> 个（节面）；<span class="arithmatex">\(d\)</span>: <span class="arithmatex">\(2\)</span> 个</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>总节点数（Total nodes）</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(n - 1\)</span></td>
+<td style="text-align: left;">两者之和</td>
+<td style="text-align: left;"><span class="arithmatex">\(n=1\)</span>: <span class="arithmatex">\(0\)</span>；<span class="arithmatex">\(n=2\)</span>: <span class="arithmatex">\(1\)</span>；<span class="arithmatex">\(n=3\)</span>: <span class="arithmatex">\(2\)</span>（与 1D 势阱第 <span class="arithmatex">\(n\)</span> 态有 <span class="arithmatex">\(n-1\)</span> 个内部节点完全呼应！）</td>
+</tr>
+</tbody>
+</table>
+</div>
 <h3 id="42">4.2 基态波函数、径向概率密度与激发态<a class="headerlink" href="#42" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong><span class="arithmatex">\(1s\)</span> 基态归一化波函数</strong>（单简并，球对称）：</li>
@@ -3507,6 +3607,45 @@ P(r) = 4\pi r^2 \lvert\psi_{100}(r)\rvert^2 = \frac{1}{a_B}\left(\frac{2r}{a_B}\
 </ol>
 </details>
 <hr />
+<details>
+<summary>手算示例：氢原子 $1s$ 态的平均半径 $\langle r\rangle$ 与 $r &lt; a_B$ 内找到电子的概率</summary>
+<p><strong>题目</strong>：已知氢原子 <span class="arithmatex">\(1s\)</span> 基态的径向概率密度为 <span class="arithmatex">\(P(r) = \dfrac{4r^2}{a_B^3} e^{-2r/a_B}\)</span>。</p>
+<ol>
+<li>计算电子到原子核的<strong>平均距离 <span class="arithmatex">\(\langle r\rangle\)</span></strong>，并解释它为何不等于最概然半径 <span class="arithmatex">\(r_{\text{mp}} = a_B\)</span>；</li>
+<li>计算电子出现在玻尔半径以内（<span class="arithmatex">\(0 \le r &lt; a_B\)</span>）的概率 <span class="arithmatex">\(P(r &lt; a_B)\)</span>。</li>
+</ol>
+<p><strong>分步演算</strong>：</p>
+<ol>
+<li><strong>计算平均半径 <span class="arithmatex">\(\langle r\rangle\)</span></strong>：
+   做变量代换 <span class="arithmatex">\(u = \dfrac{2r}{a_B}\)</span>（则 <span class="arithmatex">\(r = \dfrac{a_B}{2}u, \ dr = \dfrac{a_B}{2}du\)</span>），利用伽马积分公式 <span class="arithmatex">\(\displaystyle\int_0^\infty u^n e^{-u}\,du = n!\)</span>：</li>
+</ol>
+<div class="arithmatex">\[
+\langle r\rangle = \int_0^\infty r\,P(r)\,dr = \frac{4}{a_B^3}\int_0^\infty r^3 e^{-2r/a_B}\,dr = \frac{4}{a_B^3}\left(\frac{a_B}{2}\right)^4 \int_0^\infty u^3 e^{-u}\,du
+\]</div>
+<div class="arithmatex">\[
+\langle r\rangle = \frac{4}{16}\,a_B \cdot 3! = \frac{6}{4}\,a_B = \mathbf{\frac{3}{2}\,a_B} = 1.5\,a_B
+\]</div>
+<ul>
+<li>
+<p><strong>为什么 <span class="arithmatex">\(\langle r\rangle = 1.5\,a_B &gt; r_{\text{mp}} = a_B\)</span>？</strong> 因为 <span class="arithmatex">\(P(r)\)</span> 分布明显<strong>右偏</strong>——左边在 <span class="arithmatex">\(r = 0\)</span> 被硬生生截断，右边却有一条一直拖到无穷远的指数尾巴 <span class="arithmatex">\(e^{-2r/a_B}\)</span>，这条长尾巴把「平均值」向右拉大了 <span class="arithmatex">\(50\%\)</span>！</p>
+</li>
+<li>
+<p><strong>计算 <span class="arithmatex">\(r &lt; a_B\)</span> 的概率</strong>（上限 <span class="arithmatex">\(r = a_B\)</span> 对应 <span class="arithmatex">\(u = 2\)</span>）：</p>
+</li>
+</ul>
+<div class="arithmatex">\[
+P(r &lt; a_B) = \int_0^{a_B} P(r)\,dr = \frac{4}{a_B^3}\left(\frac{a_B}{2}\right)^3 \int_0^2 u^2 e^{-u}\,du = \frac{1}{2}\int_0^2 u^2 e^{-u}\,du
+\]</div>
+<p>两次分部积分（可求导验证 <span class="arithmatex">\(\frac{d}{du}\left[-(u^2 + 2u + 2)e^{-u}\right] = u^2 e^{-u}\)</span>）：</p>
+<div class="arithmatex">\[
+P(r &lt; a_B) = \left[-\frac{1}{2}(u^2 + 2u + 2)e^{-u}\right]_0^2 = -\frac{1}{2}(4 + 4 + 2)e^{-2} + \frac{1}{2}(2) = 1 - 5e^{-2}
+\]</div>
+<p>代入 <span class="arithmatex">\(e^{-2} \approx 0.13534\)</span>：</p>
+<div class="arithmatex">\[
+P(r &lt; a_B) = 1 - 5(0.13534) \approx \mathbf{0.3233} \quad (\mathbf{32.3\%})
+\]</div>
+<p><strong>物理直觉检验</strong>：电子有高达 <strong><span class="arithmatex">\(67.7\%\)</span></strong> 的概率跑到玻尔第一轨道「外面」去！量子电子云根本不是硬壳球面，而是一团外拖长尾的概率雾。</p>
+</details>
 <h2 id="5-homework-11-p11-2-p11-3">5 课后作业重点精解 (Homework 11: P11-2 &amp; P11-3)<a class="headerlink" href="#5-homework-11-p11-2-p11-3" title="Permanent link">&para;</a></h2>
 <details>
 <summary>P11-2: 从氢灯四条可见光谱线提取量子数对 $(n, m)$</summary>

@@ -1934,6 +1934,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-vs-confinement-principle" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2000,6 +2011,17 @@
     <span class="md-ellipsis">
       
         3.1 分区试探解与修正后的渐近条件
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#315-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1.5 深度推导：4 个连续性方程、偶/奇宇称超越方程与「必有束缚态」证明
       
     </span>
   </a>
@@ -3093,6 +3115,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-vs-confinement-principle" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3159,6 +3192,17 @@
     <span class="md-ellipsis">
       
         3.1 分区试探解与修正后的渐近条件
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#315-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1.5 深度推导：4 个连续性方程、偶/奇宇称超越方程与「必有束缚态」证明
       
     </span>
   </a>
@@ -3337,6 +3381,14 @@
 <li>对应作业：<code>homework11_25.pdf</code>（P11-5：三维立方势阱 8 电子基态能量，联动 <code>lecture27.pdf</code> 泡利不相容原理）</li>
 </ul>
 </div>
+<h2 id="0">0 本章在解决什么问题？（衔接与直觉地图）<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
+<p>第 23 章的势阶和方势垒都是「开放」的，粒子还能跑到无穷远（能量连续）。本章把粒子<strong>关进势阱里</strong>——一旦波函数两端被约束，就只能挑出少数能「刚好塞下」的驻波波长，<strong>能量量子化就这么自然冒出来了</strong>！</p>
+<ul>
+<li><strong>为什么一定有零点能 <span class="arithmatex">\(E_1 &gt; 0\)</span>？</strong> 若 <span class="arithmatex">\(E_1 = 0\)</span>，则 <span class="arithmatex">\(p = 0 \implies \Delta p = 0\)</span>，但粒子被关在宽度 <span class="arithmatex">\(L\)</span> 内（<span class="arithmatex">\(\Delta x \lesssim L\)</span>），直接违背不确定度原理！</li>
+<li><strong>无限深 vs 有限深怎么记？</strong> 有限深势阱的波函数会「渗出」井壁一点点，等效井宽变宽 <span class="arithmatex">\(\implies\)</span> 有效波长变长 <span class="arithmatex">\(\implies\)</span> <strong>所有能级都比同宽度的无限深势阱更低</strong>。</li>
+<li><strong>学习路线</strong>：束缚原理 → 1D 无限深势阱 → <strong>1D 有限深势阱完整超越方程与「必有束缚态」图解证明</strong> → 2D/3D 势阱、简并度与量子点。</li>
+</ul>
+<hr />
 <h2 id="1-vs-confinement-principle">1 束缚原理：行波 vs. 驻波 (Confinement Principle)<a class="headerlink" href="#1-vs-confinement-principle" title="Permanent link">&para;</a></h2>
 <p>在拉紧的弦上，无限长弦上的<strong>行波</strong>可以拥有连续任意频率；而两端固定在有限长度 <span class="arithmatex">\(L\)</span> 内的<strong>驻波</strong>只能取分立的固有频率。物质波遵循完全相同的规律，称为<strong>束缚原理（Confinement Principle）</strong>：</p>
 <blockquote>
@@ -3434,8 +3486,7 @@ E_n = \left(\frac{h^2}{8mL^2}\right)n^2 \equiv E_L^\infty n^2 \propto \frac{n^2}
 <div class="arithmatex">\[
 E_1 = \frac{(hc)^2}{8(m_e c^2)L^2} \approx 37.6\text{ eV}
 \]</div>
-<div class="highlight"><pre><span></span><code>对应 $E_2 \approx 150\text{ eV}$、$E_3 \approx 338\text{ eV}$、$E_4 \approx 602\text{ eV}$、$E_5 \approx 940\text{ eV}$。
-</code></pre></div>
+<p>对应 <span class="arithmatex">\(E_2 \approx 150\text{ eV}\)</span>、<span class="arithmatex">\(E_3 \approx 338\text{ eV}\)</span>、<span class="arithmatex">\(E_4 \approx 602\text{ eV}\)</span>、<span class="arithmatex">\(E_5 \approx 940\text{ eV}\)</span>。</p>
 <ul>
 <li><strong>基态与零点能（Zero-Point Energy）</strong>：</li>
 <li><span class="arithmatex">\(n = 1\)</span> 的最低能态 <span class="arithmatex">\(E_1\)</span> 称为<strong>基态（Ground state）</strong>；<span class="arithmatex">\(n = 2, 3, 4, \dots\)</span> 分别称为第 1、第 2、第 3 …… 激发态。</li>
@@ -3450,6 +3501,40 @@ E_1 = \frac{(hc)^2}{8(m_e c^2)L^2} \approx 37.6\text{ eV}
 <li><strong>玻尔对应原理（Correspondence Principle）</strong>：经典粒子在箱内来回匀速弹跳，各位置探测概率密度处处均匀（<span class="arithmatex">\(1/L\)</span>）；量子力学中虽然低能态（<span class="arithmatex">\(n = 1, 2, 3\)</span>）概率密度剧烈起伏，但当 <strong><span class="arithmatex">\(n\)</span> 足够大</strong>（如 <span class="arithmatex">\(n = 15\)</span>）时，波峰极其密集，在粗粒化（宏观分辨率）尺度下概率分布趋近均匀——<strong>大数极限下量子预言平滑过渡到经典物理</strong>。</li>
 </ul>
 <hr />
+<details>
+<summary>手算示例：一维无限深势阱跃迁光子波长 &amp; 「井越窄能级越高」直觉验证</summary>
+<p><strong>题目</strong>：一个电子被限制在宽度 <span class="arithmatex">\(L = 1.0\text{ nm}\)</span> 的一维无限深势阱中。</p>
+<ol>
+<li>求基态能量 <span class="arithmatex">\(E_1\)</span> 与第一激发态能量 <span class="arithmatex">\(E_2\)</span>（单位：eV）；</li>
+<li>电子从 <span class="arithmatex">\(n = 2\)</span> 跃迁回 <span class="arithmatex">\(n = 1\)</span> 时发射的光子波长 <span class="arithmatex">\(\lambda_{2\to 1}\)</span> 位于哪个波段？</li>
+<li>若将势阱宽度压缩一半至 <span class="arithmatex">\(L' = 0.5\text{ nm}\)</span>，<span class="arithmatex">\(E_1\)</span> 与发射波长如何变化？</li>
+</ol>
+<p><strong>分步演算</strong>：</p>
+<ol>
+<li><strong>利用 <span class="arithmatex">\(E_n = \dfrac{n^2 h^2}{8m_e L^2}\)</span> 计算 <span class="arithmatex">\(L = 1.0\text{ nm}\)</span> 时的能级</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+E_1 = \frac{(6.626 \times 10^{-34}\text{ J}\cdot\text{s})^2}{8 \times (9.109 \times 10^{-31}\text{ kg}) \times (1.0 \times 10^{-9}\text{ m})^2} \approx 6.025 \times 10^{-20}\text{ J} = \mathbf{0.376\text{ eV}}
+\]</div>
+<div class="arithmatex">\[
+E_2 = 2^2 E_1 = 4 \times 0.376 = \mathbf{1.504\text{ eV}}
+\]</div>
+<ol>
+<li><strong>跃迁光子波长</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+\Delta E_{2\to 1} = E_2 - E_1 = 1.504 - 0.376 = 1.128\text{ eV}
+\]</div>
+<div class="arithmatex">\[
+\lambda_{2\to 1} = \frac{hc}{\Delta E_{2\to 1}} = \frac{1239.84\text{ eV}\cdot\text{nm}}{1.128\text{ eV}} \approx \mathbf{1099\text{ nm}}
+\]</div>
+<p>位于<strong>近红外波段</strong>（<span class="arithmatex">\(&gt; 700\text{ nm}\)</span>）。</p>
+<ol>
+<li><strong>势阱宽度减半至 <span class="arithmatex">\(L' = 0.5\text{ nm}\)</span></strong>：
+   因为 <span class="arithmatex">\(E_n \propto 1/L^2\)</span>，宽度减半会让所有能级<strong>暴涨 4 倍</strong>：<span class="arithmatex">\(E_1' = 4 \times 0.376 = \mathbf{1.504\text{ eV}}\)</span>，跃迁能 <span class="arithmatex">\(\Delta E'_{2\to 1} = 4.512\text{ eV}\)</span>，发射波长缩短为原来的 <span class="arithmatex">\(1/4\)</span>：<strong><span class="arithmatex">\(\lambda'_{2\to 1} \approx 274.8\text{ nm}\)</span></strong>（跳进<strong>紫外波段</strong>！）。</li>
+</ol>
+<p><strong>物理直觉检验</strong>：这正是半导体<strong>量子点（Quantum Dot）</strong>调节发光颜色的原理——同一批纳米晶体，颗粒<strong>越大</strong>（<span class="arithmatex">\(L\)</span> 大），能级差越小，发光偏<strong>红</strong>；颗粒<strong>越小</strong>（<span class="arithmatex">\(L\)</span> 小），能级差越大，发光偏<strong>蓝紫</strong>！</p>
+</details>
 <h2 id="3-1d-finite-potential-well">3 一维有限深势阱 (1D Finite Potential Well)<a class="headerlink" href="#3-1d-finite-potential-well" title="Permanent link">&para;</a></h2>
 <p>真实物理系统中不存在无限高的势垒壁（如半导体异质结势阱或原子库仑势阱）。设有限深势阱高度为 <span class="arithmatex">\(U_0 &gt; 0\)</span>：</p>
 <div class="arithmatex">\[
@@ -3464,6 +3549,55 @@ U(x) = \begin{cases} U_0, &amp; x &lt; 0, \\ 0, &amp; 0 &lt; x &lt; L, \\ U_0, &
 <p>在 <span class="arithmatex">\(x = 0\)</span> 与 <span class="arithmatex">\(x = L\)</span> 处施加波函数值与一阶导数连续的 4 个边界条件，可得到超越方程（需借助图解法或数值法求解分立能量 <span class="arithmatex">\(E_n\)</span>）。</p>
 <p><img alt="无限深与有限深势阱波函数对比" src="../assets/24/infinite_vs_finite_well.svg" /></p>
 <p><em>图 24.1　同宽度一维无限深与有限深势阱前三阶波函数及穿透尾</em></p>
+<h3 id="315-4">3.1.5 深度推导：4 个连续性方程、偶/奇宇称超越方程与「必有束缚态」证明<a class="headerlink" href="#315-4" title="Permanent link">&para;</a></h3>
+<p>为利用左右对称性简化代数，将坐标原点平移到势阱中心 <span class="arithmatex">\(x' = x - L/2\)</span>，势阱区域变为 <span class="arithmatex">\(-L/2 &lt; x' &lt; L/2\)</span>。因 <span class="arithmatex">\(U(-x') = U(x')\)</span>，定态解可分类为<strong>偶宇称</strong>（<span class="arithmatex">\(\psi(-x') = +\psi(x')\)</span>）与<strong>奇宇称</strong>（<span class="arithmatex">\(\psi(-x') = -\psi(x')\)</span>），等价于把原来的 4 个衔接方程拆成两组各 2 个方程：</p>
+<p><strong>① 一般形式的 4 个边界连续性方程</strong>（原坐标 <span class="arithmatex">\([0, L]\)</span> 下在 <span class="arithmatex">\(x = 0\)</span> 和 <span class="arithmatex">\(x = L\)</span> 处连续）：</p>
+<div class="arithmatex">\[
+\begin{cases}
+D = A + B &amp; (x = 0,\ \psi \text{ 连续}) \\
+\kappa D = ik(A - B) &amp; (x = 0,\ \psi' \text{ 连续}) \\
+A e^{ikL} + B e^{-ikL} = C e^{-\kappa L} &amp; (x = L,\ \psi \text{ 连续}) \\
+ik\big(A e^{ikL} - B e^{-ikL}\big) = -\kappa C e^{-\kappa L} &amp; (x = L,\ \psi' \text{ 连续})
+\end{cases}
+\]</div>
+<p><strong>② 中心对称坐标 <span class="arithmatex">\(x' \in [-L/2, L/2]\)</span> 下的宇称化简</strong>：</p>
+<ul>
+<li><strong>偶宇称态</strong>（阱内 <span class="arithmatex">\(A\cos(kx')\)</span>，阱外 <span class="arithmatex">\(C e^{-\kappa\lvert x'\rvert}\)</span>）：在 <span class="arithmatex">\(x' = L/2\)</span> 处施加连续条件：</li>
+</ul>
+<div class="arithmatex">\[
+A\cos\!\left(\frac{kL}{2}\right) = C e^{-\kappa L/2}, \qquad -kA\sin\!\left(\frac{kL}{2}\right) = -\kappa C e^{-\kappa L/2}
+\]</div>
+<p>两式相除消去 <span class="arithmatex">\(A, C\)</span>：</p>
+<div class="arithmatex">\[
+k\tan\!\left(\frac{kL}{2}\right) = \kappa \quad\Longleftrightarrow\quad \xi\tan\xi = \eta \qquad (\text{偶宇称})
+\]</div>
+<ul>
+<li><strong>奇宇称态</strong>（阱内 <span class="arithmatex">\(A\sin(kx')\)</span>，阱外 <span class="arithmatex">\(\pm C e^{-\kappa\lvert x'\rvert}\)</span>）：在 <span class="arithmatex">\(x' = L/2\)</span> 处施加连续条件：</li>
+</ul>
+<div class="arithmatex">\[
+A\sin\!\left(\frac{kL}{2}\right) = C e^{-\kappa L/2}, \qquad kA\cos\!\left(\frac{kL}{2}\right) = -\kappa C e^{-\kappa L/2}
+\]</div>
+<p>两式相除消去 <span class="arithmatex">\(A, C\)</span>：</p>
+<div class="arithmatex">\[
+-k\cot\!\left(\frac{kL}{2}\right) = \kappa \quad\Longleftrightarrow\quad -\xi\cot\xi = \eta \qquad (\text{奇宇称})
+\]</div>
+<p><strong>③ 无量纲图解法与「至少存在 1 个束缚态」定理</strong>：</p>
+<p>定义无量纲变量 <span class="arithmatex">\(\xi \equiv \dfrac{kL}{2} &gt; 0\)</span> 与 <span class="arithmatex">\(\eta \equiv \dfrac{\kappa L}{2} &gt; 0\)</span>。由 <span class="arithmatex">\(k^2 + \kappa^2 = \dfrac{2mU_0}{\hbar^2}\)</span> 可得两者落在第一象限的<strong>四分之一圆</strong>上：</p>
+<div class="arithmatex">\[
+\xi^2 + \eta^2 = R^2, \qquad R \equiv \frac{L}{2}\sqrt{\frac{2mU_0}{\hbar^2}} = \sqrt{\frac{mU_0 L^2}{2\hbar^2}}
+\]</div>
+<p>求束缚态能量 <span class="arithmatex">\(E_n = \left(\dfrac{\xi_n}{R}\right)^2 U_0\)</span>，就等价于在第一象限数<strong>圆弧 <span class="arithmatex">\(\eta = \sqrt{R^2 - \xi^2}\)</span> 与两族曲线（偶：<span class="arithmatex">\(\xi\tan\xi\)</span>；奇：<span class="arithmatex">\(-\xi\cot\xi\)</span>）有多少个交点</strong>！</p>
+<ul>
+<li><strong>为什么一维对称有限深势阱「永远至少有一个束缚态」？</strong>
+  无论势阱有多浅（<span class="arithmatex">\(U_0 &gt; 0\)</span> 多小）、多窄（<span class="arithmatex">\(L &gt; 0\)</span> 多小），圆半径 <span class="arithmatex">\(R &gt; 0\)</span> 恒大于零。偶宇称第一支曲线 <span class="arithmatex">\(\eta = \xi\tan\xi\)</span> 从原点 <span class="arithmatex">\((0, 0)\)</span> 连续出发，在 <span class="arithmatex">\(\xi \to \frac{\pi}{2}^-\)</span> 处冲向 <span class="arithmatex">\(+\infty\)</span>；因此<strong>只要 <span class="arithmatex">\(R &gt; 0\)</span>，圆弧必定至少与第一支偶宇称曲线相交一次</strong>！（<em>注：三维球对称有限深势阱没有这个福利，太浅可以一个束缚态都没有！</em>）</li>
+<li><strong>束缚态总数的快速公式</strong>：每当 <span class="arithmatex">\(R\)</span> 跨过 <span class="arithmatex">\(\frac{\pi}{2}\)</span> 的整数倍就多出一个新交点（偶、奇交替），所以束缚态总数恰好为：</li>
+</ul>
+<div class="arithmatex">\[
+N_{\text{bound}} = \left\lceil \frac{2R}{\pi} \right\rceil
+\]</div>
+<ul>
+<li><strong>回扣课件数值实例</strong>（<span class="arithmatex">\(L = 100\text{ pm}, \ U_0 = 450\text{ eV}\)</span>）：代入电子质量算得 <span class="arithmatex">\(R = 5.434\)</span>，<span class="arithmatex">\(2R/\pi = 3.459 \implies N_{\text{bound}} = \lceil 3.459\rceil = \mathbf{4}\)</span> 个束缚态！数值求根得到 <span class="arithmatex">\(\xi_1 = 1.3246\)</span>（偶）, <span class="arithmatex">\(\xi_2 = 2.6353\)</span>（奇）, <span class="arithmatex">\(\xi_3 = 3.9094\)</span>（偶）, <span class="arithmatex">\(\xi_4 = 5.0769\)</span>（奇），代回 <span class="arithmatex">\(E_n = (\xi_n/R)^2 \times 450\text{ eV}\)</span> 得 <strong><span class="arithmatex">\(26.7,\ 105.8,\ 232.9,\ 392.8\text{ eV}\)</span></strong>——与课件 <code>27, 106, 233, 393 eV</code> 严丝合缝，且全部低于同宽度无限深势阱的 <span class="arithmatex">\(37.6,\ 150.4,\ 338.4,\ 601.6\text{ eV}\)</span>！</li>
+</ul>
 <h3 id="32-vs-l">3.2 无限深 vs. 有限深势阱核心对比（同宽度 <span class="arithmatex">\(L\)</span>）<a class="headerlink" href="#32-vs-l" title="Permanent link">&para;</a></h3>
 <p>设想将阱外势垒 <span class="arithmatex">\(U\)</span> 从 <span class="arithmatex">\(+\infty\)</span> 绝热连续降到有限值 <span class="arithmatex">\(U_0\)</span>，各量子态与能级一一对应地平滑演化：</p>
 <table>

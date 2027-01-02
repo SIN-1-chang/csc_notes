@@ -1794,6 +1794,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-double-slit-diffraction-convolution" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3132,6 +3143,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-double-slit-diffraction-convolution" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3414,6 +3436,14 @@
 <li>对应作业：<code>homework09_25.pdf</code>（P9-5：双缝衍射+干涉读图与缺级；P9-6：三缝光栅光强公式推导）</li>
 </ul>
 </div>
+<h2 id="0">0 本章在解决什么问题？（衔接与直觉地图）<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
+<p>双缝能产生明暗条纹，但条纹宽宽胖胖、光强很弱，没法用来精准区分波长差只有 <span class="arithmatex">\(0.6\text{ nm}\)</span> 的两根光谱线。本章把 <span class="arithmatex">\(2\)</span> 条缝一口气推广到 <strong><span class="arithmatex">\(N\)</span> 条等间距狭缝（衍射光栅）</strong>，再推广到三维原子阵列（<strong>X 射线晶体衍射</strong>）。</p>
+<ul>
+<li><strong>核心思想</strong>：<strong>「有限缝宽的双缝/多缝 = 单缝衍射包络 × 多缝干涉因子」</strong>。单缝决定整体亮度轮廓（以及缺级），多缝决定主极大的位置与尖锐程度。</li>
+<li><strong>为什么光谱仪都用光栅？</strong> <span class="arithmatex">\(N\)</span> 越大，主极大不仅亮（<span class="arithmatex">\(\propto N^2\)</span>），而且极其细锐（半宽 <span class="arithmatex">\(\propto 1/N\)</span>），色分辨本领达到 <span class="arithmatex">\(R = mN\)</span>。</li>
+<li><strong>学习路线</strong>：有限缝宽双缝与缺级（及卷积视角）→ 多缝光栅主极大与分辨本领 → 布拉格定律与 X 射线晶体衍射。</li>
+</ul>
+<hr />
 <h2 id="1-double-slit-diffraction-convolution">1 有限缝宽的双缝衍射与干涉 (Double-Slit Diffraction &amp; Convolution)<a class="headerlink" href="#1-double-slit-diffraction-convolution" title="Permanent link">&para;</a></h2>
 <h3 id="11">1.1 光强公式与包络调制效应<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
 <p><img alt="有限缝宽双缝衍射包络与缺级" src="../assets/19/double_slit_envelope.svg" /></p>
@@ -3638,8 +3668,7 @@ I(\theta) = I_1 \frac{\sin^2(N\delta_N / 2)}{\sin^2(\delta_N / 2)}
 <div class="arithmatex">\[
 \frac{d}{a} = \frac{m}{m'} \qquad (m' = \pm 1, \pm 2, \dots)
 \]</div>
-<div class="highlight"><pre><span></span><code>   *注意：23–24 期末有大题只要求快速写出 $m, a, d$ 的关系，直接联立两条件消去 $\sin\theta/\lambda$ 即可，不必做冗长积分推导。*
-</code></pre></div>
+<p><em>注意：23–24 期末有大题只要求快速写出 <span class="arithmatex">\(m, a, d\)</span> 的关系，直接联立两条件消去 <span class="arithmatex">\(\sin\theta/\lambda\)</span> 即可，不必做冗长积分推导。</em></p>
 <h3 id="22">2.2 谱线半宽与光谱仪分辨特征<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
 <p>中央谱线（<span class="arithmatex">\(m = 0\)</span>）的<strong>角半宽 <span class="arithmatex">\(\Delta\theta_{\text{hw}}\)</span></strong>定义为从峰值（<span class="arithmatex">\(\theta = 0\)</span>）到两侧第一个极小值（此时 <span class="arithmatex">\(N\)</span> 支相量首尾恰围成封闭正 <span class="arithmatex">\(N\)</span> 边形，总相位差 <span class="arithmatex">\(N\delta_N = 2\pi\)</span>）的角距离：</p>
 <div class="arithmatex">\[
@@ -3652,6 +3681,44 @@ I(\theta) = I_1 \frac{\sin^2(N\delta_N / 2)}{\sin^2(\delta_N / 2)}
 <li><strong>典型应用</strong>：氢灯在可见光波段有四条分立特征谱线（410 nm、434 nm、486 nm、656 nm，第 25 章用玻尔模型解释），利用光栅可清晰分离并识别。</li>
 </ul>
 <hr />
+<div class="admonition tip">
+<p class="admonition-title">直观理解：为什么缝数 <span class="arithmatex">\(N\)</span> 越多，主极大越尖锐、次极大越暗？</p>
+<p>用相量（首尾相连的小箭头）理解最直观：</p>
+<ul>
+<li>在<strong>主极大</strong>处（<span class="arithmatex">\(d\sin\theta = m\lambda\)</span>），相邻两缝相位差是 <span class="arithmatex">\(2m\pi\)</span>，所有 <span class="arithmatex">\(N\)</span> 支小箭头排成一条直线，合振幅 <span class="arithmatex">\(= N E_1\)</span>，峰值光强 <span class="arithmatex">\(\propto \mathbf{N^2}\)</span>！</li>
+<li>只要角度<strong>稍微偏离一点点</strong>，每支小箭头就相对前一支转过一个小角度 <span class="arithmatex">\(\delta\)</span>。<span class="arithmatex">\(N\)</span> 很大时，很快只需要极小的偏角 <span class="arithmatex">\(\delta = 2\pi/N\)</span>，这 <span class="arithmatex">\(N\)</span> 支箭头就首尾闭合围成正 <span class="arithmatex">\(N\)</span> 边形，<strong>合振幅瞬间跌为零</strong>！因此主极大宽度被压缩到 <span class="arithmatex">\(\propto 1/N\)</span>。</li>
+<li>而在主极大之间的 <span class="arithmatex">\(N-2\)</span> 个<strong>次极大</strong>处，箭头基本卷成圆环，合振幅只有 <span class="arithmatex">\(E_1\)</span> 量级，与主极大 <span class="arithmatex">\(N E_1\)</span> 相比，<strong>相对光强只有 <span class="arithmatex">\(1/N^2\)</span></strong>（当 <span class="arithmatex">\(N = 1000\)</span> 时次极大亮度仅为主极大的百万分之一！）。</li>
+</ul>
+</div>
+<p><strong>光栅的色分辨本领（Chromatic Resolving Power）</strong>：</p>
+<p>将瑞利判据用于第 <span class="arithmatex">\(m\)</span> 级光栅谱线：两个相近波长 <span class="arithmatex">\(\lambda\)</span> 与 <span class="arithmatex">\(\lambda + \Delta\lambda\)</span> 恰能分辨时，其第 <span class="arithmatex">\(m\)</span> 级主极大的角间距 <span class="arithmatex">\(\Delta\theta_{\text{sep}}\)</span> 等于该级谱线的角半宽 <span class="arithmatex">\(\Delta\theta_{\text{hw}, m}\)</span>。由光栅方程 <span class="arithmatex">\(d\sin\theta = m\lambda\)</span> 微分得角分散 <span class="arithmatex">\(\dfrac{d\theta}{d\lambda} = \dfrac{m}{d\cos\theta_m}\)</span>，于是：</p>
+<div class="arithmatex">\[
+\Delta\theta_{\text{sep}} = \frac{m\Delta\lambda}{d\cos\theta_m} \ge \frac{\lambda}{Nd\cos\theta_m} \implies R \equiv \frac{\lambda}{\Delta\lambda_{\min}} = mN
+\]</div>
+<p><em>(注意：决定光栅能否分开两条相近谱线的关键是<strong>总刻线数 <span class="arithmatex">\(N\)</span> 与级次 <span class="arithmatex">\(m\)</span> 的乘积</strong>，而不是单个光栅常数 <span class="arithmatex">\(d\)</span>！但 <span class="arithmatex">\(d\)</span> 决定了给定波长最高能看到第几级 <span class="arithmatex">\(m_{\max} \le d/\lambda\)</span>。)</em></p>
+<details>
+<summary>手算示例：分辨钠黄双线（589.0 nm / 589.6 nm）所需最少刻线数</summary>
+<p><strong>题目</strong>：钠原子发光在黄光波段有一对非常著名的精细结构双线（D 双线，第 26 章附录将解释其自旋-轨道耦合起源）：<span class="arithmatex">\(\lambda_1 = 589.0\text{ nm}\)</span> 与 <span class="arithmatex">\(\lambda_2 = 589.6\text{ nm}\)</span>。若在光栅光谱仪的第 <span class="arithmatex">\(m = 2\)</span> 级光谱中分辨这两条谱线，该光栅被照亮区域至少需要包含多少条有效刻线 <span class="arithmatex">\(N_{\min}\)</span>？</p>
+<p><strong>分步演算</strong>：</p>
+<ol>
+<li><strong>求目标色分辨本领 <span class="arithmatex">\(R\)</span></strong>：
+   平均波长 <span class="arithmatex">\(\lambda = \frac{589.0 + 589.6}{2} = 589.3\text{ nm}\)</span>，波长差 <span class="arithmatex">\(\Delta\lambda = 589.6 - 589.0 = 0.6\text{ nm}\)</span>：</li>
+</ol>
+<div class="arithmatex">\[
+R = \frac{\lambda}{\Delta\lambda} = \frac{589.3}{0.6} \approx 982.2
+\]</div>
+<ol>
+<li><strong>由 <span class="arithmatex">\(R = mN\)</span> 反解最少刻线数</strong>：</li>
+</ol>
+<div class="arithmatex">\[
+N \ge \frac{R}{m} = \frac{982.2}{2} \approx 491.1
+\]</div>
+<p>刻线数必须取正整数并<strong>向上取整</strong>，故至少需要：</p>
+<div class="arithmatex">\[
+N_{\min} = 492\text{ 条}
+\]</div>
+<p><strong>易错提醒</strong>：即使光栅本身每毫米刻有 600 条线，但如果你的入射光束太细，只照亮了 <span class="arithmatex">\(0.5\text{ mm}\)</span> 宽（只覆盖 300 条刻线），实际参与干涉的 <span class="arithmatex">\(N = 300 &lt; 492\)</span>，仍然分不开钠黄双线！</p>
+</details>
 <h2 id="3-x-x-ray-diffraction-braggs-law">3 原子光栅与 X 射线晶体衍射 (X-Ray Diffraction &amp; Bragg's Law)<a class="headerlink" href="#3-x-x-ray-diffraction-braggs-law" title="Permanent link">&para;</a></h2>
 <h3 id="31-x">3.1 为何必须使用 X 射线？<a class="headerlink" href="#31-x" title="Permanent link">&para;</a></h3>
 <p>晶体（如食盐 NaCl，晶格常数 <span class="arithmatex">\(a_0\)</span>）内部原子呈规则三维阵列排列，等效于间距 <strong><span class="arithmatex">\(d \sim 10^{-10}\text{ m} = 1\text{ Å}\)</span></strong> 的天然三维“原子光栅”。</p>

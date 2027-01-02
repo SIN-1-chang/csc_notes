@@ -1766,6 +1766,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-motivation-regimes" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3093,6 +3104,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-motivation-regimes" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3336,6 +3358,14 @@
 <li>对应作业：<code>homework09_25.pdf</code>（P9-4：单缝衍射次极大 <span class="arithmatex">\(\tan\alpha = \alpha\)</span>）</li>
 </ul>
 </div>
+<h2 id="0">0 本章在解决什么问题？（衔接与直觉地图）<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
+<p>第 17 章我们把每条缝都当成没有宽度的几何点/线（理想点源）。现实中任何狭缝、圆孔、光圈都有<strong>有限尺寸</strong>，光波穿过时各子波源之间也会彼此干涉——这就是<strong>衍射</strong>。</p>
+<ul>
+<li><strong>衍射的实质</strong>：并没有什么新定律，就是<strong>连续分布的无穷多个惠更斯子波源做相干叠加</strong>（把双缝求和换成单缝积分）。</li>
+<li><strong>核心后果</strong>：一切成像仪器（人眼、望远镜、芯片光刻机）都受圆孔衍射艾里斑的根本限制，分辨率不可能无限高。</li>
+<li><strong>学习路线</strong>：惠更斯-菲涅尔原理与夫琅禾费衍射 → 单缝暗纹配对法与 <span class="arithmatex">\(\operatorname{sinc}^2\)</span> 光强推导 → 圆孔衍射与瑞利判据。</li>
+</ul>
+<hr />
 <h2 id="1-motivation-regimes">1 惠更斯-菲涅尔原理与衍射分类 (Motivation &amp; Regimes)<a class="headerlink" href="#1-motivation-regimes" title="Permanent link">&para;</a></h2>
 <h3 id="11-">1.1 针孔成像与惠更斯-菲涅尔原理<a class="headerlink" href="#11-" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3562,6 +3592,15 @@ I_{\text{sq}}(\theta) = \left\lvert\frac{1}{a}\tilde{E}_{\text{sq}}(k_x)\right\r
 <li><strong>几何光学极限（<span class="arithmatex">\(a \gg \lambda\)</span>）</strong>：<span class="arithmatex">\(\lambda/a \to 0\)</span>，所有衍射条纹极度向 <span class="arithmatex">\(\theta = 0\)</span> 中心挤压，光束近似无发散地沿直线穿过狭缝，<strong>平滑退化为几何光学</strong>（同时体现与不确定度关系相似的倒易律：<span class="arithmatex">\(\Delta x \cdot \Delta k_x \sim 2\pi\)</span>）。</li>
 </ul>
 <hr />
+<div class="admonition tip">
+<p class="admonition-title">两个最容易卡壳的直觉问题</p>
+<ol>
+<li><strong>为什么缝越窄，屏幕上的光斑反而越宽？</strong>
+   把单缝想象成一排肩并肩的子波源。第一暗纹出现条件是 <span class="arithmatex">\(a\sin\theta_1 = \lambda\)</span>，即缝最上端和最下端的光程差恰好达到 <span class="arithmatex">\(1\lambda\)</span>（上半缝与下半缝恰好两两配对相消）。缝宽 <span class="arithmatex">\(a\)</span> 越窄，想凑够同样 <span class="arithmatex">\(1\lambda\)</span> 的光程差，光线就必须<strong>拐过更大的角度 <span class="arithmatex">\(\theta_1\)</span></strong>！这在数学上是傅里叶变换的倒易关系 <span class="arithmatex">\(\Delta x \cdot \Delta k_x \sim 2\pi\)</span>，也是第 22 章海森堡不确定度原理 <span class="arithmatex">\(\Delta x \Delta p_x \ge \hbar/2\)</span> 的光学前身。</li>
+<li><strong>为什么单缝次极大不在两暗纹的正中点？</strong>
+   光强公式 <span class="arithmatex">\(I(\alpha) = I_0\left(\frac{\sin\alpha}{\alpha}\right)^2\)</span> 里，分子 <span class="arithmatex">\(\sin^2\alpha\)</span> 的极大值确实在 <span class="arithmatex">\(\alpha = (m + \frac{1}{2})\pi\)</span>（暗纹正中），但<strong>分母 <span class="arithmatex">\(\alpha^2\)</span> 随角度增大而单调变大</strong>，把峰顶往 <span class="arithmatex">\(\alpha\)</span> 更小（更靠近中央主极大）的一侧拽了一点点。严格求导得 <span class="arithmatex">\(\tan\alpha = \alpha\)</span>（见 <strong>P9-4</strong>），例如一级次极大在 <span class="arithmatex">\(\alpha_1 \approx 1.430\pi\)</span> 而非 <span class="arithmatex">\(1.5\pi\)</span>。</li>
+</ol>
+</div>
 <h2 id="3-circular-aperture-resolvability">3 圆孔衍射、瑞利判据与实际应用 (Circular Aperture &amp; Resolvability)<a class="headerlink" href="#3-circular-aperture-resolvability" title="Permanent link">&para;</a></h2>
 <h3 id="31">3.1 艾里斑与瑞利判据<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
 <p><img alt="瑞利判据重叠光强曲线" src="../assets/18/rayleigh_criterion.svg" /></p>
@@ -3591,6 +3630,27 @@ L &gt; 1.22\frac{\lambda D}{a}
 <li><strong>集成电路光刻与摩尔定律（讲义 §4.10.1 补充）</strong>：晶体管密度随时间指数增长的摩尔定律，其物理底座就是不断缩短光刻激光波长以突破瑞利衍射极限——从 1990s–2010s 依次使用的 <strong>365 nm</strong>、<strong>248 nm</strong>、<strong>193 nm</strong> 紫外光源（推动特征尺寸从 250 nm 降至 45 nm / 23 nm 量级），演进到现代智能手机芯片制造所用的 <strong>13.5 nm 极紫外光（EUV）</strong>技术（讲义图中简标为 <code>13 nm EUV</code>）。</li>
 </ul>
 <hr />
+<details>
+<summary>手算示例：夜间人眼分辨两盏汽车前灯的极限距离（瑞利判据）</summary>
+<p><strong>题目</strong>：两盏汽车前灯相距 <span class="arithmatex">\(d = 1.2\text{ m}\)</span>，发出主波长近似为 <span class="arithmatex">\(\lambda = 550\text{ nm}\)</span> 的黄绿光。若某人眼睛瞳孔直径取 <span class="arithmatex">\(a = 3.0\text{ mm}\)</span>，在仅考虑圆孔衍射极限的理想条件下，最远在多远处人眼仍能将两盏车灯分辨为两个独立光源？</p>
+<p><strong>分步演算</strong>：</p>
+<ol>
+<li><strong>计算人眼的瑞利最小分辨角 <span class="arithmatex">\(\theta_R\)</span></strong>：
+   当第一盏灯的艾里斑中心恰好落在第二盏灯的第一暗环上时，恰能分辨：</li>
+</ol>
+<div class="arithmatex">\[
+\theta_R = 1.22\frac{\lambda}{a} = 1.22 \times \frac{550 \times 10^{-9}\text{ m}}{3.0 \times 10^{-3}\text{ m}} \approx 2.237 \times 10^{-4}\text{ rad}
+\]</div>
+<p>（换算为角度约为 <span class="arithmatex">\(0.0128^\circ \approx 0.77'\)</span>，略低于 1 角分，这正是正常视力「1.0」接近衍射极限的原因。）</p>
+<ol>
+<li><strong>由小角度几何关系求极限距离 <span class="arithmatex">\(D_{\max}\)</span></strong>：
+   车灯对眼睛的张角为 <span class="arithmatex">\(\theta \approx d / D\)</span>。临界可分辨时 <span class="arithmatex">\(\theta = \theta_R\)</span>：</li>
+</ol>
+<div class="arithmatex">\[
+D_{\max} = \frac{d}{\theta_R} = \frac{1.2\text{ m}}{2.237 \times 10^{-4}\text{ rad}} \approx 5.365 \times 10^{3}\text{ m} \approx 5.37\text{ km}
+\]</div>
+<p><strong>物理直觉与现实补充</strong>：若处于更暗的夜晚，瞳孔放大到 <span class="arithmatex">\(a = 6.0\text{ mm}\)</span>，理论衍射极限距离还会翻倍至约 <span class="arithmatex">\(10.7\text{ km}\)</span>；但现实中受大气散射、晶状体像差和视网膜视杆/视锥细胞密度限制，人眼实际分辨距离通常明显小于该理想衍射上限。</p>
+</details>
 <h2 id="4-homework-09-p9-4">4 课后作业重点精解 (Homework 09: P9-4)<a class="headerlink" href="#4-homework-09-p9-4" title="Permanent link">&para;</a></h2>
 <details>
 <summary>P9-4: 单缝衍射次极大条件 $\tan\alpha = \alpha$ 的推导与前三级精确求解 `(a)–(g)`</summary>

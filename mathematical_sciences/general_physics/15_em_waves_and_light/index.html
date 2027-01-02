@@ -1682,6 +1682,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-electromagnetic-waves-plane-waves" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3054,6 +3065,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0 本章在解决什么问题？（衔接与直觉地图）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-electromagnetic-waves-plane-waves" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3258,6 +3280,14 @@
 <li>对应作业：<code>homework08_25.pdf</code>（P8-1 ～ P8-3）</li>
 </ul>
 </div>
+<h2 id="0">0 本章在解决什么问题？（衔接与直觉地图）<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
+<p>在第 14 章我们得到了麦克斯韦方程组，本章把它的波动解正式识别为<strong>光</strong>，完成「电磁学 → 光学」的桥接。如果跳过这层直觉，很容易把光学当成一堆孤立的反射/折射公式去死背。</p>
+<ul>
+<li><strong>电磁学怎么变成光学？</strong> 真空中交变 <span class="arithmatex">\(\vec{E}\)</span> 与 <span class="arithmatex">\(\vec{B}\)</span> 相互激发并以 <span class="arithmatex">\(c = 1/\sqrt{\mu_0\epsilon_0}\)</span> 传播，光只是特定频段的电磁波；进入介质后受 <span class="arithmatex">\((\epsilon, \mu)\)</span> 响应拖慢，自然生出折射率 <span class="arithmatex">\(n = c/v\)</span>。</li>
+<li><strong>为什么能用「光线」画图？</strong> 当障碍物远大于波长（<span class="arithmatex">\(a \gg \lambda\)</span>）时，波阵面的局部法线近似直线传播，光学退化为几何光学（衔接第 16 章）。</li>
+<li><strong>学习路线</strong>：真空平面波与方向判定 → 介质折射率、斯涅尔定律与全反射（光纤应用）→ 反射/折射的三种等价视角（惠更斯、费马、动量守恒）→ 相对论视角补充。</li>
+</ul>
+<hr />
 <h2 id="1-electromagnetic-waves-plane-waves">1 电磁波与光的统一 (Electromagnetic Waves &amp; Plane Waves)<a class="headerlink" href="#1-electromagnetic-waves-plane-waves" title="Permanent link">&para;</a></h2>
 <h3 id="11">1.1 真空中的电磁波方程与光速<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
 <p>在真空无源区域（<span class="arithmatex">\(\rho = 0, \ \vec{j} = 0\)</span>），麦克斯韦方程组（第 14 章）解耦为电场 <span class="arithmatex">\(\vec{E}(\vec{r}, t)\)</span> 和磁场 <span class="arithmatex">\(\vec{B}(\vec{r}, t)\)</span> 各自满足的二阶波动方程：</p>
@@ -3328,6 +3358,13 @@ c = \frac{1}{\sqrt{\mu_0 \epsilon_0}} = 2.997\,924\,58 \times 10^8\text{ m/s}
 <li><strong>几何光学近似条件</strong>：当光波长远小于观测特征尺度（<span class="arithmatex">\(\lambda \ll L_{\text{obs}}\)</span>）时，波动效应可忽略，电磁波退化为近似沿直线传播的<strong>光线</strong>（Geometrical Optics），主要研究透射、反射与折射。</li>
 </ul>
 <hr />
+<div class="admonition tip">
+<p class="admonition-title">直观理解：为什么 <span class="arithmatex">\(n = c/v\)</span> 源于介质 <span class="arithmatex">\((\epsilon, \mu)\)</span>，以及如何秒判 <span class="arithmatex">\(\vec{E}, \vec{B}, \vec{k}\)</span> 方向？</p>
+<ul>
+<li><strong>折射率的微观来源</strong>：真空光速为 <span class="arithmatex">\(c = 1/\sqrt{\mu_0\epsilon_0}\)</span>。光进入电介质后，交变电场驱动介质内束缚电荷极化振荡，次级辐射与原波叠加，宏观上等价于真空常数变为 <span class="arithmatex">\((\epsilon, \mu) = (\epsilon_r\epsilon_0, \mu_r\mu_0)\)</span>，于是相速度降为 <span class="arithmatex">\(v = 1/\sqrt{\mu\epsilon} = c/\sqrt{\mu_r\epsilon_r}\)</span>。绝大多数透明介质无磁性（<span class="arithmatex">\(\mu_r \approx 1\)</span>），因此 <span class="arithmatex">\(n = c/v \approx \sqrt{\epsilon_r}\)</span>。注意：穿过界面时<strong>频率 <span class="arithmatex">\(f\)</span> 由光源决定保持不变</strong>，变的是波速 <span class="arithmatex">\(v\)</span> 和波长 <span class="arithmatex">\(\lambda_n = \lambda_0 / n\)</span>。</li>
+<li><strong>右手定则秒判传播方向</strong>：平面电磁波满足 <span class="arithmatex">\(\vec{E} \perp \vec{B} \perp \vec{k}\)</span>，且能流（坡印廷矢量 <span class="arithmatex">\(\vec{S} = \frac{1}{\mu_0}\vec{E}\times\vec{B}\)</span>）沿传播方向 <span class="arithmatex">\(\vec{k}\)</span>。伸出右手，四指从 <span class="arithmatex">\(\vec{E}\)</span> 弯向 <span class="arithmatex">\(\vec{B}\)</span>，大拇指指向即为光传播方向 <span class="arithmatex">\(\vec{k}\)</span>；同时大小满足 <span class="arithmatex">\(E = cB\)</span>（介质中为 <span class="arithmatex">\(E = vB\)</span>）。考场遇到「已知 <span class="arithmatex">\(\vec{E}\)</span> 朝 <span class="arithmatex">\(+y\)</span>、光沿 <span class="arithmatex">\(+z\)</span> 传，求 <span class="arithmatex">\(\vec{B}\)</span>」时，只需凑出 <span class="arithmatex">\(\hat{j}\times\vec{e}_B = +\hat{k}\)</span>，秒得 <span class="arithmatex">\(\vec{B}\)</span> 沿 <span class="arithmatex">\(+x\)</span>。</li>
+</ul>
+</div>
 <h2 id="2-transmission-reflection-refraction">2 介质中的光传播、反射与折射 (Transmission, Reflection &amp; Refraction)<a class="headerlink" href="#2-transmission-reflection-refraction" title="Permanent link">&para;</a></h2>
 <h3 id="21">2.1 介质中的折射率与波参数变化<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
 <p>在电介质中电场因电极化减弱为 <span class="arithmatex">\(E = E_0 / \kappa\)</span>（相对介电常数 <span class="arithmatex">\(\epsilon_r = \kappa\)</span>）；在磁介质中磁场按相对磁导率 <span class="arithmatex">\(\mu_r\)</span> 改变（玻璃、塑料等非磁材料 <span class="arithmatex">\(\mu_r \approx 1\)</span>）。因此，光在介质中的传播速度为：</p>
@@ -3474,6 +3511,38 @@ n_1 \sin\theta_c = n_2 \sin\frac{\pi}{2} \implies \sin\theta_c = \frac{n_2}{n_1}
 <li><strong>典型应用</strong>：通信光纤中的“之”字形光传输；医用内窥镜（endoscope）通常包含两束细光纤，一束负责导入照明光，另一束将体内图像传回相机。</li>
 </ul>
 <hr />
+<details>
+<summary>手算示例：光纤全内反射临界角、数值孔径（NA）与最大接收角</summary>
+<p><strong>题目</strong>：一根阶跃型通信光纤置于空气（<span class="arithmatex">\(n_0 = 1.00\)</span>）中，纤芯折射率 <span class="arithmatex">\(n_1 = 1.50\)</span>，包层折射率 <span class="arithmatex">\(n_2 = 1.46\)</span>。求：</p>
+<ol>
+<li>光线在纤芯–包层界面发生全内反射（TIR）的最小入射角（临界角 <span class="arithmatex">\(\theta_c\)</span>）；</li>
+<li>光纤端面处能被光纤导引传输的最大入射角（接收半角 <span class="arithmatex">\(\theta_{\max}\)</span>）及数值孔径 <span class="arithmatex">\(\mathrm{NA}\)</span>。</li>
+</ol>
+<p><strong>分步演算</strong>：</p>
+<ol>
+<li><strong>为什么光能被「关」在纤芯里？</strong>
+   只有从光密（<span class="arithmatex">\(n_1 = 1.50\)</span>）射向光疏（<span class="arithmatex">\(n_2 = 1.46\)</span>）才可能发生全反射。当内部光线打到纤芯–包层界面的入射角 <span class="arithmatex">\(\theta_1 \ge \theta_c\)</span> 时，折射光消失，光能几乎无损耗地不断反射前进：</li>
+</ol>
+<div class="arithmatex">\[
+\sin\theta_c = \frac{n_2}{n_1} = \frac{1.46}{1.50} \approx 0.9733 \implies \theta_c = \arcsin(0.9733) \approx 76.74^\circ
+\]</div>
+<ol>
+<li><strong>由内部临界角反推端面最大接收角 <span class="arithmatex">\(\theta_{\max}\)</span></strong>：
+   光线以角 <span class="arithmatex">\(\theta_{\max}\)</span> 从空气（<span class="arithmatex">\(n_0 = 1\)</span>）射入光纤端面，折射角设为 <span class="arithmatex">\(\theta_r\)</span>。由几何关系（端面法线与纤芯–包层界面法线互相垂直），该光线打到侧壁时的入射角恰为 <span class="arithmatex">\(\theta_1 = 90^\circ - \theta_r\)</span>。要满足 <span class="arithmatex">\(\theta_1 \ge \theta_c\)</span>，必须有：</li>
+</ol>
+<div class="arithmatex">\[
+\sin\theta_r = \cos\theta_1 \le \cos\theta_c = \sqrt{1 - \sin^2\theta_c} = \sqrt{1 - \left(\frac{n_2}{n_1}\right)^2} = \frac{\sqrt{n_1^2 - n_2^2}}{n_1}
+\]</div>
+<p>在端面应用斯涅尔定律 <span class="arithmatex">\(n_0\sin\theta_{\max} = n_1\sin\theta_{r,\max}\)</span>，即得光纤核心参数<strong>数值孔径（Numerical Aperture, NA）</strong>：</p>
+<div class="arithmatex">\[
+\mathrm{NA} \equiv n_0\sin\theta_{\max} = \sqrt{n_1^2 - n_2^2} = \sqrt{1.50^2 - 1.46^2} = \sqrt{0.1184} \approx 0.344
+\]</div>
+<p>空气中 <span class="arithmatex">\(n_0 = 1.00\)</span>，因此最大接收半角为：</p>
+<div class="arithmatex">\[
+\theta_{\max} = \arcsin(0.344) \approx 20.13^\circ
+\]</div>
+<p><strong>物理直觉检验</strong>：入射角 <span class="arithmatex">\(\theta_0 &gt; 20.13^\circ\)</span> 时，光在端面折射后太「陡」，打到侧壁时入射角小于 <span class="arithmatex">\(76.74^\circ\)</span>，能量会漏出包层衰减掉。纤芯与包层折射率差越小，临界角越接近 <span class="arithmatex">\(90^\circ\)</span>，允许进入的接收锥角也越窄。</p>
+</details>
 <h2 id="3-three-perspectives">3 反射与折射定律的三种等价理解 (Three Perspectives)<a class="headerlink" href="#3-three-perspectives" title="Permanent link">&para;</a></h2>
 <p>课件从三个不同层次的物理视角推导了反射与折射定律，体现了实验事实在不同理论框架下的逻辑自洽性：</p>
 <table>
