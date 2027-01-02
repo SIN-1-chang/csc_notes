@@ -10,6 +10,19 @@
     - 延伸阅读：Halliday, Resnick & Krane, Chapter 46 (*The Nature of Matter*) & Chapter 47 (*Electrons in Potential Wells*)
     - 对应作业：`homework11_25.pdf`（P11-1：一维方势垒量子隧穿波函数衔接与透射率近似证明）
 
+## 0 本章在解决什么问题？（衔接与直觉地图）
+
+第 22 章说电子是概率波 $\psi(x, t)$，那它**到底服从哪条运动方程**（就像牛顿力学有 $F = ma$、电磁学有麦克斯韦方程）？答案就是 1926 年的**薛定谔方程**。
+
+* **整章万能套路（所有势场题都按这 4 步走）**：
+  1. 分段写出势能 $U(x)$；
+  2. 在每段写出定态薛定谔方程的通解（$E > U$ 为振荡行波 $e^{\pm ikx}$；$E < U$ 为指数增减 $e^{\pm \kappa x}$）；
+  3. 施加物理约束（无穷远不发散、无右方入射源）；
+  4. 在分界点套用**波函数连续 $\psi$ 与一阶导数连续 $\psi'$**（唯一例外：$\delta$ 函数势的导数有跃变，见 §4.5！）。
+* **学习路线**：薛定谔方程与定态（概率守恒）→ 势阶反射与透射 → 方势垒隧穿与 STM → S 矩阵与共振隧穿 → $\delta$ 函数势压轴专题。
+
+---
+
 ## 1 薛定谔方程与定态解 (Schrödinger's Equation)
 
 ### 1.1 为何经典波动方程不适用于非相对论粒子？
@@ -63,6 +76,76 @@ $$
 | **物理对应** | 理想化的纯粹波动极限（确定动量/能量） | 真实局域自由粒子（经典粒子轨迹对应波包中心 $x_0 + v_0 t$） |
 
 ---
+
+!!! tip "为什么定态的概率密度 $|\Psi(x, t)|^2$ 不随时间变化？（概率守恒直觉）"
+
+    将含时薛定谔方程乘以 $\psi^*$、其复共轭乘以 $\psi$ 后相减，可得**概率连续性方程**（形式与电荷守恒 $\partial_t\rho + \nabla\cdot\vec{j} = 0$ 完全一样！）：
+
+    $$
+    \frac{\partial \rho}{\partial t} + \frac{\partial j}{\partial x} = 0, \qquad \rho = \lvert\psi\rvert^2, \qquad j = \frac{\hbar}{2mi}\!\left(\psi^*\frac{\partial\psi}{\partial x} - \psi\frac{\partial\psi^*}{\partial x}\right)
+    $$
+
+    * **单个定态** $\psi_n(x, t) = \phi_n(x)e^{-iE_n t/\hbar}$：概率密度 $\rho = \lvert\phi_n(x)\rvert^2$ 处处与时间 $t$ 无关（$\partial_t\rho = 0$），就像一根恒定发光的驻波弦，所以才叫**「定态」**。
+    * **两个定态的叠加** $\Psi(x, t) = c_1\phi_1 e^{-iE_1 t/\hbar} + c_2\phi_2 e^{-iE_2 t/\hbar}$：交叉项里会出现 $e^{\pm i(E_2 - E_1)t/\hbar}$，于是概率密度以**玻尔跃迁频率 $\omega_{21} = \dfrac{E_2 - E_1}{\hbar}$** 左右来回晃动！这正是原子受激发光与量子拍频的根源。
+
+<details markdown="1">
+<summary>手算模板：一维无限深势阱基态归一化与 $\langle x\rangle, \langle x^2\rangle, \langle p\rangle, \langle p^2\rangle, \Delta x\Delta p$ 全套演算</summary>
+
+**背景**：在量子力学中，力学量 $A$ 的期望值（多次独立测量的平均值）用算符夹心计算：$\langle A\rangle = \int \psi^*\hat{A}\psi\,dx$，其中位置算符 $\hat{x} = x$，动量算符 $\hat{p} = -i\hbar\frac{d}{dx}$。以宽度为 $L$ 的无限深势阱基态（$0 \le x \le L$）作为标准演练模板（详述见第 24 章）：
+
+$$
+\psi_1(x) = A\sin\!\left(\frac{\pi x}{L}\right)
+$$
+
+**分步演算**：
+
+1. **归一化求常数 $A$**：
+
+$$
+\int_0^L \lvert\psi_1(x)\rvert^2\,dx = \lvert A\rvert^2 \int_0^L \sin^2\!\left(\frac{\pi x}{L}\right)dx = \lvert A\rvert^2 \cdot \frac{L}{2} = 1 \implies A = \sqrt{\frac{2}{L}}
+$$
+
+2. **平均位置 $\langle x\rangle$**（对称性秒杀！）：
+   概率密度 $\frac{2}{L}\sin^2(\frac{\pi x}{L})$ 关于势阱中心 $x = L/2$ 左右对称，因此直接得 **$\langle x\rangle = \dfrac{L}{2}$**。
+
+3. **位置平方期望值 $\langle x^2\rangle$ 与位置不确定度 $\Delta x$**：
+   利用半角公式 $\sin^2 u = \frac{1 - \cos 2u}{2}$ 并令 $u = \pi x / L$（$dx = \frac{L}{\pi}du$）：
+
+$$
+\langle x^2\rangle = \frac{2}{L}\int_0^L x^2 \sin^2\!\left(\frac{\pi x}{L}\right)dx = \frac{L^2}{\pi^3}\int_0^\pi u^2(1 - \cos 2u)\,du
+$$
+
+   其中 $\int_0^\pi u^2 du = \frac{\pi^3}{3}$，分部积分两次得 $\int_0^\pi u^2\cos 2u\,du = \left[\frac{u^2\sin 2u}{2} + \frac{u\cos 2u}{2} - \frac{\sin 2u}{4}\right]_0^\pi = \frac{\pi}{2}$，故：
+
+$$
+\langle x^2\rangle = L^2\!\left(\frac{1}{3} - \frac{1}{2\pi^2}\right)
+$$
+
+$$
+\Delta x = \sqrt{\langle x^2\rangle - \langle x\rangle^2} = L\sqrt{\frac{1}{3} - \frac{1}{2\pi^2} - \frac{1}{4}} = L\sqrt{\frac{1}{12} - \frac{1}{2\pi^2}} \approx \mathbf{0.181\,L}
+$$
+
+4. **平均动量 $\langle p\rangle$ 与 $\langle p^2\rangle$**：
+
+$$
+\langle p\rangle = \frac{2}{L}\int_0^L \sin\!\left(\frac{\pi x}{L}\right)\!\left[-i\hbar\frac{\pi}{L}\cos\!\left(\frac{\pi x}{L}\right)\right]dx = \left.-\frac{i\hbar}{L}\sin^2\!\left(\frac{\pi x}{L}\right)\right|_0^L = \mathbf{0}
+$$
+
+   （物理意义：驻波是向右和向左等幅行波的叠加，平均动量为零！）对 $\hat{p}^2 = -\hbar^2\frac{d^2}{dx^2}$：
+
+$$
+\hat{p}^2\psi_1 = -\hbar^2\!\left(-\frac{\pi^2}{L^2}\right)\psi_1 = \left(\frac{\pi\hbar}{L}\right)^2\psi_1 \implies \langle p^2\rangle = \left(\frac{\pi\hbar}{L}\right)^2, \qquad \Delta p = \frac{\pi\hbar}{L}
+$$
+
+5. **检验海森堡不确定度**：
+
+$$
+\Delta x \cdot \Delta p = L\sqrt{\frac{1}{12} - \frac{1}{2\pi^2}}\cdot\frac{\pi\hbar}{L} = \hbar\sqrt{\frac{\pi^2}{12} - \frac{1}{2}} \approx \mathbf{0.568\,\hbar} > \frac{\hbar}{2}
+$$
+
+   *（注：仅高斯波包取等号 $\hbar/2$，势阱驻波略大一点，完全自洽！)*
+
+</details>
 
 ## 2 一维势阶处的反射与透射 (Reflection from a Potential Step)
 
@@ -153,7 +236,7 @@ $$
 T(E) \approx \frac{16k_0^2\kappa^2}{(k_0^2 + \kappa^2)^2}e^{-2\kappa L} = 16\frac{E}{U_b}\left(1 - \frac{E}{U_b}\right)e^{-2\kappa L} \sim e^{-2\kappa L}
 $$
 
-    核心敏感性：指数因子 $e^{-2\kappa L}$ 对**势垒宽度 $L$、粒子质量 $m$ 和势垒高度差 $U_b - E$** 极其敏感；在 $E < U_b$ 区间内，$\ln T$ 随 $E/U_b$ 近似线性增长。
+核心敏感性：指数因子 $e^{-2\kappa L}$ 对**势垒宽度 $L$、粒子质量 $m$ 和势垒高度差 $U_b - E$** 极其敏感；在 $E < U_b$ 区间内，$\ln T$ 随 $E/U_b$ 近似线性增长。
 
   * **势垒上方（$E > U_b$）**：令 $\kappa = -ik_b$（$k_b = \sqrt{2m(E - U_b)}/\hbar$），得 $T(E) = \dfrac{1}{1 + \frac{U_b^2}{4E(E - U_b)}\sin^2(k_b L)}$；随 $E/U_b$ 增大，$T(E)$ 围绕 1 振荡并渐近趋于 1，且在 **$k_b L = n\pi$**（$n = 1, 2, \dots$）处达到 **100% 透射**。
 

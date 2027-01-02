@@ -10,6 +10,16 @@
     - 延伸阅读：Halliday, Resnick & Krane, Chapter 47: *Electrons in Potential Wells*
     - 对应作业：`homework11_25.pdf`（P11-5：三维立方势阱 8 电子基态能量，联动 `lecture27.pdf` 泡利不相容原理）
 
+## 0 本章在解决什么问题？（衔接与直觉地图）
+
+第 23 章的势阶和方势垒都是「开放」的，粒子还能跑到无穷远（能量连续）。本章把粒子**关进势阱里**——一旦波函数两端被约束，就只能挑出少数能「刚好塞下」的驻波波长，**能量量子化就这么自然冒出来了**！
+
+* **为什么一定有零点能 $E_1 > 0$？** 若 $E_1 = 0$，则 $p = 0 \implies \Delta p = 0$，但粒子被关在宽度 $L$ 内（$\Delta x \lesssim L$），直接违背不确定度原理！
+* **无限深 vs 有限深怎么记？** 有限深势阱的波函数会「渗出」井壁一点点，等效井宽变宽 $\implies$ 有效波长变长 $\implies$ **所有能级都比同宽度的无限深势阱更低**。
+* **学习路线**：束缚原理 → 1D 无限深势阱 → **1D 有限深势阱完整超越方程与「必有束缚态」图解证明** → 2D/3D 势阱、简并度与量子点。
+
+---
+
 ## 1 束缚原理：行波 vs. 驻波 (Confinement Principle)
 
 在拉紧的弦上，无限长弦上的**行波**可以拥有连续任意频率；而两端固定在有限长度 $L$ 内的**驻波**只能取分立的固有频率。物质波遵循完全相同的规律，称为**束缚原理（Confinement Principle）**：
@@ -99,7 +109,7 @@ $$
 E_1 = \frac{(hc)^2}{8(m_e c^2)L^2} \approx 37.6\text{ eV}
 $$
 
-    对应 $E_2 \approx 150\text{ eV}$、$E_3 \approx 338\text{ eV}$、$E_4 \approx 602\text{ eV}$、$E_5 \approx 940\text{ eV}$。
+对应 $E_2 \approx 150\text{ eV}$、$E_3 \approx 338\text{ eV}$、$E_4 \approx 602\text{ eV}$、$E_5 \approx 940\text{ eV}$。
 
 * **基态与零点能（Zero-Point Energy）**：
   * $n = 1$ 的最低能态 $E_1$ 称为**基态（Ground state）**；$n = 2, 3, 4, \dots$ 分别称为第 1、第 2、第 3 …… 激发态。
@@ -115,6 +125,46 @@ $$
 * **玻尔对应原理（Correspondence Principle）**：经典粒子在箱内来回匀速弹跳，各位置探测概率密度处处均匀（$1/L$）；量子力学中虽然低能态（$n = 1, 2, 3$）概率密度剧烈起伏，但当 **$n$ 足够大**（如 $n = 15$）时，波峰极其密集，在粗粒化（宏观分辨率）尺度下概率分布趋近均匀——**大数极限下量子预言平滑过渡到经典物理**。
 
 ---
+
+<details markdown="1">
+<summary>手算示例：一维无限深势阱跃迁光子波长 & 「井越窄能级越高」直觉验证</summary>
+
+**题目**：一个电子被限制在宽度 $L = 1.0\text{ nm}$ 的一维无限深势阱中。
+
+1. 求基态能量 $E_1$ 与第一激发态能量 $E_2$（单位：eV）；
+2. 电子从 $n = 2$ 跃迁回 $n = 1$ 时发射的光子波长 $\lambda_{2\to 1}$ 位于哪个波段？
+3. 若将势阱宽度压缩一半至 $L' = 0.5\text{ nm}$，$E_1$ 与发射波长如何变化？
+
+**分步演算**：
+
+1. **利用 $E_n = \dfrac{n^2 h^2}{8m_e L^2}$ 计算 $L = 1.0\text{ nm}$ 时的能级**：
+
+$$
+E_1 = \frac{(6.626 \times 10^{-34}\text{ J}\cdot\text{s})^2}{8 \times (9.109 \times 10^{-31}\text{ kg}) \times (1.0 \times 10^{-9}\text{ m})^2} \approx 6.025 \times 10^{-20}\text{ J} = \mathbf{0.376\text{ eV}}
+$$
+
+$$
+E_2 = 2^2 E_1 = 4 \times 0.376 = \mathbf{1.504\text{ eV}}
+$$
+
+2. **跃迁光子波长**：
+
+$$
+\Delta E_{2\to 1} = E_2 - E_1 = 1.504 - 0.376 = 1.128\text{ eV}
+$$
+
+$$
+\lambda_{2\to 1} = \frac{hc}{\Delta E_{2\to 1}} = \frac{1239.84\text{ eV}\cdot\text{nm}}{1.128\text{ eV}} \approx \mathbf{1099\text{ nm}}
+$$
+
+   位于**近红外波段**（$> 700\text{ nm}$）。
+
+3. **势阱宽度减半至 $L' = 0.5\text{ nm}$**：
+   因为 $E_n \propto 1/L^2$，宽度减半会让所有能级**暴涨 4 倍**：$E_1' = 4 \times 0.376 = \mathbf{1.504\text{ eV}}$，跃迁能 $\Delta E'_{2\to 1} = 4.512\text{ eV}$，发射波长缩短为原来的 $1/4$：**$\lambda'_{2\to 1} \approx 274.8\text{ nm}$**（跳进**紫外波段**！）。
+
+**物理直觉检验**：这正是半导体**量子点（Quantum Dot）**调节发光颜色的原理——同一批纳米晶体，颗粒**越大**（$L$ 大），能级差越小，发光偏**红**；颗粒**越小**（$L$ 小），能级差越大，发光偏**蓝紫**！
+
+</details>
 
 ## 3 一维有限深势阱 (1D Finite Potential Well)
 
@@ -140,6 +190,67 @@ $$
 
 *图 24.1　同宽度一维无限深与有限深势阱前三阶波函数及穿透尾*
 
+
+### 3.1.5 深度推导：4 个连续性方程、偶/奇宇称超越方程与「必有束缚态」证明
+
+为利用左右对称性简化代数，将坐标原点平移到势阱中心 $x' = x - L/2$，势阱区域变为 $-L/2 < x' < L/2$。因 $U(-x') = U(x')$，定态解可分类为**偶宇称**（$\psi(-x') = +\psi(x')$）与**奇宇称**（$\psi(-x') = -\psi(x')$），等价于把原来的 4 个衔接方程拆成两组各 2 个方程：
+
+**① 一般形式的 4 个边界连续性方程**（原坐标 $[0, L]$ 下在 $x = 0$ 和 $x = L$ 处连续）：
+
+$$
+\begin{cases}
+D = A + B & (x = 0,\ \psi \text{ 连续}) \\
+\kappa D = ik(A - B) & (x = 0,\ \psi' \text{ 连续}) \\
+A e^{ikL} + B e^{-ikL} = C e^{-\kappa L} & (x = L,\ \psi \text{ 连续}) \\
+ik\big(A e^{ikL} - B e^{-ikL}\big) = -\kappa C e^{-\kappa L} & (x = L,\ \psi' \text{ 连续})
+\end{cases}
+$$
+
+**② 中心对称坐标 $x' \in [-L/2, L/2]$ 下的宇称化简**：
+
+* **偶宇称态**（阱内 $A\cos(kx')$，阱外 $C e^{-\kappa\lvert x'\rvert}$）：在 $x' = L/2$ 处施加连续条件：
+
+$$
+A\cos\!\left(\frac{kL}{2}\right) = C e^{-\kappa L/2}, \qquad -kA\sin\!\left(\frac{kL}{2}\right) = -\kappa C e^{-\kappa L/2}
+$$
+
+  两式相除消去 $A, C$：
+
+$$
+k\tan\!\left(\frac{kL}{2}\right) = \kappa \quad\Longleftrightarrow\quad \xi\tan\xi = \eta \qquad (\text{偶宇称})
+$$
+
+* **奇宇称态**（阱内 $A\sin(kx')$，阱外 $\pm C e^{-\kappa\lvert x'\rvert}$）：在 $x' = L/2$ 处施加连续条件：
+
+$$
+A\sin\!\left(\frac{kL}{2}\right) = C e^{-\kappa L/2}, \qquad kA\cos\!\left(\frac{kL}{2}\right) = -\kappa C e^{-\kappa L/2}
+$$
+
+  两式相除消去 $A, C$：
+
+$$
+-k\cot\!\left(\frac{kL}{2}\right) = \kappa \quad\Longleftrightarrow\quad -\xi\cot\xi = \eta \qquad (\text{奇宇称})
+$$
+
+**③ 无量纲图解法与「至少存在 1 个束缚态」定理**：
+
+定义无量纲变量 $\xi \equiv \dfrac{kL}{2} > 0$ 与 $\eta \equiv \dfrac{\kappa L}{2} > 0$。由 $k^2 + \kappa^2 = \dfrac{2mU_0}{\hbar^2}$ 可得两者落在第一象限的**四分之一圆**上：
+
+$$
+\xi^2 + \eta^2 = R^2, \qquad R \equiv \frac{L}{2}\sqrt{\frac{2mU_0}{\hbar^2}} = \sqrt{\frac{mU_0 L^2}{2\hbar^2}}
+$$
+
+求束缚态能量 $E_n = \left(\dfrac{\xi_n}{R}\right)^2 U_0$，就等价于在第一象限数**圆弧 $\eta = \sqrt{R^2 - \xi^2}$ 与两族曲线（偶：$\xi\tan\xi$；奇：$-\xi\cot\xi$）有多少个交点**！
+
+* **为什么一维对称有限深势阱「永远至少有一个束缚态」？**
+  无论势阱有多浅（$U_0 > 0$ 多小）、多窄（$L > 0$ 多小），圆半径 $R > 0$ 恒大于零。偶宇称第一支曲线 $\eta = \xi\tan\xi$ 从原点 $(0, 0)$ 连续出发，在 $\xi \to \frac{\pi}{2}^-$ 处冲向 $+\infty$；因此**只要 $R > 0$，圆弧必定至少与第一支偶宇称曲线相交一次**！（*注：三维球对称有限深势阱没有这个福利，太浅可以一个束缚态都没有！*）
+* **束缚态总数的快速公式**：每当 $R$ 跨过 $\frac{\pi}{2}$ 的整数倍就多出一个新交点（偶、奇交替），所以束缚态总数恰好为：
+
+$$
+N_{\text{bound}} = \left\lceil \frac{2R}{\pi} \right\rceil
+$$
+
+* **回扣课件数值实例**（$L = 100\text{ pm}, \ U_0 = 450\text{ eV}$）：代入电子质量算得 $R = 5.434$，$2R/\pi = 3.459 \implies N_{\text{bound}} = \lceil 3.459\rceil = \mathbf{4}$ 个束缚态！数值求根得到 $\xi_1 = 1.3246$（偶）, $\xi_2 = 2.6353$（奇）, $\xi_3 = 3.9094$（偶）, $\xi_4 = 5.0769$（奇），代回 $E_n = (\xi_n/R)^2 \times 450\text{ eV}$ 得 **$26.7,\ 105.8,\ 232.9,\ 392.8\text{ eV}$**——与课件 `27, 106, 233, 393 eV` 严丝合缝，且全部低于同宽度无限深势阱的 $37.6,\ 150.4,\ 338.4,\ 601.6\text{ eV}$！
 
 ### 3.2 无限深 vs. 有限深势阱核心对比（同宽度 $L$）
 

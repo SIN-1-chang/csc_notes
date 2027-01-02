@@ -10,6 +10,16 @@
     - 中文补充教案 `双折射.pdf`（§18-4～§18-8：双折射、波片、椭圆偏振光、偏振光干涉、人为双折射与旋光效应）
     - 对应作业：`homework10_25.pdf`（P10-1 ～ P10-3）
 
+## 0 本章在解决什么问题？（衔接与直觉地图）
+
+前面 17–19 章讨论干涉和衍射时，我们几乎都把光当成标量波（只看相位差，不管电场往哪个方向振）。本章把**光的矢量横波性**请回舞台中央：电场在垂直传播方向的平面内怎么振动？怎么人为产生、旋转、检测和利用它？
+
+* **为什么要学琼斯矢量？** 二维复列矢量 $\begin{pmatrix} E_x \\ E_y \end{pmatrix}$ 不仅能一口气写清线/圆/椭圆偏振，更是衔接第 21 章**光子自旋**与第 26 章**电子自旋二能级系统（量子比特）**的数学热身！
+* **考场核心陷阱**：**相位因子约定**！本课程主流使用 $e^{i(kz-\omega t)}$，而中文双折射补充教案用 $e^{i(\omega t - \dots)}$，两者的左/右旋圆偏振符号刚好相反。做题一定把复矢量乘回时间因子取实部核验。
+* **学习路线**：偏振态与琼斯矢量 → 自然光与相干性 → 偏振片（马吕斯）与布儒斯特角 → 双折射与波片（含琼斯矩阵手算）→ 偏振光干涉与旋光效应。
+
+---
+
 ## 1 偏振态与琼斯矢量描述 (Polarization & Jones Representation)
 
 ### 1.1 横波性、线偏振与圆偏振
@@ -289,6 +299,72 @@ $$
 </details>
 
 ---
+
+!!! note "常用琼斯矩阵算符速查表（本课程约定：沿 $+z$ 传播，相位因子 $e^{i(kz-\omega t)}$）"
+
+    光学元件的作用等价于用一个 $2\times 2$ 复矩阵左乘入射琼斯矢量：$\lvert E_{\text{out}}\rangle = J \lvert E_{\text{in}}\rangle$。
+
+    | 光学元件（轴向约定） | 琼斯矩阵 $J$ | 核心作用 |
+    | :--- | :---: | :--- |
+    | 水平偏振片（透光轴沿 $x$） | $\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$ | 只保留 $E_x$ 分量，消去 $E_y$ |
+    | 竖直偏振片（透光轴沿 $y$） | $\begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}$ | 只保留 $E_y$ 分量，消去 $E_x$ |
+    | 任意相位延迟波片（快轴沿 $x$，慢轴延迟 $\delta$） | $\begin{pmatrix} 1 & 0 \\ 0 & e^{+i\delta} \end{pmatrix}$ | 略去公共相位 $e^{ikn_f d}$，慢轴 $y$ 多积累 $+\delta$ |
+    | **$\lambda/4$ 波片**（快轴沿 $x$，$\delta = \pi/2$） | $\begin{pmatrix} 1 & 0 \\ 0 & i \end{pmatrix}$ | 将 $\pm 45^\circ$ 线偏振与左/右旋圆偏振互转 |
+    | **$\lambda/2$ 波片**（快轴沿 $x$，$\delta = \pi$） | $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ | 将 $y$ 分量反相，相当于偏振方向关于 $x$ 轴镜像 |
+    | **$\lambda/2$ 波片**（快轴与 $+x$ 成角 $\theta$） | $\begin{pmatrix} \cos 2\theta & \sin 2\theta \\ \sin 2\theta & -\cos 2\theta \end{pmatrix}$ | 线偏振方向相对快轴镜像翻转，总偏转角为 $2\theta$ |
+
+    *(注：若题目采用 $e^{i(\omega t - kz)}$ 约定，则需将上表波片矩阵中的所有 $i$ 替换为 $-i$，且 $e^{+i\delta}$ 改为 $e^{-i\delta}$。)*
+
+<details markdown="1">
+<summary>手算琼斯矩阵演练：① $|D\rangle$ 过快轴水平 $\lambda/4$ 波片；② $|H\rangle$ 过倾角 $\theta$ 的 $\lambda/2$ 波片</summary>
+
+**演练 ①：$+45^\circ$ 线偏振光 $\lvert D\rangle$ 穿过快轴沿 $x$ 轴的 $\lambda/4$ 波片**
+
+1. **矩阵乘法**（$e^{i(kz-\omega t)}$ 约定，快轴 $n_x < n_y$，慢轴 $y$ 积累额外正相位 $+\pi/2$）：
+
+$$
+\lvert E_{\text{out}}\rangle = J_{\lambda/4, H}\,\lvert D\rangle = \begin{pmatrix} 1 & 0 \\ 0 & i \end{pmatrix}\cdot\frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ 1 \end{pmatrix} = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ i \end{pmatrix} = \lvert L\rangle
+$$
+
+2. **用实部验证旋向（考场保命检验！）**：
+   乘回时间因子 $e^{i(kz-\omega t)}$ 并取实部：
+
+$$
+E_x = E_0\cos(kz - \omega t), \qquad E_y = E_0\operatorname{Re}\!\left[i\,e^{i(kz-\omega t)}\right] = -E_0\sin(kz - \omega t)
+$$
+
+   固定 $z = 0$，随着时间 $t$ 增大：
+
+* $\omega t = 0$：$(E_x, E_y) = (E_0, 0)$（指向 $+x$，3 点钟方向）；
+* $\omega t = \pi/2$：$(E_x, E_y) = (0, +E_0)$（指向 $+y$，12 点钟方向）。
+
+   迎着光（朝 $-z$）观察，电场矢量从 3 点钟转到 12 点钟，为**逆时针旋转 = 左旋圆偏振光（L-state）**，与表 20.1 完全一致！
+
+---
+
+**演练 ②：水平线偏振光 $\lvert H\rangle$ 穿过快轴与 $+x$ 轴成 $\theta$ 角的 $\lambda/2$ 波片**
+
+1. **构造旋转后的波片矩阵**：坐标旋转矩阵 $R(\theta) = \begin{pmatrix} \cos\theta & \sin\theta \\ -\sin\theta & \cos\theta \end{pmatrix}$ 把实验室 $(x, y)$ 投影到波片（快轴, 慢轴）基，作用 $J_{\lambda/2}(0)$ 后再用 $R(-\theta) = R(\theta)^T$ 转回实验室基：
+
+$$
+J_{\lambda/2}(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}\begin{pmatrix} \cos\theta & \sin\theta \\ -\sin\theta & \cos\theta \end{pmatrix} = \begin{pmatrix} \cos\theta & \sin\theta \\ \sin\theta & -\cos\theta \end{pmatrix}\begin{pmatrix} \cos\theta & \sin\theta \\ -\sin\theta & \cos\theta \end{pmatrix}
+$$
+
+   展开乘积并使用倍角公式 $\cos^2\theta - \sin^2\theta = \cos 2\theta$、$2\sin\theta\cos\theta = \sin 2\theta$：
+
+$$
+J_{\lambda/2}(\theta) = \begin{pmatrix} \cos 2\theta & \sin 2\theta \\ \sin 2\theta & -\cos 2\theta \end{pmatrix}
+$$
+
+2. **作用于水平线偏振光 $\lvert H\rangle = \begin{pmatrix} 1 \\ 0 \end{pmatrix}$**：
+
+$$
+\lvert E_{\text{out}}\rangle = \begin{pmatrix} \cos 2\theta & \sin 2\theta \\ \sin 2\theta & -\cos 2\theta \end{pmatrix}\begin{pmatrix} 1 \\ 0 \end{pmatrix} = \begin{pmatrix} \cos 2\theta \\ \sin 2\theta \end{pmatrix} = \cos 2\theta\,\lvert H\rangle + \sin 2\theta\,\lvert V\rangle
+$$
+
+**物理结论**：出射光依然是**线偏振光**，但偏振方向从原来的 $0^\circ$ 被旋转到了 **$2\theta$**！特别地，当 $\theta = 45^\circ$ 时，$2\theta = 90^\circ$，半波片把水平偏振 $\lvert H\rangle$ 干净利落地变成竖直偏振 $\lvert V\rangle$（这是激光实验台上调节线偏振方向的常用手法）。
+
+</details>
 
 ## 5 偏振光干涉、人为双折射与旋光效应 (Interference & Optical Effects)
 

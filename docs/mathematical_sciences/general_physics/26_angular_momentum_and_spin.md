@@ -17,6 +17,15 @@
 
 ---
 
+## 0 本章在解决什么问题？（衔接与直觉地图）
+
+第 25 章解出了氢原子的空间波函数，得到了轨道量子数 $(l, m_l)$，但实验发现银原子在非均匀磁场里竟劈裂成**偶数（2）条**——而 $2l+1$ 永远是奇数！本章揭开这个大秘密：**电子天生自带一种没有经典对应的内禀角动量——自旋（Spin）**，且它与磁场作用时直接变成最经典的**量子二能级系统（量子比特 qubit）**。
+
+* **与光学第 20 章的惊人同构**：电子自旋的 $\lvert 0\rangle, \lvert 1\rangle, \lvert \pm\rangle, \lvert \pm i\rangle$ 对应偏振光的 $\lvert H\rangle, \lvert V\rangle, \lvert D/A\rangle, \lvert L/R\rangle$；级联施特恩-格拉赫装置就是电子版的「三偏振片实验」！
+* **学习路线**：经典电流环与磁旋比 → 轨道角动量空间量子化 → 拉莫尔进动与 SG 实验 → 电子自旋与五大量子数 → 核磁共振与自旋-轨道耦合 → 泡利矩阵与级联 SG 演练。
+
+---
+
 ## 1 经典电流环模型与磁旋比 (Classical Loop Model)
 
 在玻尔模型中，质量为 $m$、电荷为 $-e$ 的电子绕核作半径为 $r$、速率为 $v$ 的匀速圆周运动：
@@ -256,6 +265,62 @@ $$
 * 电偶极跃迁选择定则：$\Delta j = 0, \pm 1$，$\Delta m_j = 0, \pm 1$（且 $\Delta m_j = 0$ 与 $\pm 1$ 对应不同偏振态），从而将钠 D 双线分别分裂为四线（$3p_{1/2}\to 3s_{1/2}$）与六线（$3p_{3/2}\to 3s_{1/2}$）。
 
 ---
+
+!!! tip "两个必懂的角动量量子直觉"
+
+    1. **为什么角动量矢量不能「笔直指向上方 $z$ 轴」？**
+       若角动量 $\vec{L}$ 完全沿着 $z$ 轴，就意味着我们**同时**精确知道了 $L_z = L$ 且 $L_x = 0, \ L_y = 0$。但角动量三个分量互不对易（$[L_x, L_y] = i\hbar L_z$，对自旋同样有 $[S_x, S_y] = i\hbar S_z$），不能同时拥有确定值！所以即便取到最大投影 $m_l = l$，矢量长度仍为 $\sqrt{l(l+1)}\hbar > l\hbar$，只能在以 $z$ 轴为轴的**圆锥面上进动**（留给 $L_x, L_y$ 不可消除的量子涨落）。
+    2. **为什么 $S_z$ 与 $S_x$ 不能同时确定？用泡利矩阵一秒检验**：
+       直接算矩阵乘积 $XY - YX = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix} - \begin{pmatrix} -i & 0 \\ 0 & i \end{pmatrix} = 2iZ$，于是：
+
+    $$
+    [S_x, S_y] = \frac{\hbar^2}{4}[X, Y] = \frac{\hbar^2}{4}(2iZ) = i\hbar S_z
+    $$
+
+       （循环置换 $x \to y \to z \to x$ 同样成立！）
+
+<details markdown="1">
+<summary>进阶演练：求 $Y$ 矩阵本征态 $|\pm i\rangle$、计算任意叠加态期望值 $\langle S_x\rangle, \langle S_y\rangle, \langle S_z\rangle$ 及三级 SG 复活之谜</summary>
+
+**演练 ①：求 $Y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}$ 的归一化本征态（即 $S_y = \pm\hbar/2$ 态）**
+
+设 $Y\begin{pmatrix} a \\ b \end{pmatrix} = \lambda\begin{pmatrix} a \\ b \end{pmatrix}$，即 $\begin{pmatrix} -ib \\ ia \end{pmatrix} = \lambda\begin{pmatrix} a \\ b \end{pmatrix}$：
+
+* $\lambda = +1$：$-ib = a \implies b = ia$，归一化得 **$\lvert +i\rangle = \dfrac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ i \end{pmatrix} = \dfrac{1}{\sqrt{2}}(\lvert 0\rangle + i\lvert 1\rangle)$**；
+* $\lambda = -1$：$-ib = -a \implies b = -ia$，归一化得 **$\lvert -i\rangle = \dfrac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -i \end{pmatrix} = \dfrac{1}{\sqrt{2}}(\lvert 0\rangle - i\lvert 1\rangle)$**。
+
+*(速记：$Z$ 本征基是 $\lvert 0\rangle, \lvert 1\rangle$；$X$ 本征基是 $\lvert \pm\rangle = \frac{1}{\sqrt{2}}(\lvert 0\rangle \pm \lvert 1\rangle)$；$Y$ 本征基是 $\lvert \pm i\rangle = \frac{1}{\sqrt{2}}(\lvert 0\rangle \pm i\lvert 1\rangle)$——与光学 $\lvert H/V\rangle, \lvert D/A\rangle, \lvert L/R\rangle$ 逐一对应！)*
+
+---
+
+**演练 ②：给定一般叠加态 $\lvert\psi\rangle = \dfrac{3}{5}\lvert 0\rangle + \dfrac{4i}{5}\lvert 1\rangle$，求沿 $z, x, y$ 测自旋的概率与期望值**
+
+先检验归一化：$\left\lvert\frac{3}{5}\right\rvert^2 + \left\lvert\frac{4i}{5}\right\rvert^2 = \frac{9}{25} + \frac{16}{25} = 1$（合法！）。
+
+1. **测 $S_z$**：
+   * $P(+\hbar/2) = \lvert\langle 0\vert\psi\rangle\rvert^2 = \left(\frac{3}{5}\right)^2 = \mathbf{0.36}$，$P(-\hbar/2) = \left(\frac{4}{5}\right)^2 = \mathbf{0.64}$；
+   * $\langle S_z\rangle = \left(+\frac{\hbar}{2}\right)(0.36) + \left(-\frac{\hbar}{2}\right)(0.64) = \mathbf{-0.14\,\hbar}$。
+2. **测 $S_x$**（用 $\langle +\vert = \frac{1}{\sqrt{2}}(1, 1)$）：
+   * $P(+\hbar/2) = \left\lvert\frac{1}{\sqrt{2}}\left(\frac{3}{5} + \frac{4i}{5}\right)\right\rvert^2 = \frac{1}{2}\cdot\frac{9 + 16}{25} = \mathbf{0.50}$，$P(-\hbar/2) = \mathbf{0.50}$；
+   * $\langle S_x\rangle = \mathbf{0}$。
+3. **测 $S_y$**（用 $\langle +i\vert = \frac{1}{\sqrt{2}}(1, -i)$，注意取**复共轭**！）：
+   * $\langle +i\vert\psi\rangle = \frac{1}{\sqrt{2}}\left(\frac{3}{5} + (-i)\cdot\frac{4i}{5}\right) = \frac{1}{\sqrt{2}}\left(\frac{3}{5} + \frac{4}{5}\right) = \frac{7}{5\sqrt{2}}$；
+   * $P(+\hbar/2) = \left(\frac{7}{5\sqrt{2}}\right)^2 = \frac{49}{50} = \mathbf{0.98}$，$P(-\hbar/2) = \frac{1}{50} = \mathbf{0.02}$；
+   * $\langle S_y\rangle = \frac{\hbar}{2}(0.98 - 0.02) = \mathbf{+0.48\,\hbar}$。
+
+*(关键领悟：两个分量间的**相对相位 $i$** 完全不改变 $S_z$ 的测量结果，却让这个态几乎完全沿 $+y$ 方向极化——$98\%$ 概率测得 $S_y = +\hbar/2$！)*
+
+---
+
+**演练 ③：为什么三级级联 SG 实验 `Z → X(仅留 |+⟩) → Z` 会重新「复活」出 $S_z = -\hbar/2$？**
+
+1. **第一级 SG-Z**（筛选出 $\lvert 0\rangle$）：所有电子此时 $100\%$ 确定为 $S_z = +\hbar/2$。
+2. **第二级 SG-X**（挡住 $\lvert -\rangle$，只留 $\lvert +\rangle$）：由于 $\lvert 0\rangle = \frac{1}{\sqrt{2}}(\lvert +\rangle + \lvert -\rangle)$，有一半电子通过并**坍缩**到纯态 $\lvert +\rangle$。**关键点**：$\lvert +\rangle$ 是 $S_x$ 的本征态，它**抹掉了原本关于 $S_z$ 的记忆**！
+3. **第三级 SG-Z**：把 $\lvert +\rangle$ 展开回 $Z$ 基，得到 $\lvert +\rangle = \frac{1}{\sqrt{2}}(\lvert 0\rangle + \lvert 1\rangle)$！于是刚刚还被第一级彻底排除掉的 **$S_z = -\hbar/2$（$\lvert 1\rangle$）分量竟以 $50\%$ 概率（总入射的 $25\%$）重新出现**！
+
+这与光学里「在两片正交偏振片（0° 与 90°）之间斜插一片 45° 偏振片，原本全黑的屏幕立刻重新透光 $I_0/8$」是**完全同一个物理机制**。
+
+</details>
 
 ## 7 课后作业重点精解 (Homework 11: P11-4)
 

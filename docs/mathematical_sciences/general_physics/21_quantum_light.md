@@ -9,6 +9,16 @@
     - 配套教材 `quantum part textbook.pdf`, Chapter 1: *The Quantum Nature of Light*（Xin Wan） & Halliday, Resnick & Krane, Chapter 45: *The Nature of Light*
     - 对应作业：`homework10_25.pdf`（P10-4 ～ P10-6）
 
+## 0 本章在解决什么问题？（衔接与直觉地图）
+
+在第 15–20 章，我们刚刚把「光是电磁波」这件事讲得滴水不漏；然而本章开头就要自己“拆台”：一旦光与**单个电子**一对一碰撞（光电效应、康普顿散射），光又表现出像台球一样的**粒子性**——携带着不可分割的能量量子 $E = hf$ 与动量 $p = h/\lambda$。
+
+* **什么时候看波动性，什么时候看粒子性？** 传播、干涉、衍射时看波；发射、吸收、弹性散射（计数光子）时看粒子。
+* **和第 20 章怎么无缝对接？** 第 20 章的偏振琼斯矢量 $\lvert H\rangle, \lvert V\rangle, \lvert L\rangle, \lvert R\rangle$ 在本章直接升级为**单个光子的量子态与自旋态**，并成为 BB84 量子密钥分发的物理底座。
+* **学习路线**：光电效应三大反常与光子方程 → 康普顿散射（动量证据）→ 光子自旋与偏振概率诠释 → BB84 量子密钥分发。
+
+---
+
 ## 1 光电效应与爱因斯坦光子假说 (Photoelectric Effect & Photons)
 
 ### 1.1 历史背景与实验装置
@@ -97,7 +107,7 @@ $$
 \lambda_C = \frac{h}{m_e c} = \frac{hc}{m_e c^2} = \frac{12400\text{ eV}\cdot\text{Å}}{511{,}000\text{ eV}} \approx 2.426\text{ pm}
 $$
 
-    当 $\phi = 90^\circ$ 时 $\Delta\lambda = 2.426\text{ pm}$；$\phi = 180^\circ$（背散射）时达最大 $\Delta\lambda_{\max} = 2\lambda_C \approx 4.852\text{ pm}$。
+当 $\phi = 90^\circ$ 时 $\Delta\lambda = 2.426\text{ pm}$；$\phi = 180^\circ$（背散射）时达最大 $\Delta\lambda_{\max} = 2\lambda_C \approx 4.852\text{ pm}$。
 
   * **紧束缚电子 / 整个碳原子**（未频移峰）：12 个核子的碳原子质量约为电子的 $12 \times m_u/m_e \approx 12 \times 1836 \approx 22{,}000$ 倍（教材粗估为 $12 \times 2000 = 24{,}000$ 倍），康普顿波长小了四个数量级以上，频移小到可忽略，因此各角度都存在与入射波长重合的峰。
 
@@ -159,6 +169,62 @@ $$
     * $e^2/(4\pi\epsilon_0) \approx 14.4\text{ eV}\cdot\text{Å}$（*注：`quantum part textbook.pdf` p. 12 简写作 $e^2 \approx 14.4\text{ eV}\cdot\text{Å}$，使用时勿漏 $4\pi\epsilon_0$*）
 
 ---
+
+!!! tip "光电效应读图速查：改光强 vs 改频率，图像怎么变？"
+
+    把爱因斯坦方程改写成直线：$V_{\text{stop}} = \dfrac{h}{e} f - \dfrac{W}{e}$。
+
+    * **换金属（逸出功 $W$ 变）**：直线**上下平移**，斜率 $h/e$ **永远不变**（所有金属的 $V_{\text{stop}}$–$f$ 线严格平行！），横截距 $f_0 = W/h$ 改变。
+    * **只增强光强（频率 $f$ 不变）**：光子个数变多 $\implies$ **饱和光电流 $I_{\text{sat}}$ 按比例变大**，但单个光子能量 $hf$ 不变 $\implies$ **遏止电压 $V_{\text{stop}}$ 丝毫不变**！
+    * **常用数值神器**：$hc \approx 1240\text{ eV}\cdot\text{nm}$（即 $12400\text{ eV}\cdot\text{Å}$），做光电效应与 X 射线波长题能省一半计算时间。
+
+<details markdown="1">
+<summary>手算示例：0.100 nm X 射线的康普顿散射（90° 与 180°）及反冲电子动能</summary>
+
+**题目**：一束波长为 $\lambda_0 = 0.100\text{ nm}$ 的 X 射线照射石墨中的近似自由静止电子。已知电子康普顿波长 $\lambda_C = \dfrac{h}{m_e c} \approx 2.426 \times 10^{-12}\text{ m} = 0.00243\text{ nm}$。求：
+
+1. 入射光子能量 $E_0$ 与动量 $p_0$；
+2. 散射角 $\theta = 90^\circ$ 与 $\theta = 180^\circ$（正碰反弹）处的波长偏移 $\Delta\lambda$ 与散射波长 $\lambda'$；
+3. 上述两个角度下反冲电子获得的动能 $K_e$ 及占入射光子能量的比例；
+4. 若同一束光垂直射向理想全反射镜 vs 完全吸收黑体，光压动量转移差几倍？
+
+**分步演算**：
+
+1. **入射光子能量与动量**：
+
+$$
+E_0 = \frac{hc}{\lambda_0} = \frac{1239.84\text{ eV}\cdot\text{nm}}{0.100\text{ nm}} \approx 12.40\text{ keV}
+$$
+
+$$
+p_0 = \frac{h}{\lambda_0} = \frac{6.626 \times 10^{-34}\text{ J}\cdot\text{s}}{0.100 \times 10^{-9}\text{ m}} = 6.626 \times 10^{-24}\text{ kg}\cdot\text{m/s}
+$$
+
+2. **康普顿波长偏移公式** $\Delta\lambda = \lambda' - \lambda_0 = \lambda_C(1 - \cos\theta)$：
+
+   * **$\theta = 90^\circ$**（$\cos 90^\circ = 0$）：
+
+$$
+\Delta\lambda_{90^\circ} = \lambda_C = 0.00243\text{ nm}, \qquad \lambda'_{90^\circ} = 0.10243\text{ nm}
+$$
+
+   * **$\theta = 180^\circ$**（$\cos 180^\circ = -1$，最大偏移！）：
+
+$$
+\Delta\lambda_{180^\circ} = 2\lambda_C = 0.00485\text{ nm}, \qquad \lambda'_{180^\circ} = 0.10485\text{ nm}
+$$
+
+3. **由能量守恒求反冲电子动能** $K_e = E_0 - E' = hc\!\left(\dfrac{1}{\lambda_0} - \dfrac{1}{\lambda'}\right)$：
+
+   * **$\theta = 90^\circ$**：$E' = \dfrac{1239.84}{0.10243} \approx 12.105\text{ keV} \implies K_e = 12.398 - 12.105 \approx \mathbf{293.7\text{ eV}}$（占 $E_0$ 的 $2.37\%$）；
+   * **$\theta = 180^\circ$**：$E' = \dfrac{1239.84}{0.10485} \approx 11.825\text{ keV} \implies K_e = 12.398 - 11.825 \approx \mathbf{573.8\text{ eV}}$（占 $E_0$ 的 $4.63\%$）。
+
+4. **光压动量转移对比**：
+   单个光子被黑体**完全吸收**时，交给表面的动量为 $\Delta p_{\text{abs}} = p_0$；被理想镜面**垂直全反射**时（末动量 $-p_0$），动量变化为 $\Delta p_{\text{ref}} = p_0 - (-p_0) = \mathbf{2p_0}$，因此全反射镜面承受的光压是全吸收表面的 **2 倍**！
+
+**物理直觉检验**：为什么我们平时拿可见光（$\lambda_0 \approx 550\text{ nm}$）做实验根本看不到康普顿效应？因为 $\Delta\lambda$ 永远只有 $\sim 0.0024\text{ nm}$，对可见光而言相对偏移仅 $0.0004\%$，几乎淹没在仪器误差里；只有波长接近 $\lambda_C$ 的 **X 射线或 $\gamma$ 射线**才能清晰观测到！
+
+</details>
 
 ## 3 光子角动量与偏振的量子概率诠释 (Photon Spin & Polarization)
 
